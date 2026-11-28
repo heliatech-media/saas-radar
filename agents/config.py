@@ -215,7 +215,8 @@ AFFILIATE_MAP = {
     "dub-co": "https://dub.co?via=heliatech",
     "pika": "https://pika.art?ref=heliatech",
     "heyflow": "https://heyflow.com/?via=heliatech",
-    "audiopen": "https://audiopen.ai/?via=heliatech"
+    "audiopen": "https://audiopen.ai/?via=heliatech",
+    "creatify-ai": "https://creatify.ai/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

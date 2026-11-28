@@ -93,7 +93,7 @@ To help you implement this tool immediately, here is a 15-minute operational blu
 3. Instruct the engine: *"Synthesize speech into three distinct sections: Executive Summary, Key Action Items (bulleted), and Open Strategic Questions. Tone should be direct, authoritative, and concise."*
 
 ### Phase 2: Establish the Zapier Webhook Pipeline
-1. Open Zapier (or your preferred automation platform) and create a new **Zap**.
+1. Open [Zapier](/reviews/zapier) (or your preferred automation platform) and create a new **Zap**.
 2. Set the **Trigger Event** to `Catch Hook` via Webhook by Zapier, generating a unique Webhook URL.
 3. In AudioPen, navigate to **Integrations -> Webhooks**, paste the URL, and trigger a sample test note by speaking for 10 seconds: *"Team, we need to shift our Q4 focus to enterprise pipeline expansion..."*
 

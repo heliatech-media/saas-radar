@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-28T11:13:22.577104",
+  "timestamp": "2026-11-28T19:37:43.603920",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 286,
-    "total_redirects_active": 148,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 288,
+    "total_redirects_active": 150,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
     "external_targets_repaired": 4,
     "content_files_modified": 0
@@ -70,6 +70,11 @@
       "slug": "firebase",
       "target_url": "https://www.firebase.com",
       "source_file": "supabase-vs-firebase.md"
+    },
+    {
+      "slug": "kittl",
+      "target_url": "https://www.kittl.com",
+      "source_file": "kittl-evolution-guide-2026.md"
     },
     {
       "slug": "bolt-new",

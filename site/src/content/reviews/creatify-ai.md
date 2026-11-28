@@ -6,7 +6,7 @@ tagline: Turn e-commerce product URLs into high-converting UGC video ads in minu
 category: AI Video
 rating: 4.4
 website_url: https://creatify.ai
-affiliate_url: https://creatify.ai
+affiliate_url: "https://creatify.ai/?via=heliatech"
 summary: Creatify AI is an automated video generation platform built specifically
   for e-commerce marketers and performance agencies. By scraping product URLs, the
   tool instantly drafts direct-response copy, selects relevant visual assets, and

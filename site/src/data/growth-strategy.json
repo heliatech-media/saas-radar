@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-28T11:17:30.505451",
+  "timestamp": "2026-11-28T19:53:21.157780",
   "current_status": {
-    "published_reviews": 117,
-    "published_articles": 169,
-    "total_assets": 286
+    "published_reviews": 118,
+    "published_articles": 170,
+    "total_assets": 288
   },
   "milestone_progress": {
     "phase1_100k": {
@@ -16,7 +16,7 @@
     "phase2_1m": {
       "target_visitors": 1000000,
       "assets_required": 454,
-      "progress_percent": 63.0,
+      "progress_percent": 63.44,
       "estimated_monthly_hops": 120000,
       "estimated_monthly_royalty": "$178,500"
     }

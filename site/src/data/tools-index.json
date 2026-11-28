@@ -225,7 +225,8 @@
     "rating": 4.4,
     "starting_price": "$39/mo",
     "best_for": "E-commerce brands, performance marketing agencies, media buyers, and TikTok/Meta ad creators seeking high-volume ad iteration.",
-    "affiliate_url": "https://creatify.ai"
+    "affiliate_url": "https://creatify.ai/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Cursor",
@@ -485,6 +486,16 @@
     "starting_price": "$25/mo",
     "best_for": "Professional creators, newsletter operators, and small-to-medium businesses focused on list growth and automated monetization.",
     "affiliate_url": "https://kit.com/?via=heliatech"
+  },
+  {
+    "name": "Kittl",
+    "slug": "kittl",
+    "tagline": "Advanced browser-based design engine built for complex typography, vector illustration, and generative apparel creation.",
+    "category": "AI Design & Creator Tools",
+    "rating": 4.6,
+    "starting_price": "$15/mo",
+    "best_for": "Print-on-demand merchants, digital apparel creators, branding studios, and indie makers needing complex typography and scalable vectors quickly.",
+    "affiliate_url": "https://www.kittl.com"
   },
   {
     "name": "Klap",

@@ -143,7 +143,7 @@ AudioPen is an AI-powered voice recording and text transformation tool designed 
 - Exceptional intent-preservation that converts rambling speech into clean, structured writing
 - Customizable output styles, length settings, and tone templates for different content formats
 - Multilingual voice input support with automatic translation to polished English
-- Native webhook and Zapier integration to route notes directly into tools like Notion and Readwise
+- Native webhook and [Zapier](/reviews/zapier) integration to route notes directly into tools like Notion and Readwise
 - Lightweight web architecture with zero software installation friction
 
 ### Cons
