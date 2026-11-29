@@ -94,7 +94,7 @@ To help you implement this tool immediately, here is a 15-minute operational blu
 
 ### Phase 2: Establish the Zapier Webhook Pipeline
 1. Open [Zapier](/reviews/zapier) (or your preferred automation platform) and create a new **Zap**.
-2. Set the **Trigger Event** to `Catch Hook` via Webhook by Zapier, generating a unique Webhook URL.
+2. Set the **Trigger Event** to `Catch Hook` via Webhook by [Zapier](/reviews/zapier), generating a unique Webhook URL.
 3. In AudioPen, navigate to **Integrations -> Webhooks**, paste the URL, and trigger a sample test note by speaking for 10 seconds: *"Team, we need to shift our Q4 focus to enterprise pipeline expansion..."*
 
 ### Phase 3: Route Data into Notion Knowledge Architecture

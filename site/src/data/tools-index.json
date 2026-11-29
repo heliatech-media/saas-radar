@@ -1047,6 +1047,16 @@
     "affiliate_url": "https://tally.so/?via=heliatech"
   },
   {
+    "name": "Tally.so",
+    "slug": "tally-so",
+    "tagline": "The simplest way to create forms, without the bloat of traditional builders.",
+    "category": "Form Builder",
+    "rating": 4.8,
+    "starting_price": "$29/mo",
+    "best_for": "Bootstrapped startups, solo founders, and product teams who need powerful logic and integrations without paying enterprise-level subscription fees.",
+    "affiliate_url": "https://tally.so"
+  },
+  {
     "name": "Taplio",
     "slug": "taplio",
     "tagline": "AI-powered LinkedIn content creation, scheduling, and analytics tailored for personal brands and founders.",

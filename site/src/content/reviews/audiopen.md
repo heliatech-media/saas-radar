@@ -171,4 +171,4 @@ Yes, AudioPen can process voice input in over 30 languages and can automatically
 
 ### Can I automatically sync my AudioPen notes to Notion?
 
-Yes, using AudioPen Prime's Webhook or Zapier integrations, you can automatically send transformed text outputs directly into Notion, Readwise, Trello, or email tools.
+Yes, using AudioPen Prime's Webhook or [Zapier](/reviews/zapier) integrations, you can automatically send transformed text outputs directly into Notion, Readwise, Trello, or email tools.

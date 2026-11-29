@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-28 19:37:31 UTC",
+  "last_updated": "2026-11-29 01:47:29 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 118,
-    "total_published_investigations": 288,
-    "reviews_audited": 118,
-    "masterclasses_and_duels": 170,
+    "total_monetized_tools": 119,
+    "total_published_investigations": 290,
+    "reviews_audited": 119,
+    "masterclasses_and_duels": 171,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$41,300 USD",
+    "projected_monthly_mrr": "$41,650 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -301,6 +301,11 @@
       "slug": "kit",
       "destination": "https://kit.com/?via=heliatech",
       "type": "Commission Partner"
+    },
+    {
+      "slug": "kittl",
+      "destination": "https://www.kittl.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "klap",
@@ -665,38 +670,38 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-11-23 01:18:57",
-      "title": "Cycle Autonome #Softr",
+      "timestamp": "2026-11-23 11:48:32",
+      "title": "Cycle Autonome #FlutterFlow",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Softr) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FlutterFlow) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-11-23 01:18:35",
+      "timestamp": "2026-11-23 11:44:00",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 30 lien(s) d'affiliation en anomalie :\n• `audio-tco-calculator, descript-migration-calculator, descript-sandbox-leaks, gamma-enterprise-sandbox, ghost-tco-calculator, invideo-ai-sandbox, legacy-ffmpeg-audit, minicong, minvo-testing-sandbox, nle-labor-calculator, notion-ai, opusclip-sandbox, pictory-rate-card-leak, pictory-sandbox-calculator, podsqueeze-api-sandbox, podsqueeze-migration-calculator, podsqueeze-rate-card, rate-card-declassified, replit-agent, riverside-sandbox, runway-tco-calculator, screenstudio-migration-sandbox, screenstudio-performance-calculator, tella-migration-calculator, tome, veed-architecture-sandbox, veed-migration-sandbox, voice-context-sandbox, wondercraft-rate-card-leak, writesonic-rate-card`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-11-23 01:16:46",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Softr: The Genesis of Data-Driven Web Apps and the Enterprise Playbook for Instant Portals in 2026",
+      "timestamp": "2026-11-23 11:39:45",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : FlutterFlow: Architecting the Future of Cross-Platform Velocity",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Softr: The Genesis of Data-Driven Web Apps and the Enterprise Playbook for Instant Portals in 2026\n• **Catégorie :** DevTools & No-Code\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/softr-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/softr-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** FlutterFlow: Architecting the Future of Cross-Platform Velocity\n• **Catégorie :** DevTools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/flutterflow-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/flutterflow-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-11-23 01:16:30",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Softr",
+      "timestamp": "2026-11-23 11:37:25",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : FlutterFlow",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Softr\n• **Catégorie :** DevTools & No-Code\n• **Note globale :** 4.6/10\n• **Cible idéale :** Operations managers, agencies building client portals, and solo founders building database-driven MVP web apps.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/softr/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** FlutterFlow\n• **Catégorie :** DevTools\n• **Note globale :** 4.6/10\n• **Cible idéale :** Startup founders, cross-functional engineering teams, product managers, and agencies needing to build and launch production-grade Flutter applications in half the standard development time.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/flutterflow/"
     },
     {
-      "timestamp": "2026-11-22 18:56:56",
-      "title": "Cycle Autonome #Wondercraft AI",
+      "timestamp": "2026-11-23 01:18:57",
+      "title": "Cycle Autonome #Softr",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Wondercraft AI) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Softr) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]

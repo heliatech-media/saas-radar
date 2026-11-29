@@ -11,7 +11,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: kittl
 image: /images/blog/kittl.svg
 tldr:
@@ -30,7 +30,6 @@ affiliate_cta:
   button_text: Claim Your Free Kittl Account ➔
   url: /go/kittl
 ---
-
 ## The Design Bottleneck: Why Your Workflow is Broken
 
 **D**esign has long been trapped in a binary purgatory. On one side, you have the "can’t-touch-this" simplicity of template-based tools that leave your branding looking generic and derivative. On the other, you have the monolithic, local-resource-hogging giants like Adobe Illustrator, which demand a steep learning curve and a dedicated creative professional to execute even minor text-path adjustments. For the modern e-commerce merchant or B2B brand, this gap creates a massive productivity tax. Kittl was engineered to dismantle this wall.
