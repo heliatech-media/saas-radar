@@ -5,7 +5,7 @@ tagline: Transform text and presentations into high-impact AI workplace training
 category: AI Video
 rating: 4.5
 website_url: https://www.colossyan.com
-affiliate_url: https://www.colossyan.com
+affiliate_url: "https://www.colossyan.com/?via=heliatech"
 summary: Colossyan is an enterprise-grade AI video generation platform designed primarily
   for Learning & Development (L&D), HR, and internal communications teams. It converts
   scripts, PDFs, and PowerPoint presentations into video modules featuring digital

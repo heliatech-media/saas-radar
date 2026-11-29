@@ -130,7 +130,7 @@ Tally.so is a disruptive force in the form builder market, effectively commoditi
 
 However, Tally is not for everyone. If your organization requires HIPAA compliance, complex multi-user permission hierarchies, or heavy-duty analytical reporting suites, you will likely find Tally too simplistic. It is a tool designed for the 'builder' persona, not the 'enterprise administrator' persona.
 
-Ultimately, Tally provides the highest ROI for startups and creators who need to capture data into their existing tech stacks (like Airtable or Notion) without the recurring cost of expensive SaaS subscriptions. If you are currently paying $50+ a month for a form tool, switching to Tally is a no-brainer.
+Ultimately, Tally provides the highest ROI for startups and creators who need to capture data into their existing tech stacks (like [Airtable](/reviews/airtable) or Notion) without the recurring cost of expensive SaaS subscriptions. If you are currently paying $50+ a month for a form tool, switching to Tally is a no-brainer.
 
 ## Frequently Asked Questions
 

@@ -218,7 +218,8 @@ AFFILIATE_MAP = {
     "audiopen": "https://audiopen.ai/?via=heliatech",
     "creatify-ai": "https://creatify.ai/?via=heliatech",
     "kittl": "https://kittl.pxf.io/heliatech",
-    "tally-so": "https://tally.so/?via=heliatech"
+    "tally-so": "https://tally.so/?via=heliatech",
+    "colossyan": "https://www.colossyan.com/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

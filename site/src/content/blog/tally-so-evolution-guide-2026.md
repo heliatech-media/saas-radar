@@ -62,7 +62,7 @@ To transform your data collection, follow this workflow:
 
 1. **Structure:** Log in to [Tally.so](/go/tally-so) and press `Enter` to start your first block. Use `/` to trigger the command menu, just like in Notion.
 2. **Logic:** Add a 'Multiple Choice' block. Click the 'Logic' icon to create a branch. If a user selects 'Enterprise,' redirect them to a specific URL or display a custom 'Contact Sales' field.
-3. **Integration:** Head to the 'Integrations' tab. Connect your [Airtable](/reviews/airtable) base using an API key. Map your form fields to your Airtable columns. 
+3. **Integration:** Head to the 'Integrations' tab. Connect your [Airtable](/reviews/airtable) base using an API key. Map your form fields to your [Airtable](/reviews/airtable) columns. 
 4. **Automation:** Add the Slack integration to receive real-time notifications for every high-value lead that hits your database.
 5. **Deployment:** Click 'Publish' and grab your embed code or direct link. You are now live.
 

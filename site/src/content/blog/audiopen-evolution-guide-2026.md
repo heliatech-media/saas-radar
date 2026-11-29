@@ -121,7 +121,7 @@ While AudioPen is a market leader in synthesized voice notes, enterprise buyers 
 | **Editing Methodology** | Exceptional active editing; removes filler, fixes grammar, structures thoughts seamlessly. | **Not for Legal/Verbatim**: Unsuited for legal depositions, compliance logging, or verbatim meeting minutes. |
 | **Platform Access** | Lightweight web arch; PWA support; zero desktop installation bloat. | **No Native Offline App**: Requires active web connection; no native offline mobile application. |
 | **Customization** | Powerful style templates, custom output length control, and tone presets. | **Tier Restrictions**: Advanced dictionary mapping and custom style parameters require the paid Prime tier. |
-| **Integrations** | Webhooks, Zapier, direct export to major PKM (Personal Knowledge Management) tools. | **No Built-in Native Teams/Slack Bot**: Relies on third-party automation bridges for team channels. |
+| **Integrations** | Webhooks, [Zapier](/reviews/zapier), direct export to major PKM (Personal Knowledge Management) tools. | **No Built-in Native Teams/Slack Bot**: Relies on third-party automation bridges for team channels. |
 
 ---
 

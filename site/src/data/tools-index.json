@@ -225,7 +225,8 @@
     "rating": 4.5,
     "starting_price": "$19/mo",
     "best_for": "Corporate L&D departments, HR trainers, customer success managers, and enterprise documentation teams.",
-    "affiliate_url": "https://www.colossyan.com"
+    "affiliate_url": "https://www.colossyan.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Creatify AI",
@@ -421,6 +422,16 @@
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://hubspot.pxf.io/c/4198270/123456/heliatech",
     "commission_rate": "30% recurring for up to 1 year or flat fee up to $1,000 per sale"
+  },
+  {
+    "name": "Hypefury",
+    "slug": "hypefury",
+    "tagline": "Turn social content creation into an automated revenue engine across X, LinkedIn, and Instagram.",
+    "category": "Automation & Social Growth",
+    "rating": 4.4,
+    "starting_price": "$29/mo",
+    "best_for": "X (Twitter) creators, solopreneurs, digital product sellers, and boutique agencies building text-first social distribution channels.",
+    "affiliate_url": "https://hypefury.com"
   },
   {
     "name": "InVideo",
