@@ -218,6 +218,16 @@
     "commission_rate": "20% recurring"
   },
   {
+    "name": "Colossyan",
+    "slug": "colossyan",
+    "tagline": "Transform text and presentations into high-impact AI workplace training videos.",
+    "category": "AI Video",
+    "rating": 4.5,
+    "starting_price": "$19/mo",
+    "best_for": "Corporate L&D departments, HR trainers, customer success managers, and enterprise documentation teams.",
+    "affiliate_url": "https://www.colossyan.com"
+  },
+  {
     "name": "Creatify AI",
     "slug": "creatify-ai",
     "tagline": "Turn e-commerce product URLs into high-converting UGC video ads in minutes with AI avatars.",
@@ -495,7 +505,8 @@
     "rating": 4.6,
     "starting_price": "$15/mo",
     "best_for": "Print-on-demand merchants, digital apparel creators, branding studios, and indie makers needing complex typography and scalable vectors quickly.",
-    "affiliate_url": "https://www.kittl.com"
+    "affiliate_url": "https://kittl.pxf.io/heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Klap",
@@ -1054,7 +1065,8 @@
     "rating": 4.8,
     "starting_price": "$29/mo",
     "best_for": "Bootstrapped startups, solo founders, and product teams who need powerful logic and integrations without paying enterprise-level subscription fees.",
-    "affiliate_url": "https://tally.so"
+    "affiliate_url": "https://tally.so/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Taplio",

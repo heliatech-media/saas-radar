@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-29 01:47:46",
-  "total_links_audited": 150,
-  "healthy_links": 135,
-  "broken_links_count": 15,
-  "health_rate": "90.0%",
+  "timestamp": "2026-11-29 11:20:26",
+  "total_links_audited": 152,
+  "healthy_links": 136,
+  "broken_links_count": 16,
+  "health_rate": "89.5%",
   "broken_links": [
     {
       "slug": "brevo",
@@ -51,6 +51,13 @@
       "slug": "jasper-ai",
       "target_url": "https://partnerstack.com/jasper?via=heliatech",
       "final_url": "https://partnerstack.com/jasper?via=heliatech",
+      "status_code": 404,
+      "healthy": false
+    },
+    {
+      "slug": "kittl",
+      "target_url": "https://kittl.pxf.io/heliatech",
+      "final_url": "https://kittl.pxf.io/heliatech",
       "status_code": 404,
       "healthy": false
     },
@@ -295,6 +302,13 @@
       "healthy": true
     },
     {
+      "slug": "colossyan",
+      "target_url": "https://www.colossyan.com",
+      "final_url": "https://www.colossyan.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "coqui",
       "target_url": "https://github.com/coqui-ai/TTS",
       "final_url": "https://github.com/coqui-ai/TTS",
@@ -346,7 +360,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=1oGsHuRlWSBScx&gsxid=1oGsHuRlWSBScx&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=F2UE6FawZf7zPL&gsxid=F2UE6FawZf7zPL&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -508,15 +522,15 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
       "slug": "kittl",
-      "target_url": "https://www.kittl.com",
-      "final_url": "https://www.kittl.com/",
-      "status_code": 200,
-      "healthy": true
+      "target_url": "https://kittl.pxf.io/heliatech",
+      "final_url": "https://kittl.pxf.io/heliatech",
+      "status_code": 404,
+      "healthy": false
     },
     {
       "slug": "klap",
@@ -697,7 +711,7 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -710,7 +724,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=4pUvKiK33S1p5P&gsxid=4pUvKiK33S1p5P&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=XVx4TmTqC1MKCc&gsxid=XVx4TmTqC1MKCc&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -752,7 +766,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=TJjl4Tmdqgrbdd&gsxid=TJjl4Tmdqgrbdd&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=OhRGKbnFgV3pQu&gsxid=OhRGKbnFgV3pQu&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -962,8 +976,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://www.substack.com/",
-      "status_code": 403,
+      "final_url": "https://substack.com/",
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -996,6 +1010,13 @@
     },
     {
       "slug": "tally",
+      "target_url": "https://tally.so/?via=heliatech",
+      "final_url": "https://tally.so/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "tally-so",
       "target_url": "https://tally.so/?via=heliatech",
       "final_url": "https://tally.so/?via=heliatech",
       "status_code": 200,

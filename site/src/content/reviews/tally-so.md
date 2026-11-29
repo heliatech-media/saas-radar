@@ -5,7 +5,7 @@ tagline: The simplest way to create forms, without the bloat of traditional buil
 category: Form Builder
 rating: 4.8
 website_url: https://tally.so
-affiliate_url: https://tally.so
+affiliate_url: "https://tally.so/?via=heliatech"
 summary: Tally is a minimalist, notion-style form builder that offers almost all premium
   features for free. It focuses on a clean, keyboard-driven interface that makes data
   collection feel like writing a document.
@@ -115,7 +115,7 @@ Tally is a minimalist, notion-style form builder that offers almost all premium 
 ### Pros
 - Unmatched free tier that includes logic jumps, hidden fields, and file uploads
 - Notion-like interface makes form creation incredibly fast and intuitive
-- Excellent native integration with Notion, Airtable, and Slack
+- Excellent native integration with Notion, [Airtable](/reviews/airtable), and Slack
 - No arbitrary limits on the number of forms or responses
 - Highly customizable CSS for those who need pixel-perfect branding
 

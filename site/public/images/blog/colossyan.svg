@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#030712" />
+    </radialGradient>
+    
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Linear Accent Gradients -->
+    <linearGradient id="grad-cyan-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="grad-fuchsia-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+
+    <linearGradient id="grad-sky-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="panel-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.85" />
+    </linearGradient>
+
+    <linearGradient id="panel-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="wireframe-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.2" />
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glow-heavy" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-subtle" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Grid Patterns -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.6" />
+    </pattern>
+
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="630" fill="url(#bg-radial)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <rect width="1200" height="630" fill="url(#dots)" opacity="0.7" />
+
+  <!-- Dynamic Ambient Lighting Orbs -->
+  <circle cx="950" cy="250" r="350" fill="url(#glow-cyan)" />
+  <circle cx="750" cy="450" r="300" fill="url(#glow-fuchsia)" />
+  <circle cx="200" cy="150" r="250" fill="url(#glow-violet)" />
+
+  <!-- Geometric Decorative Lines (Cyber Grid Accent) -->
+  <path d="M 0 100 L 1200 100" stroke="#1e293b" stroke-width="1" stroke-dasharray="8 8" opacity="0.4" />
+  <path d="M 0 530 L 1200 530" stroke="#1e293b" stroke-width="1" stroke-dasharray="8 8" opacity="0.4" />
+  <path d="M 480 0 L 480 630" stroke="#1e293b" stroke-width="1" stroke-dasharray="8 8" opacity="0.3" />
+
+  <!-- LEFT COLUMN: ARCHITECTURAL DOSSIER & TYPOGRAPHY -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 75)">
+    <rect width="320" height="32" rx="16" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5" />
+    <circle cx="18" cy="16" r="5" fill="#06b6d4" filter="url(#glow-subtle)" />
+    <text x="32" y="20.5" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="2">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Title & Subtitle Stack -->
+  <g transform="translate(80, 140)">
+    <!-- Tool Name Category Header -->
+    <text x="0" y="24" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" letter-spacing="3">FLAGSHIP ENTERPRISE INVESTIGATION</text>
+    
+    <!-- Big Bold Title -->
+    <text x="0" y="85" fill="url(#grad-cyan-fuchsia)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="900" letter-spacing="-1.5" filter="url(#glow-subtle)">COLOSSYAN</text>
+    
+    <!-- Subtitle Line 1 -->
+    <text x="0" y="130" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">The Enterprise AI Video Revolution in L&amp;D</text>
+    
+    <!-- Subtitle Line 2 / Detail -->
+    <text x="0" y="160" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="400" width="380">Blueprint for Scalable Corporate Training &amp; Neural Avatar Render Engines</text>
+  </g>
+
+  <!-- Feature Metric & Tech Stack Cards (Left Bottom) -->
+  <g transform="translate(80, 340)">
+    <!-- Card 1: AI Avatar Synthesis -->
+    <g transform="translate(0, 0)">
+      <rect width="180" height="74" rx="10" fill="url(#panel-dark)" stroke="#334155" stroke-width="1" />
+      <rect width="180" height="74" rx="10" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.3" />
+      <path d="M 12 12 L 28 12 C 32 12 32 28 28 28 L 12 28 Z" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+      <circle cx="20" cy="20" r="3" fill="#06b6d4" />
+      <text x="40" y="22" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="700">ACTOR ENGINE</text>
+      <text x="12" y="52" fill="#38bdf8" font-family="sans-serif" font-size="18" font-weight="800">4K Micro-Lipsync</text>
+    </g>
+
+    <!-- Card 2: Auto Localization -->
+    <g transform="translate(195, 0)">
+      <rect width="185" height="74" rx="10" fill="url(#panel-dark)" stroke="#334155" stroke-width="1" />
+      <rect width="185" height="74" rx="10" fill="none" stroke="#d946ef" stroke-width="1" stroke-opacity="0.3" />
+      <text x="14" y="22" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="700">LOCALIZATION</text>
+      <text x="14" y="52" fill="#d946ef" font-family="sans-serif" font-size="18" font-weight="800">120+ Languages</text>
+    </g>
+
+    <!-- Card 3: SCORM / L&D Tech -->
+    <g transform="translate(0, 88)">
+      <rect width="380" height="64" rx="10" fill="url(#panel-dark)" stroke="#334155" stroke-width="1" />
+      <path d="M 15 20 L 365 20" stroke="#1e293b" stroke-width="1" />
+      <!-- Bullet Points -->
+      <circle cx="25" cy="38" r="4" fill="#8b5cf6" />
+      <text x="36" y="42" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="600">SCORM / LMS Auto-Export</text>
+
+      <circle cx="200" cy="38" r="4" fill="#06b6d4" />
+      <text x="211" y="42" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="600">Interactive Quiz Layers</text>
+    </g>
+  </g>
+
+  <!-- Key Architecture Indicator Pill (Bottom Left) -->
+  <g transform="translate(80, 520)">
+    <rect width="380" height="30" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+    <text x="15" y="19" fill="#64748b" font-family="monospace" font-size="11">DEPLOYMENT: Enterprise Cloud / SaaS / API</text>
+    <circle cx="355" cy="15" r="4" fill="#10b981" filter="url(#glow-subtle)" />
+  </g>
+
+
+  <!-- RIGHT COLUMN: HOLOGRAPHIC 3D AI VIDEO STUDIO & TIMELINE METAPHOR -->
+
+  <!-- Glowing Background Backdrop for Graphic -->
+  <rect x="520" y="60" width="620" height="510" rx="20" fill="url(#panel-dark)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="520" y="60" width="620" height="510" rx="20" fill="none" stroke="url(#grad-cyan-fuchsia)" stroke-width="1" opacity="0.4" />
+
+  <!-- Studio Top Navigation Header Visual -->
+  <g transform="translate(540, 80)">
+    <!-- Window Controls -->
+    <circle cx="15" cy="15" r="5" fill="#ef4444" opacity="0.8" />
+    <circle cx="32" cy="15" r="5" fill="#f59e0b" opacity="0.8" />
+    <circle cx="49" cy="15" r="5" fill="#10b981" opacity="0.8" />
+    
+    <!-- Title / Track Info -->
+    <rect x="80" y="4" width="260" height="22" rx="4" fill="#1e293b" opacity="0.6" />
+    <text x="90" y="19" fill="#94a3b8" font-family="monospace" font-size="11">COLOSSYAN_NEURAL_RENDER_v4.2.sve</text>
+
+    <!-- Status Indicator -->
+    <rect x="420" y="4" width="120" height="22" rx="11" fill="#06b6d4" fill-opacity="0.1" stroke="#06b6d4" stroke-width="1" />
+    <circle cx="432" cy="15" r="3.5" fill="#06b6d4" filter="url(#glow-subtle)" />
+    <text x="442" y="19" fill="#06b6d4" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">LIVE SYNTHESIS</text>
+  </g>
+
+  <!-- 1. HOLOGRAPHIC VIDEO VIEWPORT FRAME (AI AVATAR WIREFRAME & NEURAL NODES) -->
+  <g transform="translate(540, 120)">
+    <!-- Viewport Screen Surface -->
+    <rect width="360" height="230" rx="12" fill="#030712" stroke="#334155" stroke-width="1.5" />
+    <rect width="360" height="230" rx="12" fill="url(#dots)" opacity="0.5" />
+    
+    <!-- Viewport Grid Overlay -->
+    <path d="M 180 0 L 180 230 M 0 115 L 360 115" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" opacity="0.5" />
+
+    <!-- Isometric Face Mesh Vector Hologram (Representing AI Avatar Engine) -->
+    <g transform="translate(180, 105)">
+      <!-- Outer Neural Ring HUD -->
+      <circle cx="0" cy="0" r="75" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="6 6" opacity="0.4" />
+      <circle cx="0" cy="0" r="85" fill="none" stroke="#d946ef" stroke-width="1" stroke-dasharray="4 12" opacity="0.3" />
+      <circle cx="0" cy="0" r="60" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6" />
+
+      <!-- Vector Face Topology Wireframe -->
+      <!-- Head Outline -->
+      <path d="M -35 -40 C -35 -65 35 -65 35 -40 C 35 10 25 50 0 55 C -25 50 -35 10 -35 -40 Z" fill="url(#wireframe-grad)" opacity="0.15" stroke="#38bdf8" stroke-width="1.5" />
+      
+      <!-- Eye Align Lines & Points -->
+      <path d="M -25 -15 L -5 -15 M 5 -15 L 25 -15" stroke="#06b6d4" stroke-width="2" />
+      <circle cx="-15" cy="-15" r="4" fill="#d946ef" filter="url(#glow-subtle)" />
+      <circle cx="15" cy="-15" r="4" fill="#d946ef" filter="url(#glow-subtle)" />
+
+      <!-- Nose Topology Lines -->
+      <path d="M 0 -15 L 0 10 L -8 18 M 0 10 L 8 18" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+
+      <!-- Lips Micro-Lipsync Mesh -->
+      <path d="M -18 28 Q 0 20 18 28 Q 0 40 -18 28 Z" fill="none" stroke="#d946ef" stroke-width="2" filter="url(#glow-subtle)" />
+      <path d="M -18 28 Q 0 32 18 28" fill="none" stroke="#38bdf8" stroke-width="1" />
+
+      <!-- Face Mesh Landmark Nodes -->
+      <circle cx="-25" cy="-30" r="2" fill="#06b6d4" />
+      <circle cx="25" cy="-30" r="2" fill="#06b6d4" />
+      <circle cx="-30" cy="0" r="2" fill="#06b6d4" />
+      <circle cx="30" cy="0" r="2" fill="#06b6d4" />
+      <circle cx="-20" cy="40" r="2" fill="#06b6d4" />
+      <circle cx="20" cy="40" r="2" fill="#06b6d4" />
+      <circle cx="0" cy="-45" r="2.5" fill="#d946ef" />
+      
+      <!-- Facial Motion Vectors -->
+      <path d="M -25 -15 L -35 -25 M 25 -15 L 35 -25 M -18 28 L -28 35 M 18 28 L 28 35" stroke="#d946ef" stroke-width="1" stroke-dasharray="2 2" opacity="0.8" />
+    </g>
+
+    <!-- Overlay HUD Elements (Camera Metadata) -->
+    <text x="15" y="25" fill="#06b6d4" font-family="monospace" font-size="10" font-weight="700">AVATAR ID: ENG_MALE_v4</text>
+    <text x="15" y="40" fill="#64748b" font-family="monospace" font-size="9">LIPSYNC: 99.8% ACCURACY</text>
+
+    <text x="255" y="25" fill="#d946ef" font-family="monospace" font-size="10" font-weight="700">RES: 3840x2160</text>
+    <text x="285" y="40" fill="#64748b" font-family="monospace" font-size="9">FPS: 60.0</text>
+
+    <!-- Subtitle Neural Track Overlay inside Video Canvas -->
+    <rect x="30" y="180" width="300" height="36" rx="6" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1" />
+    <text x="42" y="198" fill="#e2e8f0" font-family="sans-serif" font-size="11" font-weight="600">"Welcome to the Enterprise AI Onboarding Module."</text>
+    <text x="42" y="209" fill="#06b6d4" font-family="sans-serif" font-size="8" font-weight="700">AUTO-TRANSLATED: SPANISH, GERMAN, JAPANESE</text>
+  </g>
+
+  <!-- 2. SIDE CONTROL PANEL (AI VOICE & GENERATION STATS) -->
+  <g transform="translate(915, 120)">
+    <rect width="205" height="230" rx="12" fill="#090d16" stroke="#1e293b" stroke-width="1.5" />
+    
+    <!-- Header -->
+    <text x="15" y="25" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">VOICE SYNTHESIS</text>
+    <rect x="15" y="34" width="175" height="1" fill="#1e293b" />
+
+    <!-- Waveform Visualizer -->
+    <g transform="translate(15, 48)">
+      <!-- Audio Envelope Bars -->
+      <rect x="0" y="15" width="4" height="20" rx="2" fill="#06b6d4" />
+      <rect x="7" y="5" width="4" height="40" rx="2" fill="#38bdf8" />
+      <rect x="14" y="2" width="4" height="46" rx="2" fill="#d946ef" filter="url(#glow-subtle)" />
+      <rect x="21" y="18" width="4" height="14" rx="2" fill="#06b6d4" />
+      <rect x="28" y="8" width="4" height="34" rx="2" fill="#38bdf8" />
+      <rect x="35" y="22" width="4" height="6" rx="2" fill="#64748b" />
+      <rect x="42" y="10" width="4" height="30" rx="2" fill="#06b6d4" />
+      <rect x="49" y="0" width="4" height="50" rx="2" fill="#d946ef" filter="url(#glow-subtle)" />
+      <rect x="56" y="12" width="4" height="26" rx="2" fill="#38bdf8" />
+      <rect x="63" y="20" width="4" height="10" rx="2" fill="#64748b" />
+      <rect x="70" y="5" width="4" height="40" rx="2" fill="#06b6d4" />
+      <rect x="77" y="14" width="4" height="22" rx="2" fill="#38bdf8" />
+      <rect x="84" y="2" width="4" height="46" rx="2" fill="#d946ef" />
+      <rect x="91" y="18" width="4" height="14" rx="2" fill="#06b6d4" />
+      <rect x="98" y="22" width="4" height="6" rx="2" fill="#64748b" />
+      <rect x="105" y="10" width="4" height="30" rx="2" fill="#38bdf8" />
+      <rect x="112" y="6" width="4" height="38" rx="2" fill="#06b6d4" />
+      <rect x="119" y="16" width="4" height="18" rx="2" fill="#38bdf8" />
+      <rect x="126" y="22" width="4" height="6" rx="2" fill="#64748b" />
+      <rect x="133" y="12" width="4" height="26" rx="2" fill="#06b6d4" />
+      <rect x="140" y="2" width="4" height="46" rx="2" fill="#d946ef" />
+      <rect x="147" y="18" width="4" height="14" rx="2" fill="#38bdf8" />
+      <rect x="154" y="22" width="4" height="6" rx="2" fill="#64748b" />
+      <rect x="161" y="8" width="4" height="34" rx="2" fill="#06b6d4" />
+      <rect x="168" y="18" width="4" height="14" rx="2" fill="#38bdf8" />
+    </g>
+
+    <!-- Voice Control Metrics -->
+    <g transform="translate(15, 115)">
+      <text x="0" y="12" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600">EMOTION TONE</text>
+      <text x="110" y="12" fill="#38bdf8" font-family="sans-serif" font-size="10" font-weight="700">Professional</text>
+      <rect x="0" y="18" width="175" height="4" rx="2" fill="#1e293b" />
+      <rect x="0" y="18" width="130" height="4" rx="2" fill="#38bdf8" />
+
+      <text x="0" y="42" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600">PITCH STABILITY</text>
+      <text x="110" y="42" fill="#06b6d4" font-family="sans-serif" font-size="10" font-weight="700">98.4% Natural</text>
+      <rect x="0" y="48" width="175" height="4" rx="2" fill="#1e293b" />
+      <rect x="0" y="48" width="155" height="4" rx="2" fill="#06b6d4" />
+
+      <text x="0" y="72" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="600">PAUSE TAILORING</text>
+      <text x="110" y="72" fill="#d946ef" font-family="sans-serif" font-size="10" font-weight="700">Auto-SCORM</text>
+      <rect x="0" y="78" width="175" height="4" rx="2" fill="#1e293b" />
+      <rect x="0" y="78" width="140" height="4" rx="2" fill="#d946ef" />
+    </g>
+  </g>
+
+  <!-- 3. MULTI-TRACK VECTOR RENDER TIMELINE (BOTTOM RIGHT) -->
+  <g transform="translate(540, 365)">
+    <!-- Timeline Panel Box -->
+    <rect width="580" height="185" rx="12" fill="#090d16" stroke="#1e293b" stroke-width="1.5" />
+    
+    <!-- Timeline Header / Controls -->
+    <g transform="translate(15, 12)">
+      <!-- Play/Pause Icons -->
+      <polygon points="5,4 15,10 5,16" fill="#06b6d4" />
+      <rect x="24" y="4" width="3" height="12" fill="#94a3b8" />
+      <rect x="31" y="4" width="3" height="12" fill="#94a3b8" />
+
+      <!-- Timecode -->
+      <text x="48" y="15" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">00:01:42 : 18</text>
+      <text x="150" y="15" fill="#64748b" font-family="monospace" font-size="11">/ 00:03:30 : 00</text>
+
+      <!-- Track Zoom Controls -->
+      <rect x="460" y="2" width="105" height="18" rx="4" fill="#1e293b" />
+      <text x="470" y="14" fill="#94a3b8" font-family="sans-serif" font-size="9" font-weight="700">RENDER SCALE: 100%</text>
+    </g>
+
+    <!-- Timeline Ruler -->
+    <g transform="translate(120, 38)" stroke="#334155" stroke-width="1">
+      <line x1="0" y1="0" x2="445" y2="0" />
+      <!-- Tick Marks -->
+      <line x1="0" y1="0" x2="0" y2="5" />
+      <line x1="40" y1="0" x2="40" y2="5" />
+      <line x1="80" y1="0" x2="80" y2="5" />
+      <line x1="120" y1="0" x2="120" y2="5" />
+      <line x1="160" y1="0" x2="160" y2="5" />
+      <line x1="200" y1="0" x2="200" y2="5" />
+      <line x1="240" y1="0" x2="240" y2="5" />
+      <line x1="280" y1="0" x2="280" y2="5" />
+      <line x1="320" y1="0" x2="320" y2="5" />
+      <line x1="360" y1="0" x2="360" y2="5" />
+      <line x1="400" y1="0" x2="400" y2="5" />
+      <line x1="440" y1="0" x2="440" y2="5" />
+    </g>
+
+    <!-- TIMELINE TRACKS -->
+    
+    <!-- Track 1: AI Avatar Video Track -->
+    <g transform="translate(15, 52)">
+      <rect x="0" y="0" width="95" height="26" rx="4" fill="#1e293b" />
+      <text x="8" y="17" fill="#38bdf8" font-family="sans-serif" font-size="10" font-weight="700">V1: AI AVATAR</text>
+      
+      <!-- Track Block -->
+      <rect x="105" y="0" width="300" height="26" rx="5" fill="#030712" stroke="#38bdf8" stroke-width="1.5" />
+      <rect x="105" y="0" width="300" height="26" rx="5" fill="#06b6d4" fill-opacity="0.15" />
+      <!-- Keyframe Dots -->
+      <circle cx="130" cy="13" r="4" fill="#38bdf8" />
+      <circle cx="240" cy="13" r="4" fill="#38bdf8" />
+      <circle cx="370" cy="13" r="4" fill="#38bdf8" />
+      <text x="142" y="17" fill="#e2e8f0" font-family="sans-serif" font-size="9" font-weight="600">Scene_01_Presenter.neural</text>
+    </g>
+
+    <!-- Track 2: Neural Synthetic Voice Track -->
+    <g transform="translate(15, 84)">
+      <rect x="0" y="0" width="95" height="26" rx="4" fill="#1e293b" />
+      <text x="8" y="17" fill="#d946ef" font-family="sans-serif" font-size="10" font-weight="700">A1: VOICE CLONE</text>
+      
+      <!-- Track Block -->
+      <rect x="105" y="0" width="410" height="26" rx="5" fill="#030712" stroke="#d946ef" stroke-width="1.5" />
+      <rect x="105" y="0" width="410" height="26" rx="5" fill="#d946ef" fill-opacity="0.15" />
+      <!-- Audio Wave Visual inside Track -->
+      <path d="M 115 13 Q 125 3 135 13 T 155 13 T 175 13 T 195 13 T 215 13 T 235 13 T 255 13 T 275 13 T 295 13 T 315 13 T 335 13 T 355 13 T 375 13 T 395 13 T 415 13 T 435 13 T 455 13 T 475 13 T 495 13" fill="none" stroke="#d946ef" stroke-width="1.5" />
+    </g>
+
+    <!-- Track 3: Auto Subtitles & Multi-Language -->
+    <g transform="translate(15, 116)">
+      <rect x="0" y="0" width="95" height="26" rx="4" fill="#1e293b" />
+      <text x="8" y="17" fill="#8b5cf6" font-family="sans-serif" font-size="10" font-weight="700">CC: TRANSLATE</text>
+      
+      <!-- Subtitle Track Blocks -->
+      <rect x="105" y="0" width="120" height="26" rx="5" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1" />
+      <text x="115" y="17" fill="#e2e8f0" font-family="sans-serif" font-size="9">EN-US (Master)</text>
+
+      <rect x="235" y="0" width="130" height="26" rx="5" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1" />
+      <text x="245" y="17" fill="#e2e8f0" font-family="sans-serif" font-size="9">ES-ES (Auto-Sync)</text>
+
+      <rect x="375" y="0" width="110" height="26" rx="5" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1" />
+      <text x="385" y="17" fill="#e2e8f0" font-family="sans-serif" font-size="9">DE-DE (Auto-Sync)</text>
+    </g>
+
+    <!-- Track 4: Interactive L&D Quiz Trigger Layer -->
+    <g transform="translate(15, 148)">
+      <rect x="0" y="0" width="95" height="26" rx="4" fill="#1e293b" />
+      <text x="8" y="17" fill="#10b981" font-family="sans-serif" font-size="10" font-weight="700">L&amp;D: QUIZ LAYER</text>
+      
+      <rect x="280" y="0" width="160" height="26" rx="5" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1" stroke-dasharray="4 2" />
+      <circle cx="295" cy="13" r="5" fill="#10b981" />
+      <text x="308" y="17" fill="#10b981" font-family="sans-serif" font-size="9" font-weight="700">Knowledge Check #1</text>
+    </g>
+
+    <!-- Playhead Scrub Line Visual -->
+    <g transform="translate(290, 30)">
+      <line x1="0" y1="0" x2="0" y2="148" stroke="#f43f5e" stroke-width="2" filter="url(#glow-heavy)" />
+      <polygon points="-6,0 6,0 0,10" fill="#f43f5e" />
+    </g>
+  </g>
+
+  <!-- FLOATING DATA NODES & CONNECTION BEZIERS (Visualizing L&D Scale & Automation) -->
+  
+  <!-- Flow Line 1: From Actor Engine to Canvas Avatar -->
+  <path d="M 260 340 Q 420 220 540 220" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6" />
+  <circle cx="430" cy="250" r="4" fill="#06b6d4" filter="url(#glow-subtle)" />
+
+  <!-- Flow Line 2: From Timeline Translation to Output Indicator -->
+  <path d="M 1020 495 Q 1150 495 1150 320 Q 1150 180 1120 180" fill="none" stroke="#d946ef" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.5" />
+
+  <!-- Floating Enterprise Node Tag (Top Right Canvas Accent) -->
+  <g transform="translate(1000, 45)">
+    <rect width="130" height="34" rx="17" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5" filter="url(#glow-subtle)" />
+    <circle cx="18" cy="17" r="4" fill="#8b5cf6" />
+    <text x="30" y="21" fill="#f8fafc" font-family="sans-serif" font-size="10" font-weight="800" letter-spacing="1">SCALABLE L&amp;D</text>
+  </g>
+
+  <!-- Floating Neural Render Badge (Center Intersect) -->
+  <g transform="translate(470, 260)">
+    <circle cx="20" cy="20" r="24" fill="#090d16" stroke="#38bdf8" stroke-width="1.5" />
+    <path d="M 12 20 L 18 26 L 28 14" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="20" cy="20" r="28" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="4 8" />
+  </g>
+
+</svg>

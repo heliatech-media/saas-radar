@@ -98,7 +98,7 @@ To help you implement this tool immediately, here is a 15-minute operational blu
 3. In AudioPen, navigate to **Integrations -> Webhooks**, paste the URL, and trigger a sample test note by speaking for 10 seconds: *"Team, we need to shift our Q4 focus to enterprise pipeline expansion..."*
 
 ### Phase 3: Route Data into Notion Knowledge Architecture
-1. Add a **Action Step** in Zapier targeting **Notion -> Create Database Item**.
+1. Add a **Action Step** in [Zapier](/reviews/zapier) targeting **Notion -> Create Database Item**.
 2. Map the incoming payload variables:
    - **Page Title**: `AudioPen Title`
    - **Body Content**: `AudioPen Rewritten Text`

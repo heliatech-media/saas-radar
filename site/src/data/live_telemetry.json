@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-29 01:47:29 UTC",
+  "last_updated": "2026-11-29 11:20:12 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 119,
-    "total_published_investigations": 290,
-    "reviews_audited": 119,
-    "masterclasses_and_duels": 171,
+    "total_monetized_tools": 120,
+    "total_published_investigations": 292,
+    "reviews_audited": 120,
+    "masterclasses_and_duels": 172,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$41,650 USD",
+    "projected_monthly_mrr": "$42,000 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -304,7 +304,7 @@
     },
     {
       "slug": "kittl",
-      "destination": "https://www.kittl.com",
+      "destination": "https://kittl.pxf.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -573,6 +573,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "tally-so",
+      "destination": "https://tally.so/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "tally",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
@@ -670,38 +675,38 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-11-23 11:48:32",
-      "title": "Cycle Autonome #FlutterFlow",
+      "timestamp": "2026-11-24 07:41:31",
+      "title": "Cycle Autonome #Cloud Growth Refresh",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FlutterFlow) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-11-23 11:44:00",
+      "timestamp": "2026-11-24 07:41:21",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 30 lien(s) d'affiliation en anomalie :\n• `audio-tco-calculator, descript-migration-calculator, descript-sandbox-leaks, gamma-enterprise-sandbox, ghost-tco-calculator, invideo-ai-sandbox, legacy-ffmpeg-audit, minicong, minvo-testing-sandbox, nle-labor-calculator, notion-ai, opusclip-sandbox, pictory-rate-card-leak, pictory-sandbox-calculator, podsqueeze-api-sandbox, podsqueeze-migration-calculator, podsqueeze-rate-card, rate-card-declassified, replit-agent, riverside-sandbox, runway-tco-calculator, screenstudio-migration-sandbox, screenstudio-performance-calculator, tella-migration-calculator, tome, veed-architecture-sandbox, veed-migration-sandbox, voice-context-sandbox, wondercraft-rate-card-leak, writesonic-rate-card`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-11-23 11:39:45",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : FlutterFlow: Architecting the Future of Cross-Platform Velocity",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** FlutterFlow: Architecting the Future of Cross-Platform Velocity\n• **Catégorie :** DevTools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/flutterflow-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/flutterflow-evolution-guide-2026/"
-    },
-    {
-      "timestamp": "2026-11-23 11:37:25",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : FlutterFlow",
-      "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** FlutterFlow\n• **Catégorie :** DevTools\n• **Note globale :** 4.6/10\n• **Cible idéale :** Startup founders, cross-functional engineering teams, product managers, and agencies needing to build and launch production-grade Flutter applications in half the standard development time.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/flutterflow/"
-    },
-    {
-      "timestamp": "2026-11-23 01:18:57",
-      "title": "Cycle Autonome #Softr",
+      "timestamp": "2026-11-23 23:10:51",
+      "title": "Cycle Autonome #Cloud Growth Refresh",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Softr) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-11-23 23:09:54",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 30 lien(s) d'affiliation en anomalie :\n• `audio-tco-calculator, descript-migration-calculator, descript-sandbox-leaks, gamma-enterprise-sandbox, ghost-tco-calculator, invideo-ai-sandbox, legacy-ffmpeg-audit, minicong, minvo-testing-sandbox, nle-labor-calculator, notion-ai, opusclip-sandbox, pictory-rate-card-leak, pictory-sandbox-calculator, podsqueeze-api-sandbox, podsqueeze-migration-calculator, podsqueeze-rate-card, rate-card-declassified, replit-agent, riverside-sandbox, runway-tco-calculator, screenstudio-migration-sandbox, screenstudio-performance-calculator, tella-migration-calculator, tome, veed-architecture-sandbox, veed-migration-sandbox, voice-context-sandbox, wondercraft-rate-card-leak, writesonic-rate-card`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-11-23 11:48:32",
+      "title": "Cycle Autonome #FlutterFlow",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FlutterFlow) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]

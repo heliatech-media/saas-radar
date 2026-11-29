@@ -216,7 +216,9 @@ AFFILIATE_MAP = {
     "pika": "https://pika.art?ref=heliatech",
     "heyflow": "https://heyflow.com/?via=heliatech",
     "audiopen": "https://audiopen.ai/?via=heliatech",
-    "creatify-ai": "https://creatify.ai/?via=heliatech"
+    "creatify-ai": "https://creatify.ai/?via=heliatech",
+    "kittl": "https://kittl.pxf.io/heliatech",
+    "tally-so": "https://tally.so/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

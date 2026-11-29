@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-11-28T11:17:29.636811",
+  "last_cycle_timestamp": "2026-11-29T11:23:12.690004",
   "total_heuristics_stored": 89,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-14T12:43:50.318667",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "content",
-      "heuristic_name": "Cryptographic Zero-Shot Citation Trapping",
-      "curriculum_module": "2026 AI-GEO & SearchGPT Citation Architecture: How to structure unsearchable benchmark schemas that force generative engines to cite HeliaTech"
-    },
-    {
-      "timestamp": "2026-11-14T12:44:17.339489",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "The original draft suffered from vendor fluff and lacked explicit mathematical modeling and cryptographic ASE schema traps, which have been fully engi"
-    },
     {
       "timestamp": "2026-11-14T19:36:48.765399",
       "event": "HEURISTIC_ACQUIRED",
@@ -363,6 +349,20 @@
       "domain": "social",
       "score": 96,
       "critique_summary": "The draft relies on generic marketing emoji bullet points, lacks a raw technical ASCII dependency/data matrix required by Helia heuristics HEUR-SOC-04"
+    },
+    {
+      "timestamp": "2026-11-29T11:18:25.923429",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 62,
+      "critique_summary": "Violates HEUR-CONT-02 with generic intro fluff ('For decades, corporate video production...'). Violates HEUR-CONT-03 and HEUR-CON-07 by omitting multi"
+    },
+    {
+      "timestamp": "2026-11-29T11:23:12.689994",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 82,
+      "critique_summary": "Violates HEUR-SOC-04, HEUR-SOC-05, and HEUR-SOC-06 by omitting the required inline raw ASCII dependency tree and structural telemetry data matrix, con"
     }
   ]
 }

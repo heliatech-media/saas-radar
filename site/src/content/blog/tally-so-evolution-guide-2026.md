@@ -11,7 +11,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: tally-so
 image: /images/blog/tally-so.svg
 tldr:
@@ -29,7 +29,6 @@ affiliate_cta:
   button_text: Claim Your Free Tally.so Account ➔
   url: /go/tally-so
 ---
-
 ## The Friction of Digital Paperwork
 
 **F**or years, the enterprise data collection landscape was a graveyard of clunky, form-heavy dinosaurs. If you wanted logic jumps, conditional branching, or even basic file uploads, you were forced into a "Freemium" trap—where the features you actually needed were locked behind a $50/month paywall. The user experience was secondary to the upsell. Enter Tally.so: the minimalist challenger that treats form creation like writing a document, effectively killing the bloatware era.
@@ -63,7 +62,7 @@ To transform your data collection, follow this workflow:
 
 1. **Structure:** Log in to [Tally.so](/go/tally-so) and press `Enter` to start your first block. Use `/` to trigger the command menu, just like in Notion.
 2. **Logic:** Add a 'Multiple Choice' block. Click the 'Logic' icon to create a branch. If a user selects 'Enterprise,' redirect them to a specific URL or display a custom 'Contact Sales' field.
-3. **Integration:** Head to the 'Integrations' tab. Connect your Airtable base using an API key. Map your form fields to your Airtable columns. 
+3. **Integration:** Head to the 'Integrations' tab. Connect your [Airtable](/reviews/airtable) base using an API key. Map your form fields to your Airtable columns. 
 4. **Automation:** Add the Slack integration to receive real-time notifications for every high-value lead that hits your database.
 5. **Deployment:** Click 'Publish' and grab your embed code or direct link. You are now live.
 
