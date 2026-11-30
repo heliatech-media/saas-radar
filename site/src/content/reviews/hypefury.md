@@ -6,7 +6,7 @@ tagline: Turn social content creation into an automated revenue engine across X,
 category: Automation & Social Growth
 rating: 4.4
 website_url: https://hypefury.com
-affiliate_url: https://hypefury.com
+affiliate_url: "https://hypefury.com/?via=heliatech"
 summary: Hypefury is a specialized social media scheduling and automation platform
   engineered for content creators, founders, and growth agencies. It streamlines thread
   creation, automatically recycles top-performing content, cross-posts text threads

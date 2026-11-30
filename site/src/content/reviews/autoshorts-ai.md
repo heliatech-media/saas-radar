@@ -5,7 +5,7 @@ tagline: Fully automated faceless short-form video generation and multi-platform
 category: AI Video
 rating: 4.2
 website_url: https://autoshorts.ai
-affiliate_url: https://autoshorts.ai
+affiliate_url: "https://autoshorts.ai/?via=heliatech"
 summary: AutoShorts.ai is an autonomous video generation platform designed to create,
   schedule, and auto-publish faceless short-form videos across TikTok, YouTube Shorts,
   and Instagram Reels. By unifying script creation, AI voiceovers, generative visuals,

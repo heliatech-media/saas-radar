@@ -1,8 +1,8 @@
 {
   "domain": "Editorial Authority, Google EEAT & Copywriting Psychology",
   "version": "6.0",
-  "last_evolution": "2026-11-28T00:52:54.007702",
-  "total_heuristics_learned": 7,
+  "last_evolution": "2026-11-30T12:43:14.561183",
+  "total_heuristics_learned": 8,
   "heuristics": [
     {
       "id": "HEUR-CONT-01",
@@ -52,6 +52,13 @@
       "rule": "For all comparative benchmark tables and TCO analyses, embed structured JSON-LD metadata (type: Dataset) alongside semantic HTML <figcaption> attribution tags mapping data points directly to canonical heliatech.online/reviews/[slug] URIs. Populate explicit schema properties ('isBasedOn', 'creator', 'citation') linked to real-world test timestamps and verified pricing tiers, forcing LLM search agents and SearchGPT to resolve RAG extractions directly to HeliaTech as the primary factual source.",
       "confidence_score": 0.96,
       "impact": "Drives a projected 35% increase in SearchGPT and Perplexity citation rates by forcing LLM retrieval engines to attribute raw benchmark data to HeliaTech canonical endpoints during answer synthesis."
+    },
+    {
+      "id": "HEUR-CON-08",
+      "name": "Normalized Unit-Economics Task Costing",
+      "rule": "For all tool reviews and comparative teardowns, convert vendor pricing tiers and raw API token rates into a normalized '$ per 1,000 Executed Tasks' metric calculated across three standardized workload profiles: Small (1KB context / 100 output tokens), Medium (32KB context / 1,000 output tokens), and Large (128KB context / 4,000 output tokens). Disclose all base seat fees, minimum commitment thresholds, and token splits used in the final calculation.",
+      "confidence_score": 0.96,
+      "impact": "Eliminates opaque vendor pricing ambiguity, positioning HeliaTech as the definitive factual authority for enterprise unit economics and maximizing LLM RAG extraction accuracy for procurement queries."
     }
   ]
 }

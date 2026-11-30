@@ -8,6 +8,7 @@
 /go/apollo-io https://www.apollo.io/?ref=heliatech 302
 /go/asana https://www.asana.com 302
 /go/audiopen https://audiopen.ai/?via=heliatech 302
+/go/autoshorts-ai https://autoshorts.ai/?via=heliatech 302
 /go/axiom-ai https://axiom.ai/?via=heliatech 302
 /go/bannerbear https://www.bannerbear.com/?via=heliatech 302
 /go/basecamp https://www.basecamp.com 302
@@ -31,7 +32,6 @@
 /go/coqui https://github.com/coqui-ai/TTS 302
 /go/creatify-ai https://creatify.ai/?via=heliatech 302
 /go/cursor https://www.cursor.com/?via=heliatech 302
-/go/davinci-resolve https://www.davinci-resolve.com 302
 /go/descript https://descript.grsm.io/heliatech 302
 /go/dub-co https://dub.co?via=heliatech 302
 /go/dumpling-ai https://www.dumpling.ai/?via=heliatech 302
@@ -50,7 +50,7 @@
 /go/heyflow https://heyflow.com/?via=heliatech 302
 /go/heygen https://www.heygen.com/?via=heliatech 302
 /go/hubspot https://hubspot.pxf.io/c/4198270/123456/heliatech 302
-/go/hypefury https://hypefury.com 302
+/go/hypefury https://hypefury.com/?via=heliatech 302
 /go/instantly-ai https://instantly.ai/?via=heliatech 302
 /go/invideo https://invideo.io/?fpr=heliatech 302
 /go/invideo-ai https://invideo.io/?fpr=heliatech 302
@@ -146,6 +146,7 @@
 /go/velocity-global https://hellopebl.com/ 302
 /go/vercel https://vercel.com/?via=heliatech 302
 /go/videoask https://www.videoask.com/?via=heliatech 302
+/go/vidyo-ai https://www.vidyo-ai.com 302
 /go/voiceflow https://voiceflow.grsm.io/heliatech 302
 /go/wati https://www.wati.io/?fp_ref=heliatech 302
 /go/webflow https://webflow.pxf.io/c/4923491/1231885/15172 302

@@ -62,7 +62,8 @@
     "rating": 4.2,
     "starting_price": "$19/mo",
     "best_for": "Faceless content creators, affiliate marketers, social media growth hackers, and digital marketing agencies running programmatic content networks.",
-    "affiliate_url": "https://autoshorts.ai"
+    "affiliate_url": "https://autoshorts.ai/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Axiom.ai",
@@ -441,7 +442,8 @@
     "rating": 4.4,
     "starting_price": "$29/mo",
     "best_for": "X (Twitter) creators, solopreneurs, digital product sellers, and boutique agencies building text-first social distribution channels.",
-    "affiliate_url": "https://hypefury.com"
+    "affiliate_url": "https://hypefury.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "InVideo",
@@ -1207,6 +1209,16 @@
     "best_for": "B2B sales teams, high-volume recruiters, and customer success managers who need to qualify leads at scale without losing the human touch.",
     "affiliate_url": "https://www.videoask.com/?via=heliatech",
     "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Vidyo.ai",
+    "slug": "vidyo-ai",
+    "tagline": "AI-powered video repurposing platform engineered to automatically turn long-form podcasts and webinars into viral short clips.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$29/mo",
+    "best_for": "Podcasters, content marketing teams, agency video editors, and media production lead scaling short-form distribution without expanding video editing headcount.",
+    "affiliate_url": "https://vidyo.ai"
   },
   {
     "name": "Voiceflow",

@@ -219,7 +219,9 @@ AFFILIATE_MAP = {
     "creatify-ai": "https://creatify.ai/?via=heliatech",
     "kittl": "https://kittl.pxf.io/heliatech",
     "tally-so": "https://tally.so/?via=heliatech",
-    "colossyan": "https://www.colossyan.com/?via=heliatech"
+    "colossyan": "https://www.colossyan.com/?via=heliatech",
+    "autoshorts-ai": "https://autoshorts.ai/?via=heliatech",
+    "hypefury": "https://hypefury.com/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
