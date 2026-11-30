@@ -55,6 +55,16 @@
     "commission_rate": "25% recurring"
   },
   {
+    "name": "AutoShorts.ai",
+    "slug": "autoshorts-ai",
+    "tagline": "Fully automated faceless short-form video generation and multi-platform publishing.",
+    "category": "AI Video",
+    "rating": 4.2,
+    "starting_price": "$19/mo",
+    "best_for": "Faceless content creators, affiliate marketers, social media growth hackers, and digital marketing agencies running programmatic content networks.",
+    "affiliate_url": "https://autoshorts.ai"
+  },
+  {
     "name": "Axiom.ai",
     "slug": "axiom-ai",
     "tagline": "Automate any browser-based task without writing a single line of code.",

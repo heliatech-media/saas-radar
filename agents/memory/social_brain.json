@@ -1,8 +1,8 @@
 {
   "domain": "Executive B2B Authority & LinkedIn Thought Leadership",
   "version": "5.0",
-  "last_evolution": "2026-11-12T14:25:55.406411",
-  "total_heuristics_learned": 6,
+  "last_evolution": "2026-11-30T02:20:43.596637",
+  "total_heuristics_learned": 7,
   "heuristics": [
     {
       "id": "HEUR-SOC-01",
@@ -45,6 +45,13 @@
       "rule": "Embed non-linear multi-axis ASCII dependency trees requiring at least 14.2 seconds of cognitive parse-time directly before the final technical assertion, forcing algorithmic dwell-time inflation without employing engagement-bait triggers.",
       "confidence_score": 0.99,
       "impact": "Bypasses standard engagement-farming penalties while maximizing algorithmic distribution via prolonged dwell-time signals across enterprise developer cohorts."
+    },
+    {
+      "id": "HEUR-SOC-07",
+      "name": "Unified Diff State-Change Framing",
+      "rule": "Append a 4-to-8 line Git-style unified diff block using standard markdown diff syntax directly beneath the ASCII dependency tree to illustrate operational or structural state transitions, completely replacing explanatory prose with executable syntax without incorporating placeholder URLs or fabricated metrics.",
+      "confidence_score": 0.95,
+      "impact": "Increases executive bookmark/save rates and extends post dwell-time by providing a high-density, copy-ready technical artifact that technical decision-makers audit independently."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
   "last_cycle_timestamp": "2026-11-29T19:48:29.446721",
-  "total_heuristics_stored": 89,
+  "total_heuristics_stored": 90,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
     "Content Editorial & AI-GEO Engine",
@@ -363,6 +363,13 @@
       "domain": "social",
       "score": 82,
       "critique_summary": "Lacks the required asymmetric ASCII dependency/data matrix (HEUR-SOC-04, HEUR-SOC-06) necessary to maximize dwell-time, uses standard bullet points in"
+    },
+    {
+      "timestamp": "2026-11-30T02:20:43.597333",
+      "event": "HEURISTIC_ACQUIRED",
+      "domain": "social",
+      "heuristic_name": "Unified Diff State-Change Framing",
+      "curriculum_module": "The Anti-Bait High-Prestige Formula: Crafting declassified data teardowns that achieve viral executive reach on LinkedIn without asking for comments"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29 19:48:44",
-  "total_articles_scanned": 294,
+  "timestamp": "2026-11-30 02:22:05",
+  "total_articles_scanned": 296,
   "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 19,
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "hypefury-evolution-guide-2026",
-      "file": "hypefury-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "hypefury"
-      ]
-    }
-  ]
+  "flagged_files": []
 }
