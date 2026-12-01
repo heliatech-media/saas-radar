@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-30 12:48:29",
-  "total_links_audited": 154,
-  "healthy_links": 138,
+  "timestamp": "2026-12-01 05:25:16",
+  "total_links_audited": 155,
+  "healthy_links": 139,
   "broken_links_count": 16,
-  "health_rate": "89.6%",
+  "health_rate": "89.7%",
   "broken_links": [
     {
       "slug": "brevo",
@@ -337,6 +337,13 @@
       "healthy": true
     },
     {
+      "slug": "davinci-resolve",
+      "target_url": "https://www.davinci-resolve.com",
+      "final_url": "https://www.davinci-resolve.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "descript",
       "target_url": "https://descript.grsm.io/heliatech",
       "final_url": "https://descript.grsm.io/heliatech",
@@ -360,7 +367,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=IHi7ifC0hNcbMG&gsxid=IHi7ifC0hNcbMG&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=72HKqDdWAOTbq8&gsxid=72HKqDdWAOTbq8&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -731,7 +738,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=nUm3Uk0NXb4RrY&gsxid=nUm3Uk0NXb4RrY&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=btPz1ojTK8ku9L&gsxid=btPz1ojTK8ku9L&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -773,7 +780,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Z7gAh3UztyPlfe&gsxid=Z7gAh3UztyPlfe&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=xUZ9XlLwFrgbuL&gsxid=xUZ9XlLwFrgbuL&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1136,8 +1143,8 @@
     },
     {
       "slug": "vidyo-ai",
-      "target_url": "https://www.vidyo-ai.com",
-      "final_url": "https://forsale.dynadot.com/vidyo-ai.com",
+      "target_url": "https://vidyo.ai/?via=heliatech",
+      "final_url": "https://quso.ai/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },

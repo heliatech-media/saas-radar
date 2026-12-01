@@ -1,0 +1,494 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#080e1e" />
+      <stop offset="100%" stop-color="#0d081c" />
+    </linearGradient>
+
+    <!-- Ambient Glow Gradients -->
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="fuchsiaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glassmorphism Card Gradients -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1" />
+    </linearGradient>
+    
+    <!-- Accent Line & Element Gradients -->
+    <linearGradient id="cyanSkyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="violetFuchsiaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+    <linearGradient id="textTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <!-- Geometric Grid Pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+      <circle cx="40" cy="40" r="1" fill="#ffffff" fill-opacity="0.1" />
+    </pattern>
+
+    <!-- Dot Matrix Pattern -->
+    <pattern id="dotMatrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.15" />
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glowIntense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur1" />
+      <feGaussianBlur stdDeviation="30" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+
+  <!-- Geometric Grid Layer -->
+  <rect width="1200" height="630" fill="url(#gridPattern)" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="850" cy="200" r="320" fill="url(#cyanGlow)" />
+  <circle cx="980" cy="420" r="280" fill="url(#violetGlow)" />
+  <circle cx="400" cy="500" r="300" fill="url(#fuchsiaGlow)" opacity="0.7" />
+
+  <!-- Decorative Vector Rays / Data Streams in Background -->
+  <g opacity="0.25">
+    <path d="M-100 100 L500 650" stroke="url(#cyanSkyGrad)" stroke-width="1.5" stroke-dasharray="8 8" />
+    <path d="M-50 0 L700 650" stroke="url(#cyanSkyGrad)" stroke-width="1" />
+    <path d="M100 -50 L900 650" stroke="url(#violetFuchsiaGrad)" stroke-width="2" />
+    <path d="M500 -50 L1250 600" stroke="url(#violetFuchsiaGrad)" stroke-width="1" stroke-dasharray="12 6" />
+  </g>
+
+  <!-- ==================== LEFT COLUMN: TYPOGRAPHY & BRANDING ==================== -->
+
+  <!-- Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+  <g transform="translate(80, 75)">
+    <rect width="320" height="32" rx="16" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1" />
+    <circle cx="16" cy="16" r="4" fill="#06b6d4" filter="url(#glowSoft)" />
+    <circle cx="16" cy="16" r="2" fill="#ffffff" />
+    <text x="32" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Title: SCREEN.SO -->
+  <g transform="translate(78, 175)">
+    <!-- Main Title Glow -->
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Montserrat', sans-serif" font-size="76" font-weight="900" fill="url(#textTitleGrad)" letter-spacing="-1" filter="url(#glowSoft)">SCREEN.SO</text>
+    
+    <!-- Category Subtitle Badge -->
+    <g transform="translate(2, 22)">
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#06b6d4" letter-spacing="3">CATEGORY // COLLABORATION TOOLS</text>
+    </g>
+  </g>
+
+  <!-- Article Headline & Description -->
+  <g transform="translate(80, 245)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#f1f5f9" letter-spacing="-0.2">
+      <tspan x="0" dy="0">The Genesis of Multiplayer Pair Programming &amp;</tspan>
+      <tspan x="0" dy="28" fill="#94a3b8">The Blueprint for Zero-Latency Engineering Velocity</tspan>
+    </text>
+
+    <path d="M 0 48 L 420 48" stroke="url(#cyanSkyGrad)" stroke-width="1" stroke-opacity="0.4" />
+  </g>
+
+  <!-- Feature Metric Badges / Tech Specs -->
+  <g transform="translate(80, 340)">
+    <!-- Spec Card 1: Latency -->
+    <g transform="translate(0, 0)">
+      <rect width="130" height="74" rx="12" fill="url(#glassGrad)" stroke="url(#glassBorder)" stroke-width="1" filter="url(#dropShadow)" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">STREAM PING</text>
+      <text x="16" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#06b6d4">&lt; 15ms</text>
+      <circle cx="108" cy="24" r="3" fill="#10b981" filter="url(#glowSoft)" />
+    </g>
+
+    <!-- Spec Card 2: FPS Frame Rate -->
+    <g transform="translate(145, 0)">
+      <rect width="130" height="74" rx="12" fill="url(#glassGrad)" stroke="url(#glassBorder)" stroke-width="1" filter="url(#dropShadow)" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">CANVAS FPS</text>
+      <text x="16" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#38bdf8">60 FPS</text>
+      <path d="M102 26 L106 20 L110 23 L114 17" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Spec Card 3: Control Mode -->
+    <g transform="translate(290, 0)">
+      <rect width="140" height="74" rx="12" fill="url(#glassGrad)" stroke="url(#glassBorder)" stroke-width="1" filter="url(#dropShadow)" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">INTERACTION</text>
+      <text x="16" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#d946ef">DUAL CONTROL</text>
+    </g>
+  </g>
+
+  <!-- Technical Details Tag Group -->
+  <g transform="translate(80, 450)">
+    <!-- System Architecture Pill -->
+    <rect width="430" height="96" rx="14" fill="#090d16" fill-opacity="0.6" stroke="#1e293b" stroke-width="1" />
+    
+    <g transform="translate(20, 24)">
+      <!-- Icon: WebRTC / Network Node -->
+      <circle cx="12" cy="12" r="10" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1.5" />
+      <path d="M8 12 L16 12 M12 8 L12 16" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round" />
+      
+      <text x="32" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">WebRTC Hardware-Accelerated Video Pipeline</text>
+      <text x="32" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="400" fill="#64748b">Sub-atomic input propagation with instant multi-cursor control takeover</text>
+    </g>
+
+    <g transform="translate(20, 64)">
+      <circle cx="6" cy="6" r="3" fill="#06b6d4" />
+      <text x="18" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94a3b8" letter-spacing="0.5">UDP PEER MESH</text>
+      
+      <circle cx="130" cy="6" r="3" fill="#38bdf8" />
+      <text x="142" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94a3b8" letter-spacing="0.5">NVENC ENCODING</text>
+      
+      <circle cx="260" cy="6" r="3" fill="#d946ef" />
+      <text x="272" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94a3b8" letter-spacing="0.5">AST CODE SYNC</text>
+    </g>
+  </g>
+
+
+  <!-- ==================== RIGHT COLUMN: 3D ISOMETRIC HIGH-TECH IDE & MULTIPLAYER ARTWORK ==================== -->
+
+  <!-- Main Isometric Artwork Container -->
+  <g transform="translate(570, 70)">
+
+    <!-- Ambient Shadow Under Scene -->
+    <ellipse cx="300" cy="480" rx="260" ry="40" fill="#000000" opacity="0.6" filter="url(#glowIntense)" />
+
+    <!-- INTERCONNECTED BACKPLANE (Network Graph & Data Beams behind IDE) -->
+    <g opacity="0.6">
+      <!-- Curved Connecting Data Beams -->
+      <path d="M 50 180 Q 200 80 480 120" fill="none" stroke="url(#cyanSkyGrad)" stroke-width="2" stroke-dasharray="6 6" filter="url(#glowSoft)" />
+      <path d="M 100 420 Q 300 490 520 340" fill="none" stroke="url(#violetFuchsiaGrad)" stroke-width="2" stroke-dasharray="4 4" filter="url(#glowSoft)" />
+
+      <!-- Floating WebRTC Peer Nodes -->
+      <g transform="translate(50, 180)">
+        <circle cx="0" cy="0" r="8" fill="#030712" stroke="#06b6d4" stroke-width="2" />
+        <circle cx="0" cy="0" r="3" fill="#06b6d4" />
+      </g>
+      <g transform="translate(480, 120)">
+        <circle cx="0" cy="0" r="8" fill="#030712" stroke="#38bdf8" stroke-width="2" />
+        <circle cx="0" cy="0" r="3" fill="#38bdf8" />
+      </g>
+      <g transform="translate(520, 340)">
+        <circle cx="0" cy="0" r="8" fill="#030712" stroke="#d946ef" stroke-width="2" />
+        <circle cx="0" cy="0" r="3" fill="#d946ef" />
+      </g>
+    </g>
+
+    <!-- LAYER 1: BACKDROP CODE PANEL (PERSPECTIVE TILT) -->
+    <g transform="translate(60, 40) rotate(-6) skewX(-8)" filter="url(#dropShadow)">
+      <!-- Panel Base Layer -->
+      <rect width="480" height="340" rx="16" fill="#090d16" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.5" />
+      <rect width="480" height="340" rx="16" fill="url(#dotMatrix)" opacity="0.4" />
+      
+      <!-- Code Matrix Lines (Blurred Depth of Field background) -->
+      <g opacity="0.25" transform="translate(30, 40)">
+        <rect x="0" y="0" width="120" height="8" rx="4" fill="#38bdf8" />
+        <rect x="130" y="0" width="80" height="8" rx="4" fill="#8b5cf6" />
+        <rect x="0" y="20" width="200" height="8" rx="4" fill="#64748b" />
+        <rect x="0" y="40" width="90" height="8" rx="4" fill="#d946ef" />
+        <rect x="100" y="40" width="140" height="8" rx="4" fill="#06b6d4" />
+        <rect x="20" y="60" width="180" height="8" rx="4" fill="#64748b" />
+        <rect x="20" y="80" width="110" height="8" rx="4" fill="#38bdf8" />
+      </g>
+    </g>
+
+    <!-- LAYER 2: MAIN IDE WINDOW (PERSPECTIVE TILT HERO) -->
+    <g transform="translate(30, 70) rotate(-4) skewX(-5)" filter="url(#dropShadow)">
+      <!-- IDE Window Shadow Overlay Glass -->
+      <rect width="510" height="360" rx="16" fill="#0d1322" fill-opacity="0.9" stroke="url(#glassBorder)" stroke-width="1.5" />
+
+      <!-- IDE Window Header / Titlebar -->
+      <path d="M 0 16 C 0 7.16 7.16 0 16 0 L 494 0 C 502.84 0 510 7.16 510 16 L 510 40 L 0 40 Z" fill="#111827" />
+      <line x1="0" y1="40" x2="510" y2="40" stroke="#1f293d" stroke-width="1" />
+
+      <!-- Window Control Dots -->
+      <circle cx="20" cy="20" r="5" fill="#ef4444" opacity="0.8" />
+      <circle cx="36" cy="20" r="5" fill="#f59e0b" opacity="0.8" />
+      <circle cx="52" cy="20" r="5" fill="#10b981" opacity="0.8" />
+
+      <!-- Active Tab: pair_session.rs -->
+      <g transform="translate(80, 8)">
+        <rect width="160" height="32" rx="8" fill="#1e293b" />
+        <!-- Rust / Code Icon -->
+        <polygon points="96,16 92,22 100,22" fill="#06b6d4" />
+        <text x="24" y="20" font-family="Consolas, Monaco, 'Courier New', monospace" font-size="11" font-weight="600" fill="#38bdf8">pair_session.rs</text>
+        <circle cx="140" cy="16" r="3" fill="#64748b" />
+      </g>
+
+      <!-- Second Tab: stream_engine.cpp -->
+      <g transform="translate(246, 8)">
+        <text x="16" y="20" font-family="Consolas, Monaco, 'Courier New', monospace" font-size="11" font-weight="500" fill="#64748b">stream_engine.cpp</text>
+      </g>
+
+      <!-- Live Multiplayer Indicator Pill in Header -->
+      <g transform="translate(375, 10)">
+        <rect width="120" height="20" rx="10" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1" />
+        <circle cx="12" cy="10" r="3" fill="#10b981" filter="url(#glowSoft)" />
+        <text x="22" y="14" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="800" fill="#06b6d4" letter-spacing="0.5">LIVE // 2 PEERS</text>
+      </g>
+
+      <!-- IDE Sidebar -->
+      <rect x="0" y="40" width="48" height="320" fill="#0b0f19" />
+      <!-- Sidebar Icons -->
+      <g fill="#475569" transform="translate(16, 56)">
+        <!-- Files Icon -->
+        <rect x="0" y="0" width="14" height="14" rx="2" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+        <!-- Search Icon -->
+        <circle cx="7" cy="36" r="5" fill="none" stroke="#475569" stroke-width="1.5" />
+        <line x1="11" y1="40" x2="15" y2="44" stroke="#475569" stroke-width="1.5" />
+        <!-- Git Branch Icon -->
+        <path d="M 4 64 L 4 78 M 4 71 C 10 71 12 66 12 66" fill="none" stroke="#475569" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="4" cy="64" r="2" fill="#475569" />
+        <circle cx="4" cy="78" r="2" fill="#475569" />
+        <circle cx="12" cy="66" r="2" fill="#475569" />
+      </g>
+
+      <!-- Code Editor Canvas -->
+      <g transform="translate(64, 55)">
+        <!-- Line Numbers -->
+        <g font-family="Consolas, Monaco, monospace" font-size="11" fill="#334155" text-anchor="end">
+          <text x="20" y="20">101</text>
+          <text x="20" y="42">102</text>
+          <text x="20" y="64">103</text>
+          <text x="20" y="86">104</text>
+          <text x="20" y="108">105</text>
+          <text x="20" y="130">106</text>
+          <text x="20" y="152">107</text>
+          <text x="20" y="174">108</text>
+          <text x="20" y="196">109</text>
+          <text x="20" y="218">110</text>
+          <text x="20" y="240">111</text>
+        </g>
+
+        <!-- Syntax Code Highlighting Mock -->
+        <g transform="translate(38, 0)" font-family="Consolas, Monaco, 'Courier New', monospace" font-size="12" font-weight="500">
+          
+          <!-- Line 101: async fn init_zero_latency_stream() { -->
+          <g transform="translate(0, 20)">
+            <text fill="#d946ef">pub async fn</text>
+            <text x="95" fill="#38bdf8">connect_pair_peer</text>
+            <text x="235" fill="#f8fafc">(ctx: &amp;mut Context) -&gt; Result&lt;Stream&gt; {</text>
+          </g>
+
+          <!-- Line 102: Active Code Selection Box by User 1 (Alex) -->
+          <g transform="translate(0, 28)">
+            <rect x="20" y="0" width="310" height="20" rx="4" fill="#06b6d4" fill-opacity="0.18" />
+          </g>
+          <g transform="translate(0, 42)">
+            <text x="20" fill="#64748b">// Establish sub-15ms WebRTC screen frame channel</text>
+          </g>
+
+          <!-- Line 103 -->
+          <g transform="translate(0, 64)">
+            <text x="20" fill="#8b5cf6">let</text>
+            <text x="50" fill="#f1f5f9">stream = FramePipeline::bind_hardware_encoder(</text>
+          </g>
+
+          <!-- Line 104 -->
+          <g transform="translate(0, 86)">
+            <text x="40" fill="#e2e8f0">EncoderConfig::NVENC_LOW_LATENCY,</text>
+          </g>
+
+          <!-- Line 105 -->
+          <g transform="translate(0, 108)">
+            <text x="40" fill="#06b6d4">60</text>
+            <text x="60" fill="#64748b">/* fps */</text>
+            <text x="130" fill="#f8fafc">,</text>
+            <text x="145" fill="#d946ef">Bitrate::Dynamic</text>
+            <text x="275" fill="#f8fafc">(12_000_000)</text>
+          </g>
+
+          <!-- Line 106 -->
+          <g transform="translate(0, 130)">
+            <text x="20" fill="#f8fafc">).await?;</text>
+          </g>
+
+          <!-- Line 107 -->
+          <g transform="translate(0, 152)">
+            <text x="20" fill="#8b5cf6">let mut</text>
+            <text x="80" fill="#38bdf8">cursor_sync</text>
+            <text x="175" fill="#f8fafc">= PeerCursorStream::new();</text>
+          </g>
+
+          <!-- Line 108: Active Code Selection Box by User 2 (Elena) -->
+          <g transform="translate(0, 160)">
+            <rect x="20" y="0" width="260" height="20" rx="4" fill="#d946ef" fill-opacity="0.2" />
+          </g>
+          <g transform="translate(0, 174)">
+            <text x="20" fill="#f8fafc">cursor_sync.</text>
+            <text x="115" fill="#38bdf8">broadcast_coordinates</text>
+            <text x="290" fill="#f8fafc">(ctx.active_pointer);</text>
+          </g>
+
+          <!-- Line 109 -->
+          <g transform="translate(0, 196)">
+            <text x="20" fill="#38bdf8">tokio::spawn</text>
+            <text x="115" fill="#f8fafc">(async move { stream.</text>
+            <text x="300" fill="#38bdf8">listen_input_events</text>
+            <text x="455" fill="#f8fafc">() });</text>
+          </g>
+
+          <!-- Line 110 -->
+          <g transform="translate(0, 218)">
+            <text x="20" fill="#10b981">Ok</text>
+            <text x="36" fill="#f8fafc">(( stream ))</text>
+          </g>
+
+          <!-- Line 111 -->
+          <g transform="translate(0, 240)">
+            <text fill="#f8fafc">}</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Status Bar at bottom of IDE -->
+      <g transform="translate(0, 332)">
+        <path d="M 0 0 L 510 0 L 510 12 C 510 20.84 502.84 28 494 28 L 16 28 C 7.16 28 0 20.84 0 12 Z" fill="#060911" />
+        <text x="16" y="18" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600" fill="#06b6d4">UTF-8</text>
+        <text x="65" y="18" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600" fill="#64748b">Rust (edition 2021)</text>
+        <text x="400" y="18" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#10b981">● 0 ERRORS</text>
+      </g>
+    </g>
+
+    <!-- LAYER 3: MULTIPLAYER CURSORS & REAL-TIME ANNOTATIONS (FOREGROUND OVERLAY) -->
+
+    <!-- CURSOR 1: ALEX.DEV (CYAN) -->
+    <g transform="translate(240, 170)" filter="url(#glowSoft)">
+      <!-- Animated / Vector Cursor Arrow -->
+      <path d="M 0 0 L 0 18 L 4.5 13.5 L 8.5 21 L 11.5 19.5 L 7.5 12 L 13.5 12 Z" fill="#06b6d4" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" />
+      <!-- User Label Tag -->
+      <g transform="translate(12, 18)">
+        <rect width="82" height="20" rx="6" fill="#06b6d4" />
+        <text x="8" y="14" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="800" fill="#030712">Alex (Driver)</text>
+      </g>
+    </g>
+
+    <!-- CURSOR 2: ELENA.AI (FUCHSIA) -->
+    <g transform="translate(420, 275)" filter="url(#glowSoft)">
+      <!-- Vector Cursor Arrow -->
+      <path d="M 0 0 L 0 18 L 4.5 13.5 L 8.5 21 L 11.5 19.5 L 7.5 12 L 13.5 12 Z" fill="#d946ef" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" />
+      <!-- User Label Tag -->
+      <g transform="translate(12, 18)">
+        <rect width="105" height="20" rx="6" fill="#d946ef" />
+        <text x="8" y="14" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="800" fill="#ffffff">Elena (Navigator)</text>
+      </g>
+    </g>
+
+    <!-- CURSOR 3: HELIA COPILOT (VIOLET) -->
+    <g transform="translate(130, 340)" filter="url(#glowSoft)">
+      <!-- Vector Cursor Arrow -->
+      <path d="M 0 0 L 0 18 L 4.5 13.5 L 8.5 21 L 11.5 19.5 L 7.5 12 L 13.5 12 Z" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" />
+      <!-- User Label Tag -->
+      <g transform="translate(12, 18)">
+        <rect width="90" height="20" rx="6" fill="#8b5cf6" />
+        <text x="8" y="14" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="800" fill="#ffffff">✦ Helia AI Bot</text>
+      </g>
+    </g>
+
+    <!-- LAYER 4: FLOATING REAL-TIME HUD CARD OVERLAYS -->
+
+    <!-- Floating Audio/Voice Waveform HUD Ribbon (Top Right) -->
+    <g transform="translate(360, 20) rotate(2)" filter="url(#dropShadow)">
+      <rect width="210" height="48" rx="14" fill="#090d16" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5" />
+      
+      <!-- Microphone Status -->
+      <circle cx="24" cy="24" r="10" fill="#06b6d4" fill-opacity="0.2" />
+      <path d="M24 18 C22.5 18 21.5 19 21.5 20.5 L21.5 24 C21.5 25.5 22.5 26.5 24 26.5 C25.5 26.5 26.5 25.5 26.5 24 L26.5 20.5 C26.5 19 25.5 18 24 18 Z" fill="#06b6d4" />
+      <path d="M19.5 23.5 C19.5 26 21.5 28 24 28 C26.5 28 28.5 26 28.5 23.5" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" />
+
+      <!-- Real-time Voice Audio Bars -->
+      <g transform="translate(48, 14)" fill="#38bdf8">
+        <rect x="0" y="6" width="3" height="8" rx="1.5" />
+        <rect x="5" y="2" width="3" height="16" rx="1.5" fill="#06b6d4" />
+        <rect x="10" y="8" width="3" height="4" rx="1.5" />
+        <rect x="15" y="0" width="3" height="20" rx="1.5" fill="#d946ef" />
+        <rect x="20" y="4" width="3" height="12" rx="1.5" />
+        <rect x="25" y="7" width="3" height="6" rx="1.5" />
+        <rect x="30" y="2" width="3" height="16" rx="1.5" fill="#06b6d4" />
+        <rect x="35" y="5" width="3" height="10" rx="1.5" />
+      </g>
+
+      <text x="96" y="28" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#e2e8f0" letter-spacing="0.5">VOICE // Spatial</text>
+    </g>
+
+    <!-- Floating Network Telemetry Capsule (Bottom Right) -->
+    <g transform="translate(260, 420) rotate(-2)" filter="url(#dropShadow)">
+      <rect width="250" height="54" rx="14" fill="#090d16" fill-opacity="0.9" stroke="url(#glassBorder)" stroke-width="1.5" />
+      
+      <!-- Sparkline Graph -->
+      <path d="M16 34 L40 28 L60 36 L85 18 L110 26 L135 14 L150 22" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowSoft)" />
+      
+      <!-- Pulsing Data Dot -->
+      <circle cx="150" cy="22" r="4" fill="#38bdf8" filter="url(#glowIntense)" />
+      
+      <!-- Telemetry Text -->
+      <g transform="translate(165, 22)">
+        <text x="0" y="4" font-family="Consolas, Monaco, monospace" font-size="11" font-weight="700" fill="#10b981">60.0 FPS</text>
+        <text x="0" y="18" font-family="Consolas, Monaco, monospace" font-size="9" font-weight="600" fill="#64748b">RTT: 11.4ms</text>
+      </g>
+    </g>
+
+    <!-- Holographic Control Handover Beacon (Center Left Accent) -->
+    <g transform="translate(-10, 260)" filter="url(#glowIntense)">
+      <circle cx="24" cy="24" r="24" fill="url(#violetGlow)" />
+      <circle cx="24" cy="24" r="14" fill="#030712" stroke="#8b5cf6" stroke-width="2" />
+      <!-- Control Transfer Icon (Arrows Circle) -->
+      <path d="M18 24 C18 20.7 20.7 18 24 18 C26.2 18 28.1 19.2 29.1 21 M29.1 18 L29.1 21 L26.1 21" fill="none" stroke="#d946ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M30 24 C30 27.3 27.3 30 24 30 C21.8 30 19.9 28.8 18.9 27 M18.9 30 L18.9 27 L21.9 27" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+  </g>
+
+  <!-- ==================== HUD CORNER FRAMING ACCENTS ==================== -->
+  <g stroke="#06b6d4" stroke-opacity="0.3" stroke-width="1.5" fill="none">
+    <!-- Top Left Corner -->
+    <path d="M 30 50 L 30 30 L 50 30" />
+    <!-- Top Right Corner -->
+    <path d="M 1170 50 L 1170 30 L 1150 30" />
+    <!-- Bottom Left Corner -->
+    <path d="M 30 580 L 30 600 L 50 600" />
+    <!-- Bottom Right Corner -->
+    <path d="M 1170 580 L 1170 600 L 1150 600" />
+  </g>
+
+  <!-- Technical Grid Coordinates / Metadata Footer -->
+  <g fill="#475569" font-family="Consolas, Monaco, monospace" font-size="9" opacity="0.6">
+    <text x="60" y="604">HELIATECH_VER: 4.09.2 // LATENCY_ENGINE_BUILD</text>
+    <text x="1000" y="604">POS: 37.7749° N, 122.4194° W</text>
+  </g>
+</svg>

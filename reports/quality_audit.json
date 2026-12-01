@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-30 12:48:30",
-  "total_articles_scanned": 298,
-  "average_authenticity_score": "92.4/100",
+  "timestamp": "2026-12-01 05:25:17",
+  "total_articles_scanned": 300,
+  "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 19,
   "status": "APPROVED_HIGH_INTEGRITY",
@@ -13,15 +13,27 @@
   ],
   "flagged_files": [
     {
-      "slug": "vidyo-ai-evolution-guide-2026",
-      "file": "vidyo-ai-evolution-guide-2026.md",
+      "slug": "screen-so-evolution-guide-2026",
+      "file": "screen-so-evolution-guide-2026.md",
+      "authenticity_score": 70,
+      "has_honest_tradeoffs": true,
+      "has_empirical_table": false,
+      "cliche_matches_count": 0,
+      "cliches_found": [],
+      "invalid_go_links": [
+        "screen-so"
+      ]
+    },
+    {
+      "slug": "best-descript-alternatives-2026",
+      "file": "best-descript-alternatives-2026.md",
       "authenticity_score": 75,
       "has_honest_tradeoffs": true,
       "has_empirical_table": false,
       "cliche_matches_count": 0,
       "cliches_found": [],
       "invalid_go_links": [
-        "vidyo-ai"
+        "davinci-resolve"
       ]
     }
   ]

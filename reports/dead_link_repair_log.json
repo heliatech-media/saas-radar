@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-30T12:48:25.383701",
+  "timestamp": "2026-12-01T05:25:13.309103",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 298,
-    "total_redirects_active": 154,
+    "total_content_files_scanned": 300,
+    "total_redirects_active": 155,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
     "external_targets_repaired": 4,
@@ -137,6 +137,11 @@
       "source_file": "replit-agent-vs-cursor-composer-2026.md"
     },
     {
+      "slug": "davinci-resolve",
+      "target_url": "https://www.davinci-resolve.com",
+      "source_file": "best-descript-alternatives-2026.md"
+    },
+    {
       "slug": "asana",
       "target_url": "https://www.asana.com",
       "source_file": "best-clickup-alternatives-2026.md"
@@ -160,11 +165,6 @@
       "slug": "jira",
       "target_url": "https://www.jira.com",
       "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "vidyo-ai",
-      "target_url": "https://www.vidyo-ai.com",
-      "source_file": "vidyo-ai-evolution-guide-2026.md"
     }
   ],
   "healed_internal_links": [],

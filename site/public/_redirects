@@ -32,6 +32,7 @@
 /go/coqui https://github.com/coqui-ai/TTS 302
 /go/creatify-ai https://creatify.ai/?via=heliatech 302
 /go/cursor https://www.cursor.com/?via=heliatech 302
+/go/davinci-resolve https://www.davinci-resolve.com 302
 /go/descript https://descript.grsm.io/heliatech 302
 /go/dub-co https://dub.co?via=heliatech 302
 /go/dumpling-ai https://www.dumpling.ai/?via=heliatech 302
@@ -146,7 +147,7 @@
 /go/velocity-global https://hellopebl.com/ 302
 /go/vercel https://vercel.com/?via=heliatech 302
 /go/videoask https://www.videoask.com/?via=heliatech 302
-/go/vidyo-ai https://www.vidyo-ai.com 302
+/go/vidyo-ai https://vidyo.ai/?via=heliatech 302
 /go/voiceflow https://voiceflow.grsm.io/heliatech 302
 /go/wati https://www.wati.io/?fp_ref=heliatech 302
 /go/webflow https://webflow.pxf.io/c/4923491/1231885/15172 302

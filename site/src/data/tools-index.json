@@ -963,6 +963,16 @@
     "affiliate_url": "https://screen.studio/?via=heliatech"
   },
   {
+    "name": "Screen.so",
+    "slug": "screen-so",
+    "tagline": "Low-latency multiplayer screen sharing and collaborative control for engineering teams.",
+    "category": "Collaboration Tools",
+    "rating": 4.5,
+    "starting_price": "$10/mo",
+    "best_for": "Remote software engineering teams, pair programmers, DevOps engineers, and technical product managers.",
+    "affiliate_url": "https://screen.so"
+  },
+  {
     "name": "ScreenClip",
     "slug": "screenclip",
     "tagline": "The fastest way to capture, annotate, and share screen recordings and screenshots for professional teams.",
@@ -1218,7 +1228,8 @@
     "rating": 4.4,
     "starting_price": "$29/mo",
     "best_for": "Podcasters, content marketing teams, agency video editors, and media production lead scaling short-form distribution without expanding video editing headcount.",
-    "affiliate_url": "https://vidyo.ai"
+    "affiliate_url": "https://vidyo.ai/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Voiceflow",

@@ -221,7 +221,8 @@ AFFILIATE_MAP = {
     "tally-so": "https://tally.so/?via=heliatech",
     "colossyan": "https://www.colossyan.com/?via=heliatech",
     "autoshorts-ai": "https://autoshorts.ai/?via=heliatech",
-    "hypefury": "https://hypefury.com/?via=heliatech"
+    "hypefury": "https://hypefury.com/?via=heliatech",
+    "vidyo-ai": "https://vidyo.ai/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

@@ -6,7 +6,7 @@ tagline: AI-powered video repurposing platform engineered to automatically turn 
 category: AI Video
 rating: 4.4
 website_url: https://vidyo.ai
-affiliate_url: https://vidyo.ai
+affiliate_url: "https://vidyo.ai/?via=heliatech"
 summary: Vidyo.ai is an automated video processing SaaS that leverages natural language
   processing and computer vision to slice long-form video content into short vertical
   clips. It automatically generates animated captions, detects active speakers, and
