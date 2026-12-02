@@ -1,0 +1,427 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background & Ambient Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#0d1322"/>
+    </linearGradient>
+
+    <radialGradient id="ambient-cyan" cx="80%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambient-violet" cx="70%" cy="70%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambient-fuchsia" cx="30%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="30%" stop-color="#06b6d4" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent Linear Gradients -->
+    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#06b6d4"/>
+      <stop offset="70%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+
+    <linearGradient id="card-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="hive-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <linearGradient id="stream-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4"/>
+      <circle cx="40" cy="40" r="1" fill="#06b6d4" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dots-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.4"/>
+    </pattern>
+
+    <!-- Glow & Soft Shadow Filters -->
+    <filter id="glow-heavy" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur1"/>
+      <feGaussianBlur stdDeviation="24" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Hexagon Reusable Symbol -->
+    <g id="hex-cell">
+      <polygon points="30,0 60,17.32 60,51.96 30,69.28 0,51.96 0,17.32" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-opacity="0.4"/>
+    </g>
+  </defs>
+
+  <!-- Canvas Base -->
+  <rect width="1200" height="630" fill="url(#bg-base)"/>
+
+  <!-- Lighting Underlays -->
+  <rect width="1200" height="630" fill="url(#ambient-cyan)"/>
+  <rect width="1200" height="630" fill="url(#ambient-violet)"/>
+  <rect width="1200" height="630" fill="url(#ambient-fuchsia)"/>
+
+  <!-- Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#grid-pattern)"/>
+
+  <!-- Decorative Circuit Traces / Vector Grid Background Lines -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M 0,150 L 300,150 L 380,230 L 600,230"/>
+    <path d="M 1200,480 L 950,480 L 880,410 L 650,410"/>
+    <path d="M 700,0 L 700,120 L 760,180"/>
+  </g>
+
+  <!-- Glowing Nodes on Grid Traces -->
+  <circle cx="380" cy="230" r="3" fill="#06b6d4" filter="url(#glow-soft)"/>
+  <circle cx="880" cy="410" r="3" fill="#d946ef" filter="url(#glow-soft)"/>
+
+  <!-- ========================================================= -->
+  <!-- LEFT COLUMN: BRANDING, DOSSIER HEADER, TITLE, SPEC PANELS -->
+  <!-- ========================================================= -->
+
+  <!-- Top Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+  <g transform="translate(70, 60)">
+    <rect x="0" y="0" width="310" height="28" rx="14" fill="#0f172a" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.6"/>
+    <circle cx="16" cy="14" r="5" fill="#06b6d4" filter="url(#glow-soft)"/>
+    <circle cx="16" cy="14" r="2" fill="#ffffff"/>
+    <text x="32" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Article / Tool Title -->
+  <g transform="translate(70, 115)">
+    <!-- Subtitle / Category Badge Pill Above Main Title -->
+    <rect x="0" y="0" width="235" height="22" rx="4" fill="url(#brand-grad)" opacity="0.15"/>
+    <rect x="0" y="0" width="235" height="22" rx="4" fill="none" stroke="#8b5cf6" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="10" y="15" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700" fill="#d946ef" letter-spacing="1">FLAGSHIP INVESTIGATION // VOL. 14</text>
+
+    <!-- Main Title: FEEDHIVE -->
+    <text x="0" y="75" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="64" font-weight="900" fill="url(#text-grad)" letter-spacing="-1.5">FeedHive</text>
+    
+    <!-- Accent Underline Beam -->
+    <rect x="0" y="90" width="380" height="4" rx="2" fill="url(#brand-grad)" filter="url(#glow-soft)"/>
+
+    <!-- Dynamic Subtitle Lines -->
+    <text x="0" y="125" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="600" fill="#f1f5f9" letter-spacing="-0.2">
+      The Genesis of AI-Driven Content Velocity
+    </text>
+    <text x="0" y="150" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="400" fill="#94a3b8">
+      &amp; The 15-Minute Blueprint for Agency Scaling
+    </text>
+  </g>
+
+  <!-- Key Specs & Architecture Blueprint Card (Left Bottom) -->
+  <g transform="translate(70, 315)">
+    <!-- Card Glass Panel -->
+    <rect x="0" y="0" width="410" height="235" rx="12" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1.5"/>
+    <rect x="0" y="0" width="410" height="235" rx="12" fill="url(#dots-pattern)" opacity="0.5"/>
+
+    <!-- Header inside specs card -->
+    <path d="M 16,0 L 120,0 L 130,20 L 16,20 Z" fill="#06b6d4" opacity="0.2"/>
+    <text x="24" y="14" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#38bdf8" letter-spacing="1">SYSTEM ARCHITECTURE</text>
+
+    <!-- Category Pill -->
+    <rect x="250" y="12" width="144" height="20" rx="10" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="1"/>
+    <text x="322" y="25" font-family="'Inter', system-ui" font-size="9" font-weight="700" fill="#c084fc" text-anchor="middle" letter-spacing="0.5">SOCIAL MEDIA MANAGEMENT</text>
+
+    <!-- Pillar 1 -->
+    <g transform="translate(20, 45)">
+      <circle cx="8" cy="12" r="4" fill="#06b6d4"/>
+      <text x="22" y="15" font-family="'Inter', system-ui" font-size="13" font-weight="700" fill="#f8fafc">01 / Recurring Hive Content Engine</text>
+      <text x="22" y="30" font-family="'Inter', system-ui" font-size="11" font-weight="400" fill="#64748b">Automated post recycling &amp; dynamic slot allocation</text>
+    </g>
+
+    <!-- Divider Line -->
+    <line x1="20" y1="92" x2="390" y2="92" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Pillar 2 -->
+    <g transform="translate(20, 102)">
+      <circle cx="8" cy="12" r="4" fill="#8b5cf6"/>
+      <text x="22" y="15" font-family="'Inter', system-ui" font-size="13" font-weight="700" fill="#f8fafc">02 / AI Conditional Logic Pipelines</text>
+      <text x="22" y="30" font-family="'Inter', system-ui" font-size="11" font-weight="400" fill="#64748b">LLM post generation, cross-platform adaptation</text>
+    </g>
+
+    <!-- Divider Line -->
+    <line x1="20" y1="149" x2="390" y2="149" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Pillar 3 -->
+    <g transform="translate(20, 159)">
+      <circle cx="8" cy="12" r="4" fill="#d946ef"/>
+      <text x="22" y="15" font-family="'Inter', system-ui" font-size="13" font-weight="700" fill="#f8fafc">03 / Multi-Tenant Agency Workspace</text>
+      <text x="22" y="30" font-family="'Inter', system-ui" font-size="11" font-weight="400" fill="#64748b">White-label approval workflows &amp; client segregation</text>
+    </g>
+
+    <!-- Bottom Stat Strip inside Specs Panel -->
+    <g transform="translate(0, 195)">
+      <rect x="0" y="0" width="410" height="40" rx="0" fill="#090d16" opacity="0.8"/>
+      <line x1="0" y1="0" x2="410" y2="0" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Metric 1 -->
+      <text x="35" y="16" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">SETUP TIME</text>
+      <text x="35" y="31" font-family="'Inter', system-ui" font-size="13" font-weight="800" fill="#38bdf8">15 MINS</text>
+
+      <!-- Metric 2 -->
+      <text x="165" y="16" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">VELOCITY</text>
+      <text x="165" y="31" font-family="'Inter', system-ui" font-size="13" font-weight="800" fill="#a855f7">10X THROUGHPUT</text>
+
+      <!-- Metric 3 -->
+      <text x="310" y="16" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">AI ACCELERATION</text>
+      <text x="310" y="31" font-family="'Inter', system-ui" font-size="13" font-weight="800" fill="#f43f5e">99.4%</text>
+    </g>
+  </g>
+
+
+  <!-- ========================================================= -->
+  <!-- RIGHT COLUMN: ISOMETRIC HIGH-TECH FEEDHIVE VISUALIZATION -->
+  <!-- ========================================================= -->
+
+  <!-- Ambient Glowing Backdrop Core -->
+  <circle cx="840" cy="315" r="260" fill="url(#core-glow)"/>
+
+  <!-- ISOMETRIC GRAPHICS GROUP (Transformed Plane) -->
+  <g transform="translate(830, 310) rotate(-18) skewX(22) scale(0.9, 0.85)">
+
+    <!-- LAYER 0: Bottom Hexagonal Base Grid (The "Hive" Foundation) -->
+    <g opacity="0.35">
+      <!-- Hex Grid Mesh -->
+      <use href="#hex-cell" x="-180" y="-120"/>
+      <use href="#hex-cell" x="-120" y="-120"/>
+      <use href="#hex-cell" x="-60" y="-120"/>
+      <use href="#hex-cell" x="0" y="-120"/>
+      <use href="#hex-cell" x="60" y="-120"/>
+
+      <use href="#hex-cell" x="-150" y="-69.28"/>
+      <use href="#hex-cell" x="-90" y="-69.28"/>
+      <use href="#hex-cell" x="-30" y="-69.28"/>
+      <use href="#hex-cell" x="30" y="-69.28"/>
+      <use href="#hex-cell" x="90" y="-69.28"/>
+
+      <use href="#hex-cell" x="-180" y="0"/>
+      <use href="#hex-cell" x="-120" y="0"/>
+      <use href="#hex-cell" x="-60" y="0"/>
+      <use href="#hex-cell" x="0" y="0"/>
+      <use href="#hex-cell" x="60" y="0"/>
+      <use href="#hex-cell" x="120" y="0"/>
+
+      <use href="#hex-cell" x="-150" y="69.28"/>
+      <use href="#hex-cell" x="-90" y="69.28"/>
+      <use href="#hex-cell" x="-30" y="69.28"/>
+      <use href="#hex-cell" x="30" y="69.28"/>
+      <use href="#hex-cell" x="90" y="69.28"/>
+
+      <use href="#hex-cell" x="-120" y="138.56"/>
+      <use href="#hex-cell" x="-60" y="138.56"/>
+      <use href="#hex-cell" x="0" y="138.56"/>
+      <use href="#hex-cell" x="60" y="138.56"/>
+    </g>
+
+    <!-- Active Filled Hive Hexagons (Glowing accent cells) -->
+    <polygon points="-30,0 0,17.32 0,51.96 -30,69.28 -60,51.96 -60,17.32" fill="#06b6d4" opacity="0.3" stroke="#38bdf8" stroke-width="2" filter="url(#glow-soft)"/>
+    <polygon points="30,0 60,17.32 60,51.96 30,69.28 0,51.96 0,17.32" fill="#8b5cf6" opacity="0.35" stroke="#a855f7" stroke-width="2" filter="url(#glow-soft)"/>
+    <polygon points="0,-69.28 30,-51.96 30,-17.32 0,0 -30,-17.32 -30,-51.96" fill="#d946ef" opacity="0.25" stroke="#f0abfc" stroke-width="1.5"/>
+
+    <!-- LAYER 1: Dynamic Workflow Connection Streams -->
+    <path d="M -150,-80 Q -30,-140 120,-60" fill="none" stroke="url(#stream-cyan)" stroke-width="4" filter="url(#glow-heavy)"/>
+    <path d="M -180,40 Q -20,120 160,20" fill="none" stroke="url(#brand-grad)" stroke-width="3" stroke-dasharray="8 4"/>
+
+    <!-- LAYER 2: Main Floating Platform - "FeedHive Automation Hub UI" -->
+    <g transform="translate(-160, -110)">
+      <!-- Glass Base Surface -->
+      <rect x="0" y="0" width="340" height="220" rx="16" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="2" filter="url(#glow-soft)"/>
+      
+      <!-- Top Window Controls -->
+      <circle cx="20" cy="18" r="4" fill="#ef4444"/>
+      <circle cx="34" cy="18" r="4" fill="#eab308"/>
+      <circle cx="48" cy="18" r="4" fill="#22c55e"/>
+      <text x="70" y="22" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8" font-weight="600">FeedHive AI Orchestrator v4.8</text>
+      
+      <!-- Active Status Badge -->
+      <rect x="240" y="10" width="85" height="18" rx="9" fill="#065f46" stroke="#10b981" stroke-width="1"/>
+      <circle cx="250" cy="19" r="3" fill="#34d399"/>
+      <text x="259" y="22" font-family="'Inter', system-ui" font-size="9" font-weight="700" fill="#a7f3d0">LIVE STREAM</text>
+
+      <line x1="0" y1="36" x2="340" y2="36" stroke="#334155" stroke-width="1"/>
+
+      <!-- Content Velocity Graph Inside Dashboard -->
+      <g transform="translate(20, 50)">
+        <text x="0" y="10" font-family="'Inter', system-ui" font-size="11" font-weight="700" fill="#f1f5f9">AI Content Generation Velocity</text>
+        <text x="0" y="24" font-family="'JetBrains Mono', monospace" font-size="9" fill="#06b6d4">POSTS / HOUR AUTO-SCHEDULED</text>
+
+        <!-- Area Graph Background -->
+        <path d="M 0,80 L 0,55 Q 30,30 60,45 T 120,20 T 180,35 T 240,10 T 300,15 L 300,80 Z" fill="url(#ambient-cyan)" opacity="0.4"/>
+        <!-- Graph Line -->
+        <path d="M 0,55 Q 30,30 60,45 T 120,20 T 180,35 T 240,10 T 300,15" fill="none" stroke="#38bdf8" stroke-width="2.5" filter="url(#glow-soft)"/>
+
+        <!-- Graph Pulse Nodes -->
+        <circle cx="120" cy="20" r="4" fill="#38bdf8" filter="url(#glow-heavy)"/>
+        <circle cx="240" cy="10" r="4" fill="#d946ef" filter="url(#glow-heavy)"/>
+        <circle cx="300" cy="15" r="4" fill="#06b6d4" filter="url(#glow-soft)"/>
+      </g>
+
+      <!-- Multi-Channel Orchestration Flow Chips -->
+      <g transform="translate(20, 150)">
+        <!-- Trigger Node -->
+        <rect x="0" y="0" width="80" height="48" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+        <text x="10" y="18" font-family="'Inter', system-ui" font-size="9" font-weight="700" fill="#38bdf8">TRIGGER</text>
+        <text x="10" y="34" font-family="'Inter', system-ui" font-size="10" font-weight="600" fill="#ffffff">AI Recycler</text>
+
+        <!-- Dynamic Connector Arrow -->
+        <path d="M 82,24 L 102,24" stroke="#06b6d4" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="3 2"/>
+
+        <!-- Action Node: Conditioning -->
+        <rect x="105" y="0" width="95" height="48" rx="8" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+        <text x="115" y="18" font-family="'Inter', system-ui" font-size="9" font-weight="700" fill="#c084fc">CONDITION</text>
+        <text x="115" y="34" font-family="'Inter', system-ui" font-size="10" font-weight="600" fill="#ffffff">LLM Variant</text>
+
+        <!-- Dynamic Connector Arrow -->
+        <path d="M 202,24 L 222,24" stroke="#8b5cf6" stroke-width="2"/>
+
+        <!-- Output Node: Multi-Social Broadcaster -->
+        <rect x="225" y="0" width="75" height="48" rx="8" fill="#0f172a" stroke="#d946ef" stroke-width="1.5"/>
+        <text x="233" y="18" font-family="'Inter', system-ui" font-size="9" font-weight="700" fill="#f0abfc">FAN-OUT</text>
+        <text x="233" y="34" font-family="'Inter', system-ui" font-size="10" font-weight="600" fill="#ffffff">5 Socials</text>
+      </g>
+    </g>
+
+    <!-- LAYER 3: Elevated Floating 3D Cards (Z-Offset Simulation) -->
+
+    <!-- Upper Floating Card: "AI Assistant & Conditional Logic" -->
+    <g transform="translate(-210, -190)">
+      <rect x="0" y="0" width="210" height="90" rx="12" fill="url(#card-glass)" stroke="#38bdf8" stroke-width="1.5" filter="url(#glow-soft)"/>
+      <circle cx="20" cy="22" r="10" fill="#0284c7"/>
+      <!-- Sparkle/AI icon inside circle -->
+      <path d="M 20,16 L 22,20 L 26,22 L 22,24 L 20,28 L 18,24 L 14,22 L 18,20 Z" fill="#ffffff"/>
+      <text x="38" y="20" font-family="'Inter', system-ui" font-size="11" font-weight="800" fill="#ffffff">FeedHive AI Token</text>
+      <text x="38" y="32" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38bdf8">AUTO-GENERATING POST QUEUE</text>
+
+      <rect x="15" y="48" width="180" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="48" width="140" height="6" rx="3" fill="url(#brand-grad)" filter="url(#glow-soft)"/>
+
+      <text x="15" y="72" font-family="'JetBrains Mono', monospace" font-size="9" fill="#94a3b8">Optimization: <tspan fill="#34d399">98.2% Perfect</tspan></text>
+    </g>
+
+    <!-- Lower Right Floating Card: "Agency Multi-Tenant Performance" -->
+    <g transform="translate(60, 40)">
+      <rect x="0" y="0" width="190" height="110" rx="12" fill="url(#card-glass)" stroke="#d946ef" stroke-width="1.5" filter="url(#glow-heavy)"/>
+      
+      <text x="16" y="24" font-family="'Inter', system-ui" font-size="11" font-weight="800" fill="#ffffff">Agency Scaling Node</text>
+      <text x="16" y="38" font-family="'JetBrains Mono', monospace" font-size="8" fill="#f0abfc">15-MIN BLUEPRINT ACTIVE</text>
+
+      <!-- Mini Bar Chart -->
+      <g transform="translate(16, 52)">
+        <!-- Bar 1 -->
+        <rect x="0" y="15" width="14" height="25" rx="3" fill="#312e81"/>
+        <rect x="0" y="25" width="14" height="15" rx="3" fill="#6366f1"/>
+        <!-- Bar 2 -->
+        <rect x="22" y="10" width="14" height="30" rx="3" fill="#312e81"/>
+        <rect x="22" y="18" width="14" height="22" rx="3" fill="#8b5cf6"/>
+        <!-- Bar 3 -->
+        <rect x="44" y="5" width="14" height="35" rx="3" fill="#312e81"/>
+        <rect x="44" y="10" width="14" height="30" rx="3" fill="#06b6d4"/>
+        <!-- Bar 4 (Growth Spike) -->
+        <rect x="66" y="0" width="14" height="40" rx="3" fill="#d946ef" filter="url(#glow-soft)"/>
+      </g>
+
+      <text x="100" y="70" font-family="'Inter', system-ui" font-size="18" font-weight="900" fill="#ffffff">+310%</text>
+      <text x="100" y="84" font-family="'Inter', system-ui" font-size="8" font-weight="600" fill="#34d399">REVENUE / CLIENT</text>
+    </g>
+
+    <!-- Central Glowing "Hive Nucleus" 3D Core Element -->
+    <g transform="translate(10, -10)" filter="url(#glow-heavy)">
+      <polygon points="20,-30 46,-15 46,15 20,30 -6,15 -6,-15" fill="url(#hive-gold)" stroke="#fff" stroke-width="2"/>
+      <circle cx="20" cy="0" r="8" fill="#ffffff"/>
+    </g>
+
+    <!-- Connecting Beam Lines from Core to Floating Cards -->
+    <path d="M 20,-10 L -100,-140" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <path d="M 20,10 L 80,40" stroke="#d946ef" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  </g> <!-- END ISOMETRIC GROUP -->
+
+  <!-- Floating Vector Ring & Micro Orbit Details (2D Overlays for depth) -->
+  <g transform="translate(850, 310)">
+    <!-- Outer Cyan Ring -->
+    <ellipse cx="0" cy="0" rx="280" ry="150" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="6 12" opacity="0.4" transform="rotate(-15)"/>
+    <!-- Orbiting Accent Spheres -->
+    <circle cx="-230" cy="-90" r="6" fill="#38bdf8" filter="url(#glow-heavy)"/>
+    <circle cx="240" cy="80" r="5" fill="#d946ef" filter="url(#glow-heavy)"/>
+    <circle cx="180" cy="-140" r="4" fill="#8b5cf6" filter="url(#glow-soft)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM BRANDING / FOOTER DOCK BAR                         -->
+  <!-- ========================================================= -->
+  <g transform="translate(0, 580)">
+    <!-- Footer Border Line -->
+    <line x1="70" y1="0" x2="1130" y2="0" stroke="#1e293b" stroke-width="1"/>
+    
+    <!-- Left HeliaTech Web Tag -->
+    <text x="70" y="26" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">
+      HELIATECH.ONLINE <tspan fill="#334155">//</tspan> ARCHITECTURE REVIEW
+    </text>
+
+    <!-- Center Status Indicator -->
+    <g transform="translate(540, 14)">
+      <circle cx="0" cy="0" r="4" fill="#10b981" filter="url(#glow-soft)"/>
+      <text x="12" y="4" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">VERIFIED ENTERPRISE BLUEPRINT</text>
+    </g>
+
+    <!-- Right Tech Stack Tags -->
+    <text x="1130" y="26" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#38bdf8" text-anchor="end" letter-spacing="0.5">
+      AI • SOCIAL MEDIA • AUTOMATION
+    </text>
+  </g>
+
+  <!-- Frame Highlight Corners (Sleek Tech Aesthetics) -->
+  <path d="M 70,80 L 70,60 L 90,60" fill="none" stroke="#06b6d4" stroke-width="2"/>
+  <path d="M 1130,80 L 1130,60 L 1110,60" fill="none" stroke="#06b6d4" stroke-width="2"/>
+  <path d="M 70,550 L 70,570 L 90,570" fill="none" stroke="#06b6d4" stroke-width="2"/>
+  <path d="M 1130,550 L 1130,570 L 1110,570" fill="none" stroke="#06b6d4" stroke-width="2"/>
+
+</svg>

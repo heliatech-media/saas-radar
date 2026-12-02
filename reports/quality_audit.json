@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-01 05:25:17",
-  "total_articles_scanned": 300,
-  "average_authenticity_score": "92.3/100",
+  "timestamp": "2026-12-02 00:49:21",
+  "total_articles_scanned": 302,
+  "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 19,
   "status": "APPROVED_HIGH_INTEGRITY",
@@ -13,27 +13,15 @@
   ],
   "flagged_files": [
     {
-      "slug": "screen-so-evolution-guide-2026",
-      "file": "screen-so-evolution-guide-2026.md",
+      "slug": "feedhive-evolution-guide-2026",
+      "file": "feedhive-evolution-guide-2026.md",
       "authenticity_score": 70,
       "has_honest_tradeoffs": true,
       "has_empirical_table": false,
       "cliche_matches_count": 0,
       "cliches_found": [],
       "invalid_go_links": [
-        "screen-so"
-      ]
-    },
-    {
-      "slug": "best-descript-alternatives-2026",
-      "file": "best-descript-alternatives-2026.md",
-      "authenticity_score": 75,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "davinci-resolve"
+        "feedhive"
       ]
     }
   ]

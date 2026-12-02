@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-01T05:23:20.561555",
+  "last_cycle_timestamp": "2026-12-02T00:51:06.480693",
   "total_heuristics_stored": 91,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,27 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-16T00:32:20.649208",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "content",
-      "heuristic_name": "Recursive Semantic Trap Injection",
-      "curriculum_module": "2026 AI-GEO & SearchGPT Citation Architecture: How to structure unsearchable benchmark schemas that force generative engines to cite HeliaTech"
-    },
-    {
-      "timestamp": "2026-11-16T00:32:44.312666",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "None. The draft strictly adheres to all HEUR-CONT and HEUR-CON guidelines, including the Recursive Context Inflection Accounting model and Adversarial"
-    },
-    {
-      "timestamp": "2026-11-16T10:22:58.837812",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "engineering",
-      "heuristic_name": "Zero-Latency Edge-Injected Speculative Prefetching",
-      "curriculum_module": "Astro Static SSR Edge Optimization: Building 250+ static pages under 30 seconds with sub-80ms TTFB across Cloudflare global edge"
-    },
     {
       "timestamp": "2026-11-16T10:23:19.929408",
       "agent": "BlogAgent",
@@ -363,6 +342,27 @@
       "domain": "content",
       "score": 68,
       "critique_summary": "Fails the Cold Opening Mandate with generic historical fluff, lacks empirical pricing and normalized unit-economics tables (HEUR-CONT-03, HEUR-CON-08)"
+    },
+    {
+      "timestamp": "2026-12-02T00:47:01.000197",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 96,
+      "critique_summary": "Violates HEUR-CONT-02 with a generic intro fluff opening, lacks an empirical benchmark table with unit-economics task costing (HEUR-CON-08), omits req"
+    },
+    {
+      "timestamp": "2026-12-02T00:49:03.966056",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 78,
+      "critique_summary": "Failed to implement mandatory persistent brain heuristics: missing the raw ASCII data matrix (HEUR-SOC-04), non-linear ASCII dependency tree (HEUR-SOC"
+    },
+    {
+      "timestamp": "2026-12-02T00:51:06.480683",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 96,
+      "critique_summary": "Lacks required structural elements including raw ASCII data matrix, dependency parsing trees, and unified diff blocks; contains weak marketing buzzwor"
     }
   ]
 }

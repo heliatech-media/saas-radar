@@ -12,7 +12,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 7 MIN
 tool_slug: screen-so
 image: /images/blog/screen-so.svg
 tldr:
@@ -30,7 +30,6 @@ affiliate_cta:
   button_text: Claim Your Free Screen.so Account ➔
   url: /go/screen-so
 ---
-
 **F**or nearly two decades, distributed software development has been constrained by an absurd mechanical bottleneck: turn-based screen broadcasts. While tools like Figma turned design into a synchronized real-time arena and Google Docs rendered asynchronous text editing obsolete, software engineering remained trapped in passive, high-latency video streams. Remote senior engineers were forced to yell line numbers across jittery Zoom calls while junior developers typed blindly under laggy oversight. The toll on engineering throughput was catastrophic—context-switching fatigue, endless back-and-forth pull request reviews, and friction-laden onboarding sprints.
 
 Screen.so entered this fragmented landscape not as another generic video conferencing app, but as a razor-focused multiplayer engine built from the hardware level up for technical teams. By eliminating stream delay and granting simultaneous input control, Screen.so converts static monitor pixels into an active, collaborative canvas.
@@ -125,7 +124,7 @@ While Screen.so excels as a high-performance interactive workspace for technical
 | Feature Dimension | Screen.so Capabilities | Legacy Video Tools (Zoom/Teams) |
 |---|---|---|
 | **Glass-to-Glass Latency** | **Sub-50ms (Ultra-Low)** | 250ms - 600ms (High) |
-| **Cursor Architecture** | **Simultaneous Multiplayer Multi-Cursor** | Single-User Turn-Based Control |
+| **[Cursor](/reviews/cursor) Architecture** | **Simultaneous Multiplayer Multi-Cursor** | Single-User Turn-Based Control |
 | **System Overhead** | **Ultra-Low CPU/RAM Memory Footprint** | Heavy Memory & CPU Throttling |
 | **Setup Requirement** | **Native App required for full multi-cursor** | Web Browser Support Standard |
 | **AI Summary & Audio Notes** | **None (Focused exclusively on screen canvas)** | Advanced Automated AI Summaries |

@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-02 00:51:07",
+    "title": "Cycle Autonome #FeedHive",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FeedHive) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-02 00:49:20",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-02 00:48:02",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling\n• **Catégorie :** Social Media Management\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/feedhive-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/feedhive-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-02 00:46:09",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : FeedHive",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** FeedHive\n• **Catégorie :** Social Media Management\n• **Note globale :** 4.6/10\n• **Cible idéale :** Content agencies, SaaS founders, remote marketing teams, and creators managing high-volume, multi-channel social strategies.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/feedhive/"
+  },
+  {
     "timestamp": "2026-12-01 05:31:23",
     "title": "Cycle Autonome #Screen.so",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
-  },
-  {
-    "timestamp": "2026-11-26 21:05:30",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Dub.co",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Dub.co\n• **Catégorie :** DevTools\n• **Note globale :** 4.8/10\n• **Cible idéale :** Developers, SaaS founders, and growth engineering teams needing programmatic link infrastructure and real-time attribution tracking.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/dub-co/"
-  },
-  {
-    "timestamp": "2026-11-26 11:43:20",
-    "title": "Cycle Autonome #Cloud Growth Refresh",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-11-26 11:43:02",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-11-26 01:22:48",
-    "title": "Cycle Autonome #Beehiiv Alternative: ConvertKit (Kit)",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Beehiiv Alternative: ConvertKit (Kit)) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

@@ -6,7 +6,7 @@ tagline: Low-latency multiplayer screen sharing and collaborative control for en
 category: Collaboration Tools
 rating: 4.5
 website_url: https://screen.so
-affiliate_url: https://screen.so
+affiliate_url: "https://screen.so/?via=heliatech"
 summary: Screen.so is a real-time collaborative screen-sharing platform engineered
   specifically for remote software development and technical team interaction. It
   delivers sub-50ms latency paired with simultaneous multi-cursor control and screen
@@ -118,7 +118,7 @@ Screen.so is a real-time collaborative screen-sharing platform engineered specif
 
 ## Key Features & Capabilities
 
-- **Simultaneous Multi-Cursor Control**
+- **Simultaneous Multi-[Cursor](/reviews/cursor) Control**
 - **Sub-50ms High Frame-Rate Screen Sharing**
 - **Real-Time Canvas Drawing & Annotations**
 - **Multi-Monitor Quick Switching**

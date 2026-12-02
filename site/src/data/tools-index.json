@@ -315,6 +315,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "FeedHive",
+    "slug": "feedhive",
+    "tagline": "AI-powered social media management platform designed for scaling content creation, scheduling, and community engagement.",
+    "category": "Social Media Management",
+    "rating": 4.6,
+    "starting_price": "$19/mo",
+    "best_for": "Content agencies, SaaS founders, remote marketing teams, and creators managing high-volume, multi-channel social strategies.",
+    "affiliate_url": "https://feedhive.com"
+  },
+  {
     "name": "Fliki",
     "slug": "fliki-ai",
     "tagline": "Transform text into high-quality videos with AI voices in minutes.",
@@ -970,7 +980,8 @@
     "rating": 4.5,
     "starting_price": "$10/mo",
     "best_for": "Remote software engineering teams, pair programmers, DevOps engineers, and technical product managers.",
-    "affiliate_url": "https://screen.so"
+    "affiliate_url": "https://screen.so/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "ScreenClip",

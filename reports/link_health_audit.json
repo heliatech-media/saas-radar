@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-01 05:25:16",
-  "total_links_audited": 155,
-  "healthy_links": 139,
+  "timestamp": "2026-12-02 00:49:20",
+  "total_links_audited": 157,
+  "healthy_links": 141,
   "broken_links_count": 16,
-  "health_rate": "89.7%",
+  "health_rate": "89.8%",
   "broken_links": [
     {
       "slug": "brevo",
@@ -367,7 +367,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=72HKqDdWAOTbq8&gsxid=72HKqDdWAOTbq8&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=rRUuidM0A3d0CM&gsxid=rRUuidM0A3d0CM&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -375,6 +375,13 @@
       "slug": "fathom",
       "target_url": "https://fathom.video/?via=heliatech",
       "final_url": "https://www.fathom.ai/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "feedhive",
+      "target_url": "https://www.feedhive.com",
+      "final_url": "https://www.feedhive.com/",
       "status_code": 200,
       "healthy": true
     },
@@ -738,7 +745,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=btPz1ojTK8ku9L&gsxid=btPz1ojTK8ku9L&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=6WLXLpwV834fw6&gsxid=6WLXLpwV834fw6&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -780,7 +787,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=xUZ9XlLwFrgbuL&gsxid=xUZ9XlLwFrgbuL&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=8VII1aePU3MAoj&gsxid=8VII1aePU3MAoj&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -921,6 +928,13 @@
       "slug": "sanity",
       "target_url": "https://www.sanity.io/?ref=heliatech",
       "final_url": "https://www.sanity.io/?ref=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "screen-so",
+      "target_url": "https://screen.so/?via=heliatech",
+      "final_url": "https://pop.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
