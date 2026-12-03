@@ -223,7 +223,8 @@ AFFILIATE_MAP = {
     "autoshorts-ai": "https://autoshorts.ai/?via=heliatech",
     "hypefury": "https://hypefury.com/?via=heliatech",
     "vidyo-ai": "https://vidyo.ai/?via=heliatech",
-    "screen-so": "https://screen.so/?via=heliatech"
+    "screen-so": "https://screen.so/?via=heliatech",
+    "feedhive": "https://feedhive.com?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

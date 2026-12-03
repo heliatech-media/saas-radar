@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02 00:49:21",
-  "total_articles_scanned": 302,
+  "timestamp": "2026-12-03 01:42:35",
+  "total_articles_scanned": 303,
   "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 19,
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "feedhive-evolution-guide-2026",
-      "file": "feedhive-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "feedhive"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

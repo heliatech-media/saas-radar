@@ -1,8 +1,8 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-02T00:51:06.480693",
-  "total_heuristics_stored": 91,
+  "last_cycle_timestamp": "2026-12-03T01:50:30.832108",
+  "total_heuristics_stored": 92,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
     "Content Editorial & AI-GEO Engine",
@@ -14,27 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-16T10:23:19.929408",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "None remaining; all constraints including the RCIA cost-inflection equation, cryptographic zero-shot JSON schema, and Trojan /go/ positioning have bee"
-    },
-    {
-      "timestamp": "2026-11-16T21:26:33.647908",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "cro",
-      "heuristic_name": "Sub-Threshold Edge-Pre-Cached Telegram Handoff",
-      "curriculum_module": "Frictionless Telegram & Email Value Delivery: Instant automated dispatch of declassified migration cheat sheets upon opt-in"
-    },
-    {
-      "timestamp": "2026-11-16T21:27:37.448431",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "The previous draft cut off midway through the table in section 4 and lacked explicit, end-to-end execution of the RCIA cost-inflection mathematical mo"
-    },
     {
       "timestamp": "2026-11-17T05:46:08.798760",
       "event": "HEURISTIC_ACQUIRED",
@@ -363,6 +342,27 @@
       "domain": "social",
       "score": 96,
       "critique_summary": "Lacks required structural elements including raw ASCII data matrix, dependency parsing trees, and unified diff blocks; contains weak marketing buzzwor"
+    },
+    {
+      "timestamp": "2026-12-03T01:26:37.701713",
+      "event": "HEURISTIC_ACQUIRED",
+      "domain": "monetization",
+      "heuristic_name": "Loss-Aversion Migration Framing for Vendor Price Hikes",
+      "curriculum_module": "Loss Aversion Micro-Conversion: Converting cost-conscious engineering managers facing unannounced vendor price hikes"
+    },
+    {
+      "timestamp": "2026-12-03T01:42:15.054307",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 72,
+      "critique_summary": "The draft lacks mandatory dwell-velocity structures, missing the non-linear ASCII dependency tree, the unified diff state-change block, and the asymme"
+    },
+    {
+      "timestamp": "2026-12-03T01:50:30.832100",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 72,
+      "critique_summary": "Violates HEUR-SOC-04, HEUR-SOC-05, HEUR-SOC-06, and HEUR-SOC-07 by omitting mandatory ASCII data matrices, multi-axis ASCII dependency trees, and Git-"
     }
   ]
 }

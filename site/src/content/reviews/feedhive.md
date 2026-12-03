@@ -6,7 +6,7 @@ tagline: AI-powered social media management platform designed for scaling conten
 category: Social Media Management
 rating: 4.6
 website_url: https://feedhive.com
-affiliate_url: https://feedhive.com
+affiliate_url: "https://feedhive.com?via=heliatech"
 summary: FeedHive is a data-driven social media management tool engineered for creators,
   digital agencies, and growth teams. It combines visual content scheduling, AI writing
   tools, and conditional automation logic to optimize content velocity across multiple

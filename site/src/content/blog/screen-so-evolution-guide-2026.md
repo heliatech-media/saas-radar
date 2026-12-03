@@ -124,7 +124,7 @@ While Screen.so excels as a high-performance interactive workspace for technical
 | Feature Dimension | Screen.so Capabilities | Legacy Video Tools (Zoom/Teams) |
 |---|---|---|
 | **Glass-to-Glass Latency** | **Sub-50ms (Ultra-Low)** | 250ms - 600ms (High) |
-| **[Cursor](/reviews/cursor) Architecture** | **Simultaneous Multiplayer Multi-Cursor** | Single-User Turn-Based Control |
+| **[Cursor](/reviews/cursor) Architecture** | **Simultaneous Multiplayer Multi-[Cursor](/reviews/cursor)** | Single-User Turn-Based Control |
 | **System Overhead** | **Ultra-Low CPU/RAM Memory Footprint** | Heavy Memory & CPU Throttling |
 | **Setup Requirement** | **Native App required for full multi-cursor** | Web Browser Support Standard |
 | **AI Summary & Audio Notes** | **None (Focused exclusively on screen canvas)** | Advanced Automated AI Summaries |

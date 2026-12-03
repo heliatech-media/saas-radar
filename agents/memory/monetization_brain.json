@@ -1,8 +1,8 @@
 {
   "domain": "Affiliate Revenue Engineering & Partner Arbitrage",
   "version": "6.2",
-  "last_evolution": "2026-11-25T10:56:00",
-  "total_heuristics_learned": 4,
+  "last_evolution": "2026-12-03T01:26:37.701071",
+  "total_heuristics_learned": 5,
   "heuristics": [
     {
       "id": "HEUR-MON-01",
@@ -31,6 +31,13 @@
       "rule": "When inbound traffic navigates non-partner comparisons or unmonetized vendor pages (e.g., Zapier, legacy SMTP), recommend verified direct Tier-1 sovereign partners (e.g., Make.com, Brevo, ElevenLabs) using strictly verified /go/[slug] endpoints. The marketplace remains locked in stealth staging until explicit launch.",
       "confidence_score": 0.99,
       "impact": "Maximizes conversion toward approved direct recurring programs with zero dead links."
+    },
+    {
+      "id": "HEUR-MON-05",
+      "name": "Loss-Aversion Migration Framing for Vendor Price Hikes",
+      "rule": "When producing technical analysis or reviews for vendors undergoing price increases or seat-tier contractions, embed an immediate 'Inaction Cost vs. Migration Savings' table above the fold. Frame continuing with the inflating vendor as an active monthly budget drain, and present immediate migration to verified Tier-1 partners via standard /go/[slug] endpoints as a direct loss-mitigation step with predictable pricing.",
+      "confidence_score": 0.95,
+      "impact": "Captures high-intent engineering leads facing immediate budget overruns, increasing conversion rates on sovereign partner endpoints through urgency-driven loss aversion."
     }
   ]
 }

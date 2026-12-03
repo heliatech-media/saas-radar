@@ -322,7 +322,18 @@
     "rating": 4.6,
     "starting_price": "$19/mo",
     "best_for": "Content agencies, SaaS founders, remote marketing teams, and creators managing high-volume, multi-channel social strategies.",
-    "affiliate_url": "https://feedhive.com"
+    "affiliate_url": "https://feedhive.com?via=heliatech",
+    "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Fireflies.ai",
+    "slug": "fireflies-ai",
+    "tagline": "Autonomous AI meeting assistant that transcribes, summarizes, and analyzes voice conversations across your entire organization.",
+    "category": "Automation",
+    "rating": 4.5,
+    "starting_price": "$10/mo",
+    "best_for": "Sales teams, revenue operations, and cross-functional remote teams seeking automated meeting capture and CRM enrichment.",
+    "affiliate_url": "https://fireflies.ai"
   },
   {
     "name": "Fliki",
