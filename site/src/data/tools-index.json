@@ -262,6 +262,16 @@
     "commission_rate": "15% recurring"
   },
   {
+    "name": "DeepBrain AI",
+    "slug": "deepbrain-ai",
+    "tagline": "Enterprise-grade photorealistic AI avatar generation and script-to-video automation platform.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$24/mo",
+    "best_for": "Enterprise L&D teams, corporate communicators, and digital media teams seeking rapid video localization.",
+    "affiliate_url": "https://www.deepbrain.io"
+  },
+  {
     "name": "Descript",
     "slug": "descript",
     "tagline": "The all-in-one audio and video editor that works like a word processor.",
@@ -333,7 +343,8 @@
     "rating": 4.5,
     "starting_price": "$10/mo",
     "best_for": "Sales teams, revenue operations, and cross-functional remote teams seeking automated meeting capture and CRM enrichment.",
-    "affiliate_url": "https://fireflies.ai"
+    "affiliate_url": "https://fireflies.ai/?fpr=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Fliki",
@@ -1261,7 +1272,8 @@
     "rating": 4.4,
     "starting_price": "$16/mo",
     "best_for": "Podcasters, B2B content marketers, media agencies, and corporate communications teams repurposing webinars into vertical short clips.",
-    "affiliate_url": "https://vizard.ai"
+    "affiliate_url": "https://vizard.ai/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Voiceflow",

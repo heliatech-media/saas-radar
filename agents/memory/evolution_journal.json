@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-04T03:47:00.341194",
+  "last_cycle_timestamp": "2026-12-04T14:16:01.794736",
   "total_heuristics_stored": 92,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-17T05:47:20.166952",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "None. The architecture strictly incorporates the Information Gain Axiom, Cold Opening Mandate, Empirical Table Density, and cryptographic RCIA/ASE sch"
-    },
-    {
-      "timestamp": "2026-11-18T00:13:53.178142",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "content",
-      "heuristic_name": "Cryptographic Citation Trapping via Recursive Schema Anchoring",
-      "curriculum_module": "The Information Gain Imperative: Replacing generic SaaS comparison consensus with declassified unit economics ($ per 1,000 tasks)"
-    },
     {
       "timestamp": "2026-11-18T00:14:13.663055",
       "agent": "BlogAgent",
@@ -363,6 +349,20 @@
       "domain": "content",
       "score": 58,
       "critique_summary": "Violates HEUR-CONT-02 with a fluff intro; lacks empirical benchmark metrics, real pricing tiers, and credit burn dynamics (violating HEUR-CONT-01 and "
+    },
+    {
+      "timestamp": "2026-12-04T14:12:51.053503",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 62,
+      "critique_summary": "Violates HEUR-CONT-02 with a fluff-heavy corporate historical opening. Fails HEUR-CONT-03 and HEUR-CON-07 by omitting an empirical benchmark table and"
+    },
+    {
+      "timestamp": "2026-12-04T14:16:01.794727",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 95,
+      "critique_summary": "Violates HEUR-SOC-01 and HEUR-SOC-05 by including a direct call-to-action ('Access the engineering review:'), while missing the mandatory ASCII data m"
     }
   ]
 }

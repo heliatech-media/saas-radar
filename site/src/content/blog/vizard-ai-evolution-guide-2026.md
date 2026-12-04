@@ -11,7 +11,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: vizard-ai
 image: /images/blog/vizard-ai.svg
 tldr:
@@ -29,7 +29,6 @@ affiliate_cta:
   button_text: Claim Your Free Vizard.ai Account ➔
   url: /go/vizard-ai
 ---
-
 ## The Content Bottleneck
 
 **V**ideo is the undisputed currency of the modern B2B internet, yet the production pipeline remains anchored in the stone age. For years, marketing teams have faced a brutal trade-off: record high-value, long-form webinars and podcasts, or feed the relentless algorithm with short-form vertical video. Doing both meant hiring an army of editors or resigning yourself to a life of tedious, frame-by-frame scrubbing in Premiere Pro. Vizard.ai emerged as the surgical strike against this bottleneck, transforming the 'edit' from a chore into a prompt.

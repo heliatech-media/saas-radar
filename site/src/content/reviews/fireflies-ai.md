@@ -6,7 +6,7 @@ tagline: Autonomous AI meeting assistant that transcribes, summarizes, and analy
 category: Automation
 rating: 4.5
 website_url: https://fireflies.ai
-affiliate_url: https://fireflies.ai
+affiliate_url: "https://fireflies.ai/?fpr=heliatech"
 summary: Fireflies.ai is an automated meeting intelligence platform that integrates
   directly into video conferencing tools to capture, transcribe, and index conversations.
   It leverages NLP to surface key takeaways, action items, and topic insights, routing

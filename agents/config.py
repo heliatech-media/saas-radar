@@ -224,7 +224,9 @@ AFFILIATE_MAP = {
     "hypefury": "https://hypefury.com/?via=heliatech",
     "vidyo-ai": "https://vidyo.ai/?via=heliatech",
     "screen-so": "https://screen.so/?via=heliatech",
-    "feedhive": "https://feedhive.com?via=heliatech"
+    "feedhive": "https://feedhive.com?via=heliatech",
+    "fireflies-ai": "https://fireflies.ai/?fpr=heliatech",
+    "vizard-ai": "https://vizard.ai/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

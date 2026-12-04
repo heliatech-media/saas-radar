@@ -6,7 +6,7 @@ tagline: Automated long-to-short video repurposing engine engineered for content
 category: AI Video
 rating: 4.4
 website_url: https://vizard.ai
-affiliate_url: https://vizard.ai
+affiliate_url: "https://vizard.ai/?via=heliatech"
 summary: Vizard.ai is an AI-driven video editing and repurposing platform designed
   to transform long-form webinars, podcasts, and video recordings into social-ready
   short clips. It automatically transcribes content, identifies key hooks, applies
