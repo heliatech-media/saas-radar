@@ -1,44 +1,44 @@
 {
-  "last_synced": "2026-12-04T14:13:55.989381",
+  "last_synced": "2026-12-04T22:17:13.883485",
   "status": "LIVE_CLOUDFLARE_GRAPHQL_SYNCED",
   "site": "heliatech.online",
   "time_window": "28 Days (2026-11-06 - 2026-12-04)",
-  "total_visitors_network": 57412,
-  "total_requests": 216417,
-  "total_visits": 17797,
-  "total_pageviews": 50882,
+  "total_visitors_network": 58150,
+  "total_requests": 217585,
+  "total_visits": 18026,
+  "total_pageviews": 51511,
   "percent_cached": "56.14%",
-  "data_served_mb": 5039.0,
+  "data_served_mb": 5067.8,
   "periods": {
     "today": {
       "label": "Aujourd'hui (24h)",
       "date": "2026-12-04",
-      "visitors": 669,
-      "rumVisits": 187,
-      "pageviews": 602,
-      "requests": 1525,
+      "visitors": 1407,
+      "rumVisits": 393,
+      "pageviews": 1231,
+      "requests": 2693,
       "hops": 8,
       "dwell": "2m 55s",
       "revenue": 280,
-      "viewMultiplier": 0.0118
+      "viewMultiplier": 0.0239
     },
     "week": {
       "label": "1 Semaine (7j)",
-      "visitors": 12943,
-      "rumVisits": 3365,
-      "pageviews": 11969,
-      "requests": 51988,
+      "visitors": 13681,
+      "rumVisits": 3557,
+      "pageviews": 12598,
+      "requests": 53156,
       "hops": 24,
       "dwell": "2m 48s",
       "revenue": 840,
-      "viewMultiplier": 0.2352
+      "viewMultiplier": 0.2446
     },
     "month": {
       "label": "1 Mois (30j)",
-      "visitors": 57412,
-      "rumVisits": 17797,
-      "pageviews": 50882,
-      "requests": 216417,
+      "visitors": 58150,
+      "rumVisits": 18026,
+      "pageviews": 51511,
+      "requests": 217585,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -46,10 +46,10 @@
     },
     "quarter": {
       "label": "3 Mois (90j)",
-      "visitors": 57412,
-      "rumVisits": 17797,
-      "pageviews": 50882,
-      "requests": 216417,
+      "visitors": 58150,
+      "rumVisits": 18026,
+      "pageviews": 51511,
+      "requests": 217585,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -57,10 +57,10 @@
     },
     "all": {
       "label": "Depuis l'ouverture (Global)",
-      "visitors": 57412,
-      "rumVisits": 17797,
-      "pageviews": 50882,
-      "requests": 216417,
+      "visitors": 58150,
+      "rumVisits": 18026,
+      "pageviews": 51511,
+      "requests": 217585,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -74,19 +74,23 @@
     },
     {
       "path": "/calculator/",
-      "views": 3630
+      "views": 3660
+    },
+    {
+      "path": "/blog/eleven-v4-voice-ai-benchmark/",
+      "views": 970
     },
     {
       "path": "/blog/beehiiv-evolution-guide-2026/",
       "views": 880
     },
     {
-      "path": "/blog/eleven-v4-voice-ai-benchmark/",
-      "views": 810
-    },
-    {
       "path": "/blog/cursor-vs-github-copilot/",
       "views": 660
+    },
+    {
+      "path": "/blog/bolt-new-vs-lovable-2026-vibe-coding-showdown/",
+      "views": 480
     },
     {
       "path": "/blog/screen-studio-evolution-guide-2026/",
@@ -98,15 +102,11 @@
     },
     {
       "path": "/blog/",
-      "views": 380
+      "views": 390
     },
     {
       "path": "/blog/cursor-vs-lovable/",
       "views": 370
-    },
-    {
-      "path": "/blog/bolt-new-vs-lovable-2026-vibe-coding-showdown/",
-      "views": 350
     },
     {
       "path": "/methodology/",
@@ -133,7 +133,7 @@
       "views": 310
     },
     {
-      "path": "/deals/",
+      "path": "/blog/hubspot-enterprise-pricing-rate-card-leaks-2026/",
       "views": 300
     },
     {
@@ -141,24 +141,24 @@
       "views": 300
     },
     {
-      "path": "/blog/hubspot-enterprise-pricing-rate-card-leaks-2026/",
+      "path": "/deals/",
       "views": 300
+    },
+    {
+      "path": "/blog/perplexity-enterprise-evolution-guide-2026/",
+      "views": 290
+    },
+    {
+      "path": "/versus/descript-vs-riverside/",
+      "views": 280
     },
     {
       "path": "/blog/mcp-protocol-enterprise-stack-revolution-2026/",
       "views": 280
     },
     {
-      "path": "/blog/perplexity-enterprise-evolution-guide-2026/",
-      "views": 280
-    },
-    {
       "path": "/blog/rask-ai-evolution-guide-2026/",
       "views": 280
-    },
-    {
-      "path": "/versus/descript-vs-riverside/",
-      "views": 270
     },
     {
       "path": "/blog/opusclip-evolution-guide-2026/",
@@ -181,11 +181,11 @@
       "views": 250
     },
     {
-      "path": "/blog/gamma-app-evolution-guide-2026/",
+      "path": "/blog/linear-evolution-guide-2026/",
       "views": 240
     },
     {
-      "path": "/versus/framer-vs-webflow/",
+      "path": "/blog/elevenlabs-vs-heygen/",
       "views": 240
     }
   ],
@@ -196,23 +196,23 @@
     },
     {
       "country": "United States",
-      "views": 44630
+      "views": 45000
     },
     {
       "country": "Singapore",
-      "views": 4030
+      "views": 4070
     },
     {
       "country": "Germany",
-      "views": 3250
+      "views": 3270
     },
     {
       "country": "Brazil",
-      "views": 2140
+      "views": 2150
     },
     {
       "country": "CN",
-      "views": 2100
+      "views": 2120
     },
     {
       "country": "Netherlands",
@@ -228,7 +228,7 @@
     },
     {
       "country": "United Kingdom",
-      "views": 1130
+      "views": 1160
     },
     {
       "country": "KR",
@@ -236,18 +236,18 @@
     },
     {
       "country": "Spain",
-      "views": 570
+      "views": 580
     },
     {
       "country": "Canada",
+      "views": 570
+    },
+    {
+      "country": "MX",
       "views": 550
     },
     {
       "country": "VN",
-      "views": 520
-    },
-    {
-      "country": "MX",
       "views": 520
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 14:14:11",
+  "timestamp": "2026-12-04 22:17:29",
   "total_links_audited": 160,
   "healthy_links": 144,
   "broken_links_count": 16,
@@ -345,8 +345,8 @@
     },
     {
       "slug": "deepbrain-ai",
-      "target_url": "https://www.deepbrain-ai.com",
-      "final_url": "https://www.deepbrain-ai.com/",
+      "target_url": "https://www.deepbrain.io/?via=heliatech",
+      "final_url": "https://www.aistudios.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -374,7 +374,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=eOyCyjM4jJL9ro&gsxid=eOyCyjM4jJL9ro&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=sMyPK7uDZciHPk&gsxid=sMyPK7uDZciHPk&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -759,7 +759,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=HsCAJjPxVF9iUX&gsxid=HsCAJjPxVF9iUX&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=3SvwTaZEaFg2CV&gsxid=3SvwTaZEaFg2CV&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -801,7 +801,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=1U594KnarBLdsu&gsxid=1U594KnarBLdsu&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=MbrPBVw0YhYZVS&gsxid=MbrPBVw0YhYZVS&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },

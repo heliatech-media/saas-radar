@@ -6,7 +6,7 @@ tagline: Enterprise-grade photorealistic AI avatar generation and script-to-vide
 category: AI Video
 rating: 4.4
 website_url: https://www.deepbrain.io
-affiliate_url: https://www.deepbrain.io
+affiliate_url: "https://www.deepbrain.io/?via=heliatech"
 summary: DeepBrain AI (AI Studios) transforms text scripts and corporate presentations
   into professional videos featuring photorealistic AI avatars. Built for enterprise
   training, localization, and customer support, it eliminates the need for physical

@@ -269,7 +269,8 @@
     "rating": 4.4,
     "starting_price": "$24/mo",
     "best_for": "Enterprise L&D teams, corporate communicators, and digital media teams seeking rapid video localization.",
-    "affiliate_url": "https://www.deepbrain.io"
+    "affiliate_url": "https://www.deepbrain.io/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Descript",
@@ -302,6 +303,16 @@
     "best_for": "Content creators, podcast hosts, and B2B marketing teams scaling video distribution without a dedicated editing staff.",
     "affiliate_url": "https://www.dumpling.ai/?via=heliatech",
     "commission_rate": "20% recurring"
+  },
+  {
+    "name": "Elai.io",
+    "slug": "elai-io",
+    "tagline": "Enterprise-grade AI video generation platform for scalable corporate training and marketing.",
+    "category": "AI Video Generation",
+    "rating": 4.4,
+    "starting_price": "$29/mo",
+    "best_for": "Corporate L&D teams, marketing agencies, and HR departments needing to scale video production without camera crews.",
+    "affiliate_url": "https://elai.io"
   },
   {
     "name": "ElevenLabs",
