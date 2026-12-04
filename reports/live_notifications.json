@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-04 03:53:30",
+    "title": "Cycle Autonome #Vizard.ai",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Vizard.ai) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-04 03:49:28",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-04 03:48:08",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Vizard.ai: The Death of the Editing Room and the Rise of Automated Video Velocity",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Vizard.ai: The Death of the Editing Room and the Rise of Automated Video Velocity\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/vizard-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/vizard-ai-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-04 03:46:12",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Vizard.ai",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Vizard.ai\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Podcasters, B2B content marketers, media agencies, and corporate communications teams repurposing webinars into vertical short clips.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/vizard-ai/"
+  },
+  {
     "timestamp": "2026-12-03 01:50:31",
     "title": "Cycle Autonome #Fireflies.ai",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Heyflow: The Death of the Static Form and the Blueprint for High-Conversion Funnels in 2026\n• **Catégorie :** Lead Gen\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/heyflow-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/heyflow-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-11-27 15:54:41",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Heyflow",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Heyflow\n• **Catégorie :** Lead Gen\n• **Note globale :** 4.6/10\n• **Cible idéale :** Performance marketers, growth teams, and agencies scaling lead acquisition.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/heyflow/"
-  },
-  {
-    "timestamp": "2026-11-27 03:26:37",
-    "title": "Cycle Autonome #Pika",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Pika) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-11-27 03:26:28",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-11-27 03:26:02",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Pika: The Genesis of Generative Motion and the Executive Playbook for AI Video Velocity in 2026",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Pika: The Genesis of Generative Motion and the Executive Playbook for AI Video Velocity in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/pika-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/pika-evolution-guide-2026/"
   }
 ]

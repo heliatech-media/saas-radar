@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-03 01:42:15 UTC",
+  "last_updated": "2026-12-04 03:49:13 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 126,
-    "total_published_investigations": 303,
-    "reviews_audited": 126,
-    "masterclasses_and_duels": 177,
+    "total_monetized_tools": 127,
+    "total_published_investigations": 305,
+    "reviews_audited": 127,
+    "masterclasses_and_duels": 178,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$44,100 USD",
+    "projected_monthly_mrr": "$44,450 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -226,6 +226,11 @@
       "slug": "feedhive",
       "destination": "https://feedhive.com?via=heliatech",
       "type": "Commission Partner"
+    },
+    {
+      "slug": "fireflies-ai",
+      "destination": "https://fireflies.ai",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "fliki-ai",
@@ -705,38 +710,38 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-11-27 03:26:37",
-      "title": "Cycle Autonome #Pika",
+      "timestamp": "2026-11-27 15:56:09",
+      "title": "Cycle Autonome #Heyflow",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Pika) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Heyflow) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-11-27 03:26:28",
+      "timestamp": "2026-11-27 15:55:16",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-11-27 03:26:02",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Pika: The Genesis of Generative Motion and the Executive Playbook for AI Video Velocity in 2026",
+      "timestamp": "2026-11-27 15:54:57",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Heyflow: The Death of the Static Form and the Blueprint for High-Conversion Funnels in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Pika: The Genesis of Generative Motion and the Executive Playbook for AI Video Velocity in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/pika-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/pika-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Heyflow: The Death of the Static Form and the Blueprint for High-Conversion Funnels in 2026\n• **Catégorie :** Lead Gen\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/heyflow-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/heyflow-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-11-27 03:24:19",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Pika",
+      "timestamp": "2026-11-27 15:54:41",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Heyflow",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Pika\n• **Catégorie :** AI Video\n• **Note globale :** 4.3/10\n• **Cible idéale :** Social media teams, indie motion designers, advertising creative directors, and rapid pre-visualization animators.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/pika/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Heyflow\n• **Catégorie :** Lead Gen\n• **Note globale :** 4.6/10\n• **Cible idéale :** Performance marketers, growth teams, and agencies scaling lead acquisition.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/heyflow/"
     },
     {
-      "timestamp": "2026-11-26 21:19:18",
-      "title": "Cycle Autonome #Dub.co",
+      "timestamp": "2026-11-27 03:26:37",
+      "title": "Cycle Autonome #Pika",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Dub.co) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Pika) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]

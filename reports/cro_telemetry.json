@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-03 01:42:15",
-  "total_pages_audited": 177,
-  "monetized_pages": 173,
-  "total_ctas_tracked": 767,
+  "timestamp": "2026-12-04 03:49:13",
+  "total_pages_audited": 178,
+  "monetized_pages": 174,
+  "total_ctas_tracked": 770,
   "average_cro_score": "89.1/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",

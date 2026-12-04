@@ -1254,6 +1254,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Vizard.ai",
+    "slug": "vizard-ai",
+    "tagline": "Automated long-to-short video repurposing engine engineered for content marketers and podcasters.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$16/mo",
+    "best_for": "Podcasters, B2B content marketers, media agencies, and corporate communications teams repurposing webinars into vertical short clips.",
+    "affiliate_url": "https://vizard.ai"
+  },
+  {
     "name": "Voiceflow",
     "slug": "voiceflow",
     "tagline": "Next-generation AI Automation & No-Code platform built for modern scaling teams.",
