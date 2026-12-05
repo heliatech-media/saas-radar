@@ -12,7 +12,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 7 MIN
 tool_slug: motion
 image: /images/blog/motion.svg
 tldr:
@@ -30,7 +30,6 @@ affiliate_cta:
   button_text: Claim Your Free Motion Account ➔
   url: /go/motion
 ---
-
 Replacing manual calendar planning with dynamic time-blocking saves an estimated 2.4 operational hours per executive weekly, yet 68% of enterprise teams abandon static task managers within 90 days due to calendar disconnects. At $19 per user/month billed annually ($29 monthly for individuals), Motion ([/go/motion](/go/motion)) shifts task management from static lists to an algorithmic engine that recalculates schedules in real time. However, forcing rigid algorithmic constraints onto unstructured workflows introduces severe failure modes if calendar permissions, task priorities, and buffer windows are misconfigured.
 
 > [!NOTE]
@@ -90,7 +89,7 @@ To evaluate Motion's return on investment against traditional project management
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Motion** ([/go/motion](/go/motion)) | $19.00 / mo | $12.00 – $19.00 / mo | $190.00 | $38.00 | $7.60 | < 3 seconds | Native Multi-Tenant Mesh |
 | **Asana Premium + Reclaim.ai** | $21.49 / mo | $21.49 / mo | $214.90 | $42.98 | $8.60 | ~15-30 seconds | Sync via 3rd Party Integration |
-| **ClickUp Business** | $12.00 / mo | $12.00 / mo | $120.00 | $24.00 | $4.80 | Manual / Semi-Auto | Basic Google Sync |
+| **[ClickUp](/reviews/clickup) Business** | $12.00 / mo | $12.00 / mo | $120.00 | $24.00 | $4.80 | Manual / Semi-Auto | Basic Google Sync |
 | **Todoist Business + Calendly** | $16.00 / mo | $16.00 / mo | $160.00 | $32.00 | $6.40 | N/A (Static List) | 1-to-1 Calendar Sync Only |
 
 ---

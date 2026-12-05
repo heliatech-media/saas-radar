@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-05 15:00:48",
+  "timestamp": "2026-12-05 22:08:27",
   "total_links_audited": 162,
-  "healthy_links": 145,
-  "broken_links_count": 17,
-  "health_rate": "89.5%",
+  "healthy_links": 146,
+  "broken_links_count": 16,
+  "health_rate": "90.1%",
   "broken_links": [
     {
       "slug": "brevo",
@@ -74,14 +74,6 @@
       "final_url": "https://lusha.pxf.io/heliatech",
       "status_code": 404,
       "healthy": false
-    },
-    {
-      "slug": "plane",
-      "target_url": "https://plane.so",
-      "final_url": "FAILED",
-      "status_code": 0,
-      "healthy": false,
-      "error": "HTTPSConnectionPool(host='plane.so', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "printify",
@@ -389,7 +381,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Fo7MiKpd6q7Msc&gsxid=Fo7MiKpd6q7Msc&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=qJ9RloDBVFnTT1&gsxid=qJ9RloDBVFnTT1&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -572,7 +564,7 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -689,9 +681,9 @@
     },
     {
       "slug": "motion",
-      "target_url": "https://www.motion.com",
-      "final_url": "https://www.motion.com/",
-      "status_code": 403,
+      "target_url": "https://www.usemotion.com/?via=heliatech",
+      "final_url": "https://www.usemotion.com/?via=heliatech",
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -768,7 +760,7 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -781,7 +773,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=OUqDXHCYaUmnsy&gsxid=OUqDXHCYaUmnsy&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=jQGcAml9XLcDAp&gsxid=jQGcAml9XLcDAp&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -816,15 +808,14 @@
     {
       "slug": "plane",
       "target_url": "https://plane.so",
-      "final_url": "FAILED",
-      "status_code": 0,
-      "healthy": false,
-      "error": "HTTPSConnectionPool(host='plane.so', port=443): Read timed out. (read timeout=5)"
+      "final_url": "https://plane.so/",
+      "status_code": 200,
+      "healthy": true
     },
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=tpnhXHMRiQjZ5M&gsxid=tpnhXHMRiQjZ5M&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=3JxojrS4Jg5A86&gsxid=3JxojrS4Jg5A86&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1041,8 +1032,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://www.substack.com/",
-      "status_code": 403,
+      "final_url": "https://substack.com/",
+      "status_code": 200,
       "healthy": true
     },
     {

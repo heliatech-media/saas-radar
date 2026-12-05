@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-05 15:00:23 UTC",
+  "last_updated": "2026-12-05 22:08:01 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 130,
-    "total_published_investigations": 311,
-    "reviews_audited": 130,
-    "masterclasses_and_duels": 181,
+    "total_monetized_tools": 131,
+    "total_published_investigations": 313,
+    "reviews_audited": 131,
+    "masterclasses_and_duels": 182,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$45,500 USD",
+    "projected_monthly_mrr": "$45,850 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -413,6 +413,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "motion",
+      "destination": "https://www.usemotion.com/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "munch",
       "destination": "https://www.getmunch.com/?via=heliatech",
       "type": "Commission Partner"
@@ -725,39 +730,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-11-29 01:47:05",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution",
+      "timestamp": "2026-11-29 11:19:26",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Colossyan: The Enterprise AI Video Revolution in L&D and the Hands-on Blueprint for Scalable Corporate Training",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution\n• **Catégorie :** Form Builder\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tally-so-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/tally-so-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Colossyan: The Enterprise AI Video Revolution in L&D and the Hands-on Blueprint for Scalable Corporate Training\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/colossyan-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/colossyan-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-11-29 01:46:55",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Tally.so",
+      "timestamp": "2026-11-29 11:17:40",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Colossyan",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Tally.so\n• **Catégorie :** Form Builder\n• **Note globale :** 4.8/10\n• **Cible idéale :** Bootstrapped startups, solo founders, and product teams who need powerful logic and integrations without paying enterprise-level subscription fees.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/tally-so/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Colossyan\n• **Catégorie :** AI Video\n• **Note globale :** 4.5/10\n• **Cible idéale :** Corporate L&D departments, HR trainers, customer success managers, and enterprise documentation teams.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/colossyan/"
     },
     {
-      "timestamp": "2026-11-28 19:53:21",
-      "title": "Cycle Autonome #Kittl",
+      "timestamp": "2026-11-29 01:47:56",
+      "title": "Cycle Autonome #Tally.so",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Kittl) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Tally.so) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-11-28 19:37:48",
+      "timestamp": "2026-11-29 01:47:46",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-11-28 19:36:10",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Kittl: The Browser-Based Design Engine Disrupting the Vector-to-Apparel Workflow",
+      "timestamp": "2026-11-29 01:47:05",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Kittl: The Browser-Based Design Engine Disrupting the Vector-to-Apparel Workflow\n• **Catégorie :** AI Design & Creator Tools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/kittl-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/kittl-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution\n• **Catégorie :** Form Builder\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tally-so-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/tally-so-evolution-guide-2026/"
     }
   ]
 }

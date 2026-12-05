@@ -734,7 +734,8 @@
     "rating": 4.4,
     "starting_price": "$19/mo",
     "best_for": "Executives, consultants, agency directors, and cross-functional project leads managing heavy meeting volumes and tight deadlines.",
-    "affiliate_url": "https://www.usemotion.com"
+    "affiliate_url": "https://www.usemotion.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Munch",
@@ -1188,6 +1189,16 @@
     "best_for": "Startups, sales teams, and marketers needing rapid, highly polished pitch decks and presentations.",
     "affiliate_url": "https://tome.app/?via=heliatech",
     "commission_rate": "Undisclosed / Custom Referral Program"
+  },
+  {
+    "name": "Toplyne",
+    "slug": "toplyne",
+    "tagline": "Turn product usage data into revenue with AI-powered sales signals.",
+    "category": "Product-Led Sales Automation",
+    "rating": 4.5,
+    "starting_price": "Free",
+    "best_for": "PLG (Product-Led Growth) companies with high user volume and sales teams needing lead prioritization.",
+    "affiliate_url": "https://www.toplyne.io/"
   },
   {
     "name": "Transistor",

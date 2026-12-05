@@ -6,7 +6,7 @@ tagline: Algorithmic calendar and task automation that dynamically builds your d
 category: AI Automation
 rating: 4.4
 website_url: https://www.usemotion.com
-affiliate_url: https://www.usemotion.com
+affiliate_url: "https://www.usemotion.com/?via=heliatech"
 summary: Motion consolidates project management, task tracking, and personal calendars
   into an automated scheduling engine. Using predictive algorithms, Motion dynamically
   injects work tasks into available open slots on your calendar, constantly recalculating
@@ -155,7 +155,7 @@ Motion consolidates project management, task tracking, and personal calendars in
 
 ## Detailed Verdict & Technical Analysis
 
-Motion replaces static to-do lists with a mathematical optimization solver for your personal and team calendars. Instead of requiring users to manually drag and drop tasks into open time slots, Motion treats calendar events as fixed variables and tasks as dynamic objects, continuously recalculating your daily queue based on priority, task duration, and hard deadlines. For managers and client-facing specialists who switch contexts constantly, this auto-rebalancing drastically cuts daily operational overhead. However, Motion requires total friction-free adoption: if team members fail to estimate task durations accurately or keep external calendar events up to date, the algorithm's output loses accuracy. Additionally, organizations with heavy software engineering workflows may find its project views less customized than dedicated tools like Jira or Linear. For leaders suffering from severe calendar fragmentation, Motion delivers immediate efficiency gains that far outweigh its price tag.
+Motion replaces static to-do lists with a mathematical optimization solver for your personal and team calendars. Instead of requiring users to manually drag and drop tasks into open time slots, Motion treats calendar events as fixed variables and tasks as dynamic objects, continuously recalculating your daily queue based on priority, task duration, and hard deadlines. For managers and client-facing specialists who switch contexts constantly, this auto-rebalancing drastically cuts daily operational overhead. However, Motion requires total friction-free adoption: if team members fail to estimate task durations accurately or keep external calendar events up to date, the algorithm's output loses accuracy. Additionally, organizations with heavy software engineering workflows may find its project views less customized than dedicated tools like Jira or [Linear](/reviews/linear). For leaders suffering from severe calendar fragmentation, Motion delivers immediate efficiency gains that far outweigh its price tag.
 
 ## Frequently Asked Questions
 

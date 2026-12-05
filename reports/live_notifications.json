@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-05 22:08:36",
+    "title": "Cycle Autonome #Toplyne",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Toplyne) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-05 22:08:27",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-05 22:07:44",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Toplyne: The Genesis of Product-Led Sales and the Enterprise Blueprint for Monetizing User Intent in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Toplyne: The Genesis of Product-Led Sales and the Enterprise Blueprint for Monetizing User Intent in 2026\n• **Catégorie :** Product-Led Sales Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/toplyne-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/toplyne-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-05 22:06:47",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Toplyne",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Toplyne\n• **Catégorie :** Product-Led Sales Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** PLG (Product-Led Growth) companies with high user volume and sales teams needing lead prioritization.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/toplyne/"
+  },
+  {
     "timestamp": "2026-12-05 15:07:54",
     "title": "Cycle Autonome #Motion",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Cycle Autonome #Tally.so",
     "category": "CYCLE",
     "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Tally.so) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-11-29 01:47:46",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-11-29 01:47:05",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution\n• **Catégorie :** Form Builder\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tally-so-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/tally-so-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-11-29 01:46:55",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Tally.so",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Tally.so\n• **Catégorie :** Form Builder\n• **Note globale :** 4.8/10\n• **Cible idéale :** Bootstrapped startups, solo founders, and product teams who need powerful logic and integrations without paying enterprise-level subscription fees.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/tally-so/"
-  },
-  {
-    "timestamp": "2026-11-28 19:53:21",
-    "title": "Cycle Autonome #Kittl",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Kittl) et mis à jour le calendrier social.",
     "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]
