@@ -227,7 +227,8 @@ AFFILIATE_MAP = {
     "feedhive": "https://feedhive.com?via=heliatech",
     "fireflies-ai": "https://fireflies.ai/?fpr=heliatech",
     "vizard-ai": "https://vizard.ai/?via=heliatech",
-    "deepbrain-ai": "https://www.deepbrain.io/?via=heliatech"
+    "deepbrain-ai": "https://www.deepbrain.io/?via=heliatech",
+    "elai-io": "https://elai.io/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

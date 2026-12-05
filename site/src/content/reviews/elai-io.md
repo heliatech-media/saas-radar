@@ -6,7 +6,7 @@ tagline: Enterprise-grade AI video generation platform for scalable corporate tr
 category: AI Video Generation
 rating: 4.4
 website_url: https://elai.io
-affiliate_url: https://elai.io
+affiliate_url: "https://elai.io/?via=heliatech"
 summary: Elai.io is an AI-powered video creation platform that converts text, PPTs,
   and URLs into professional videos featuring digital avatars. It focuses heavily
   on corporate use cases like employee onboarding, training, and personalized marketing

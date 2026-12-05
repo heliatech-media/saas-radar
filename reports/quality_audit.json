@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 22:17:30",
+  "timestamp": "2026-12-05 05:17:05",
   "total_articles_scanned": 309,
   "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "elai-io-evolution-guide-2026",
-      "file": "elai-io-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "elai-io"
-      ]
-    }
-  ]
+  "flagged_files": []
 }
