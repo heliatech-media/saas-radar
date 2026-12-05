@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0b1329"/>
+      <stop offset="60%" stop-color="#040711"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </radialGradient>
+    
+    <!-- Luminous Ambient Orbs -->
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Gradients for Vectors & Panels -->
+    <linearGradient id="cyan-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="glass-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="card-highlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wire-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- UI Component Gradients -->
+    <linearGradient id="node-active" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-intense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur1"/>
+      <feGaussianBlur stdDeviation="30" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="blur-bg" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+
+    <!-- Patterns -->
+    <pattern id="dot-grid" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.3"/>
+    </pattern>
+
+    <pattern id="diag-grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 40 M 0 0 L 40 40" fill="none" stroke="#1e293b" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Layer Background -->
+  <rect width="1200" height="630" fill="url(#bg-radial)"/>
+
+  <!-- Grid Overlays -->
+  <rect width="1200" height="630" fill="url(#dot-grid)"/>
+  <rect width="1200" height="630" fill="url(#diag-grid)" opacity="0.7"/>
+
+  <!-- Luminous Ambient Orbs (Background Glows) -->
+  <circle cx="950" cy="220" r="280" fill="url(#orb-cyan)" filter="url(#blur-bg)"/>
+  <circle cx="750" cy="420" r="260" fill="url(#orb-fuchsia)" filter="url(#blur-bg)"/>
+  <circle cx="300" cy="180" r="220" fill="url(#orb-violet)" filter="url(#blur-bg)"/>
+
+  <!-- Dynamic Vector Geometric Lines (Perspective Grid Lines) -->
+  <g stroke="url(#accent-grad)" stroke-width="0.75" opacity="0.25">
+    <line x1="-100" y1="550" x2="1300" y2="550"/>
+    <line x1="600" y1="-100" x2="1100" y2="700"/>
+    <line x1="400" y1="-100" x2="1200" y2="500"/>
+    <line x1="800" y1="-100" x2="1300" y2="300"/>
+  </g>
+
+  <!-- ==================== RIGHT SIDE: ISOMETRIC TEMPORAL ENGINE ILLUSTRATION ==================== -->
+  <g transform="translate(680, 80)">
+    
+    <!-- Outer Holographic Time Ring -->
+    <ellipse cx="200" cy="240" rx="270" ry="150" fill="none" stroke="url(#cyan-fuchsia)" stroke-width="1.5" stroke-dasharray="8 12 4 12" opacity="0.4" transform="rotate(-15 200 240)"/>
+    <ellipse cx="200" cy="240" rx="290" ry="160" fill="none" stroke="#38bdf8" stroke-width="0.5" opacity="0.2" transform="rotate(-15 200 240)"/>
+
+    <!-- Temporal Flow Connecting Splines (AI Paths) -->
+    <path d="M -80 320 C 20 220, 100 380, 220 200 C 300 80, 420 220, 480 140" fill="none" stroke="url(#accent-grad)" stroke-width="3" filter="url(#glow)"/>
+    <path d="M -80 320 C 20 220, 100 380, 220 200 C 300 80, 420 220, 480 140" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.8"/>
+
+    <path d="M -20 180 C 80 280, 180 120, 320 260 C 400 340, 450 220, 520 240" fill="none" stroke="url(#cyan-fuchsia)" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+
+    <!-- Dynamic Pulse Webhook Nodes -->
+    <circle cx="220" cy="200" r="7" fill="#06b6d4" filter="url(#glow)"/>
+    <circle cx="220" cy="200" r="3" fill="#ffffff"/>
+    
+    <circle cx="320" cy="260" r="6" fill="#d946ef" filter="url(#glow)"/>
+    <circle cx="320" cy="260" r="2.5" fill="#ffffff"/>
+
+    <circle cx="100" cy="300" r="5" fill="#8b5cf6" filter="url(#glow)"/>
+
+    <!-- 3D Floating Calendar / Algorithmic Task Nodes (Glassmorphism Cards) -->
+    
+    <!-- Card 1: AI Task Re-scheduler (Top Right Iso) -->
+    <g transform="translate(180, 30) rotate(-8) skewX(12)">
+      <!-- Card Background -->
+      <rect x="0" y="0" width="220" height="120" rx="12" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="220" height="4" rx="2" fill="url(#card-highlight)"/>
+      <!-- Content -->
+      <rect x="16" y="16" width="60" height="16" rx="8" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="0.8"/>
+      <text x="46" y="27" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#06b6d4" text-anchor="middle">OPTIMIZING</text>
+      
+      <text x="16" y="52" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Executive Deep Work</text>
+      <text x="16" y="68" font-family="system-ui, sans-serif" font-size="10" font-weight="500" fill="#94a3b8">Auto-Shifted • +45m Slot</text>
+
+      <!-- Mini Timeline Bar -->
+      <rect x="16" y="85" width="188" height="6" rx="3" fill="#1e293b"/>
+      <rect x="16" y="85" width="130" height="6" rx="3" fill="url(#cyan-fuchsia)"/>
+      <circle cx="146" cy="88" r="5" fill="#d946ef" filter="url(#glow)"/>
+    </g>
+
+    <!-- Card 2: Main Motion Core Node (Center Left Iso) -->
+    <g transform="translate(-40, 150) rotate(-8) skewX(12)" filter="url(#glow)">
+      <!-- Card Glow Base -->
+      <rect x="-2" y="-2" width="244" height="144" rx="14" fill="none" stroke="url(#accent-grad)" stroke-width="2" opacity="0.8"/>
+      <!-- Card Background -->
+      <rect x="0" y="0" width="240" height="140" rx="12" fill="#090d16" fill-opacity="0.9"/>
+      
+      <!-- Top Bar -->
+      <path d="M 0 12 C 0 5, 5 0, 12 0 L 228 0 C 235 0, 240 5, 240 12 L 240 32 L 0 32 Z" fill="#0f172a"/>
+      <circle cx="16" cy="16" r="4" fill="#ef4444"/>
+      <circle cx="28" cy="16" r="4" fill="#eab308"/>
+      <circle cx="40" cy="16" r="4" fill="#22c55e"/>
+      <text x="120" y="20" font-family="monospace" font-size="10" fill="#64748b" text-anchor="middle">motion-algorithm-v5.7</text>
+
+      <!-- Body Content -->
+      <text x="20" y="58" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#38bdf8">AUTO-CALENDAR ENGINE</text>
+      <text x="20" y="78" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">Algorithmic Task Remap</text>
+      
+      <!-- Vector Status Nodes inside Card -->
+      <g transform="translate(20, 92)">
+        <rect x="0" y="0" width="90" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <circle cx="12" cy="14" r="3" fill="#22c55e"/>
+        <text x="22" y="18" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#cbd5e1">0 Conflict</text>
+
+        <rect x="100" y="0" width="100" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <circle cx="112" cy="14" r="3" fill="#d946ef"/>
+        <text x="122" y="18" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#cbd5e1">100% Automated</text>
+      </g>
+    </g>
+
+    <!-- Card 3: Workflow Trigger (Bottom Right Iso) -->
+    <g transform="translate(140, 290) rotate(-8) skewX(12)">
+      <rect x="0" y="0" width="210" height="110" rx="12" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="210" height="3" rx="1.5" fill="#8b5cf6"/>
+      
+      <text x="16" y="30" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#8b5cf6" letter-spacing="1">TRIGGER-ACTION FLOW</text>
+      <text x="16" y="50" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Project Alpha Launch</text>
+      
+      <!-- Connection Flow Visual -->
+      <circle cx="26" cy="78" r="10" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1"/>
+      <path d="M 23 78 L 29 78 M 27 75 L 30 78 L 27 81" fill="none" stroke="#06b6d4" stroke-width="1.2"/>
+      
+      <line x1="42" y1="78" x2="72" y2="78" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+      
+      <circle cx="86" cy="78" r="10" fill="#d946ef" fill-opacity="0.2" stroke="#d946ef" stroke-width="1"/>
+      <text x="86" y="81" font-family="monospace" font-size="8" fill="#d946ef" text-anchor="middle">AI</text>
+
+      <line x1="100" y1="78" x2="130" y2="78" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+      <rect x="142" y="66" width="52" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.3" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="168" y="81" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">SYNC</text>
+    </g>
+
+    <!-- Floating 3D Vector Cube Matrix Elements -->
+    <g transform="translate(380, 240)" opacity="0.7">
+      <!-- Cube 1 -->
+      <path d="M 0 -20 L 20 -30 L 40 -20 L 20 -10 Z" fill="#38bdf8" fill-opacity="0.4" stroke="#38bdf8" stroke-width="0.8"/>
+      <path d="M 0 -20 L 20 -10 L 20 15 L 0 0 Z" fill="#06b6d4" fill-opacity="0.3" stroke="#06b6d4" stroke-width="0.8"/>
+      <path d="M 20 -10 L 40 -20 L 40 0 L 20 15 Z" fill="#0284c7" fill-opacity="0.3" stroke="#0284c7" stroke-width="0.8"/>
+    </g>
+
+    <g transform="translate(-60, 80)" opacity="0.6">
+      <!-- Cube 2 (Fuchsia) -->
+      <path d="M 0 -15 L 15 -22 L 30 -15 L 15 -8 Z" fill="#d946ef" fill-opacity="0.4" stroke="#d946ef" stroke-width="0.8"/>
+      <path d="M 0 -15 L 15 -8 L 15 10 L 0 3 Z" fill="#c026d3" fill-opacity="0.3" stroke="#c026d3" stroke-width="0.8"/>
+      <path d="M 15 -8 L 30 -15 L 30 3 L 15 10 Z" fill="#a21caf" fill-opacity="0.3" stroke="#a21caf" stroke-width="0.8"/>
+    </g>
+
+    <!-- Floating Laser Nodes & Micro Metrics -->
+    <g opacity="0.8">
+      <line x1="220" y1="200" x2="220" y2="120" stroke="#06b6d4" stroke-width="1" stroke-dasharray="2 4"/>
+      <circle cx="220" cy="120" r="2" fill="#06b6d4"/>
+      
+      <line x1="320" y1="260" x2="320" y2="360" stroke="#d946ef" stroke-width="1" stroke-dasharray="2 4"/>
+      <circle cx="320" cy="360" r="2" fill="#d946ef"/>
+    </g>
+  </g>
+
+  <!-- ==================== LEFT SIDE: TYPOGRAPHY & BRANDING ==================== -->
+  <g transform="translate(80, 0)">
+    
+    <!-- Top Dossier Pill Badge -->
+    <g transform="translate(0, 75)">
+      <rect x="0" y="0" width="310" height="30" rx="15" fill="#0f172a" stroke="url(#glass-border)" stroke-width="1.2"/>
+      <circle cx="16" cy="15" r="4" fill="#06b6d4" filter="url(#glow)"/>
+      <text x="30" y="19" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="#94a3b8" letter-spacing="1.8">HELIATECH ARCHITECTURAL DOSSIER</text>
+    </g>
+
+    <!-- Subcategory Header -->
+    <g transform="translate(0, 138)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#06b6d4" letter-spacing="3">AI AUTOMATION // ALGORITHMIC SCHEDULING</text>
+    </g>
+
+    <!-- Main Tool Title: MOTION -->
+    <g transform="translate(0, 220)">
+      <!-- Drop Shadow Text -->
+      <text x="2" y="2" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="96" font-weight="900" fill="#000000" opacity="0.5" letter-spacing="-2">MOTION</text>
+      <!-- Main Gradient Text -->
+      <text x="0" y="0" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="96" font-weight="900" fill="url(#text-grad)" letter-spacing="-2">MOTION</text>
+    </g>
+
+    <!-- Article Title Block -->
+    <g transform="translate(0, 275)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">The Genesis of Algorithmic Scheduling</text>
+      <text x="0" y="32" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#cbd5e1" letter-spacing="-0.5">&amp; Hands-on Guide to Task Automation</text>
+      <text x="0" y="64" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="url(#accent-grad)" letter-spacing="-0.5">in 2026 Enterprise Workflows</text>
+    </g>
+
+    <!-- Editorial Brief / Summary Text -->
+    <g transform="translate(0, 375)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#94a3b8" opacity="0.9" width="460">
+        <tspan x="0" dy="0">An architectural breakdown of Motion’s autonomous core engine.</tspan>
+        <tspan x="0" dy="22">Explore dynamic conflict resolution, priority matrix calculations,</tspan>
+        <tspan x="0" dy="22">and zero-latency cross-stack webhook automation.</tspan>
+      </text>
+    </g>
+
+    <!-- Metric Badges & Feature Cards (Bottom Left) -->
+    <g transform="translate(0, 470)">
+      <!-- Card 1: Time Saved -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="140" height="64" rx="10" fill="url(#glass-card)" stroke="#334155" stroke-width="1"/>
+        <rect x="0" y="0" width="140" height="2" rx="1" fill="#06b6d4"/>
+        <text x="14" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">EFFICIENCY</text>
+        <text x="14" y="48" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#ffffff">+303%</text>
+      </g>
+
+      <!-- Card 2: Conflict Resolution -->
+      <g transform="translate(152, 0)">
+        <rect x="0" y="0" width="140" height="64" rx="10" fill="url(#glass-card)" stroke="#334155" stroke-width="1"/>
+        <rect x="0" y="0" width="140" height="2" rx="1" fill="#8b5cf6"/>
+        <text x="14" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">CONFLICT RESOLUTION</text>
+        <text x="14" y="48" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#38bdf8">100% AUTO</text>
+      </g>
+
+      <!-- Card 3: Enterprise Ready -->
+      <g transform="translate(304, 0)">
+        <rect x="0" y="0" width="140" height="64" rx="10" fill="url(#glass-card)" stroke="#334155" stroke-width="1"/>
+        <rect x="0" y="0" width="140" height="2" rx="1" fill="#d946ef"/>
+        <text x="14" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">DEEPLINK SYNC</text>
+        <text x="14" y="48" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#d946ef">&lt; 12ms</text>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Decorative Corner Accents (Technical HUD Style) -->
+  <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.6">
+    <!-- Top Left Corner -->
+    <path d="M 24 40 L 24 24 L 40 24"/>
+    <!-- Bottom Left Corner -->
+    <path d="M 24 590 L 24 606 L 40 606"/>
+    <!-- Top Right Corner -->
+    <path d="M 1176 40 L 1176 24 L 1160 24"/>
+    <!-- Bottom Right Corner -->
+    <path d="M 1176 590 L 1176 606 L 1160 606"/>
+  </g>
+
+  <!-- Technical Axis Markers -->
+  <g font-family="monospace" font-size="8" fill="#475569" opacity="0.7">
+    <text x="50" y="612">SYS.LOC: [1200x630]</text>
+    <text x="1070" y="612">HELIATECH v2026.4</text>
+    <circle cx="1060" cy="609" r="2" fill="#06b6d4"/>
+  </g>
+
+</svg>

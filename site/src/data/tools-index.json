@@ -727,6 +727,16 @@
     "commission_rate": "22% recurring for the first year"
   },
   {
+    "name": "Motion",
+    "slug": "motion",
+    "tagline": "Algorithmic calendar and task automation that dynamically builds your daily schedule around meetings, projects, and deadlines.",
+    "category": "AI Automation",
+    "rating": 4.4,
+    "starting_price": "$19/mo",
+    "best_for": "Executives, consultants, agency directors, and cross-functional project leads managing heavy meeting volumes and tight deadlines.",
+    "affiliate_url": "https://www.usemotion.com"
+  },
+  {
     "name": "Munch",
     "slug": "munch",
     "tagline": "Transform long-form content into viral social media clips using AI-driven context analysis.",

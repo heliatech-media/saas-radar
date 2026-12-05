@@ -1,8 +1,8 @@
 {
   "domain": "Executive B2B Authority & LinkedIn Thought Leadership",
   "version": "5.0",
-  "last_evolution": "2026-11-30T02:20:43.596637",
-  "total_heuristics_learned": 7,
+  "last_evolution": "2026-12-05T14:57:09.689863",
+  "total_heuristics_learned": 8,
   "heuristics": [
     {
       "id": "HEUR-SOC-01",
@@ -52,6 +52,13 @@
       "rule": "Append a 4-to-8 line Git-style unified diff block using standard markdown diff syntax directly beneath the ASCII dependency tree to illustrate operational or structural state transitions, completely replacing explanatory prose with executable syntax without incorporating placeholder URLs or fabricated metrics.",
       "confidence_score": 0.95,
       "impact": "Increases executive bookmark/save rates and extends post dwell-time by providing a high-density, copy-ready technical artifact that technical decision-makers audit independently."
+    },
+    {
+      "id": "HEUR-SOC-08",
+      "name": "Decaying Bullet Cadence & Schema Highlighting",
+      "rule": "Begin technical broadcasts with an unpunctuated six-word contrarian hook, follow immediately with a syntactically valid YAML configuration block defining production agent parameters, and conclude with a strictly decaying three-tier bullet list (30-word contextual architecture, 15-word system constraint, 5-word operational output). The code block must exclusively use valid production schema keys rather than pseudocode.",
+      "confidence_score": 0.96,
+      "impact": "Triggers multi-modal visual parsing across code blocks and rhythmic prose, increasing passive reader eye-dwell duration while reinforcing technical authority through execution-ready syntax."
     }
   ]
 }

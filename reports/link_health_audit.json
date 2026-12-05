@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-05 05:17:04",
-  "total_links_audited": 161,
+  "timestamp": "2026-12-05 15:00:48",
+  "total_links_audited": 162,
   "healthy_links": 145,
-  "broken_links_count": 16,
-  "health_rate": "90.1%",
+  "broken_links_count": 17,
+  "health_rate": "89.5%",
   "broken_links": [
     {
       "slug": "brevo",
@@ -74,6 +74,14 @@
       "final_url": "https://lusha.pxf.io/heliatech",
       "status_code": 404,
       "healthy": false
+    },
+    {
+      "slug": "plane",
+      "target_url": "https://plane.so",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='plane.so', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "printify",
@@ -381,7 +389,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=vGBbcj3tQIyqYr&gsxid=vGBbcj3tQIyqYr&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Fo7MiKpd6q7Msc&gsxid=Fo7MiKpd6q7Msc&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -680,6 +688,13 @@
       "healthy": true
     },
     {
+      "slug": "motion",
+      "target_url": "https://www.motion.com",
+      "final_url": "https://www.motion.com/",
+      "status_code": 403,
+      "healthy": true
+    },
+    {
       "slug": "multiplier",
       "target_url": "https://www.usemultiplier.com",
       "final_url": "https://www.usemultiplier.com/",
@@ -766,7 +781,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=JS9JYiJ8hwUpF0&gsxid=JS9JYiJ8hwUpF0&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=OUqDXHCYaUmnsy&gsxid=OUqDXHCYaUmnsy&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -801,14 +816,15 @@
     {
       "slug": "plane",
       "target_url": "https://plane.so",
-      "final_url": "https://plane.so/",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='plane.so', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Eity2vCVXTJESA&gsxid=Eity2vCVXTJESA&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=tpnhXHMRiQjZ5M&gsxid=tpnhXHMRiQjZ5M&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },

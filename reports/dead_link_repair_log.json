@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-05T05:17:00.088795",
+  "timestamp": "2026-12-05T15:00:42.472814",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 309,
-    "total_redirects_active": 161,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 311,
+    "total_redirects_active": 162,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
     "external_targets_repaired": 4,
     "content_files_modified": 0
@@ -15,6 +15,11 @@
       "slug": "substack",
       "target_url": "https://www.substack.com",
       "source_file": "beehiiv-vs-substack.md"
+    },
+    {
+      "slug": "motion",
+      "target_url": "https://www.motion.com",
+      "source_file": "motion-evolution-guide-2026.md"
     },
     {
       "slug": "zoominfo",

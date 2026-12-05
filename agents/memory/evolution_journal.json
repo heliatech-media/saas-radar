@@ -1,8 +1,8 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-04T22:16:37.588804",
-  "total_heuristics_stored": 92,
+  "last_cycle_timestamp": "2026-12-05T15:00:23.513294",
+  "total_heuristics_stored": 93,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
     "Content Editorial & AI-GEO Engine",
@@ -14,27 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-18T10:54:49.092715",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "engineering",
-      "heuristic_name": "Zero-Latency Graph-Theory Redirect Invariant Verification with Edge-Side Async Fallback",
-      "curriculum_module": "Zero-Broken-Link Invariant Enforcement: Automated redirects verification ensuring 100% route monetization integrity"
-    },
-    {
-      "timestamp": "2026-11-18T10:59:10.027365",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "Violates HEUR-CONT-02 (Cold Opening Mandate) with fluff intro; lacks mandatory RCIA cost-inflection equation C_step(n); contains no zero-shot cryptogr"
-    },
-    {
-      "timestamp": "2026-11-20T01:57:55.211741",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "monetization",
-      "heuristic_name": "Enterprise Shadow Free-Tier Consolidation Matrix",
-      "curriculum_module": "Enterprise Free-Tier Migration Funnels: Guiding users from restrictive free tiers to high-margin recurring affiliate partnerships"
-    },
     {
       "timestamp": "2026-11-20T10:48:04.927102",
       "event": "HEURISTIC_ACQUIRED",
@@ -363,6 +342,27 @@
       "domain": "content",
       "score": 68,
       "critique_summary": "Violates HEUR-CONT-02 with a generic intro fluff opening; lacks empirical TCO, API rate limits, and pricing breakdown (HEUR-CONT-01, HEUR-CON-08); lac"
+    },
+    {
+      "timestamp": "2026-12-05T14:57:09.690623",
+      "event": "HEURISTIC_ACQUIRED",
+      "domain": "social",
+      "heuristic_name": "Decaying Bullet Cadence & Schema Highlighting",
+      "curriculum_module": "Technical Dwell-Time Engineering: Bullet-point cadence, markdown syntax highlighting, and contrarian hooks that prevent algorithmic throttling"
+    },
+    {
+      "timestamp": "2026-12-05T14:58:45.223509",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 96,
+      "critique_summary": "Violates HEUR-CONT-02 (generic, fluffy introduction), HEUR-CONT-03/07 (missing benchmark table and dataset schema anchoring), HEUR-CONT-05 (lacks conc"
+    },
+    {
+      "timestamp": "2026-12-05T15:00:23.513282",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 68,
+      "critique_summary": "Violates HEUR-SOC-08 by lacking an unpunctuated six-word contrarian hook, valid YAML production configuration block, and strict decaying bullet cadenc"
     }
   ]
 }

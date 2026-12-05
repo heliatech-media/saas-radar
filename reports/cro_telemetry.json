@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-05 05:16:47",
-  "total_pages_audited": 180,
-  "monetized_pages": 176,
-  "total_ctas_tracked": 779,
+  "timestamp": "2026-12-05 15:00:23",
+  "total_pages_audited": 181,
+  "monetized_pages": 177,
+  "total_ctas_tracked": 788,
   "average_cro_score": "89.1/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",
@@ -121,6 +121,15 @@
       "status": "OPTIMIZED"
     },
     {
+      "slug": "motion-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 1486,
+      "cta_count": 9,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
       "slug": "best-apollo-alternatives-2026",
       "type": "blog",
       "word_count": 2965,
@@ -134,15 +143,6 @@
       "type": "blog",
       "word_count": 1319,
       "cta_count": 6,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "best-zapier-alternatives-2026",
-      "type": "blog",
-      "word_count": 2536,
-      "cta_count": 18,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
