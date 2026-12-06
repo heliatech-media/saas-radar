@@ -1,10 +1,50 @@
 {
-  "timestamp": "2026-12-06 02:53:51",
-  "total_links_audited": 162,
-  "healthy_links": 162,
-  "broken_links_count": 0,
-  "health_rate": "100.0%",
-  "broken_links": [],
+  "timestamp": "2026-12-06 04:59:30",
+  "total_links_audited": 163,
+  "healthy_links": 158,
+  "broken_links_count": 5,
+  "health_rate": "96.9%",
+  "broken_links": [
+    {
+      "slug": "audiopen",
+      "target_url": "https://audiopen.ai/?via=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "slug": "hypefury",
+      "target_url": "https://hypefury.com/?via=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "slug": "lemlist",
+      "target_url": "https://lemlist.com/?via=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "slug": "runway",
+      "target_url": "https://runwayml.com/?via=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "slug": "toplyne",
+      "target_url": "https://www.toplyne.io/",
+      "final_url": "https://www.toplyne.io/",
+      "status_code": 404,
+      "healthy": false
+    }
+  ],
   "audit_details": [
     {
       "slug": "activepieces",
@@ -51,9 +91,10 @@
     {
       "slug": "audiopen",
       "target_url": "https://audiopen.ai/?via=heliatech",
-      "final_url": "https://www.audiopen.ai/?via=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "slug": "autoshorts-ai",
@@ -268,7 +309,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=ZITiDBwnLeZMWd&gsxid=ZITiDBwnLeZMWd&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=2iQCWDLbfqxoRt&gsxid=2iQCWDLbfqxoRt&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -387,9 +428,10 @@
     {
       "slug": "hypefury",
       "target_url": "https://hypefury.com/?via=heliatech",
-      "final_url": "https://hypefury.com/?via=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "slug": "instantly-ai",
@@ -451,7 +493,7 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 200,
+      "status_code": 403,
       "healthy": true
     },
     {
@@ -492,9 +534,10 @@
     {
       "slug": "lemlist",
       "target_url": "https://lemlist.com/?via=heliatech",
-      "final_url": "https://www.lemlist.com/?via=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "slug": "linear",
@@ -647,7 +690,7 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 200,
+      "status_code": 403,
       "healthy": true
     },
     {
@@ -660,7 +703,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=V4ue79yPMvrFCs&gsxid=V4ue79yPMvrFCs&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=oqPBGkal4iTx4S&gsxid=oqPBGkal4iTx4S&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -702,7 +745,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=deEtaCkVER61Oo&gsxid=deEtaCkVER61Oo&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=3QQuEoSOoAy3ei&gsxid=3QQuEoSOoAy3ei&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -806,8 +849,8 @@
     },
     {
       "slug": "rewardful",
-      "target_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
-      "final_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+      "target_url": "https://www.rewardful.com/?via=heliatech",
+      "final_url": "https://www.rewardful.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -835,9 +878,10 @@
     {
       "slug": "runway",
       "target_url": "https://runwayml.com/?via=heliatech",
-      "final_url": "https://runway.com/?via=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "slug": "sanity",
@@ -919,8 +963,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://substack.com/",
-      "status_code": 200,
+      "final_url": "https://www.substack.com/",
+      "status_code": 403,
       "healthy": true
     },
     {
@@ -985,6 +1029,13 @@
       "final_url": "https://gamma.app/?via=heliatech",
       "status_code": 403,
       "healthy": true
+    },
+    {
+      "slug": "toplyne",
+      "target_url": "https://www.toplyne.io/",
+      "final_url": "https://www.toplyne.io/",
+      "status_code": 404,
+      "healthy": false
     },
     {
       "slug": "transistor",
@@ -1094,7 +1145,7 @@
     {
       "slug": "wati",
       "target_url": "https://www.wati.io/?fp_ref=heliatech",
-      "final_url": "https://www.wati.io/ar/?fp_ref=heliatech",
+      "final_url": "https://www.wati.io/?fp_ref=heliatech",
       "status_code": 200,
       "healthy": true
     },

@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-05 22:08:01 UTC",
+  "last_updated": "2026-12-06 04:59:13 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 131,
+    "total_monetized_tools": 132,
     "total_published_investigations": 313,
     "reviews_audited": 131,
     "masterclasses_and_duels": 182,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$45,850 USD",
+    "projected_monthly_mrr": "$46,200 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -119,7 +119,7 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://brevo.partnerlinks.io/heliatech",
+      "destination": "https://brevo.grsm.io/heliatech",
       "type": "Commission Partner"
     },
     {
@@ -169,7 +169,7 @@
     },
     {
       "slug": "clickup",
-      "destination": "https://clickup.pxf.io/c/heliatech",
+      "destination": "https://clickup.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -204,8 +204,8 @@
     },
     {
       "slug": "descript",
-      "destination": "https://descript.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://www.descript.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "dub-co",
@@ -294,7 +294,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://hubspot.pxf.io/c/4198270/123456/heliatech",
+      "destination": "https://www.hubspot.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -319,7 +319,7 @@
     },
     {
       "slug": "jasper-ai",
-      "destination": "https://partnerstack.com/jasper?via=heliatech",
+      "destination": "https://jasper.ai/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "slug": "kittl",
-      "destination": "https://kittl.pxf.io/heliatech",
+      "destination": "https://www.kittl.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -349,8 +349,8 @@
     },
     {
       "slug": "klaviyo",
-      "destination": "https://partnerstack.com/klaviyo?via=heliatech",
-      "type": "Commission Partner"
+      "destination": "https://www.klaviyo.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "koalawriter",
@@ -379,7 +379,7 @@
     },
     {
       "slug": "lusha",
-      "destination": "https://lusha.pxf.io/heliatech",
+      "destination": "https://www.lusha.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -499,7 +499,7 @@
     },
     {
       "slug": "printify",
-      "destination": "https://printify.pxf.io/c/heliatech",
+      "destination": "https://printify.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -529,7 +529,7 @@
     },
     {
       "slug": "rewardful",
-      "destination": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+      "destination": "https://www.rewardful.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -574,8 +574,8 @@
     },
     {
       "slug": "semrush",
-      "destination": "https://semrush.sjv.io/c/4198145/1199321/13055?subId1=heliatech",
-      "type": "Commission Partner"
+      "destination": "https://www.semrush.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "senja",
@@ -643,6 +643,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "toplyne",
+      "destination": "https://www.toplyne.io/",
+      "type": "Catalog Edge Hop"
+    },
+    {
       "slug": "transistor-fm",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
@@ -654,8 +659,8 @@
     },
     {
       "slug": "typeform",
-      "destination": "https://typeform.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://www.typeform.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "typing-mind",
@@ -699,8 +704,8 @@
     },
     {
       "slug": "voiceflow",
-      "destination": "https://voiceflow.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://www.voiceflow.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "wati",
@@ -709,7 +714,7 @@
     },
     {
       "slug": "webflow",
-      "destination": "https://webflow.pxf.io/c/4923491/1231885/15172",
+      "destination": "https://webflow.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -719,8 +724,8 @@
     },
     {
       "slug": "writesonic",
-      "destination": "https://writesonic.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://writesonic.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "zapier",
@@ -730,39 +735,39 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-11-29 19:47:12",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Hypefury Masterclass: The Social Growth Engine Rewriting Monetization and Distribution in 2026",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Hypefury Masterclass: The Social Growth Engine Rewriting Monetization and Distribution in 2026\n• **Catégorie :** Automation & Social Growth\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/hypefury-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/hypefury-evolution-guide-2026/"
+    },
+    {
+      "timestamp": "2026-11-29 19:46:55",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Hypefury",
+      "category": "REVIEW",
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Hypefury\n• **Catégorie :** Automation & Social Growth\n• **Note globale :** 4.4/10\n• **Cible idéale :** X (Twitter) creators, solopreneurs, digital product sellers, and boutique agencies building text-first social distribution channels.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/hypefury/"
+    },
+    {
+      "timestamp": "2026-11-29 11:23:14",
+      "title": "Cycle Autonome #Colossyan",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Colossyan) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-11-29 11:20:26",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
       "timestamp": "2026-11-29 11:19:26",
       "title": "📰 NOUVEL ARTICLE PUBLIÉ : Colossyan: The Enterprise AI Video Revolution in L&D and the Hands-on Blueprint for Scalable Corporate Training",
       "category": "CONTENT",
       "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Colossyan: The Enterprise AI Video Revolution in L&D and the Hands-on Blueprint for Scalable Corporate Training\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/colossyan-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
       "link": "https://heliatech.online/blog/colossyan-evolution-guide-2026/"
-    },
-    {
-      "timestamp": "2026-11-29 11:17:40",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Colossyan",
-      "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Colossyan\n• **Catégorie :** AI Video\n• **Note globale :** 4.5/10\n• **Cible idéale :** Corporate L&D departments, HR trainers, customer success managers, and enterprise documentation teams.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/colossyan/"
-    },
-    {
-      "timestamp": "2026-11-29 01:47:56",
-      "title": "Cycle Autonome #Tally.so",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Tally.so) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-11-29 01:47:46",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 15 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-11-29 01:47:05",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Tally.so: The Death of Bloatware and the Rise of the Notion-Style Form Revolution\n• **Catégorie :** Form Builder\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tally-so-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/tally-so-evolution-guide-2026/"
     }
   ]
 }

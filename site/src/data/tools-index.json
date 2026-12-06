@@ -40,7 +40,7 @@
     "rating": 4.6,
     "starting_price": "$49/mo",
     "best_for": "B2B sales teams, growth marketers, founders, and outbound agencies seeking an all-in-one prospecting engine.",
-    "affiliate_url": "https://apollo.pxf.io/c/heliatech",
+    "affiliate_url": "https://www.apollo.io/?ref=heliatech",
     "commission_rate": "20% recurring for up to 12 months"
   },
   {
@@ -90,11 +90,11 @@
   {
     "name": "Beehiiv",
     "slug": "beehiiv",
-    "tagline": "The newsletter platform built by newsletter operators to scale, monetize, and grow audiences efficiently.",
-    "category": "Newsletters",
+    "tagline": "The all-in-one newsletter platform built for growth and monetization.",
+    "category": "Newsletter SaaS",
     "rating": 4.7,
     "starting_price": "$0/mo",
-    "best_for": "Growth-focused newsletter operators, digital media startups, and creators scaling past 10,000 subscribers.",
+    "best_for": "Content creators, media startups, and B2B marketers focused on rapid audience growth and monetization.",
     "affiliate_url": "https://www.beehiiv.com/?via=heliatech"
   },
   {
@@ -106,7 +106,7 @@
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
     "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "Up to €500 per sale"
+    "commission_rate": "€5 per free trial signup + €100 per paid subscription"
   },
   {
     "name": "Cal.com",
@@ -128,7 +128,7 @@
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
     "affiliate_url": "https://www.capcut.com",
-    "commission_rate": "20% - 35% recurring"
+    "commission_rate": "20% - 40% per sale"
   },
   {
     "name": "Capsho",
@@ -690,7 +690,7 @@
     "rating": 4.6,
     "starting_price": "$49/mo",
     "best_for": "B2B growth teams, global marketing agencies, and localized content creators",
-    "affiliate_url": "https://minicong.ai/?via=heliatech",
+    "affiliate_url": "https://invideo.io/?fpr=heliatech",
     "commission_rate": "20% recurring"
   },
   {
@@ -767,7 +767,7 @@
     "rating": 4.6,
     "starting_price": "$10",
     "best_for": "Teams and individuals already heavily invested in the Notion ecosystem who manage vast amounts of internal documentation.",
-    "affiliate_url": "https://affiliates.notion.so/heliatech",
+    "affiliate_url": "https://www.notion.so/product/ai",
     "commission_rate": "50% for the first year of Plus and Business plans"
   },
   {
@@ -1187,7 +1187,7 @@
     "rating": 4.5,
     "starting_price": "$16/mo",
     "best_for": "Startups, sales teams, and marketers needing rapid, highly polished pitch decks and presentations.",
-    "affiliate_url": "https://tome.app/?via=heliatech",
+    "affiliate_url": "https://gamma.app/?via=heliatech",
     "commission_rate": "Undisclosed / Custom Referral Program"
   },
   {
