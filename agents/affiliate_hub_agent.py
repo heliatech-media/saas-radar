@@ -337,6 +337,19 @@ class HeliaAffiliateHub:
                 consolidated.update(links)
         return consolidated
 
+    def _is_url_live(self, url: str) -> bool:
+        """Verifies a tracking URL resolves without 404/5xx/DNS failure before persisting."""
+        try:
+            res = requests.get(
+                url,
+                timeout=5,
+                allow_redirects=True,
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+            )
+            return res.status_code in (200, 301, 302, 307, 308, 403, 429)
+        except Exception:
+            return False
+
     def sync_into_system(self, discovered_links: Optional[Dict[str, str]] = None) -> Dict:
         """
         Merges discovered links into:
@@ -350,6 +363,18 @@ class HeliaAffiliateHub:
 
         if not discovered_links:
             logger.info("No active API links retrieved from networks.")
+            return {"synced_count": 0, "tools": []}
+
+        # Filter out unactivated/404 affiliate tracking links before touching config/reviews/_redirects
+        verified_links = {}
+        for slug, url in discovered_links.items():
+            if self._is_url_live(url):
+                verified_links[slug] = url
+            else:
+                logger.warning(f"Skipping broken/unactivated affiliate URL for '{slug}': {url}")
+        discovered_links = verified_links
+        if not discovered_links:
+            logger.info("No live verified API links after HTTP health check.")
             return {"synced_count": 0, "tools": []}
 
         # 1. Update agents/config.py

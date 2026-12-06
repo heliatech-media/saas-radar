@@ -6,7 +6,7 @@ tagline: The all-in-one audio and video editor that works like a word processor.
 category: Audio/Podcasting
 rating: 4.6
 website_url: https://www.descript.com
-affiliate_url: https://descript.grsm.io/heliatech
+affiliate_url: "https://www.descript.com"
 summary: Descript is a groundbreaking collaborative video and audio editor that transcribes
   media into text, allowing users to edit recordings simply by deleting, copying,
   or rewriting words. It combines transcription, screen recording, multitrack editing,

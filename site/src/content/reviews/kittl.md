@@ -6,7 +6,7 @@ tagline: Advanced browser-based design engine built for complex typography, vect
 category: AI Design & Creator Tools
 rating: 4.6
 website_url: https://www.kittl.com
-affiliate_url: "https://kittl.pxf.io/heliatech"
+affiliate_url: "https://www.kittl.com"
 summary: Kittl is a cloud-based design platform engineered to sit comfortably between
   Canva's template simplicity and Adobe Illustrator's steep technical curve. It specializes
   in vintage typography, complex text-path manipulation, print-on-demand apparel mockups,

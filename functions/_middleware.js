@@ -164,5 +164,37 @@ export async function onRequest(context) {
 
   // Proceed to origin
   const response = await context.next();
+
+  // 5. Smart Fallback for legacy /images/blog/<full-slug>.png 404s (from older DEV.to/social shares)
+  if (response.status === 404 && url.pathname.startsWith('/images/blog/') && url.pathname.endsWith('.png')) {
+    const filename = url.pathname.slice('/images/blog/'.length, -4);
+    let candidate = filename
+      .replace(/-evolution-guide-2026$/, '')
+      .replace(/-2026.*$/, '');
+
+    if (candidate.includes('-vs-')) {
+      candidate = candidate.split('-vs-')[0];
+    } else if (candidate.startsWith('clickup-')) {
+      candidate = 'clickup';
+    } else if (candidate.startsWith('elevenlabs-')) {
+      candidate = 'elevenlabs';
+    } else if (candidate.startsWith('screenstudio')) {
+      candidate = 'screenstudio';
+    } else if (candidate.startsWith('riverside-fm')) {
+      candidate = 'riverside-fm';
+    }
+
+    const candidateUrl = new URL(`/images/blog/${candidate}.png`, url.origin);
+    if (context.env?.ASSETS) {
+      try {
+        const assetCheck = await context.env.ASSETS.fetch(new Request(candidateUrl.toString()));
+        if (assetCheck.status === 200) {
+          return Response.redirect(candidateUrl.toString(), 301);
+        }
+      } catch (_) {}
+    }
+    return Response.redirect(new URL('/images/blog/cursor.png', url.origin).toString(), 302);
+  }
+
   return response;
 }

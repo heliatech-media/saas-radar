@@ -1,196 +1,112 @@
 {
-  "timestamp": "2026-12-05T22:08:23.213327",
+  "timestamp": "2026-12-06T02:53:44.612247",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 313,
     "total_redirects_active": 162,
-    "new_redirects_healed": 31,
+    "new_redirects_healed": 0,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 4,
+    "external_targets_repaired": 16,
     "content_files_modified": 0
   },
-  "healed_redirects": [
-    {
-      "slug": "davinci-resolve",
-      "target_url": "https://www.davinci-resolve.com",
-      "source_file": "best-descript-alternatives-2026.md"
-    },
-    {
-      "slug": "firebase",
-      "target_url": "https://www.firebase.com",
-      "source_file": "supabase-vs-firebase.md"
-    },
-    {
-      "slug": "relay",
-      "target_url": "https://www.relay.app",
-      "source_file": "best-zapier-alternatives-2026.md"
-    },
-    {
-      "slug": "workato",
-      "target_url": "https://www.workato.com",
-      "source_file": "best-zapier-alternatives-2026.md"
-    },
-    {
-      "slug": "activepieces",
-      "target_url": "https://www.activepieces.com",
-      "source_file": "best-zapier-alternatives-2026.md"
-    },
-    {
-      "slug": "tray-io",
-      "target_url": "https://tray.ai",
-      "source_file": "best-zapier-alternatives-2026.md"
-    },
-    {
-      "slug": "power-automate",
-      "target_url": "https://powerautomate.microsoft.com",
-      "source_file": "best-zapier-alternatives-2026.md"
-    },
-    {
-      "slug": "zoominfo",
-      "target_url": "https://www.zoominfo.com",
-      "source_file": "apollo-io-vs-zoominfo.md"
-    },
-    {
-      "slug": "papaya-global",
-      "target_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "rippling",
-      "target_url": "https://www.rippling.com",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "remote",
-      "target_url": "https://remote.com",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "oyster",
-      "target_url": "https://www.oysterhr.com",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "multiplier",
-      "target_url": "https://www.usemultiplier.com",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "plane",
-      "target_url": "https://plane.so",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "velocity-global",
-      "target_url": "https://hellopebl.com/",
-      "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "playht",
-      "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "source_file": "best-elevenlabs-alternatives-2026.md"
-    },
-    {
-      "slug": "openai-tts",
-      "target_url": "https://platform.openai.com/docs/guides/text-to-speech",
-      "source_file": "best-elevenlabs-alternatives-2026.md"
-    },
-    {
-      "slug": "speechify",
-      "target_url": "https://speechify.com",
-      "source_file": "best-elevenlabs-alternatives-2026.md"
-    },
-    {
-      "slug": "coqui",
-      "target_url": "https://github.com/coqui-ai/TTS",
-      "source_file": "best-elevenlabs-alternatives-2026.md"
-    },
-    {
-      "slug": "cognism",
-      "target_url": "https://www.cognism.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "kaspr",
-      "target_url": "https://www.kaspr.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "leadiq",
-      "target_url": "https://leadiq.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "uplead",
-      "target_url": "https://www.uplead.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "substack",
-      "target_url": "https://www.substack.com",
-      "source_file": "beehiiv-vs-substack.md"
-    },
-    {
-      "slug": "bolt-new",
-      "target_url": "https://www.bolt-new.com",
-      "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
-    },
-    {
-      "slug": "asana",
-      "target_url": "https://www.asana.com",
-      "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "notion",
-      "target_url": "https://www.notion.com",
-      "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "basecamp",
-      "target_url": "https://www.basecamp.com",
-      "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "height",
-      "target_url": "https://www.height.com",
-      "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "jira",
-      "target_url": "https://www.jira.com",
-      "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "replit-agent",
-      "target_url": "https://replit.com/agent",
-      "source_file": "replit-agent-vs-cursor-composer-2026.md"
-    }
-  ],
+  "healed_redirects": [],
   "healed_internal_links": [],
   "healed_targets": [
     {
-      "slug": "apollo-io",
-      "dead_target": "https://apollo.pxf.io/c/heliatech",
-      "healed_target": "https://www.apollo.io/?ref=heliatech",
+      "slug": "brevo",
+      "dead_target": "https://brevo.partnerlinks.io/heliatech",
+      "healed_target": "https://www.brevo.com",
       "status_code": 404
     },
     {
-      "slug": "minicong",
-      "dead_target": "https://minicong.ai/?via=heliatech",
-      "healed_target": "https://invideo.io/?fpr=heliatech",
-      "status_code": 0
+      "slug": "capcut",
+      "dead_target": "https://capcut.pxf.io/heliatech",
+      "healed_target": "https://www.capcut.com",
+      "status_code": 404
     },
     {
-      "slug": "notion-ai",
-      "dead_target": "https://affiliates.notion.so/heliatech",
-      "healed_target": "https://www.notion.so/product/ai",
-      "status_code": 0
+      "slug": "capcut-pro",
+      "dead_target": "https://capcut.pxf.io/heliatech",
+      "healed_target": "https://www.capcut.com",
+      "status_code": 404
     },
     {
-      "slug": "tome",
-      "dead_target": "https://tome.app/?via=heliatech",
-      "healed_target": "https://gamma.app/?via=heliatech",
+      "slug": "clickup",
+      "dead_target": "https://clickup.pxf.io/c/heliatech",
+      "healed_target": "https://clickup.com",
+      "status_code": 404
+    },
+    {
+      "slug": "descript",
+      "dead_target": "https://descript.grsm.io/heliatech",
+      "healed_target": "https://www.descript.com",
+      "status_code": 404
+    },
+    {
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.pxf.io/c/4198270/123456/heliatech",
+      "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    },
+    {
+      "slug": "jasper-ai",
+      "dead_target": "https://partnerstack.com/jasper?via=heliatech",
+      "healed_target": "https://jasper.ai/?fpr=heliatech",
+      "status_code": 404
+    },
+    {
+      "slug": "kittl",
+      "dead_target": "https://kittl.pxf.io/heliatech",
+      "healed_target": "https://www.kittl.com",
+      "status_code": 404
+    },
+    {
+      "slug": "klaviyo",
+      "dead_target": "https://partnerstack.com/klaviyo?via=heliatech",
+      "healed_target": "https://www.klaviyo.com",
+      "status_code": 404
+    },
+    {
+      "slug": "lusha",
+      "dead_target": "https://lusha.pxf.io/heliatech",
+      "healed_target": "https://www.lusha.com",
+      "status_code": 404
+    },
+    {
+      "slug": "printify",
+      "dead_target": "https://printify.pxf.io/c/heliatech",
+      "healed_target": "https://printify.com",
+      "status_code": 404
+    },
+    {
+      "slug": "semrush",
+      "dead_target": "https://semrush.sjv.io/c/4198145/1199321/13055?subId1=heliatech",
+      "healed_target": "https://www.semrush.com",
+      "status_code": 404
+    },
+    {
+      "slug": "typeform",
+      "dead_target": "https://typeform.grsm.io/heliatech",
+      "healed_target": "https://www.typeform.com",
+      "status_code": 404
+    },
+    {
+      "slug": "voiceflow",
+      "dead_target": "https://voiceflow.grsm.io/heliatech",
+      "healed_target": "https://www.voiceflow.com",
+      "status_code": 404
+    },
+    {
+      "slug": "webflow",
+      "dead_target": "https://webflow.pxf.io/c/4923491/1231885/15172",
+      "healed_target": "https://webflow.com",
+      "status_code": 404
+    },
+    {
+      "slug": "writesonic",
+      "dead_target": "https://writesonic.grsm.io/heliatech",
+      "healed_target": "https://writesonic.com",
       "status_code": 404
     }
   ]

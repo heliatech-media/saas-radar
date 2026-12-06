@@ -64,6 +64,23 @@ KNOWN_SAAS_DOMAINS: Dict[str, str] = {
     "notion-ai": "https://www.notion.so/product/ai",
     "tome": "https://gamma.app/?via=heliatech",
     "minicong": "https://invideo.io/?fpr=heliatech",
+    "brevo": "https://www.brevo.com",
+    "capcut": "https://www.capcut.com",
+    "capcut-pro": "https://www.capcut.com",
+    "clickup": "https://clickup.com",
+    "descript": "https://www.descript.com",
+    "hubspot": "https://www.hubspot.com",
+    "jasper-ai": "https://jasper.ai/?fpr=heliatech",
+    "kittl": "https://www.kittl.com",
+    "klaviyo": "https://www.klaviyo.com",
+    "lusha": "https://www.lusha.com",
+    "printify": "https://printify.com",
+    "semrush": "https://www.semrush.com",
+    "typeform": "https://www.typeform.com",
+    "voiceflow": "https://www.voiceflow.com",
+    "webflow": "https://webflow.com",
+    "writesonic": "https://writesonic.com",
+    "rewardful": "https://www.rewardful.com/?via=heliatech",
     "playht": "https://try.elevenlabs.io/ajhd6t7k04dh", # Play.ht shut down by Meta -> route to ElevenLabs
     "murf-ai": "https://murf.ai",
     "speechify": "https://speechify.com",
@@ -321,8 +338,44 @@ class LinkDoctorAgent:
 
         if modified_map:
             self._save_redirects(redirect_map)
+            self._sync_healed_urls_to_reviews_and_index(healed)
 
         return healed
+
+    def _sync_healed_urls_to_reviews_and_index(self, healed: List[Dict]):
+        """Persists healed URLs back into reviews/*.md and tools-index.json so update_redirects() never re-introduces 404s."""
+        healed_map = {
+            h["slug"]: h["healed_target"]
+            for h in healed
+            if h.get("healed_target") and h["healed_target"] != "PRUNED"
+        }
+        if not healed_map:
+            return
+
+        for slug, new_url in healed_map.items():
+            review_file = CONTENT_DIR / f"{slug}.md"
+            if review_file.exists():
+                try:
+                    txt = review_file.read_text(encoding="utf-8")
+                    updated = re.sub(r'^affiliate_url:.*$', f'affiliate_url: "{new_url}"', txt, flags=re.MULTILINE)
+                    if updated != txt:
+                        review_file.write_text(updated, encoding="utf-8")
+                except Exception:
+                    pass
+
+        tools_idx = ROOT_DIR / "site" / "src" / "data" / "tools-index.json"
+        if tools_idx.exists():
+            try:
+                tools = json.loads(tools_idx.read_text(encoding="utf-8"))
+                changed = False
+                for t in tools:
+                    if isinstance(t, dict) and t.get("slug") in healed_map:
+                        t["affiliate_url"] = healed_map[t["slug"]]
+                        changed = True
+                if changed:
+                    tools_idx.write_text(json.dumps(tools, indent=2, ensure_ascii=False), encoding="utf-8")
+            except Exception:
+                pass
 
 
 if __name__ == "__main__":

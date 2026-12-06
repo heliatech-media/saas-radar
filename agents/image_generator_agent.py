@@ -139,6 +139,10 @@ Visual & Aesthetic Directives:
             self.log(f"Generation exception for {tool_name}: {e}. Creating fallback cyber banner.", "⚠️")
             fallback_svg = self._create_fallback_svg(tool_name, category)
             out_path.write_text(fallback_svg, encoding="utf-8")
+            try:
+                self.rasterize_svg_to_png(out_path, out_path.with_suffix(".png"))
+            except Exception as r_err:
+                self.log(f"Fallback auto-rasterize notice: {r_err}", "⚠️")
             return out_path
 
     def _create_fallback_svg(self, tool_name: str, category: str) -> str:
