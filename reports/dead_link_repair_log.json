@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T04:59:25.422501",
+  "timestamp": "2026-12-06T22:18:51.025700",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 313,
-    "total_redirects_active": 163,
+    "total_redirects_active": 164,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 7,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -168,48 +168,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "apollo-io",
-      "dead_target": "https://apollo.pxf.io/c/heliatech",
-      "healed_target": "https://www.apollo.io/?ref=heliatech",
-      "status_code": 404
-    },
-    {
-      "slug": "brevo",
-      "dead_target": "https://brevo.grsm.io/heliatech",
-      "healed_target": "https://www.brevo.com",
-      "status_code": 404
-    },
-    {
-      "slug": "capcut-pro",
-      "dead_target": "https://capcut.pxf.io/heliatech",
-      "healed_target": "https://www.capcut.com",
-      "status_code": 404
-    },
-    {
-      "slug": "capcut",
-      "dead_target": "https://capcut.pxf.io/heliatech",
-      "healed_target": "https://www.capcut.com",
-      "status_code": 404
-    },
-    {
-      "slug": "minicong",
-      "dead_target": "https://minicong.ai/?via=heliatech",
-      "healed_target": "https://invideo.io/?fpr=heliatech",
-      "status_code": 0
-    },
-    {
-      "slug": "notion-ai",
-      "dead_target": "https://affiliates.notion.so/heliatech",
-      "healed_target": "https://www.notion.so/product/ai",
-      "status_code": 0
-    },
-    {
-      "slug": "tome",
-      "dead_target": "https://tome.app/?via=heliatech",
-      "healed_target": "https://gamma.app/?via=heliatech",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-06 04:59:13 UTC",
+  "last_updated": "2026-12-06 22:18:40 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 132,
+    "total_monetized_tools": 133,
     "total_published_investigations": 313,
     "reviews_audited": 131,
     "masterclasses_and_duels": 182,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$46,200 USD",
+    "projected_monthly_mrr": "$46,550 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -89,8 +89,8 @@
     },
     {
       "slug": "apollo-io",
-      "destination": "https://apollo.pxf.io/c/heliatech",
-      "type": "Catalog Edge Hop"
+      "destination": "https://www.apollo.io/?ref=heliatech",
+      "type": "Commission Partner"
     },
     {
       "slug": "audiopen",
@@ -119,8 +119,8 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://brevo.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://www.brevo.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "cal-com",
@@ -128,13 +128,13 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "capcut-pro",
-      "destination": "https://capcut.pxf.io/heliatech",
+      "slug": "capcut",
+      "destination": "https://www.capcut.com",
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "capcut",
-      "destination": "https://capcut.pxf.io/heliatech",
+      "slug": "capcut-pro",
+      "destination": "https://www.capcut.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -153,12 +153,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "clay-com",
+      "slug": "clay",
       "destination": "https://clay.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "clay",
+      "slug": "clay-com",
       "destination": "https://clay.com/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -258,13 +258,13 @@
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "gamma-app",
-      "destination": "https://gamma.app/signup?r=heliatech",
+      "slug": "gamma",
+      "destination": "https://gamma.app/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "gamma",
-      "destination": "https://gamma.app/?via=heliatech",
+      "slug": "gamma-app",
+      "destination": "https://gamma.app/signup?r=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -280,6 +280,11 @@
     {
       "slug": "guidde",
       "destination": "https://www.guidde.com/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "headshotpro",
+      "destination": "https://www.headshotpro.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -308,22 +313,22 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "invideo-ai",
-      "destination": "https://invideo.io/?fpr=heliatech",
-      "type": "Commission Partner"
-    },
-    {
       "slug": "invideo",
       "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "jasper-ai",
-      "destination": "https://jasper.ai/?fpr=heliatech",
+      "slug": "invideo-ai",
+      "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
       "slug": "jasper",
+      "destination": "https://jasper.ai/?fpr=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "jasper-ai",
       "destination": "https://jasper.ai/?fpr=heliatech",
       "type": "Commission Partner"
     },
@@ -394,7 +399,7 @@
     },
     {
       "slug": "minicong",
-      "destination": "https://minicong.ai/?via=heliatech",
+      "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -434,7 +439,7 @@
     },
     {
       "slug": "notion-ai",
-      "destination": "https://affiliates.notion.so/heliatech",
+      "destination": "https://www.notion.so/product/ai",
       "type": "Catalog Edge Hop"
     },
     {
@@ -533,12 +538,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "riverside-fm",
+      "slug": "riverside",
       "destination": "https://riverside.fm/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "riverside",
+      "slug": "riverside-fm",
       "destination": "https://riverside.fm/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -618,12 +623,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "tally-so",
+      "slug": "tally",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "tally",
+      "slug": "tally-so",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -639,7 +644,7 @@
     },
     {
       "slug": "tome",
-      "destination": "https://tome.app/?via=heliatech",
+      "destination": "https://gamma.app/?via=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -648,12 +653,12 @@
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "transistor-fm",
+      "slug": "transistor",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "transistor",
+      "slug": "transistor-fm",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -673,12 +678,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "veed-io",
+      "slug": "veed",
       "destination": "https://www.veed.io/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "veed",
+      "slug": "veed-io",
       "destination": "https://www.veed.io/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -735,6 +740,20 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-11-29 19:50:27",
+      "title": "Cycle Autonome #Hypefury",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Hypefury) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-11-29 19:48:43",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
       "timestamp": "2026-11-29 19:47:12",
       "title": "📰 NOUVEL ARTICLE PUBLIÉ : Hypefury Masterclass: The Social Growth Engine Rewriting Monetization and Distribution in 2026",
       "category": "CONTENT",
@@ -754,20 +773,6 @@
       "category": "CYCLE",
       "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Colossyan) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-11-29 11:20:26",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-11-29 11:19:26",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Colossyan: The Enterprise AI Video Revolution in L&D and the Hands-on Blueprint for Scalable Corporate Training",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Colossyan: The Enterprise AI Video Revolution in L&D and the Hands-on Blueprint for Scalable Corporate Training\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/colossyan-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/colossyan-evolution-guide-2026/"
     }
   ]
 }

@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-06 22:19:41",
+    "title": "Cycle Autonome #Cloud Growth Refresh",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-06 22:18:55",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
     "timestamp": "2026-12-06 04:59:40",
     "title": "Cycle Autonome #Beehiiv Alternative",
     "category": "CYCLE",
@@ -334,19 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Hypefury Masterclass: The Social Growth Engine Rewriting Monetization and Distribution in 2026\n• **Catégorie :** Automation & Social Growth\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/hypefury-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/hypefury-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-11-29 19:46:55",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Hypefury",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Hypefury\n• **Catégorie :** Automation & Social Growth\n• **Note globale :** 4.4/10\n• **Cible idéale :** X (Twitter) creators, solopreneurs, digital product sellers, and boutique agencies building text-first social distribution channels.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/hypefury/"
-  },
-  {
-    "timestamp": "2026-11-29 11:23:14",
-    "title": "Cycle Autonome #Colossyan",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Colossyan) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

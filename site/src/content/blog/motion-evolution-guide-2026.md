@@ -108,7 +108,7 @@ flowchart LR
 While Motion provides clear velocity advantages, technical leaders must account for four operational friction points before wide-scale deployment:
 
 1. **High Baseline Pricing Floor**: At $19/user/month (annual team tier) or $34/month (monthly individual tier), Motion costs significantly more than static tools like Todoist ($4/mo) or standard [ClickUp](/reviews/clickup) ($7/mo). For large enterprise IC deployments where time-blocking is unnecessary, TCO escalates rapidly.
-2. **Superficial Project Management Depth**: Motion lacks advanced project management paradigms such as complex multi-level sub-task dependency charts, custom database formula fields, or native Agile sprint burn-down reporting found in Jira or ClickUp.
+2. **Superficial Project Management Depth**: Motion lacks advanced project management paradigms such as complex multi-level sub-task dependency charts, custom database formula fields, or native Agile sprint burn-down reporting found in Jira or [ClickUp](/reviews/clickup).
 3. **Calendar Scope Privacy Dependencies**: The multi-calendar mesh engine requires wide read/write OAuth scope authorizations across organizational M365 and Google Workspace accounts, which may trigger security flags in strict SOC2 Type II enterprise environments.
 4. **Algorithmic Drift on Unbounded Tasks**: If team members fail to log real task duration estimates or ignore missed deadlines, the algorithm will repeatedly push unexecuted tasks forward into infinity, creating schedule debt.
 
