@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T22:18:51.025700",
+  "timestamp": "2026-12-07T05:23:45.223135",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 313,
-    "total_redirects_active": 164,
+    "total_redirects_active": 163,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 0,
+    "external_targets_repaired": 3,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -168,5 +168,24 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": []
+  "healed_targets": [
+    {
+      "slug": "brevo",
+      "dead_target": "https://brevo.grsm.io/heliatech",
+      "healed_target": "https://www.brevo.com",
+      "status_code": 404
+    },
+    {
+      "slug": "capcut-pro",
+      "dead_target": "https://capcut.pxf.io/heliatech",
+      "healed_target": "https://www.capcut.com",
+      "status_code": 404
+    },
+    {
+      "slug": "capcut",
+      "dead_target": "https://capcut.pxf.io/heliatech",
+      "healed_target": "https://www.capcut.com",
+      "status_code": 404
+    }
+  ]
 }

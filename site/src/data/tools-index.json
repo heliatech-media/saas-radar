@@ -106,7 +106,7 @@
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
     "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "€5 per free trial signup + €100 per paid subscription"
+    "commission_rate": "€5 per free account creation + €100 per paid subscription"
   },
   {
     "name": "Cal.com",
@@ -128,7 +128,7 @@
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
     "affiliate_url": "https://www.capcut.com",
-    "commission_rate": "20% - 40% per sale"
+    "commission_rate": "20% per sale"
   },
   {
     "name": "Capsho",
@@ -203,8 +203,8 @@
     "rating": 4.3,
     "starting_price": "$7",
     "best_for": "Fast-growing agencies, operations teams, and project managers who need hyper-customizable workflows.",
-    "affiliate_url": "https://clickup.com",
-    "commission_rate": "20% recurring commission for up to 12 months"
+    "affiliate_url": "https://clickup.com/?fpr=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Close CRM",

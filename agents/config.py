@@ -110,7 +110,7 @@ AFFILIATE_MAP = {
     "beehiiv": "https://www.beehiiv.com/?via=heliatech",
     "brevo": "https://brevo.grsm.io/heliatech",
     "castmagic": "https://castmagic.io/?via=heliatech",
-    "clickup": "https://clickup.com",
+    "clickup": "https://clickup.com/?fpr=heliatech",
     "cursor": "https://www.cursor.com/?via=heliatech",
     "getimg-ai": "https://getimg.ai/?via=heliatech",
     "heygen": "https://www.heygen.com/?via=heliatech",
