@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-07 05:23:32 UTC",
+  "last_updated": "2026-12-07 18:06:13 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
     "total_monetized_tools": 132,
-    "total_published_investigations": 313,
-    "reviews_audited": 131,
-    "masterclasses_and_duels": 182,
+    "total_published_investigations": 315,
+    "reviews_audited": 132,
+    "masterclasses_and_duels": 183,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
     "projected_monthly_mrr": "$46,200 USD",
@@ -119,8 +119,8 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://brevo.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://brevo.pxf.io/heliatech",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "cal-com",
@@ -129,12 +129,12 @@
     },
     {
       "slug": "capcut-pro",
-      "destination": "https://capcut.pxf.io/heliatech",
+      "destination": "https://capcut.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
       "slug": "capcut",
-      "destination": "https://capcut.pxf.io/heliatech",
+      "destination": "https://capcut.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -204,8 +204,8 @@
     },
     {
       "slug": "descript",
-      "destination": "https://www.descript.com",
-      "type": "Catalog Edge Hop"
+      "destination": "https://www.descript.com/?fpr=heliatech",
+      "type": "Commission Partner"
     },
     {
       "slug": "dub-co",
@@ -735,39 +735,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-11-30 02:21:23",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : AutoShorts.ai: The Industrialization of Faceless Media and the Blueprint for Automated Content Velocity",
+      "timestamp": "2026-11-30 12:48:02",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Vidyo.ai: The Genesis of AI Video Repurposing and the Enterprise Playbook for Short-Form Dominance",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** AutoShorts.ai: The Industrialization of Faceless Media and the Blueprint for Automated Content Velocity\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/autoshorts-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/autoshorts-ai-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Vidyo.ai: The Genesis of AI Video Repurposing and the Enterprise Playbook for Short-Form Dominance\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/vidyo-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/vidyo-ai-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-11-30 02:21:14",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : AutoShorts.ai",
+      "timestamp": "2026-11-30 12:45:32",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Vidyo.ai",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** AutoShorts.ai\n• **Catégorie :** AI Video\n• **Note globale :** 4.2/10\n• **Cible idéale :** Faceless content creators, affiliate marketers, social media growth hackers, and digital marketing agencies running programmatic content networks.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/autoshorts-ai/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Vidyo.ai\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Podcasters, content marketing teams, agency video editors, and media production lead scaling short-form distribution without expanding video editing headcount.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/vidyo-ai/"
     },
     {
-      "timestamp": "2026-11-29 19:50:27",
-      "title": "Cycle Autonome #Hypefury",
+      "timestamp": "2026-11-30 02:22:33",
+      "title": "Cycle Autonome #AutoShorts.ai",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Hypefury) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (AutoShorts.ai) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-11-29 19:48:43",
+      "timestamp": "2026-11-30 02:22:05",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-11-29 19:47:12",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Hypefury Masterclass: The Social Growth Engine Rewriting Monetization and Distribution in 2026",
+      "timestamp": "2026-11-30 02:21:23",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : AutoShorts.ai: The Industrialization of Faceless Media and the Blueprint for Automated Content Velocity",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Hypefury Masterclass: The Social Growth Engine Rewriting Monetization and Distribution in 2026\n• **Catégorie :** Automation & Social Growth\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/hypefury-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/hypefury-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** AutoShorts.ai: The Industrialization of Faceless Media and the Blueprint for Automated Content Velocity\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/autoshorts-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/autoshorts-ai-evolution-guide-2026/"
     }
   ]
 }

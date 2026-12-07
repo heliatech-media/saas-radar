@@ -106,7 +106,7 @@
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
     "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "€5 per free account creation + €100 per paid subscription"
+    "commission_rate": "€5 per free account signup + €100 per paid subscription"
   },
   {
     "name": "Cal.com",
@@ -128,7 +128,7 @@
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
     "affiliate_url": "https://www.capcut.com",
-    "commission_rate": "20% per sale"
+    "commission_rate": "Up to 50% per sale"
   },
   {
     "name": "Capsho",
@@ -183,6 +183,16 @@
     "best_for": "B2B founders, outbound sales agencies, and growth teams scaling personalized cold email.",
     "affiliate_url": "https://clay.com/?via=heliatech",
     "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Cleanvoice",
+    "slug": "cleanvoice",
+    "tagline": "Autonomous AI audio editing that eliminates filler words, stutters, and mouth artifacts from voice recordings.",
+    "category": "Audio/Podcasting",
+    "rating": 4.5,
+    "starting_price": "$10",
+    "best_for": "Podcast producers, corporate communications teams, online course creators, and media agencies handling heavy spoken-word content volumes.",
+    "affiliate_url": "https://cleanvoice.ai"
   },
   {
     "name": "Cleanvoice AI",
@@ -280,7 +290,8 @@
     "rating": 4.6,
     "starting_price": "$12/mo",
     "best_for": "Podcasters, video creators, remote teams, and content marketers producing talking-head and interview content.",
-    "affiliate_url": "https://www.descript.com"
+    "affiliate_url": "https://www.descript.com/?fpr=heliatech",
+    "commission_rate": "15% recurring"
   },
   {
     "name": "Dub.co",
