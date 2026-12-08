@@ -178,7 +178,7 @@ AFFILIATE_MAP = {
     "senja": "https://senja.io/?via=heliatech",
     "videoask": "https://www.videoask.com/?via=heliatech",
     "minvo": "https://minvo.pro/?via=heliatech",
-    "capcut-pro": "https://capcut.sjv.io/heliatech",
+    "capcut-pro": "https://capcut.pxf.io/heliatech",
     "capcut": "https://www.capcut.com",
     "invideo-ai": "https://invideo.io/?fpr=heliatech",
     "loops": "https://loops.so/?fp_ref=heliatech",

@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-07T18:06:28.453109",
+  "timestamp": "2026-12-08T05:56:49.227921",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 315,
-    "total_redirects_active": 163,
+    "total_redirects_active": 164,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
     "external_targets_repaired": 3,
@@ -12,34 +12,14 @@
   },
   "healed_redirects": [
     {
-      "slug": "substack",
-      "target_url": "https://www.substack.com",
-      "source_file": "beehiiv-vs-substack.md"
+      "slug": "davinci-resolve",
+      "target_url": "https://www.davinci-resolve.com",
+      "source_file": "best-descript-alternatives-2026.md"
     },
     {
-      "slug": "zoominfo",
-      "target_url": "https://www.zoominfo.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "cognism",
-      "target_url": "https://www.cognism.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "kaspr",
-      "target_url": "https://www.kaspr.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "leadiq",
-      "target_url": "https://leadiq.com",
-      "source_file": "best-apollo-alternatives-2026.md"
-    },
-    {
-      "slug": "uplead",
-      "target_url": "https://www.uplead.com",
-      "source_file": "best-apollo-alternatives-2026.md"
+      "slug": "firebase",
+      "target_url": "https://www.firebase.com",
+      "source_file": "supabase-vs-firebase.md"
     },
     {
       "slug": "relay",
@@ -67,14 +47,9 @@
       "source_file": "best-zapier-alternatives-2026.md"
     },
     {
-      "slug": "firebase",
-      "target_url": "https://www.firebase.com",
-      "source_file": "supabase-vs-firebase.md"
-    },
-    {
-      "slug": "bolt-new",
-      "target_url": "https://www.bolt-new.com",
-      "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
+      "slug": "zoominfo",
+      "target_url": "https://www.zoominfo.com",
+      "source_file": "apollo-io-vs-zoominfo.md"
     },
     {
       "slug": "papaya-global",
@@ -132,14 +107,34 @@
       "source_file": "best-elevenlabs-alternatives-2026.md"
     },
     {
-      "slug": "replit-agent",
-      "target_url": "https://replit.com/agent",
-      "source_file": "replit-agent-vs-cursor-composer-2026.md"
+      "slug": "cognism",
+      "target_url": "https://www.cognism.com",
+      "source_file": "best-apollo-alternatives-2026.md"
     },
     {
-      "slug": "davinci-resolve",
-      "target_url": "https://www.davinci-resolve.com",
-      "source_file": "best-descript-alternatives-2026.md"
+      "slug": "kaspr",
+      "target_url": "https://www.kaspr.com",
+      "source_file": "best-apollo-alternatives-2026.md"
+    },
+    {
+      "slug": "leadiq",
+      "target_url": "https://leadiq.com",
+      "source_file": "best-apollo-alternatives-2026.md"
+    },
+    {
+      "slug": "uplead",
+      "target_url": "https://www.uplead.com",
+      "source_file": "best-apollo-alternatives-2026.md"
+    },
+    {
+      "slug": "substack",
+      "target_url": "https://www.substack.com",
+      "source_file": "beehiiv-vs-substack.md"
+    },
+    {
+      "slug": "bolt-new",
+      "target_url": "https://www.bolt-new.com",
+      "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
     },
     {
       "slug": "asana",
@@ -165,6 +160,11 @@
       "slug": "jira",
       "target_url": "https://www.jira.com",
       "source_file": "best-clickup-alternatives-2026.md"
+    },
+    {
+      "slug": "replit-agent",
+      "target_url": "https://replit.com/agent",
+      "source_file": "replit-agent-vs-cursor-composer-2026.md"
     }
   ],
   "healed_internal_links": [],
@@ -177,13 +177,13 @@
     },
     {
       "slug": "capcut-pro",
-      "dead_target": "https://capcut.sjv.io/heliatech",
+      "dead_target": "https://capcut.pxf.io/heliatech",
       "healed_target": "https://www.capcut.com",
       "status_code": 404
     },
     {
       "slug": "capcut",
-      "dead_target": "https://capcut.sjv.io/heliatech",
+      "dead_target": "https://capcut.pxf.io/heliatech",
       "healed_target": "https://www.capcut.com",
       "status_code": 404
     }

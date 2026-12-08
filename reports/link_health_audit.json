@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-07 18:06:33",
-  "total_links_audited": 163,
-  "healthy_links": 162,
+  "timestamp": "2026-12-08 05:56:52",
+  "total_links_audited": 164,
+  "healthy_links": 163,
   "broken_links_count": 1,
   "health_rate": "99.4%",
   "broken_links": [
@@ -169,6 +169,13 @@
       "healthy": true
     },
     {
+      "slug": "cleanvoice",
+      "target_url": "https://cleanvoice.ai",
+      "final_url": "https://cleanvoice.ai/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "cleanvoice-ai",
       "target_url": "https://cleanvoice.ai?via=heliatech",
       "final_url": "https://cleanvoice.ai/?via=heliatech",
@@ -241,7 +248,7 @@
     {
       "slug": "deepbrain-ai",
       "target_url": "https://www.deepbrain.io/?via=heliatech",
-      "final_url": "https://www.aistudios.com/?via=heliatech",
+      "final_url": "https://www.aistudios.com:443/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -276,7 +283,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Q1pAHfRrXNamRf&gsxid=Q1pAHfRrXNamRf&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=ywX6DYl2H3PvEo&gsxid=ywX6DYl2H3PvEo&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -459,7 +466,7 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -655,7 +662,7 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -668,7 +675,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=xtvzsFV74j2YNw&gsxid=xtvzsFV74j2YNw&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=WRMB9KhnRNzK3z&gsxid=WRMB9KhnRNzK3z&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -710,7 +717,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=3HOPmJJBNlO0VC&gsxid=3HOPmJJBNlO0VC&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=SxTmcwr8wV7ag9&gsxid=SxTmcwr8wV7ag9&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -927,8 +934,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://www.substack.com/",
-      "status_code": 403,
+      "final_url": "https://substack.com/",
+      "status_code": 200,
       "healthy": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07 18:06:34",
+  "timestamp": "2026-12-08 05:56:53",
   "total_articles_scanned": 315,
   "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "cleanvoice-evolution-guide-2026",
-      "file": "cleanvoice-evolution-guide-2026.md",
-      "authenticity_score": 75,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "cleanvoice"
-      ]
-    }
-  ]
+  "flagged_files": []
 }
