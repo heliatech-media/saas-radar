@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-08 17:39:47",
+    "title": "Cycle Autonome #Arcads AI",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Arcads AI) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-08 17:31:55",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `elai-io, sanity, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-08 17:31:19",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Arcads AI: The Genesis of AI-Driven UGC Ad Creation and the Hands-on Guide to Performance Scale in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Arcads AI: The Genesis of AI-Driven UGC Ad Creation and the Hands-on Guide to Performance Scale in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/arcads-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/arcads-ai-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-08 17:29:12",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Arcads AI",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Arcads AI\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** E-commerce performance marketers, media buyers, DTC brands, and growth agencies producing high-volume UGC ad creatives for TikTok, Meta, and YouTube.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/arcads-ai/"
+  },
+  {
     "timestamp": "2026-12-08 05:57:42",
     "title": "Cycle Autonome #Cloud Growth Refresh",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Screen.so: The Genesis of Multiplayer Pair Programming and the Blueprint for Zero-Latency Engineering Velocity\n• **Catégorie :** Collaboration Tools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/screen-so-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/screen-so-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-01 05:21:00",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Screen.so",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Screen.so\n• **Catégorie :** Collaboration Tools\n• **Note globale :** 4.5/10\n• **Cible idéale :** Remote software engineering teams, pair programmers, DevOps engineers, and technical product managers.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/screen-so/"
-  },
-  {
-    "timestamp": "2026-11-30 13:18:58",
-    "title": "Cycle Autonome #Vidyo.ai",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Vidyo.ai) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-11-30 12:48:29",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-11-30 12:48:02",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Vidyo.ai: The Genesis of AI Video Repurposing and the Enterprise Playbook for Short-Form Dominance",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Vidyo.ai: The Genesis of AI Video Repurposing and the Enterprise Playbook for Short-Form Dominance\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/vidyo-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/vidyo-ai-evolution-guide-2026/"
   }
 ]

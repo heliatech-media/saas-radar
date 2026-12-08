@@ -1,0 +1,412 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0d1527"/>
+      <stop offset="60%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#020408"/>
+    </radialGradient>
+    
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Accent Gradients -->
+    <linearGradient id="grad-cyan-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="grad-fuchsia-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="grad-text-hero" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#f0f9ff"/>
+      <stop offset="70%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="card-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#070d19" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#d946ef" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blur-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="soft-glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <!-- Pattern -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.6"/>
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dots-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- BACKGROUND BASE -->
+  <rect width="1200" height="630" fill="url(#bg-radial)"/>
+
+  <!-- TECH GRID OVERLAY -->
+  <rect width="1200" height="630" fill="url(#grid-pattern)"/>
+  
+  <!-- AMBIENT GLOW ORBS -->
+  <circle cx="880" cy="220" r="380" fill="url(#glow-cyan)" filter="url(#blur-glow)"/>
+  <circle cx="980" cy="420" r="320" fill="url(#glow-fuchsia)" filter="url(#blur-glow)"/>
+  <circle cx="200" cy="180" r="280" fill="url(#glow-violet)" filter="url(#blur-glow)"/>
+
+  <!-- ABSTRACT GEOMETRIC VECTOR RAYS (Background Visual Interest) -->
+  <g opacity="0.15">
+    <path d="M-100 -50 L600 680" stroke="url(#grad-cyan-fuchsia)" stroke-width="1.5" stroke-dasharray="8 4"/>
+    <path d="M100 -50 L800 680" stroke="url(#grad-cyan-fuchsia)" stroke-width="1"/>
+    <path d="M1300 100 L500 700" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="12 6"/>
+    <path d="M1100 -50 L300 680" stroke="#d946ef" stroke-width="1"/>
+  </g>
+
+  <!-- ==================== RIGHT SIDE: ISOMETRIC/3D AI UGC VIDEO ENGINE ARCHITECTURE ==================== -->
+  <g transform="translate(480, 20)" filter="url(#shadow)">
+    
+    <!-- Ambient Stage Base Glow -->
+    <ellipse cx="330" cy="360" rx="300" ry="120" fill="url(#glow-cyan)" opacity="0.6"/>
+
+    <!-- ENGINE CONTAINER / MAIN VIEWPORT PANEL -->
+    <rect x="60" y="70" width="560" height="370" rx="16" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1.5"/>
+    
+    <!-- Window Header Controls -->
+    <rect x="60" y="70" width="560" height="40" rx="16" fill="#0f172a" fill-opacity="0.8"/>
+    <path d="M 60 110 L 620 110" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="90" cy="90" r="5" fill="#ef4444"/>
+    <circle cx="106" cy="90" r="5" fill="#f59e0b"/>
+    <circle cx="122" cy="90" r="5" fill="#10b981"/>
+    <text x="145" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748b" letter-spacing="1">ARCADS STUDIO // NEURAL RENDER ENGINE v4.8</text>
+    <rect x="520" y="81" width="80" height="18" rx="4" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4"/>
+    <text x="560" y="93" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#38bdf8" text-anchor="middle">4K 60FPS</text>
+
+    <!-- MAIN VIEWPORT CONTENT GRID -->
+    <!-- Left Inside Box: AI Actor Facemesh Node -->
+    <g transform="translate(85, 130)">
+      <rect x="0" y="0" width="230" height="230" rx="10" fill="#030712" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="0" width="230" height="230" rx="10" fill="url(#dots-pattern)"/>
+      
+      <!-- AI Actor Face Mesh Visualisation -->
+      <g transform="translate(115, 105)">
+        <!-- Silhouette / Head Oval -->
+        <ellipse cx="0" cy="-5" rx="55" ry="70" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.7"/>
+        <path d="M-40 45 C-40 20, 40 20, 40 45" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.7"/>
+        
+        <!-- Facial Landmark Mesh Overlay -->
+        <!-- Eyes -->
+        <circle cx="-20" cy="-15" r="4" fill="none" stroke="#06b6d4" stroke-width="1.5"/>
+        <circle cx="-20" cy="-15" r="1.5" fill="#06b6d4"/>
+        <circle cx="20" cy="-15" r="4" fill="none" stroke="#06b6d4" stroke-width="1.5"/>
+        <circle cx="20" cy="-15" r="1.5" fill="#06b6d4"/>
+        <!-- Eyebrows -->
+        <path d="M-32 -26 Q-20 -30 -8 -25" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+        <path d="M8 -25 Q20 -30 32 -26" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+        <!-- Nose Bridge & Tip -->
+        <path d="M0 -15 L0 5 L-6 12 L0 14 L6 12 Z" fill="none" stroke="#38bdf8" stroke-width="1.2"/>
+        <!-- Mouth Mesh -->
+        <path d="M-18 28 Q0 20 18 28 Q0 38 -18 28 Z" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+        <line x1="-18" y1="28" x2="18" y2="28" stroke="#06b6d4" stroke-width="1"/>
+        
+        <!-- Triangulation Mesh Lines -->
+        <path d="M-20 -15 L0 -15 L20 -15 L0 5 L-20 -15 M-20 -15 L-32 -26 M20 -15 L32 -26 M-18 28 L-6 12 M18 28 L6 12 L0 14" stroke="#38bdf8" stroke-width="0.6" opacity="0.5"/>
+        
+        <!-- Glowing Nodes -->
+        <circle cx="0" cy="-15" r="2" fill="#d946ef"/>
+        <circle cx="-32" cy="-26" r="2" fill="#06b6d4"/>
+        <circle cx="32" cy="-26" r="2" fill="#06b6d4"/>
+        <circle cx="0" cy="14" r="2" fill="#38bdf8"/>
+        <circle cx="-18" cy="28" r="2" fill="#d946ef"/>
+        <circle cx="18" cy="28" r="2" fill="#d946ef"/>
+      </g>
+
+      <!-- Viewport HUD Elements -->
+      <rect x="10" y="10" width="85" height="18" rx="4" fill="#000000" fill-opacity="0.6"/>
+      <circle cx="18" cy="19" r="3" fill="#10b981" filter="url(#soft-glow)"/>
+      <text x="26" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#10b981">ACTOR #842</text>
+      
+      <rect x="135" y="10" width="85" height="18" rx="4" fill="#000000" fill-opacity="0.6"/>
+      <text x="177" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#38bdf8" text-anchor="middle">SYNC 99.8%</text>
+
+      <path d="M 10 200 L 40 200 M 10 195 L 10 205" stroke="#06b6d4" stroke-width="1"/>
+      <path d="M 220 200 L 190 200 M 220 195 L 220 205" stroke="#06b6d4" stroke-width="1"/>
+      <text x="115" y="218" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#94a3b8" text-anchor="middle">REALTIME EMOTION: HIGH CONVERSION</text>
+    </g>
+
+    <!-- Right Inside Box: AI Script & Neural Wave Generation -->
+    <g transform="translate(330, 130)">
+      <rect x="0" y="0" width="215" height="230" rx="10" fill="#030712" stroke="#1e293b" stroke-width="1"/>
+      
+      <!-- Script Header Tag -->
+      <text x="12" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#38bdf8" letter-spacing="0.5">UGC HOOK GENERATOR</text>
+      
+      <!-- Dynamic Script Lines -->
+      <rect x="12" y="35" width="190" height="6" rx="3" fill="#1e293b"/>
+      <rect x="12" y="35" width="140" height="6" rx="3" fill="url(#grad-cyan-fuchsia)"/>
+      
+      <rect x="12" y="48" width="190" height="6" rx="3" fill="#1e293b"/>
+      <rect x="12" y="48" width="95" height="6" rx="3" fill="url(#grad-cyan-fuchsia)"/>
+
+      <rect x="12" y="61" width="190" height="6" rx="3" fill="#1e293b"/>
+      <rect x="12" y="61" width="160" height="6" rx="3" fill="url(#grad-cyan-fuchsia)"/>
+
+      <!-- Audio Waveform Visualizer Section -->
+      <rect x="12" y="80" width="191" height="65" rx="6" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+      <text x="20" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#64748b">VOICE WAVESTREAM (NEURAL TTS)</text>
+      
+      <!-- Equalizer Bars -->
+      <g transform="translate(20, 132)">
+        <rect x="0" y="-30" width="3" height="30" rx="1.5" fill="#06b6d4"/>
+        <rect x="5" y="-18" width="3" height="18" rx="1.5" fill="#06b6d4"/>
+        <rect x="10" y="-40" width="3" height="40" rx="1.5" fill="#38bdf8"/>
+        <rect x="15" y="-25" width="3" height="25" rx="1.5" fill="#38bdf8"/>
+        <rect x="20" y="-12" width="3" height="12" rx="1.5" fill="#8b5cf6"/>
+        <rect x="25" y="-35" width="3" height="35" rx="1.5" fill="#8b5cf6"/>
+        <rect x="30" y="-48" width="3" height="48" rx="1.5" fill="#d946ef"/>
+        <rect x="35" y="-28" width="3" height="28" rx="1.5" fill="#d946ef"/>
+        <rect x="40" y="-15" width="3" height="15" rx="1.5" fill="#06b6d4"/>
+        <rect x="45" y="-38" width="3" height="38" rx="1.5" fill="#06b6d4"/>
+        <rect x="50" y="-22" width="3" height="22" rx="1.5" fill="#38bdf8"/>
+        <rect x="55" y="-44" width="3" height="44" rx="1.5" fill="#38bdf8"/>
+        <rect x="60" y="-30" width="3" height="30" rx="1.5" fill="#8b5cf6"/>
+        <rect x="65" y="-18" width="3" height="18" rx="1.5" fill="#8b5cf6"/>
+        <rect x="70" y="-36" width="3" height="36" rx="1.5" fill="#d946ef"/>
+        <rect x="75" y="-42" width="3" height="42" rx="1.5" fill="#d946ef"/>
+        <rect x="80" y="-20" width="3" height="20" rx="1.5" fill="#06b6d4"/>
+        <rect x="85" y="-10" width="3" height="10" rx="1.5" fill="#06b6d4"/>
+        <rect x="90" y="-32" width="3" height="32" rx="1.5" fill="#38bdf8"/>
+        <rect x="95" y="-25" width="3" height="25" rx="1.5" fill="#38bdf8"/>
+        <rect x="100" y="-38" width="3" height="38" rx="1.5" fill="#8b5cf6"/>
+        <rect x="105" y="-14" width="3" height="14" rx="1.5" fill="#8b5cf6"/>
+        <rect x="110" y="-29" width="3" height="29" rx="1.5" fill="#d946ef"/>
+        <rect x="115" y="-45" width="3" height="45" rx="1.5" fill="#d946ef"/>
+        <rect x="120" y="-33" width="3" height="33" rx="1.5" fill="#06b6d4"/>
+        <rect x="125" y="-18" width="3" height="18" rx="1.5" fill="#06b6d4"/>
+        <rect x="130" y="-26" width="3" height="26" rx="1.5" fill="#38bdf8"/>
+        <rect x="135" y="-40" width="3" height="40" rx="1.5" fill="#38bdf8"/>
+        <rect x="140" y="-15" width="3" height="15" rx="1.5" fill="#8b5cf6"/>
+        <rect x="145" y="-30" width="3" height="30" rx="1.5" fill="#d946ef"/>
+        <rect x="150" y="-22" width="3" height="22" rx="1.5" fill="#d946ef"/>
+        <rect x="155" y="-8" width="3" height="8" rx="1.5" fill="#06b6d4"/>
+        <rect x="160" y="-18" width="3" height="18" rx="1.5" fill="#06b6d4"/>
+        <rect x="165" y="-4" width="3" height="4" rx="1.5" fill="#38bdf8"/>
+      </g>
+
+      <!-- AI Prompt Tokens / Attributes Tag Group -->
+      <g transform="translate(12, 155)">
+        <rect x="0" y="0" width="90" height="20" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+        <text x="45" y="13" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="600" fill="#38bdf8" text-anchor="middle">TONE: VIRAL AD</text>
+
+        <rect x="96" y="0" width="95" height="20" rx="10" fill="#1e293b" stroke="#d946ef" stroke-opacity="0.3"/>
+        <text x="143.5" y="13" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="600" fill="#d946ef" text-anchor="middle">PACING: FAST (1.2x)</text>
+
+        <rect x="0" y="26" width="191" height="38" rx="6" fill="#06b6d4" fill-opacity="0.08" stroke="#06b6d4" stroke-opacity="0.3"/>
+        <text x="10" y="41" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#06b6d4">AUTOMATED VARIATIONS</text>
+        <text x="10" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#ffffff">Generating 50+ Ad Hooks &amp; CTAs...</text>
+      </g>
+    </g>
+
+    <!-- BOTTOM TIMELINE MULTI-TRACK EDITOR -->
+    <g transform="translate(60, 460)">
+      <rect x="0" y="0" width="560" height="100" rx="12" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1.5"/>
+      
+      <!-- Track Controls / Labels -->
+      <text x="16" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">MULTI-TRACK TIMELINE</text>
+      
+      <!-- Track 1: AI Avatar Video Track -->
+      <rect x="100" y="12" width="444" height="16" rx="4" fill="#0f172a" stroke="#1e293b"/>
+      <rect x="100" y="12" width="180" height="16" rx="4" fill="#06b6d4" fill-opacity="0.6"/>
+      <rect x="284" y="12" width="140" height="16" rx="4" fill="#38bdf8" fill-opacity="0.6"/>
+      <rect x="428" y="12" width="116" height="16" rx="4" fill="#06b6d4" fill-opacity="0.4"/>
+      <text x="18" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#38bdf8">TRACK 01: VISUAL</text>
+
+      <!-- Track 2: Audio & TTS Hook Track -->
+      <rect x="100" y="34" width="444" height="16" rx="4" fill="#0f172a" stroke="#1e293b"/>
+      <rect x="100" y="34" width="120" height="16" rx="4" fill="#d946ef" fill-opacity="0.7"/>
+      <rect x="224" y="34" width="210" height="16" rx="4" fill="#8b5cf6" fill-opacity="0.7"/>
+      <rect x="438" y="34" width="106" height="16" rx="4" fill="#d946ef" fill-opacity="0.5"/>
+      <text x="18" y="47" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#d946ef">TRACK 02: AUDIO</text>
+
+      <!-- Track 3: B-Roll & Captions -->
+      <rect x="100" y="56" width="444" height="16" rx="4" fill="#0f172a" stroke="#1e293b"/>
+      <rect x="130" y="56" width="90" height="16" rx="4" fill="#10b981" fill-opacity="0.6"/>
+      <rect x="240" y="56" width="160" height="16" rx="4" fill="#10b981" fill-opacity="0.6"/>
+      <rect x="410" y="56" width="90" height="16" rx="4" fill="#10b981" fill-opacity="0.6"/>
+      <text x="18" y="69" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#10b981">TRACK 03: CAPTION</text>
+
+      <!-- Timeline Scrubber / Playhead -->
+      <line x1="260" y1="5" x2="260" y2="80" stroke="#f43f5e" stroke-width="2" filter="url(#soft-glow)"/>
+      <polygon points="255,5 265,5 260,12" fill="#f43f5e"/>
+      <rect x="238" y="80" width="44" height="14" rx="3" fill="#f43f5e"/>
+      <text x="260" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="800" fill="#ffffff" text-anchor="middle">00:04.2</text>
+    </g>
+
+    <!-- FLOATING HIGH-PERFORMANCE UGC AD VARIANT CARDS (3D Layered Overlay) -->
+    
+    <!-- Floating Card 1: Top Right (ROAS Metrics) -->
+    <g transform="translate(480, -20)" filter="url(#shadow)">
+      <rect x="0" y="0" width="180" height="110" rx="12" fill="#0c1322" fill-opacity="0.9" stroke="#06b6d4" stroke-width="1.5"/>
+      <!-- Glowing dot -->
+      <circle cx="20" cy="22" r="4" fill="#10b981" filter="url(#soft-glow)"/>
+      <text x="32" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#ffffff">VARIANT #04 • HIGH CTR</text>
+      
+      <text x="20" y="55" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900" fill="url(#grad-text-hero)">+412%</text>
+      <text x="20" y="72" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#38bdf8">ROAS SCALE INDEX</text>
+      
+      <path d="M 110 75 Q 130 45, 160 35" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+      <polyline points="152,35 160,35 160,43" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+      
+      <rect x="20" y="84" width="140" height="14" rx="4" fill="#06b6d4" fill-opacity="0.15"/>
+      <text x="90" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#06b6d4" text-anchor="middle">TIKTOK &amp; META READY</text>
+    </g>
+
+    <!-- Floating Card 2: Bottom Right (Ad Scale Velocity) -->
+    <g transform="translate(520, 310)" filter="url(#shadow)">
+      <rect x="0" y="0" width="170" height="95" rx="12" fill="#0c1322" fill-opacity="0.9" stroke="#d946ef" stroke-width="1.5"/>
+      <circle cx="20" cy="20" r="4" fill="#d946ef" filter="url(#soft-glow)"/>
+      <text x="32" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#ffffff">BATCH GENERATION</text>
+
+      <text x="20" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="900" fill="#ffffff">100 ADS</text>
+      <text x="108" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#d946ef">/ MIN</text>
+      <text x="20" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="600" fill="#94a3b8">Zero Actor Costs • Instant UGC</text>
+
+      <rect x="20" y="74" width="130" height="4" rx="2" fill="#1e293b"/>
+      <rect x="20" y="74" width="105" height="4" rx="2" fill="url(#grad-fuchsia-violet)"/>
+    </g>
+
+    <!-- CONNECTING ENERGY ARCS / DATA SPLINES -->
+    <path d="M 315 200 C 420 150, 430 40, 480 30" fill="none" stroke="url(#grad-cyan-fuchsia)" stroke-width="2" stroke-dasharray="6 3" opacity="0.8"/>
+    <circle cx="480" cy="30" r="4" fill="#06b6d4" filter="url(#soft-glow)"/>
+
+    <path d="M 450 360 C 480 360, 490 350, 520 350" fill="none" stroke="url(#grad-fuchsia-violet)" stroke-width="2" stroke-dasharray="4 2" opacity="0.8"/>
+    <circle cx="520" cy="350" r="4" fill="#d946ef" filter="url(#soft-glow)"/>
+
+  </g>
+
+  <!-- ==================== LEFT SIDE: TYPOGRAPHY & DOSSIER BRANDING ==================== -->
+  <g transform="translate(80, 0)">
+
+    <!-- TOP PILL BADGE -->
+    <g transform="translate(0, 75)">
+      <rect x="0" y="0" width="310" height="30" rx="15" fill="#0f172a" fill-opacity="0.8" stroke="#06b6d4" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle cx="16" cy="15" r="4" fill="#06b6d4" filter="url(#soft-glow)"/>
+      <text x="28" y="19" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+    </g>
+
+    <!-- MAIN BRAND TITLE (ARCADS AI) -->
+    <g transform="translate(0, 165)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="900" fill="url(#grad-text-hero)" letter-spacing="-1" filter="url(#shadow)">ARCADS AI</text>
+    </g>
+
+    <!-- CATEGORY & INVESTIGATION SUBTITLE -->
+    <g transform="translate(0, 205)">
+      <rect x="0" y="0" width="90" height="22" rx="4" fill="#d946ef" fill-opacity="0.15" stroke="#d946ef" stroke-opacity="0.4"/>
+      <text x="45" y="15" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#d946ef" letter-spacing="1" text-anchor="middle">AI VIDEO</text>
+
+      <rect x="98" y="0" width="165" height="22" rx="4" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4"/>
+      <text x="180.5" y="15" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#06b6d4" letter-spacing="1" text-anchor="middle">UGC AD ENGINE 2026</text>
+    </g>
+
+    <!-- INVESTIGATION TITLE DEEP-DIVE -->
+    <g transform="translate(0, 260)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9" letter-spacing="-0.2" width="420">
+        <tspan x="0" dy="0">The Genesis of AI-Driven UGC Ad Creation</tspan>
+        <tspan x="0" dy="28" fill="#94a3b8" font-size="16" font-weight="500">And the Hands-on Guide to Performance</tspan>
+        <tspan x="0" dy="24" fill="#94a3b8" font-size="16" font-weight="500">Scale in High-Velocity Growth Markets</tspan>
+      </text>
+    </g>
+
+    <!-- ARCHITECTURAL METRICS / KEY FEATURES CARD -->
+    <g transform="translate(0, 350)" filter="url(#shadow)">
+      <rect x="0" y="0" width="430" height="200" rx="14" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1.2"/>
+      
+      <!-- Feature Item 1 -->
+      <g transform="translate(20, 24)">
+        <rect x="0" y="0" width="36" height="36" rx="8" fill="#06b6d4" fill-opacity="0.12" stroke="#06b6d4" stroke-opacity="0.3"/>
+        <path d="M 12 18 L 16 22 L 24 14" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+        <text x="48" y="15" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#ffffff">SYNTHETIC UGC ACTOR PIPELINE</text>
+        <text x="48" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#94a3b8">Hyper-realistic human facial motion &amp; lip-sync</text>
+      </g>
+
+      <line x1="20" y1="76" x2="410" y2="76" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Feature Item 2 -->
+      <g transform="translate(20, 88)">
+        <rect x="0" y="0" width="36" height="36" rx="8" fill="#d946ef" fill-opacity="0.12" stroke="#d946ef" stroke-opacity="0.3"/>
+        <polygon points="15,12 25,18 15,24" fill="none" stroke="#d946ef" stroke-width="2"/>
+        <text x="48" y="15" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#ffffff">DYNAMIC HOOK &amp; SCRIPT VARIATION</text>
+        <text x="48" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#94a3b8">Automated A/B creative testing at scale</text>
+      </g>
+
+      <line x1="20" y1="140" x2="410" y2="140" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Feature Item 3 -->
+      <g transform="translate(20, 152)">
+        <rect x="0" y="0" width="36" height="36" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.3"/>
+        <path d="M 12 24 L 18 14 L 24 18 L 28 12" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+        <text x="48" y="15" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#ffffff">ENTERPRISE PERFORMANCE SCALE</text>
+        <text x="48" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#94a3b8">+300% ROAS velocity across TikTok &amp; Meta</text>
+      </g>
+    </g>
+
+    <!-- AUTHOR / OFFICIAL DOSSIER FOOTER -->
+    <g transform="translate(0, 575)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748b" letter-spacing="1.5">HELIATECH ARCHITECTURE LABS // OFFICIAL REPORT 2026</text>
+      <circle cx="360" cy="-3" r="3" fill="#06b6d4"/>
+    </g>
+
+  </g>
+
+  <!-- CORNER TECHNICAL ACCENTS & BORDERS -->
+  <g stroke="#38bdf8" stroke-width="1" opacity="0.4">
+    <!-- Top Left Corner -->
+    <path d="M 20 40 L 20 20 L 40 20" fill="none"/>
+    <!-- Top Right Corner -->
+    <path d="M 1160 20 L 1180 20 L 1180 40" fill="none"/>
+    <!-- Bottom Left Corner -->
+    <path d="M 20 590 L 20 610 L 40 610" fill="none"/>
+    <!-- Bottom Right Corner -->
+    <path d="M 1160 610 L 1180 610 L 1180 590" fill="none"/>
+  </g>
+</svg>

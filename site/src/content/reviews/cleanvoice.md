@@ -6,7 +6,7 @@ tagline: Autonomous AI audio editing that eliminates filler words, stutters, and
 category: Audio/Podcasting
 rating: 4.5
 website_url: https://cleanvoice.ai
-affiliate_url: https://cleanvoice.ai
+affiliate_url: "https://cleanvoice.ai?via=heliatech"
 summary: Cleanvoice is an algorithmic audio post-production platform engineered to
   automate tedious spoken-word editing. The tool automatically detects and eliminates
   filler words, mouth clicks, hesitations, and background noise across 30+ languages,

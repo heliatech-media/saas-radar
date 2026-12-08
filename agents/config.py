@@ -108,7 +108,7 @@ AFFILIATE_MAP = {
     "airtable": "https://airtable.com/?ref=heliatech",
     "apollo-io": "https://www.apollo.io/?ref=heliatech",
     "beehiiv": "https://www.beehiiv.com/?via=heliatech",
-    "brevo": "https://brevo.pxf.io/heliatech",
+    "brevo": "https://www.brevo.com/?via=heliatech",
     "castmagic": "https://castmagic.io/?via=heliatech",
     "clickup": "https://clickup.com/?fpr=heliatech",
     "cursor": "https://www.cursor.com/?via=heliatech",
@@ -178,7 +178,7 @@ AFFILIATE_MAP = {
     "senja": "https://senja.io/?via=heliatech",
     "videoask": "https://www.videoask.com/?via=heliatech",
     "minvo": "https://minvo.pro/?via=heliatech",
-    "capcut-pro": "https://capcut.pxf.io/heliatech",
+    "capcut-pro": "https://capcut.sjv.io/heliatech",
     "capcut": "https://www.capcut.com",
     "invideo-ai": "https://invideo.io/?fpr=heliatech",
     "loops": "https://loops.so/?fp_ref=heliatech",
@@ -229,7 +229,8 @@ AFFILIATE_MAP = {
     "vizard-ai": "https://vizard.ai/?via=heliatech",
     "deepbrain-ai": "https://www.deepbrain.io/?via=heliatech",
     "elai-io": "https://elai.io/?via=heliatech",
-    "motion": "https://www.usemotion.com/?via=heliatech"
+    "motion": "https://www.usemotion.com/?via=heliatech",
+    "cleanvoice": "https://cleanvoice.ai?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

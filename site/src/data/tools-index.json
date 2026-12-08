@@ -44,6 +44,16 @@
     "commission_rate": "20% recurring for up to 12 months"
   },
   {
+    "name": "Arcads AI",
+    "slug": "arcads-ai",
+    "tagline": "Transform raw text scripts into high-converting UGC video ads featuring hyper-realistic AI actors.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$59/mo",
+    "best_for": "E-commerce performance marketers, media buyers, DTC brands, and growth agencies producing high-volume UGC ad creatives for TikTok, Meta, and YouTube.",
+    "affiliate_url": "https://www.arcads.ai"
+  },
+  {
     "name": "AudioPen",
     "slug": "audiopen",
     "tagline": "Transform messy, unscripted voice notes into clear, structured prose instantly.",
@@ -105,8 +115,8 @@
     "rating": 4.5,
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
-    "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "€5 per free account signup + €100 per paid subscription"
+    "affiliate_url": "https://www.brevo.com/?via=heliatech",
+    "commission_rate": "€5 per free signup + €100 per paid subscription"
   },
   {
     "name": "Cal.com",
@@ -128,7 +138,7 @@
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
     "affiliate_url": "https://www.capcut.com",
-    "commission_rate": "20% per sale"
+    "commission_rate": "Up to 30% per sale"
   },
   {
     "name": "Capsho",
@@ -192,7 +202,8 @@
     "rating": 4.5,
     "starting_price": "$10",
     "best_for": "Podcast producers, corporate communications teams, online course creators, and media agencies handling heavy spoken-word content volumes.",
-    "affiliate_url": "https://cleanvoice.ai"
+    "affiliate_url": "https://cleanvoice.ai?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Cleanvoice AI",
