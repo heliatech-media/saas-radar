@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "updated_at": "2026-12-09T00:37:04Z",
+  "updated_at": "2026-12-09T22:16:00Z",
   "campaign": "Wave 1 & 2 - Thursday Radar & Trending Vertical Sponsors",
   "leads": [
     {
@@ -339,17 +339,18 @@
       "category": "No-Code Client Portals",
       "repo_slug": null,
       "review_url": "https://heliatech.online/reviews/softr/",
-      "contact_person": "Softr Partnerships Team",
-      "role": "Corporate & Partnerships",
-      "email": "contact@softr.io",
+      "contact_person": "Boris Murdjev",
+      "role": "Partnerships",
+      "email": "boris.murdjev@softr.io",
       "target_format": "The Thursday Radar Solo Sponsor ($250)",
-      "status": "Contacted",
+      "status": "Warm Referral Contacted",
       "date_contacted": "2026-12-09",
       "follow_up_date": "2026-12-12",
       "invoice_id": null,
       "amount": 250,
-      "notes": "Softr review live; verified contact@softr.io.",
-      "resend_id": "01a2583b-7b7a-70eb-9f06-0036e1875e56"
+      "notes": "Aramayis (support@softr.io) replied 2026-12-09 referring Boris Murdjev (boris.murdjev@softr.io).",
+      "resend_id": "01a2583b-7b7a-70eb-9f06-0036e1875e56",
+      "referral_resend_id": "01a25ce0-b1f1-7283-8d97-63119e47be0a"
     }
   ]
 }

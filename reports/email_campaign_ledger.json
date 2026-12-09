@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-01T02:09:31.611795",
-  "total_sent": 180,
+  "total_sent": 181,
   "dispatches": [
     {
       "type": "sponsor_outreach_followup_media_kit",
@@ -278,6 +278,15 @@
       "subject": "Softr review + HeliaTech Thursday Radar sponsorship",
       "dispatched_at": "2026-12-09T00:37:03.675383+00:00",
       "resend_id": "01a2583b-7b7a-70eb-9f06-0036e1875e56"
+    },
+    {
+      "type": "sponsor_warm_referral",
+      "brand": "Softr",
+      "recipient": "boris.murdjev@softr.io",
+      "from": "partnership@heliatech.online",
+      "subject": "Softr x HeliaTech partnership (Aramayis referred me)",
+      "dispatched_at": "2026-12-09T22:16:01.009353+00:00",
+      "resend_id": "01a25ce0-b1f1-7283-8d97-63119e47be0a"
     }
   ],
   "active_campaigns": {
