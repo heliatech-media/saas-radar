@@ -5,7 +5,7 @@ tagline: No-code web scraping and monitoring bots built in minutes.
 category: Automation & Web Data Extraction
 rating: 4.5
 website_url: https://www.browse.ai
-affiliate_url: https://www.browse.ai
+affiliate_url: "https://www.browse.ai/?fpr=heliatech"
 summary: Browse AI allows growth, sales, and product teams to extract data from any
   web page and turn it into structured API endpoints or auto-updating spreadsheets.
   Using a point-and-click browser extension, users can train custom scraping bots
@@ -147,7 +147,7 @@ Browse AI allows growth, sales, and product teams to extract data from any web p
 ### Pros
 - Zero-code browser extension workflow trains custom bots by clicking screen elements.
 - Automatic handling of pagination, anti-bot captcha bypass, and dynamic JS rendering.
-- Out-of-the-box native integrations with Google Sheets, Airtable, Zapier, and webhooks.
+- Out-of-the-box native integrations with Google Sheets, [Airtable](/reviews/airtable), [Zapier](/reviews/zapier), and webhooks.
 - Pre-built robot templates for popular platforms like LinkedIn, Zillow, and ProductHunt.
 - Autonomous background monitoring with scheduled runs and threshold-triggered alerts.
 

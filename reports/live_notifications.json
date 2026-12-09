@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-09 19:48:38",
+    "title": "Cycle Autonome #TweetHunter",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TweetHunter) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-09 19:46:27",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `power-automate, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-09 19:45:20",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TweetHunter: The Engine Behind X Audience Scaling and the 15-Minute Monetization Masterclass",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TweetHunter: The Engine Behind X Audience Scaling and the 15-Minute Monetization Masterclass\n• **Catégorie :** Social Media & Audience Growth\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tweethunter-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/tweethunter-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-09 19:44:05",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : TweetHunter",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TweetHunter\n• **Catégorie :** Social Media & Audience Growth\n• **Note globale :** 4.5/10\n• **Cible idéale :** Solopreneurs, founders, B2B creators, and growth agencies scaling X accounts for monetization and lead capture.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/tweethunter/"
+  },
+  {
     "timestamp": "2026-12-09 03:14:35",
     "title": "Cycle Autonome #Browse AI",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
-  },
-  {
-    "timestamp": "2026-12-03 01:28:59",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Fireflies.ai",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Fireflies.ai\n• **Catégorie :** Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** Sales teams, revenue operations, and cross-functional remote teams seeking automated meeting capture and CRM enrichment.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/fireflies-ai/"
-  },
-  {
-    "timestamp": "2026-12-02 00:51:07",
-    "title": "Cycle Autonome #FeedHive",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FeedHive) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-02 00:49:20",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-02 00:48:02",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling\n• **Catégorie :** Social Media Management\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/feedhive-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/feedhive-evolution-guide-2026/"
   }
 ]

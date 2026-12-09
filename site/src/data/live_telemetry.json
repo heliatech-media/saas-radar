@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-09 03:08:08 UTC",
+  "last_updated": "2026-12-09 19:46:03 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 134,
-    "total_published_investigations": 319,
-    "reviews_audited": 134,
-    "masterclasses_and_duels": 185,
+    "total_monetized_tools": 135,
+    "total_published_investigations": 321,
+    "reviews_audited": 135,
+    "masterclasses_and_duels": 186,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$46,900 USD",
+    "projected_monthly_mrr": "$47,250 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -125,6 +125,11 @@
     {
       "slug": "brevo",
       "destination": "https://www.brevo.com/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "browse-ai",
+      "destination": "https://www.browse.ai/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -745,38 +750,38 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-02 00:51:07",
-      "title": "Cycle Autonome #FeedHive",
+      "timestamp": "2026-12-04 03:46:12",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Vizard.ai",
+      "category": "REVIEW",
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Vizard.ai\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Podcasters, B2B content marketers, media agencies, and corporate communications teams repurposing webinars into vertical short clips.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/vizard-ai/"
+    },
+    {
+      "timestamp": "2026-12-03 01:50:31",
+      "title": "Cycle Autonome #Fireflies.ai",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FeedHive) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Fireflies.ai) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-02 00:49:20",
+      "timestamp": "2026-12-03 01:42:34",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-02 00:48:02",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling\n• **Catégorie :** Social Media Management\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/feedhive-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/feedhive-evolution-guide-2026/"
-    },
-    {
-      "timestamp": "2026-12-02 00:46:09",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : FeedHive",
+      "timestamp": "2026-12-03 01:28:59",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Fireflies.ai",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** FeedHive\n• **Catégorie :** Social Media Management\n• **Note globale :** 4.6/10\n• **Cible idéale :** Content agencies, SaaS founders, remote marketing teams, and creators managing high-volume, multi-channel social strategies.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/feedhive/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Fireflies.ai\n• **Catégorie :** Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** Sales teams, revenue operations, and cross-functional remote teams seeking automated meeting capture and CRM enrichment.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/fireflies-ai/"
     },
     {
-      "timestamp": "2026-12-01 05:31:23",
-      "title": "Cycle Autonome #Screen.so",
+      "timestamp": "2026-12-02 00:51:07",
+      "title": "Cycle Autonome #FeedHive",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Screen.so) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FeedHive) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]

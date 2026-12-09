@@ -231,7 +231,8 @@ AFFILIATE_MAP = {
     "elai-io": "https://elai.io/?via=heliatech",
     "motion": "https://www.usemotion.com/?via=heliatech",
     "cleanvoice": "https://cleanvoice.ai?via=heliatech",
-    "arcads-ai": "https://www.arcads.ai/?via=heliatech"
+    "arcads-ai": "https://www.arcads.ai/?via=heliatech",
+    "browse-ai": "https://www.browse.ai/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

@@ -127,7 +127,8 @@
     "rating": 4.5,
     "starting_price": "$48/mo",
     "best_for": "Growth marketers, sales intelligence operators, e-commerce managers, and non-technical founders needing automated web data pipelines.",
-    "affiliate_url": "https://www.browse.ai"
+    "affiliate_url": "https://www.browse.ai/?fpr=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Cal.com",
@@ -1253,6 +1254,16 @@
     "starting_price": "$19/mo",
     "best_for": "B2B brands, agencies, and professional podcasters managing multiple shows or internal team feeds.",
     "affiliate_url": "https://transistor.fm/?via=heliatech"
+  },
+  {
+    "name": "TweetHunter",
+    "slug": "tweethunter",
+    "tagline": "AI-driven X growth engine for audience building and automated monetization.",
+    "category": "Social Media & Audience Growth",
+    "rating": 4.5,
+    "starting_price": "$49/mo",
+    "best_for": "Solopreneurs, founders, B2B creators, and growth agencies scaling X accounts for monetization and lead capture.",
+    "affiliate_url": "https://tweethunter.io/?via=helia"
   },
   {
     "name": "Typeform",
