@@ -6,7 +6,7 @@ tagline: Transform raw text scripts into high-converting UGC video ads featuring
 category: AI Video
 rating: 4.4
 website_url: https://www.arcads.ai
-affiliate_url: https://www.arcads.ai
+affiliate_url: "https://www.arcads.ai/?via=heliatech"
 summary: Arcads AI is an AI video generation platform specifically engineered for
   performance marketers and e-commerce brands looking to scale UGC ad variations rapidly.
   By converting text scripts into video footage of realistic digital avatars with

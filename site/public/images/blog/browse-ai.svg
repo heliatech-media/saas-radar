@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#050914" />
+    </linearGradient>
+
+    <!-- Radial Ambient Lights -->
+    <radialGradient id="ambient-cyan" cx="75%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambient-violet" cx="90%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambient-fuchsia" cx="20%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- UI & Accent Gradients -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#e0f2fe" />
+      <stop offset="70%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="accent-cyan-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="plate-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="plate-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.04" />
+    </linearGradient>
+
+    <!-- Beam & Data Stream Gradients -->
+    <linearGradient id="stream-cyan" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="1" />
+    </linearGradient>
+
+    <linearGradient id="stream-fuchsia" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.1" />
+      <stop offset="70%" stop-color="#d946ef" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+
+    <!-- Pattern Background -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4" />
+      <circle cx="40" cy="0" r="1" fill="#38bdf8" fill-opacity="0.3" />
+    </pattern>
+
+    <pattern id="dot-matrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#64748b" fill-opacity="0.25" />
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="glow-heavy" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-subtle" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Background Layer -->
+  <rect width="1200" height="630" fill="url(#bg-base)" />
+  <rect width="1200" height="630" fill="url(#grid-pattern)" />
+  
+  <!-- Ambient Glow Orbs -->
+  <circle cx="850" cy="280" r="450" fill="url(#ambient-cyan)" />
+  <circle cx="1000" cy="150" r="350" fill="url(#ambient-violet)" />
+  <circle cx="250" cy="500" r="400" fill="url(#ambient-fuchsia)" />
+
+  <!-- Technical Overlay Grid / Lines -->
+  <g stroke="#334155" stroke-opacity="0.3" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="630" />
+    <line x1="520" y1="0" x2="520" y2="630" />
+    <line x1="0" y1="560" x2="1200" y2="560" />
+  </g>
+
+  <!-- 2. Left Column Typography & Dossier Info -->
+  <g id="typography-dossier">
+    <!-- Top Pill Badge -->
+    <g transform="translate(80, 75)">
+      <rect width="290" height="30" rx="15" fill="#0f172a" fill-opacity="0.8" stroke="url(#accent-cyan-fuchsia)" stroke-width="1.5" />
+      <circle cx="16" cy="15" r="4" fill="#06b6d4" filter="url(#glow-subtle)" />
+      <circle cx="16" cy="15" r="2" fill="#ffffff" />
+      <text x="30" y="19" font-family="'JetBrains Mono', system-ui, monospace" font-size="11" font-weight="700" fill="#e2e8f0" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+    </g>
+
+    <!-- Main Title Block -->
+    <g transform="translate(80, 175)">
+      <text font-family="'Inter', system-ui, sans-serif" font-size="64" font-weight="900" letter-spacing="-1.5" fill="url(#title-grad)" filter="url(#glow-subtle)">BROWSE AI</text>
+      
+      <!-- Subtitle -->
+      <text y="38" font-family="'JetBrains Mono', system-ui, monospace" font-size="15" font-weight="700" fill="#38bdf8" letter-spacing="3">AUTONOMOUS DATA INTELLIGENCE</text>
+    </g>
+
+    <!-- Tagline & Description -->
+    <g transform="translate(80, 260)">
+      <text font-family="'Inter', system-ui, sans-serif" font-size="20" font-weight="600" fill="#f8fafc" opacity="0.95">
+        <tspan x="0" y="0">The Death of Manual Scraping &amp; The Rise of</tspan>
+        <tspan x="0" y="28" fill="#a855f7">Self-Healing Neural Web Extraction</tspan>
+        <tspan x="360" y="28" fill="#94a3b8" font-size="16" font-weight="400"> (2026)</tspan>
+      </text>
+
+      <text x="0" y="80" font-family="'Inter', system-ui, sans-serif" font-size="14" fill="#94a3b8" width="400" opacity="0.8">
+        <tspan x="0" y="80">Next-gen visual web parsing platforms replace legacy DOM selectors</tspan>
+        <tspan x="0" y="100">with autonomous agentic workflows and zero-maintenance schemas.</tspan>
+      </text>
+    </g>
+
+    <!-- Feature Spec Metrics Cards -->
+    <g transform="translate(80, 420)">
+      <!-- Card 1 -->
+      <rect x="0" y="0" width="130" height="75" rx="8" fill="url(#glass-card-bg)" stroke="url(#glass-card-border)" stroke-width="1" />
+      <text x="14" y="28" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b" font-weight="600">ACCURACY</text>
+      <text x="14" y="52" font-family="'Inter', sans-serif" font-size="22" font-weight="800" fill="#06b6d4">99.9%</text>
+      <text x="86" y="50" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10b981">AUTO</text>
+
+      <!-- Card 2 -->
+      <rect x="145" y="0" width="130" height="75" rx="8" fill="url(#glass-card-bg)" stroke="url(#glass-card-border)" stroke-width="1" />
+      <text x="159" y="28" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b" font-weight="600">MAINTENANCE</text>
+      <text x="159" y="52" font-family="'Inter', sans-serif" font-size="22" font-weight="800" fill="#38bdf8">ZERO</text>
+      <text x="222" y="50" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">DRIFT</text>
+
+      <!-- Card 3 -->
+      <rect x="290" y="0" width="130" height="75" rx="8" fill="url(#glass-card-bg)" stroke="url(#glass-card-border)" stroke-width="1" />
+      <text x="304" y="28" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b" font-weight="600">PARSING</text>
+      <text x="304" y="52" font-family="'Inter', sans-serif" font-size="22" font-weight="800" fill="#d946ef">100x</text>
+      <text x="362" y="50" font-family="'JetBrains Mono', monospace" font-size="10" fill="#d946ef">FASTER</text>
+    </g>
+
+    <!-- Article Metadata Footer -->
+    <g transform="translate(80, 585)">
+      <text font-family="'JetBrains Mono', monospace" font-size="11" fill="#475569">
+        <tspan fill="#06b6d4">SYS_ID:</tspan> HELIA-AI-2026-V4  |  <tspan fill="#8b5cf6">CATEGORY:</tspan> AUTOMATION &amp; DATA ENGINE  |  <tspan fill="#10b981">STATUS:</tspan> VERIFIED
+      </text>
+    </g>
+  </g>
+
+  <!-- 3. Right Column: 3D Isometric Web Scraping & Data Engine Visual -->
+  <g id="hero-graphic_3d" transform="translate(100, 0)">
+    
+    <!-- Base Layer: Tilted Web Page DOM (Unstructured Data Plane) -->
+    <!-- Isometric Center Offset: X=780, Y=380 -->
+    <g id="isometric-dom-plane">
+      <!-- Outer Isometric Glass Plate 1 -->
+      <polygon points="780,480 1020,360 780,240 540,360" fill="url(#plate-grad-1)" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1.5" />
+      <polygon points="780,483 1020,363 780,243 540,363" fill="none" stroke="#06b6d4" stroke-opacity="0.15" stroke-width="1" />
+
+      <!-- Simulated Web Page UI Components on Isometric Plane -->
+      <!-- Web Header -->
+      <polygon points="620,340 700,300 820,360 740,400" fill="#1e293b" fill-opacity="0.6" stroke="#475569" stroke-width="1" />
+      <!-- Search/Input Bar -->
+      <polygon points="720,310 780,280 820,300 760,330" fill="#0f172a" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1" />
+      
+      <!-- Content Grid Items (Unstructured Web Elements) -->
+      <!-- Card 1 (Targeted Element) -->
+      <g id="targeted-element">
+        <polygon points="640,370 700,340 760,370 700,400" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="2" filter="url(#glow-subtle)" />
+        <!-- Corner Targeting Brackets -->
+        <path d="M635,370 L640,367 L645,3725" stroke="#ffffff" stroke-width="2" fill="none" />
+        <path d="M755,370 L760,372 L765,367" stroke="#ffffff" stroke-width="2" fill="none" />
+        <path d="M700,405 L700,398" stroke="#ffffff" stroke-width="2" fill="none" />
+        <!-- Floating Selector Badge -->
+        <g transform="translate(640, 395)">
+          <rect width="110" height="18" rx="4" fill="#06b6d4" filter="url(#glow-subtle)" />
+          <text x="8" y="13" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="800" fill="#030712">AI_SELECT: .product</text>
+        </g>
+      </g>
+
+      <!-- Card 2 -->
+      <polygon points="720,410 780,380 840,410 780,440" fill="#1e293b" fill-opacity="0.4" stroke="#334155" stroke-width="1" />
+      <!-- Card 3 -->
+      <polygon points="780,350 840,320 900,350 840,380" fill="#1e293b" fill-opacity="0.4" stroke="#334155" stroke-width="1" />
+      <!-- Card 4 -->
+      <polygon points="860,390 920,360 980,390 920,420" fill="#1e293b" fill-opacity="0.4" stroke="#334155" stroke-width="1" />
+    </g>
+
+    <!-- Vertical Data Extraction Beams & Neural Streams (Rising from Web Page to AI Engine) -->
+    <g id="data-streams">
+      <!-- Vertical Beams -->
+      <path d="M700,370 L700,220" stroke="url(#stream-cyan)" stroke-width="3" stroke-dasharray="6,4" filter="url(#glow-heavy)" />
+      <path d="M760,330 L760,180" stroke="url(#stream-fuchsia)" stroke-width="2" stroke-dasharray="4,4" />
+      <path d="M840,380 L840,240" stroke="url(#stream-cyan)" stroke-width="1.5" stroke-opacity="0.6" />
+
+      <!-- Light Particles on Streams -->
+      <circle cx="700" cy="300" r="4" fill="#ffffff" filter="url(#glow-heavy)" />
+      <circle cx="700" cy="240" r="3" fill="#38bdf8" />
+      <circle cx="760" cy="230" r="3.5" fill="#d946ef" filter="url(#glow-subtle)" />
+      <circle cx="840" cy="290" r="2" fill="#06b6d4" />
+    </g>
+
+    <!-- Middle Layer: Neural DOM Processing Node Matrix -->
+    <!-- Isometric Center Offset: X=780, Y=220 -->
+    <g id="isometric-ai-engine-plane">
+      <!-- Outer Isometric Glass Plate 2 -->
+      <polygon points="780,320 1020,200 780,80 540,200" fill="url(#plate-grad-2)" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5" />
+
+      <!-- Neural Network Nodes & Connectors -->
+      <g stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.5" fill="none">
+        <line x1="660" y1="210" x2="730" y2="160" />
+        <line x1="730" y1="160" x2="820" y2="190" />
+        <line x1="820" y1="190" x2="900" y2="140" />
+        <line x1="730" y1="160" x2="780" y2="230" />
+        <line x1="780" y1="230" x2="880" y2="210" />
+      </g>
+
+      <!-- Processing Nodes (Isometric Circles/Cylinders) -->
+      <!-- Core Node -->
+      <g transform="translate(730, 160)">
+        <ellipse cx="0" cy="0" rx="16" ry="9" fill="#8b5cf6" filter="url(#glow-heavy)" opacity="0.8" />
+        <ellipse cx="0" cy="-2" rx="10" ry="5" fill="#ffffff" />
+        <text x="20" y="-5" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#a855f7">DOM_AST_PARSER</text>
+      </g>
+
+      <!-- Sub Node 1 -->
+      <g transform="translate(660, 210)">
+        <ellipse cx="0" cy="0" rx="10" ry="6" fill="#06b6d4" filter="url(#glow-subtle)" />
+        <ellipse cx="0" cy="-1" rx="5" ry="3" fill="#ffffff" />
+      </g>
+
+      <!-- Sub Node 2 -->
+      <g transform="translate(820, 190)">
+        <ellipse cx="0" cy="0" rx="12" ry="7" fill="#d946ef" filter="url(#glow-subtle)" />
+        <ellipse cx="0" cy="-1" rx="6" ry="3" fill="#ffffff" />
+        <text x="-30" y="20" font-family="'JetBrains Mono', monospace" font-size="9" fill="#e2e8f0">VISION_MODEL</text>
+      </g>
+
+      <!-- Sub Node 3 -->
+      <g transform="translate(900, 140)">
+        <ellipse cx="0" cy="0" rx="8" ry="5" fill="#38bdf8" />
+      </g>
+    </g>
+
+    <!-- Top Overlay: Structured Output Code / API HUD (Glassmorphism Window) -->
+    <g id="code-hud-window" transform="translate(730, 60)">
+      <!-- Drop Shadow Panel -->
+      <rect x="0" y="0" width="340" height="210" rx="12" fill="#030712" fill-opacity="0.85" stroke="url(#glass-card-border)" stroke-width="1.5" filter="url(#glow-heavy)" />
+      
+      <!-- Top Window Header Bar -->
+      <path d="M 0 12 A 12 12 0 0 1 12 0 L 328 0 A 12 12 0 0 1 340 12 L 340 32 L 0 32 Z" fill="#0f172a" fill-opacity="0.9" />
+      <line x1="0" y1="32" x2="340" y2="32" stroke="#1e293b" stroke-width="1" />
+      
+      <!-- Window Controls (Red, Yellow, Green Dots) -->
+      <circle cx="16" cy="16" r="4" fill="#ef4444" />
+      <circle cx="28" cy="16" r="4" fill="#f59e0b" />
+      <circle cx="40" cy="16" r="4" fill="#10b981" />
+
+      <!-- Window Title -->
+      <text x="60" y="20" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#64748b">autonomous_extractor_v4.ts</text>
+      <rect x="250" y="8" width="75" height="16" rx="4" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4" />
+      <text x="257" y="19" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#06b6d4">LIVE STREAM</text>
+
+      <!-- Code Snippet Body (Syntax Highlighted) -->
+      <g transform="translate(16, 50)" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="0.2">
+        <text y="0" fill="#64748b">// Zero DOM-drift autonomous engine</text>
+        <text y="20">
+          <tspan fill="#d946ef">const</tspan> <tspan fill="#38bdf8">browseAI</tspan> = <tspan fill="#8b5cf6">new</tspan> <tspan fill="#f59e0b">NeuralExtractor</tspan>();
+        </text>
+        <text y="40">
+          <tspan fill="#d946ef">await</tspan> browseAI.<tspan fill="#06b6d4">bindUrl</tspan>(<tspan fill="#10b981">"https://..."</tspan>);
+        </text>
+        <text y="68" fill="#64748b">// Autonomous Schema Synthesis</text>
+        <text y="88">
+          <tspan fill="#d946ef">const</tspan> dataset = <tspan fill="#d946ef">await</tspan> browseAI.<tspan fill="#06b6d4">extract</tspan>({
+        </text>
+        <text y="108" x="12">
+          <tspan fill="#e2e8f0">target:</tspan> <tspan fill="#10b981">".product-card"</tspan>,
+        </text>
+        <text y="128" x="12">
+          <tspan fill="#e2e8f0">resilience:</tspan> <tspan fill="#f59e0b">1.00</tspan> <tspan fill="#64748b">/* Auto-Heal */</tspan>
+        </text>
+        <text y="148">
+          });
+        </text>
+      </g>
+
+      <!-- Bottom Status Pill inside Window -->
+      <g transform="translate(16, 175)">
+        <rect width="308" height="22" rx="4" fill="#090d16" stroke="#1e293b" stroke-width="1" />
+        <circle cx="10" cy="11" r="3" fill="#10b981" filter="url(#glow-subtle)" />
+        <text x="20" y="15" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">STATUS: <tspan fill="#10b981" font-weight="700">EXTRACTING DATA (2,840 rec/s)</tspan></text>
+      </g>
+    </g>
+
+    <!-- Floating Data Cubes / Vector Embeddings Objects -->
+    <!-- 3D Cube 1 (Top Left Floating) -->
+    <g transform="translate(560, 110)">
+      <!-- Cube Top -->
+      <polygon points="30,0 60,15 30,30 0,15" fill="#38bdf8" fill-opacity="0.8" />
+      <!-- Cube Left -->
+      <polygon points="0,15 30,30 30,65 0,50" fill="#0284c7" fill-opacity="0.8" />
+      <!-- Cube Right -->
+      <polygon points="30,30 60,15 60,50 30,65" fill="#0369a1" fill-opacity="0.8" />
+    </g>
+
+    <!-- 3D Cube 2 (Small Fuchsia Accent Bottom Right) -->
+    <g transform="translate(980, 320)" filter="url(#glow-subtle)">
+      <!-- Cube Top -->
+      <polygon points="20,0 40,10 20,20 0,10" fill="#d946ef" fill-opacity="0.9" />
+      <!-- Cube Left -->
+      <polygon points="0,10 20,20 20,40 0,30" fill="#c026d3" fill-opacity="0.9" />
+      <!-- Cube Right -->
+      <polygon points="20,20 40,10 40,30 20,40" fill="#a21caf" fill-opacity="0.9" />
+    </g>
+
+    <!-- Vector Node Connection Line between Floating Cube and Engine -->
+    <path d="M590,140 C620,160 630,200 660,210" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3" stroke-opacity="0.7" fill="none" />
+
+  </g>
+
+  <!-- 4. Frame Decorative Elements & Branding Touches -->
+  <!-- Corner Tech Markers -->
+  <g stroke="#06b6d4" stroke-width="1.5" fill="none" opacity="0.6">
+    <!-- Top-Left Corner -->
+    <path d="M 30 50 L 30 30 L 50 30" />
+    <!-- Top-Right Corner -->
+    <path d="M 1170 50 L 1170 30 L 1150 30" />
+    <!-- Bottom-Left Corner -->
+    <path d="M 30 580 L 30 600 L 50 600" />
+    <!-- Bottom-Right Corner -->
+    <path d="M 1170 580 L 1170 600 L 1150 600" />
+  </g>
+
+  <!-- Subtitle Watermark / Fine Print -->
+  <text x="1170" y="605" font-family="'JetBrains Mono', monospace" font-size="10" fill="#334155" text-anchor="end">BROWSE_AI_FLAGSHIP_INSPECTION_2026.SVG</text>
+</svg>

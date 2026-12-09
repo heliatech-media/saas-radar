@@ -51,7 +51,8 @@
     "rating": 4.4,
     "starting_price": "$59/mo",
     "best_for": "E-commerce performance marketers, media buyers, DTC brands, and growth agencies producing high-volume UGC ad creatives for TikTok, Meta, and YouTube.",
-    "affiliate_url": "https://www.arcads.ai"
+    "affiliate_url": "https://www.arcads.ai/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "AudioPen",
@@ -119,6 +120,16 @@
     "commission_rate": "€5 per free signup + €100 per paid subscription"
   },
   {
+    "name": "Browse AI",
+    "slug": "browse-ai",
+    "tagline": "No-code web scraping and monitoring bots built in minutes.",
+    "category": "Automation & Web Data Extraction",
+    "rating": 4.5,
+    "starting_price": "$48/mo",
+    "best_for": "Growth marketers, sales intelligence operators, e-commerce managers, and non-technical founders needing automated web data pipelines.",
+    "affiliate_url": "https://www.browse.ai"
+  },
+  {
     "name": "Cal.com",
     "slug": "cal-com",
     "tagline": "The open-source infrastructure for scheduling meetings at scale",
@@ -138,7 +149,7 @@
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
     "affiliate_url": "https://www.capcut.com",
-    "commission_rate": "Up to 30% per sale"
+    "commission_rate": "20% per sale"
   },
   {
     "name": "Capsho",
@@ -498,7 +509,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring for up to 1 year or flat fee up to $1,000 per sale"
+    "commission_rate": "30% recurring (up to 1 year)"
   },
   {
     "name": "Hypefury",

@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-08T17:29:55.004462",
+  "last_cycle_timestamp": "2026-12-09T03:06:23.745687",
   "total_heuristics_stored": 93,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,13 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-21T01:55:27.687349",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "Failed HEUR-CONT-02 Cold Opening Mandate with generic intro fluff; omitted the mandatory RCIA equation C_step(n) = C_base * (1 + alpha_bloat)^n + (P_r"
-    },
     {
       "timestamp": "2026-11-21T01:58:04.434128",
       "agent": "SocialGrowthAgent",
@@ -363,6 +356,13 @@
       "domain": "content",
       "score": 58,
       "critique_summary": "Violates HEUR-CONT-02 with a generic fluff opening ('For years, performance marketing teams...'); fails HEUR-CON-08 by lacking normalized unit-economi"
+    },
+    {
+      "timestamp": "2026-12-09T03:06:23.745679",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 62,
+      "critique_summary": "Fails HEUR-CONT-02 (generic fluff opening with zero metrics), HEUR-CONT-01 & HEUR-CON-08 (no concrete pricing tiers, credit math, or normalized $ per "
     }
   ]
 }

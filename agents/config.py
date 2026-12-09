@@ -178,14 +178,14 @@ AFFILIATE_MAP = {
     "senja": "https://senja.io/?via=heliatech",
     "videoask": "https://www.videoask.com/?via=heliatech",
     "minvo": "https://minvo.pro/?via=heliatech",
-    "capcut-pro": "https://capcut.sjv.io/heliatech",
+    "capcut-pro": "https://capcut.pxf.io/heliatech",
     "capcut": "https://www.capcut.com",
     "invideo-ai": "https://invideo.io/?fpr=heliatech",
     "loops": "https://loops.so/?fp_ref=heliatech",
     "invideo": "https://invideo.io/?fpr=heliatech",
     "opusclip": "https://www.opus.pro/?via=heliatech",
     "runway": "https://runwayml.com/?via=heliatech",
-    "hubspot": "https://www.hubspot.com",
+    "hubspot": "https://hubspot.sjv.io/heliatech",
     "close-crm": "https://p.partnerstack.com/close?via=heliatech",
     "clay-com": "https://clay.com/?via=heliatech",
     "surfer-seo": "https://surferseo.com/?via=heliatech",
@@ -230,7 +230,8 @@ AFFILIATE_MAP = {
     "deepbrain-ai": "https://www.deepbrain.io/?via=heliatech",
     "elai-io": "https://elai.io/?via=heliatech",
     "motion": "https://www.usemotion.com/?via=heliatech",
-    "cleanvoice": "https://cleanvoice.ai?via=heliatech"
+    "cleanvoice": "https://cleanvoice.ai?via=heliatech",
+    "arcads-ai": "https://www.arcads.ai/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

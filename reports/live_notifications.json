@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-09 03:14:35",
+    "title": "Cycle Autonome #Browse AI",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Browse AI) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-09 03:08:22",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-09 03:07:18",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Browse AI: The Death of Manual Scraping and the Rise of Autonomous Data Intelligence in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Browse AI: The Death of Manual Scraping and the Rise of Autonomous Data Intelligence in 2026\n• **Catégorie :** Automation & Web Data Extraction\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/browse-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/browse-ai-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-09 03:05:49",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Browse AI",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Browse AI\n• **Catégorie :** Automation & Web Data Extraction\n• **Note globale :** 4.5/10\n• **Cible idéale :** Growth marketers, sales intelligence operators, e-commerce managers, and non-technical founders needing automated web data pipelines.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/browse-ai/"
+  },
+  {
     "timestamp": "2026-12-08 17:39:47",
     "title": "Cycle Autonome #Arcads AI",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** FeedHive: The Genesis of AI-Driven Content Velocity and the 15-Minute Blueprint for Agency Scaling\n• **Catégorie :** Social Media Management\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/feedhive-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/feedhive-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-02 00:46:09",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : FeedHive",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** FeedHive\n• **Catégorie :** Social Media Management\n• **Note globale :** 4.6/10\n• **Cible idéale :** Content agencies, SaaS founders, remote marketing teams, and creators managing high-volume, multi-channel social strategies.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/feedhive/"
-  },
-  {
-    "timestamp": "2026-12-01 05:31:23",
-    "title": "Cycle Autonome #Screen.so",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Screen.so) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-01 05:25:16",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-01 05:24:13",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Screen.so: The Genesis of Multiplayer Pair Programming and the Blueprint for Zero-Latency Engineering Velocity",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Screen.so: The Genesis of Multiplayer Pair Programming and the Blueprint for Zero-Latency Engineering Velocity\n• **Catégorie :** Collaboration Tools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/screen-so-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/screen-so-evolution-guide-2026/"
   }
 ]
