@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "updated_at": "2026-11-19T01:10:00Z",
-  "campaign": "Wave 1 - Pilot Thursday Radar Sponsors",
+  "version": "1.1.0",
+  "updated_at": "2026-12-09T00:25:10Z",
+  "campaign": "Wave 1 & 2 - Thursday Radar & Trending Vertical Sponsors",
   "leads": [
     {
       "id": "lead-001",
@@ -60,12 +60,13 @@
       "role": "Founder",
       "email": "steven@dub.co",
       "target_format": "The Thursday Radar Solo Sponsor ($250)",
-      "status": "Ready to Contact",
-      "date_contacted": null,
-      "follow_up_date": null,
+      "status": "Contacted",
+      "date_contacted": "2026-12-09",
+      "follow_up_date": "2026-12-12",
       "invoice_id": null,
       "amount": 250,
-      "notes": "Focus on custom domains, deep analytics, and developer brand."
+      "notes": "Focus on custom domains, deep analytics, and developer brand.",
+      "resend_id": "01a25830-901f-77dc-ad66-9a4a1c7fd236"
     },
     {
       "id": "lead-005",
@@ -108,12 +109,67 @@
       "role": "Founder",
       "email": "anton@lovable.dev",
       "target_format": "Technical Masterclass & Blueprint ($950)",
-      "status": "Ready to Contact",
-      "date_contacted": null,
-      "follow_up_date": null,
+      "status": "Contacted",
+      "date_contacted": "2026-12-09",
+      "follow_up_date": "2026-12-12",
       "invoice_id": null,
       "amount": 950,
-      "notes": "Case study on fullstack production app building with Supabase integration."
+      "notes": "Case study on fullstack production app building with Supabase integration. Cited in #2 trending post (/blog/bolt-new-vs-lovable-2026-vibe-coding-showdown/).",
+      "resend_id": "01a25830-925e-7076-bfd6-ecc084d0c7fc"
+    },
+    {
+      "id": "lead-008",
+      "company": "Senja.io",
+      "category": "Social Proof & Testimonials",
+      "repo_slug": null,
+      "review_url": "https://heliatech.online/reviews/senja/",
+      "contact_person": "Olly Meakings",
+      "role": "Co-founder",
+      "email": "olly@senja.io",
+      "target_format": "The Thursday Radar Solo Sponsor ($250)",
+      "status": "Contacted",
+      "date_contacted": "2026-12-09",
+      "follow_up_date": "2026-12-12",
+      "invoice_id": null,
+      "amount": 250,
+      "notes": "Founder audience match; verified partner contact olly@senja.io.",
+      "resend_id": "01a25830-94ca-7cd7-8ed8-1da329c2d611"
+    },
+    {
+      "id": "lead-009",
+      "company": "ElevenLabs",
+      "category": "AI Voice & Audio Synthesis",
+      "repo_slug": null,
+      "review_url": "https://heliatech.online/blog/eleven-v4-voice-ai-benchmark/",
+      "contact_person": "ElevenLabs Partnerships & Press Team",
+      "role": "Partnerships / Media",
+      "email": "press@elevenlabs.io",
+      "target_format": "Category Partner Spotlight ($400/mo)",
+      "status": "Contacted",
+      "date_contacted": "2026-12-09",
+      "follow_up_date": "2026-12-12",
+      "invoice_id": null,
+      "amount": 400,
+      "notes": "#1 trending post right now (352 hits on Dec 4-5): /blog/eleven-v4-voice-ai-benchmark/ + /reviews/elevenlabs/.",
+      "resend_id": "01a25830-9711-7235-a419-dc0d3866a45f"
+    },
+    {
+      "id": "lead-010",
+      "company": "Ghost",
+      "category": "Open-Source Publishing",
+      "repo_slug": null,
+      "review_url": "https://heliatech.online/blog/ghost-evolution-guide-2026/",
+      "contact_person": "Ghost Partnerships Team",
+      "role": "Partnerships",
+      "email": "hello@ghost.org",
+      "target_format": "The Thursday Radar Solo Sponsor ($250)",
+      "status": "Contacted",
+      "date_contacted": "2026-12-09",
+      "follow_up_date": "2026-12-12",
+      "invoice_id": null,
+      "amount": 250,
+      "notes": "#3 trending post right now (138 hits on Dec 4-5): /blog/ghost-evolution-guide-2026/ + /reviews/ghost/.",
+      "resend_id": "01a25830-996c-7243-8864-4f1bc7d5bd83"
     }
   ]
 }

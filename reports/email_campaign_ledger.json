@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-01T02:09:31.611795",
-  "total_sent": 165,
+  "total_sent": 170,
   "dispatches": [
     {
       "type": "sponsor_outreach_followup_media_kit",
@@ -143,6 +143,51 @@
       "recipient": "hamzaelfahsi@gmail.com",
       "dispatched_at": "2026-11-05T23:05:07.413856",
       "resend_id": "01a1adbe-8903-75b1-a140-78653b51b37a"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Dub.co",
+      "recipient": "steven@dub.co",
+      "from": "partnership@heliatech.online",
+      "subject": "heliatech.online / quick spotlight for Dub next Thursday?",
+      "dispatched_at": "2026-12-09T00:25:08.041184+00:00",
+      "resend_id": "01a25830-901f-77dc-ad66-9a4a1c7fd236"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Lovable.dev",
+      "recipient": "anton@lovable.dev",
+      "from": "partnership@heliatech.online",
+      "subject": "Bolt vs Lovable benchmark traffic + HeliaTech sponsorship",
+      "dispatched_at": "2026-12-09T00:25:08.636430+00:00",
+      "resend_id": "01a25830-925e-7076-bfd6-ecc084d0c7fc"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Senja.io",
+      "recipient": "olly@senja.io",
+      "from": "partnership@heliatech.online",
+      "subject": "Featuring Senja in HeliaTech's Thursday Radar?",
+      "dispatched_at": "2026-12-09T00:25:09.257438+00:00",
+      "resend_id": "01a25830-94ca-7cd7-8ed8-1da329c2d611"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "ElevenLabs",
+      "recipient": "press@elevenlabs.io",
+      "from": "partnership@heliatech.online",
+      "subject": "Eleven v4 benchmark surge + ElevenLabs spotlight on HeliaTech",
+      "dispatched_at": "2026-12-09T00:25:09.838687+00:00",
+      "resend_id": "01a25830-9711-7235-a419-dc0d3866a45f"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Ghost",
+      "recipient": "hello@ghost.org",
+      "from": "partnership@heliatech.online",
+      "subject": "Ghost 2026 guide traction + HeliaTech Thursday Radar spotlight",
+      "dispatched_at": "2026-12-09T00:25:10.452714+00:00",
+      "resend_id": "01a25830-996c-7243-8864-4f1bc7d5bd83"
     }
   ],
   "active_campaigns": {

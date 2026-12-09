@@ -20,7 +20,14 @@ DEFAULT_EDITORIAL_SENDER = "The Thursday Radar <radar@heliatech.online>"
 DEFAULT_PARTNERSHIP_SENDER = "HeliaTech Partnerships <partnership@heliatech.online>"
 DEFAULT_SENDER = DEFAULT_EDITORIAL_SENDER
 
-def send_email(to_email: str, subject: str, html_content: str, sender: str = DEFAULT_SENDER):
+def send_email(
+    to_email: str,
+    subject: str,
+    html_content: str,
+    sender: str = DEFAULT_SENDER,
+    text_content: str = None,
+    reply_to: str = None,
+):
     if not RESEND_API_KEY:
         print("[ERROR] RESEND_API_KEY is not defined in .env or environment")
         return False
@@ -38,6 +45,10 @@ def send_email(to_email: str, subject: str, html_content: str, sender: str = DEF
         "subject": subject,
         "html": html_content
     }
+    if text_content:
+        payload["text"] = text_content
+    if reply_to:
+        payload["reply_to"] = reply_to
 
     req = urllib.request.Request(
         url,
