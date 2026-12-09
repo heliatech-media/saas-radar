@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-01T02:09:31.611795",
-  "total_sent": 170,
+  "total_sent": 180,
   "dispatches": [
     {
       "type": "sponsor_outreach_followup_media_kit",
@@ -188,6 +188,96 @@
       "subject": "Ghost 2026 guide traction + HeliaTech Thursday Radar spotlight",
       "dispatched_at": "2026-12-09T00:25:10.452714+00:00",
       "resend_id": "01a25830-996c-7243-8864-4f1bc7d5bd83"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "n8n",
+      "recipient": "partnerships@n8n.io",
+      "from": "partnership@heliatech.online",
+      "subject": "Make vs n8n benchmark traction + Automation Category Partner",
+      "dispatched_at": "2026-12-09T00:36:58.004161+00:00",
+      "resend_id": "01a2583b-6535-7405-a935-94d02be37cce"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Cursor",
+      "recipient": "hi@cursor.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Cursor vs Copilot benchmark traffic + HeliaTech spotlight",
+      "dispatched_at": "2026-12-09T00:36:58.675126+00:00",
+      "resend_id": "01a2583b-67e3-70f1-b753-f510c1d33658"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "lemlist",
+      "recipient": "partnerships@lemlist.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Apollo vs lemlist comparison + Outbound Category Partner",
+      "dispatched_at": "2026-12-09T00:36:59.312940+00:00",
+      "resend_id": "01a2583b-6a4d-72f5-b652-3e614a80e8be"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "TypingMind",
+      "recipient": "contact@typingtechnology.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Featuring TypingMind in HeliaTech's Thursday Radar?",
+      "dispatched_at": "2026-12-09T00:36:59.928743+00:00",
+      "resend_id": "01a2583b-6cbc-70e4-9ed6-7a2b391af0ac"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Tella",
+      "recipient": "hello@tella.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Featuring Tella to SaaS founders on HeliaTech's Thursday Radar",
+      "dispatched_at": "2026-12-09T00:37:00.585743+00:00",
+      "resend_id": "01a2583b-6f4a-7bd1-b9b8-03d0061039ba"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Sanity",
+      "recipient": "press@sanity.io",
+      "from": "partnership@heliatech.online",
+      "subject": "HeliaTech x Sanity / Thursday Radar & technical spotlight",
+      "dispatched_at": "2026-12-09T00:37:01.227876+00:00",
+      "resend_id": "01a2583b-71c2-7a92-975e-84d8a58a5293"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Descript",
+      "recipient": "press@descript.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Descript vs Riverside comparison + HeliaTech partner spotlight",
+      "dispatched_at": "2026-12-09T00:37:01.815033+00:00",
+      "resend_id": "01a2583b-7426-7af3-a6e9-11e1f4e7821f"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Linear",
+      "recipient": "hello@linear.app",
+      "from": "partnership@heliatech.online",
+      "subject": "ClickUp vs Linear benchmark + HeliaTech Thursday Radar",
+      "dispatched_at": "2026-12-09T00:37:02.438666+00:00",
+      "resend_id": "01a2583b-7682-7cc4-812c-4c1f765bd72e"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Retool",
+      "recipient": "press@retool.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Supabase vs Retool comparison + HeliaTech developer spotlight",
+      "dispatched_at": "2026-12-09T00:37:03.090807+00:00",
+      "resend_id": "01a2583b-7918-79c6-bfb6-6a63f0c0a314"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Softr",
+      "recipient": "contact@softr.io",
+      "from": "partnership@heliatech.online",
+      "subject": "Softr review + HeliaTech Thursday Radar sponsorship",
+      "dispatched_at": "2026-12-09T00:37:03.675383+00:00",
+      "resend_id": "01a2583b-7b7a-70eb-9f06-0036e1875e56"
     }
   ],
   "active_campaigns": {

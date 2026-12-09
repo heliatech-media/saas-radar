@@ -107,6 +107,123 @@ def build_initial_pitch(lead: Dict) -> Tuple[str, str]:
             "Media kit: https://heliatech.online/media-kit/\n\n"
             "Would it make sense to feature Ghost(Pro) in an upcoming Thursday issue?"
         )
+    elif lead_id == "lead-011":  # n8n
+        subject = "Make vs n8n benchmark traction + Automation Category Partner"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our technical comparison Make vs. n8n (https://heliatech.online/blog/make-vs-n8n/) "
+            "regularly draws technical founders and Ops engineers looking to self-host and cut "
+            "automation overhead.\n\n"
+            "We're opening two sponsorship options across HeliaTech (85%+ US & EU B2B buyers):\n"
+            "- Automation Category Partner Spotlight: $400/mo\n"
+            "- Solo sponsor slot in The Thursday Radar (140+ CTOs & founders, 52% open rate): $250 flat\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would n8n like to claim the Automation category spotlight or an upcoming Thursday issue?"
+        )
+    elif lead_id == "lead-012":  # Cursor
+        subject = "Cursor vs Copilot benchmark traffic + HeliaTech spotlight"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our benchmark Cursor vs. GitHub Copilot "
+            "(https://heliatech.online/blog/cursor-vs-github-copilot/) continues to drive steady "
+            "developer traffic from engineering leads evaluating AI IDE rollouts.\n\n"
+            "We have open solo placements in The Thursday Radar ($250 flat, 140+ CTOs & founders, "
+            "52% open rate) and an AI IDE Category Spotlight ($400/mo).\n"
+            "Verified metrics & media kit: https://heliatech.online/media-kit/\n\n"
+            "Would your growth team be open to featuring Cursor in an upcoming dispatch?"
+        )
+    elif lead_id == "lead-013":  # lemlist
+        subject = "Apollo vs lemlist comparison + Outbound Category Partner"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our head-to-head breakdown comparing Apollo.io and lemlist "
+            "(https://heliatech.online/blog/apollo-io-vs-lemlist/) brings in SaaS founders and "
+            "RevOps teams actively evaluating outbound stacks.\n\n"
+            "We're opening an exclusive B2B Outbound Category Spotlight ($400/mo) plus solo "
+            "sponsorships in The Thursday Radar ($250 flat, 140+ decision-makers, 52% open rate).\n"
+            "Details & media kit: https://heliatech.online/media-kit/\n\n"
+            "Would lemlist like to own the Outbound category placement this month?"
+        )
+    elif lead_id == "lead-014":  # TypingMind
+        subject = "Featuring TypingMind in HeliaTech's Thursday Radar?"
+        body = (
+            f"Hey {first_name},\n\n"
+            "Huge respect for what you've built with TypingMind — we already showcase it in our "
+            "review (https://heliatech.online/reviews/typing-mind/) for founders and engineering "
+            "teams wanting multi-model AI with clean key management.\n\n"
+            "We have an open solo sponsor slot for The Thursday Radar (140+ technical founders & "
+            "CTOs, 52% average open rate) at $250 flat (120-word pitch + CTA).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Makes sense to feature TypingMind in an upcoming Thursday dispatch?"
+        )
+    elif lead_id == "lead-015":  # Tella
+        subject = "Featuring Tella to SaaS founders on HeliaTech's Thursday Radar"
+        body = (
+            f"Hey {first_name},\n\n"
+            "We cover Tella on HeliaTech (https://heliatech.online/reviews/tella/) for builders, "
+            "founders, and DevRel teams shipping product demos.\n\n"
+            "We have an open exclusive solo sponsor slot in The Thursday Radar (140+ technical "
+            "founders & CTOs, 52% verified open rate) for $250 flat.\n"
+            "Media kit & specs: https://heliatech.online/media-kit/\n\n"
+            "Would you be open to holding a Thursday slot for Tella this month?"
+        )
+    elif lead_id == "lead-016":  # Sanity
+        subject = "HeliaTech x Sanity / Thursday Radar & technical spotlight"
+        body = (
+            f"Hello {first_name},\n\n"
+            "We feature Sanity on HeliaTech (https://heliatech.online/reviews/sanity/) for "
+            "engineering leaders evaluating composable headless CMS architectures.\n\n"
+            "We're opening sponsorship placements in The Thursday Radar ($250 flat, 140+ CTOs & "
+            "technical founders, 52% open rate) as well as Technical Blueprints ($950).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Sanity's DevRel or marketing team like to explore an upcoming Thursday feature?"
+        )
+    elif lead_id == "lead-017":  # Descript
+        subject = "Descript vs Riverside comparison + HeliaTech partner spotlight"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our comparison Descript vs. Riverside "
+            "(https://heliatech.online/blog/descript-vs-riverside/) reaches media teams, "
+            "growth operators, and SaaS creators choosing their production workflow.\n\n"
+            "We're opening our AI Video & Audio Category Spotlight ($400/mo) and solo slots in "
+            "The Thursday Radar ($250 flat, 140+ founders & leads, 52% open rate).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would your team be interested in sponsoring our Audio/Video vertical or an upcoming issue?"
+        )
+    elif lead_id == "lead-018":  # Linear
+        subject = "ClickUp vs Linear benchmark + HeliaTech Thursday Radar"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our breakdown ClickUp vs. Linear (https://heliatech.online/blog/clickup-vs-linear/) "
+            "reaches engineering leaders and CTOs comparing velocity-focused issue trackers.\n\n"
+            "We offer an exclusive solo sponsor slot in The Thursday Radar (140+ technical "
+            "founders & engineering leads, 52% open rate) at $250 flat.\n"
+            "Media kit & editorial firewall: https://heliatech.online/media-kit/\n\n"
+            "Would Linear be open to a solo feature in an upcoming Thursday issue?"
+        )
+    elif lead_id == "lead-019":  # Retool
+        subject = "Supabase vs Retool comparison + HeliaTech developer spotlight"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our comparison Supabase vs. Retool (https://heliatech.online/blog/supabase-vs-retool/) "
+            "reaches CTOs and engineering managers deciding how to build internal tools and "
+            "operational dashboards.\n\n"
+            "We're opening solo slots in The Thursday Radar ($250 flat, 140+ CTOs & founders, "
+            "52% open rate) and a category partner spotlight ($400/mo).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Retool's partnerships or DevRel team like to reserve a slot this month?"
+        )
+    elif lead_id == "lead-020":  # Softr
+        subject = "Softr review + HeliaTech Thursday Radar sponsorship"
+        body = (
+            f"Hello {first_name},\n\n"
+            "We cover Softr on HeliaTech (https://heliatech.online/reviews/softr/) for founders "
+            "and Ops teams shipping internal portals and client apps quickly.\n\n"
+            "We have an open solo sponsor slot in The Thursday Radar (140+ technical founders & "
+            "Ops leads, 52% open rate) for $250 flat, plus category spotlights at $400/mo.\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Softr be interested in featuring an offer in an upcoming Thursday issue?"
+        )
     else:
         url = lead.get("review_url") or "https://heliatech.online/sponsor/"
         fmt = lead.get("target_format", "The Thursday Radar Solo Sponsor ($250)")
