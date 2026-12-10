@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-09 19:46:03 UTC",
+  "last_updated": "2026-12-10 09:09:17 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 135,
+    "total_monetized_tools": 136,
     "total_published_investigations": 321,
     "reviews_audited": 135,
     "masterclasses_and_duels": 186,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$47,250 USD",
+    "projected_monthly_mrr": "$47,600 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -139,12 +139,12 @@
     },
     {
       "slug": "capcut-pro",
-      "destination": "https://capcut.pxf.io/heliatech",
+      "destination": "https://capcut.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
       "slug": "capcut",
-      "destination": "https://capcut.pxf.io/heliatech",
+      "destination": "https://capcut.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -354,7 +354,7 @@
     },
     {
       "slug": "kittl",
-      "destination": "https://www.kittl.com",
+      "destination": "https://kittl.pxf.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -673,6 +673,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "tweethunter",
+      "destination": "https://tweethunter.io/?via=helia",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "typeform",
       "destination": "https://www.typeform.com",
       "type": "Catalog Edge Hop"
@@ -750,6 +755,20 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-04 03:49:28",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-12-04 03:48:08",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Vizard.ai: The Death of the Editing Room and the Rise of Automated Video Velocity",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Vizard.ai: The Death of the Editing Room and the Rise of Automated Video Velocity\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/vizard-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/vizard-ai-evolution-guide-2026/"
+    },
+    {
       "timestamp": "2026-12-04 03:46:12",
       "title": "⭐ NOUVELLE REVUE LOGICIEL : Vizard.ai",
       "category": "REVIEW",
@@ -769,20 +788,6 @@
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
-    },
-    {
-      "timestamp": "2026-12-03 01:28:59",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Fireflies.ai",
-      "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Fireflies.ai\n• **Catégorie :** Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** Sales teams, revenue operations, and cross-functional remote teams seeking automated meeting capture and CRM enrichment.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/fireflies-ai/"
-    },
-    {
-      "timestamp": "2026-12-02 00:51:07",
-      "title": "Cycle Autonome #FeedHive",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (FeedHive) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]
 }
