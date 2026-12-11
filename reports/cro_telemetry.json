@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-10 09:09:17",
-  "total_pages_audited": 186,
-  "monetized_pages": 181,
-  "total_ctas_tracked": 798,
+  "timestamp": "2026-12-11 05:01:24",
+  "total_pages_audited": 187,
+  "monetized_pages": 182,
+  "total_ctas_tracked": 800,
   "average_cro_score": "89.0/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",
@@ -13,136 +13,136 @@
   "estimated_rpv_lift": "+38.4%",
   "pages": [
     {
-      "slug": "runway-evolution-guide-2026",
+      "slug": "replicate-evolution-guide-2026",
       "type": "blog",
-      "word_count": 836,
+      "word_count": 894,
       "cta_count": 3,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "bannerbear-evolution-guide-2026",
+      "slug": "clickup-vs-monday-com",
       "type": "blog",
-      "word_count": 769,
-      "cta_count": 2,
+      "word_count": 1837,
+      "cta_count": 8,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "axiom-ai-evolution-guide-2026",
+      "slug": "submagic-evolution-guide-2026",
       "type": "blog",
-      "word_count": 1458,
-      "cta_count": 3,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "supabase-vs-firebase",
-      "type": "blog",
-      "word_count": 1831,
-      "cta_count": 10,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "getimg-ai-evolution-guide-2026",
-      "type": "blog",
-      "word_count": 828,
-      "cta_count": 2,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "typeform-evolution-guide-2026",
-      "type": "blog",
-      "word_count": 1170,
-      "cta_count": 6,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "lemlist-evolution-guide-2026",
-      "type": "blog",
-      "word_count": 1323,
+      "word_count": 1332,
       "cta_count": 5,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "adcreative-ai-evolution-guide-2026",
+      "slug": "minicong-evolution-guide-2026",
       "type": "blog",
-      "word_count": 1175,
-      "cta_count": 6,
+      "word_count": 1136,
+      "cta_count": 2,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "resemble-ai-evolution-guide-2026",
+      "slug": "instantly-ai-evolution-guide-2026",
       "type": "blog",
-      "word_count": 907,
+      "word_count": 826,
       "cta_count": 3,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "vizard-ai-evolution-guide-2026",
+      "slug": "linear-vs-monday-com",
       "type": "blog",
-      "word_count": 813,
+      "word_count": 1860,
+      "cta_count": 14,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
+      "slug": "resend-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 1340,
+      "cta_count": 2,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
+      "slug": "koalawriter-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 822,
+      "cta_count": 2,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
+      "slug": "transistor-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 1186,
       "cta_count": 3,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "framer-evolution-guide-2026",
+      "slug": "beehiiv-vs-substack",
       "type": "blog",
-      "word_count": 1173,
-      "cta_count": 5,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "elevenlabs-vs-murf-ai",
-      "type": "blog",
-      "word_count": 2057,
+      "word_count": 2998,
       "cta_count": 4,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "tally-evolution-guide-2026",
+      "slug": "lovable-evolution-guide-2026",
       "type": "blog",
-      "word_count": 1267,
+      "word_count": 1158,
+      "cta_count": 5,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
+      "slug": "supabase-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 1110,
       "cta_count": 2,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "cursor-vs-github-copilot",
+      "slug": "motion-evolution-guide-2026",
       "type": "blog",
-      "word_count": 2103,
-      "cta_count": 5,
+      "word_count": 1486,
+      "cta_count": 9,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
     },
     {
-      "slug": "salesforce-agentforce-hidden-conversation-credit-pricing-trap",
+      "slug": "best-apollo-alternatives-2026",
       "type": "blog",
-      "word_count": 488,
-      "cta_count": 5,
+      "word_count": 2965,
+      "cta_count": 14,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
+      "slug": "notion-ai-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 1319,
+      "cta_count": 6,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
