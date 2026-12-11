@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-11 05:01:24 UTC",
+  "last_updated": "2026-12-11 22:44:00 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 136,
-    "total_published_investigations": 323,
-    "reviews_audited": 136,
-    "masterclasses_and_duels": 187,
+    "total_monetized_tools": 137,
+    "total_published_investigations": 325,
+    "reviews_audited": 137,
+    "masterclasses_and_duels": 188,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$47,600 USD",
+    "projected_monthly_mrr": "$47,950 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -139,12 +139,12 @@
     },
     {
       "slug": "capcut-pro",
-      "destination": "https://capcut.sjv.io/heliatech",
+      "destination": "https://capcut.pxf.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
       "slug": "capcut",
-      "destination": "https://capcut.sjv.io/heliatech",
+      "destination": "https://capcut.pxf.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "slug": "klaviyo",
-      "destination": "https://www.klaviyo.com",
+      "destination": "https://klaviyo.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -521,6 +521,11 @@
       "slug": "rask-ai",
       "destination": "https://rask.ai/?via=heliatech",
       "type": "Commission Partner"
+    },
+    {
+      "slug": "relume",
+      "destination": "https://www.relume.io",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "replicate",
@@ -755,35 +760,35 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-04 14:14:11",
+      "timestamp": "2026-12-04 22:17:29",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-04 14:13:43",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : DeepBrain AI: The Genesis of Synthetic Media & The Executive Guide to Enterprise Video Automation in 2026",
+      "timestamp": "2026-12-04 22:16:37",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Elai.io: The Synthetic Media Revolution and the Enterprise Playbook for Scalable Video Production in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** DeepBrain AI: The Genesis of Synthetic Media & The Executive Guide to Enterprise Video Automation in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/deepbrain-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/deepbrain-ai-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Elai.io: The Synthetic Media Revolution and the Enterprise Playbook for Scalable Video Production in 2026\n• **Catégorie :** AI Video Generation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/elai-io-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/elai-io-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-04 14:12:02",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : DeepBrain AI",
+      "timestamp": "2026-12-04 22:15:59",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Elai.io",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** DeepBrain AI\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Enterprise L&D teams, corporate communicators, and digital media teams seeking rapid video localization.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/deepbrain-ai/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Elai.io\n• **Catégorie :** AI Video Generation\n• **Note globale :** 4.4/10\n• **Cible idéale :** Corporate L&D teams, marketing agencies, and HR departments needing to scale video production without camera crews.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/elai-io/"
     },
     {
-      "timestamp": "2026-12-04 03:53:30",
-      "title": "Cycle Autonome #Vizard.ai",
+      "timestamp": "2026-12-04 14:16:02",
+      "title": "Cycle Autonome #DeepBrain AI",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Vizard.ai) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (DeepBrain AI) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-04 03:49:28",
+      "timestamp": "2026-12-04 14:14:11",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

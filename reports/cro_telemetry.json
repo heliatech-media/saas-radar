@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-11 05:01:24",
-  "total_pages_audited": 187,
-  "monetized_pages": 182,
-  "total_ctas_tracked": 800,
+  "timestamp": "2026-12-11 22:44:00",
+  "total_pages_audited": 188,
+  "monetized_pages": 183,
+  "total_ctas_tracked": 804,
   "average_cro_score": "89.0/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",
@@ -12,6 +12,15 @@
   ],
   "estimated_rpv_lift": "+38.4%",
   "pages": [
+    {
+      "slug": "taskade-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 1455,
+      "cta_count": 4,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
     {
       "slug": "replicate-evolution-guide-2026",
       "type": "blog",
@@ -134,15 +143,6 @@
       "type": "blog",
       "word_count": 2965,
       "cta_count": 14,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "notion-ai-evolution-guide-2026",
-      "type": "blog",
-      "word_count": 1319,
-      "cta_count": 6,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"

@@ -1,16 +1,21 @@
 {
-  "timestamp": "2026-12-11T05:01:38.197986",
+  "timestamp": "2026-12-11T22:44:14.633350",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 323,
-    "total_redirects_active": 167,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 325,
+    "total_redirects_active": 169,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 3,
+    "external_targets_repaired": 4,
     "content_files_modified": 0
   },
   "healed_redirects": [
+    {
+      "slug": "taskade",
+      "target_url": "https://www.taskade.com",
+      "source_file": "taskade-evolution-guide-2026.md"
+    },
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
@@ -171,13 +176,13 @@
   "healed_targets": [
     {
       "slug": "capcut-pro",
-      "dead_target": "https://capcut.sjv.io/heliatech",
+      "dead_target": "https://capcut.pxf.io/heliatech",
       "healed_target": "https://www.capcut.com",
       "status_code": 404
     },
     {
       "slug": "capcut",
-      "dead_target": "https://capcut.sjv.io/heliatech",
+      "dead_target": "https://capcut.pxf.io/heliatech",
       "healed_target": "https://www.capcut.com",
       "status_code": 404
     },
@@ -185,6 +190,12 @@
       "slug": "hubspot",
       "dead_target": "https://hubspot.sjv.io/heliatech",
       "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    },
+    {
+      "slug": "klaviyo",
+      "dead_target": "https://klaviyo.sjv.io/heliatech",
+      "healed_target": "https://www.klaviyo.com",
       "status_code": 404
     }
   ]

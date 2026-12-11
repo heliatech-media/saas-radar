@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Radial Gradients -->
+    <radialGradient id="bg-base" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="60%" stop-color="#05070e" />
+      <stop offset="100%" stop-color="#020307" />
+    </radialGradient>
+    
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.3" />
+      <stop offset="60%" stop-color="#8b5cf6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="30%" stop-color="#06b6d4" stop-opacity="0.6" />
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Linear Gradients for UI & Isometric Elements -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#e0f2fe" />
+      <stop offset="70%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="accent-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5" />
+    </linearGradient>
+
+    <linearGradient id="node-active" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+
+    <linearGradient id="pipeline-stream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.2" />
+    </linearGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="glow-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glow-intense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur1" />
+      <feGaussianBlur stdDeviation="30" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="isometric-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 30 L 60 60 L 120 30 Z" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-opacity="0.4" />
+      <path d="M 0 30 L 60 30" fill="none" stroke="#1e293b" stroke-width="0.3" stroke-opacity="0.2" />
+    </pattern>
+
+    <pattern id="dot-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layers -->
+  <rect width="1200" height="630" fill="url(#bg-base)" />
+  <rect width="1200" height="630" fill="url(#dot-grid)" />
+  
+  <!-- Isometric Grid Canvas Overlay (Right Side Emphasis) -->
+  <g transform="translate(450, -50) scale(1.2 0.8) rotate(25)" opacity="0.7">
+    <rect x="-200" y="-200" width="1000" height="1000" fill="url(#isometric-grid)" />
+  </g>
+
+  <!-- Ambient Glowing Orbs -->
+  <circle cx="920" cy="220" r="320" fill="url(#glow-cyan)" />
+  <circle cx="780" cy="420" r="280" fill="url(#glow-fuchsia)" />
+  <circle cx="250" cy="150" r="220" fill="url(#glow-cyan)" opacity="0.5" />
+
+  <!-- Dynamic Vector Background Curves (Flow Lines) -->
+  <path d="M-100 480 C 300 480, 450 600, 700 420 C 950 240, 1050 310, 1300 220" fill="none" stroke="url(#accent-gradient)" stroke-width="1.5" stroke-opacity="0.3" />
+  <path d="M-100 520 C 320 520, 470 630, 720 440 C 970 250, 1070 330, 1300 240" fill="none" stroke="url(#accent-gradient)" stroke-width="0.5" stroke-opacity="0.15" />
+
+  <!-- ================= LEFT COLUMN: DOSSIER HEADER & TYPOGRAPHY ================= -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 70)">
+    <rect x="0" y="0" width="295" height="30" rx="15" fill="#0f172a" stroke="url(#border-grad)" stroke-width="1" />
+    <circle cx="15" cy="15" r="4" fill="#06b6d4" filter="url(#glow-light)" />
+    <text x="28" y="19" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="10" font-weight="700" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Brand Title: TASKADE -->
+  <g transform="translate(80, 165)">
+    <text x="0" y="0" font-family="'Inter', 'Montserrat', 'Segoe UI', sans-serif" font-size="64" font-weight="900" fill="url(#title-grad)" letter-spacing="3" filter="url(#card-shadow)">TASKADE</text>
+    
+    <!-- Category Subtitle Tag -->
+    <g transform="translate(0, 18)">
+      <rect x="0" y="0" width="310" height="26" rx="6" fill="rgba(6, 182, 212, 0.08)" stroke="#06b6d4" stroke-opacity="0.3" stroke-width="1" />
+      <text x="12" y="17" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#22d3ee" letter-spacing="1.5">CATEGORY: AUTOMATION &amp; AI WORKSPACES</text>
+    </g>
+  </g>
+
+  <!-- Article Focus & Description -->
+  <g transform="translate(80, 260)">
+    <text x="0" y="0" font-family="'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#f8fafc" letter-spacing="0.5">The Genesis of Autonomous AI Workspaces</text>
+    <text x="0" y="30" font-family="'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#94a3b8" letter-spacing="0.5">&amp; the Blueprint for Enterprise Velocity</text>
+    
+    <text x="0" y="75" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#64748b" width="400" opacity="0.9" line-height="1.6">
+      <tspan x="0" dy="0">An architectural breakdown of Taskade's multi-agent swarm</tspan>
+      <tspan x="0" dy="22">orchestration, dynamic logic graphs, and autonomous workflow</tspan>
+      <tspan x="0" dy="22">pipelines driving next-generation enterprise productivity.</tspan>
+    </text>
+  </g>
+
+  <!-- Dossier Metadata / Telemetry Grid -->
+  <g transform="translate(80, 445)">
+    <!-- Line divider -->
+    <line x1="0" y1="0" x2="420" y2="0" stroke="#1e293b" stroke-width="1" />
+    
+    <g transform="translate(0, 20)">
+      <!-- Col 1 -->
+      <g>
+        <text x="0" y="12" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="1">SYSTEM ENGINE</text>
+        <text x="0" y="28" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#cbd5e1">Autonomous Swarm v4</text>
+      </g>
+      
+      <!-- Col 2 -->
+      <g transform="translate(150, 0)">
+        <text x="0" y="12" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="1">ORCHESTRATION</text>
+        <text x="0" y="28" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#06b6d4">Multi-Agent Mesh</text>
+      </g>
+
+      <!-- Col 3 -->
+      <g transform="translate(300, 0)">
+        <text x="0" y="12" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="1">LATENCY</text>
+        <text x="0" y="28" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#10b981">&lt; 14ms Sync</text>
+      </g>
+    </g>
+
+    <!-- Additional Tech Badges -->
+    <g transform="translate(0, 80)">
+      <rect x="0" y="0" width="85" height="22" rx="4" fill="#1e293b" />
+      <text x="10" y="14" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#94a3b8">DAG GRAPH</text>
+
+      <rect x="95" y="0" width="105" height="22" rx="4" fill="#1e293b" />
+      <text x="105" y="14" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#94a3b8">VECTOR MEMORY</text>
+
+      <rect x="210" y="0" width="95" height="22" rx="4" fill="#1e293b" />
+      <text x="220" y="14" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#94a3b8">WEBHOOK FLOW</text>
+    </g>
+  </g>
+
+
+  <!-- ================= RIGHT COLUMN: 3D ISOMETRIC AUTOMATION ARCHITECTURE ================= -->
+
+  <g transform="translate(560, 40)">
+    
+    <!-- Central Glowing Core Light Column -->
+    <ellipse cx="320" cy="310" rx="180" ry="90" fill="url(#core-glow)" filter="url(#glow-intense)" />
+    
+    <!-- ISOMETRIC BASE LAYER PLATFORM -->
+    <g id="base-platform" transform="translate(80, 160)">
+      <!-- Base Slab Bottom Depth -->
+      <path d="M 240 280 L 480 160 L 480 180 L 240 300 Z" fill="#090d16" />
+      <path d="M 0 160 L 240 280 L 240 300 L 0 180 Z" fill="#0f172a" />
+      
+      <!-- Base Slab Top Plane -->
+      <polygon points="240,120 480,240 240,360 0,240" fill="url(#glass-card-1)" stroke="#334155" stroke-width="1" />
+      <polygon points="240,120 480,240 240,360 0,240" fill="none" stroke="url(#border-grad)" stroke-width="1.5" opacity="0.8" />
+      
+      <!-- Concentric Isometric Grid Circuit Rings on Platform -->
+      <polygon points="240,160 410,245 240,330 70,245" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="6,4" opacity="0.6" />
+      <polygon points="240,190 340,240 240,290 140,240" fill="none" stroke="#8b5cf6" stroke-width="1.5" opacity="0.8" />
+    </g>
+
+    <!-- DATA PIPELINES & VECTOR FLOW LINES (Connecting Nodes) -->
+    <!-- Pipeline 1: Trigger -> Central AI Swarm -->
+    <path d="M 120 170 Q 200 130 320 220" fill="none" stroke="url(#pipeline-stream)" stroke-width="3" filter="url(#glow-light)" />
+    <path d="M 120 170 Q 200 130 320 220" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="8,8" />
+
+    <!-- Pipeline 2: Central AI Swarm -> Action / Database Matrix -->
+    <path d="M 320 220 Q 420 140 500 180" fill="none" stroke="url(#pipeline-stream)" stroke-width="3" filter="url(#glow-light)" />
+    
+    <!-- Pipeline 3: Central AI Swarm -> Dynamic Logic Branch -->
+    <path d="M 320 220 Q 260 350 180 370" fill="none" stroke="url(#pipeline-stream)" stroke-width="3" filter="url(#glow-light)" />
+    
+    <!-- Pipeline 4: Central AI Swarm -> Autonomous Exec Panel -->
+    <path d="M 320 220 Q 440 330 460 390" fill="none" stroke="url(#pipeline-stream)" stroke-width="3" filter="url(#glow-light)" />
+
+    <!-- FLOATING ISOMETRIC NODE CARDS -->
+
+    <!-- NODE 1: TRIGGER & WEBHOOK INPUT (Top-Left Floating Slab) -->
+    <g transform="translate(20, 90)" filter="url(#card-shadow)">
+      <!-- Glass Card Body -->
+      <polygon points="100,0 200,50 100,100 0,50" fill="url(#glass-card-1)" />
+      <polygon points="100,0 200,50 100,100 0,50" fill="url(#glass-card-2)" stroke="#06b6d4" stroke-width="1.5" />
+      <!-- Thickness -->
+      <path d="M 0 50 L 100 100 L 100 108 L 0 58 Z" fill="#082f49" />
+      <path d="M 100 100 L 200 50 L 200 58 L 100 108 Z" fill="#0e7490" />
+
+      <!-- Node Content -->
+      <circle cx="100" cy="50" r="16" fill="#082f49" stroke="#06b6d4" stroke-width="2" />
+      <path d="M 95 50 L 105 43 L 105 57 Z" fill="#22d3ee" />
+      <!-- Micro Text Badge -->
+      <rect x="60" y="15" width="80" height="14" rx="3" fill="#0f172a" stroke="#06b6d4" stroke-width="0.5" />
+      <text x="100" y="25" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38bdf8" text-anchor="middle" font-weight="700">EVENT_TRIGGER</text>
+    </g>
+
+    <!-- NODE 2: CENTRAL AUTONOMOUS AI SWARM HUB (Center Elevated Prism) -->
+    <g transform="translate(220, 130)" filter="url(#card-shadow)">
+      <!-- Multi-layered Holographic Prism -->
+      <!-- Lower Base Ring -->
+      <polygon points="100,40 180,80 100,120 20,80" fill="rgba(139, 92, 246, 0.2)" stroke="#8b5cf6" stroke-width="1.5" filter="url(#glow-light)" />
+      
+      <!-- Vertical Light Columns -->
+      <line x1="100" y1="40" x2="100" y2="-20" stroke="#38bdf8" stroke-width="2" opacity="0.7" />
+      <line x1="180" y1="80" x2="180" y2="20" stroke="#8b5cf6" stroke-width="1.5" opacity="0.5" />
+      <line x1="20" y1="80" x2="20" y2="20" stroke="#06b6d4" stroke-width="1.5" opacity="0.5" />
+
+      <!-- Floating Core Crystal Platform -->
+      <g transform="translate(0, -30)">
+        <polygon points="100,20 170,55 100,90 30,55" fill="url(#glass-card-1)" stroke="url(#accent-gradient)" stroke-width="2" />
+        
+        <!-- Glowing Neural Core Orbs -->
+        <circle cx="100" cy="55" r="22" fill="url(#node-active)" filter="url(#glow-intense)" />
+        <circle cx="100" cy="55" r="10" fill="#ffffff" />
+        
+        <!-- Orbiting Agent Nodes -->
+        <circle cx="50" cy="45" r="6" fill="#38bdf8" filter="url(#glow-light)" />
+        <line x1="100" y1="55" x2="50" y2="45" stroke="#38bdf8" stroke-width="1" stroke-dasharray="2,2" />
+
+        <circle cx="150" cy="45" r="6" fill="#d946ef" filter="url(#glow-light)" />
+        <line x1="100" y1="55" x2="150" y2="45" stroke="#d946ef" stroke-width="1" stroke-dasharray="2,2" />
+
+        <circle cx="110" cy="80" r="6" fill="#10b981" filter="url(#glow-light)" />
+        <line x1="100" y1="55" x2="110" y2="80" stroke="#10b981" stroke-width="1" stroke-dasharray="2,2" />
+
+        <!-- Label Badge -->
+        <rect x="45" y="-12" width="110" height="18" rx="4" fill="#090d16" stroke="#38bdf8" stroke-width="1" />
+        <text x="100" y="0" font-family="'JetBrains Mono', monospace" font-size="9" fill="#fff" text-anchor="middle" font-weight="700">AI AGENT SWARM CORE</text>
+      </g>
+    </g>
+
+    <!-- NODE 3: KNOWLEDGE GRAPH & VECTOR DATABASE (Top-Right Floating Panel) -->
+    <g transform="translate(420, 110)" filter="url(#card-shadow)">
+      <polygon points="90,0 180,45 90,90 0,45" fill="url(#glass-card-1)" />
+      <polygon points="90,0 180,45 90,90 0,45" fill="none" stroke="#d946ef" stroke-width="1.5" opacity="0.8" />
+      
+      <!-- Isometric Database Stack representation -->
+      <g transform="translate(90, 25)">
+        <ellipse cx="0" cy="0" rx="25" ry="10" fill="none" stroke="#d946ef" stroke-width="1.5" />
+        <path d="M -25 0 L -25 12 C -25 18, 25 18, 25 12 L 25 0" fill="none" stroke="#d946ef" stroke-width="1.5" />
+        <path d="M -25 12 L -25 24 C -25 30, 25 30, 25 24 L 25 12" fill="none" stroke="#8b5cf6" stroke-width="1.5" />
+      </g>
+      
+      <rect x="40" y="65" width="100" height="14" rx="3" fill="#0f172a" stroke="#d946ef" stroke-width="0.5" />
+      <text x="90" y="75" font-family="'JetBrains Mono', monospace" font-size="8" fill="#f0abfc" text-anchor="middle" font-weight="700">VECTOR_MEMORY_DB</text>
+    </g>
+
+    <!-- NODE 4: AUTOMATED WORKFLOW LOGIC CANVAS (Bottom-Left Card) -->
+    <g transform="translate(80, 310)" filter="url(#card-shadow)">
+      <polygon points="100,0 200,50 100,100 0,50" fill="url(#glass-card-1)" />
+      <polygon points="100,0 200,50 100,100 0,50" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+      
+      <!-- Mini Logic Flow Representation inside Card -->
+      <g transform="translate(45, 30)">
+        <rect x="0" y="10" width="22" height="14" rx="2" fill="#06b6d4" opacity="0.8" />
+        <path d="M 22 17 L 42 17" stroke="#38bdf8" stroke-width="1.5" />
+        <rect x="42" y="3" width="26" height="28" rx="3" fill="#8b5cf6" opacity="0.8" />
+        <path d="M 68 17 L 88 17" stroke="#38bdf8" stroke-width="1.5" />
+        <circle cx="95" cy="17" r="8" fill="#10b981" />
+      </g>
+      
+      <text x="100" y="80" font-family="'JetBrains Mono', monospace" font-size="8" fill="#93c5fd" text-anchor="middle" font-weight="700">LOGIC_GRAPH_EXEC</text>
+    </g>
+
+    <!-- NODE 5: ENTERPRISE ACTION & OUTPUT STREAM (Bottom-Right Card) -->
+    <g transform="translate(360, 330)" filter="url(#card-shadow)">
+      <polygon points="100,0 200,50 100,100 0,50" fill="url(#glass-card-1)" />
+      <polygon points="100,0 200,50 100,100 0,50" fill="none" stroke="#10b981" stroke-width="1.5" />
+      
+      <!-- Checkmark / Execution Graphic -->
+      <circle cx="100" cy="45" r="16" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981" stroke-width="1.5" />
+      <path d="M 93 45 L 98 50 L 108 40" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      
+      <rect x="50" y="70" width="100" height="14" rx="3" fill="#0f172a" stroke="#10b981" stroke-width="0.5" />
+      <text x="100" y="80" font-family="'JetBrains Mono', monospace" font-size="8" fill="#6ee7b7" text-anchor="middle" font-weight="700">AUTONOMOUS_OUTPUT</text>
+    </g>
+
+    <!-- FLOATING DATA PARTICLES & LIGHT PULSES -->
+    <circle cx="280" cy="180" r="3" fill="#ffffff" filter="url(#glow-light)" />
+    <circle cx="380" cy="170" r="2.5" fill="#38bdf8" filter="url(#glow-light)" />
+    <circle cx="210" cy="280" r="3" fill="#d946ef" filter="url(#glow-light)" />
+    <circle cx="430" cy="270" r="3.5" fill="#06b6d4" filter="url(#glow-light)" />
+
+    <!-- Isometric Coordinate Markers / HUD Details -->
+    <g font-family="'JetBrains Mono', monospace" font-size="8" fill="#475569" opacity="0.7">
+      <text x="20" y="40">+ NODE_ID: 0x89F</text>
+      <text x="480" y="60">SYS_REF // TASKADE_CORE</text>
+      <text x="450" y="480">LOC: [34.82, -118.09, +45]</text>
+    </g>
+  </g>
+
+  <!-- ================= OVERLAY METRICS & HUD BRACKETS ================= -->
+  
+  <!-- Outer Frame HUD Elements -->
+  <!-- Top Right Helia Tech Metadata -->
+  <g transform="translate(1000, 40)">
+    <text x="120" y="0" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="end" letter-spacing="1">HELIA TECH RESEARCH</text>
+    <text x="120" y="15" font-family="'JetBrains Mono', monospace" font-size="9" fill="#334155" text-anchor="end">FILE REF: HT-TSK-2025-V4</text>
+  </g>
+
+  <!-- Top-Left & Bottom-Right Corner Precision Brackets -->
+  <path d="M 30 50 L 30 30 L 50 30" fill="none" stroke="#334155" stroke-width="1.5" />
+  <path d="M 1170 580 L 1170 600 L 1150 600" fill="none" stroke="#334155" stroke-width="1.5" />
+  
+  <!-- Subtle Bottom Status Line -->
+  <g transform="translate(80, 585)">
+    <circle cx="0" cy="0" r="3" fill="#10b981" />
+    <text x="10" y="3" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="1">SYSTEM VERIFIED: ENTERPRISE ARCHITECTURE OPTIMIZED</text>
+  </g>
+</svg>

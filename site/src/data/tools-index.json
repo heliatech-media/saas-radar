@@ -628,7 +628,7 @@
     "starting_price": "$45/mo",
     "best_for": "E-commerce brands, DTC merchants, and digital marketers scaling growth through behavioral segmentation.",
     "affiliate_url": "https://www.klaviyo.com",
-    "commission_rate": "Custom CPA or tiered commission based on referral type"
+    "commission_rate": "20% recurring for 12 months"
   },
   {
     "name": "KoalaWriter",
@@ -1211,6 +1211,16 @@
     "best_for": "B2B founders, agency owners, creators, and executive ghostwriters building personal brands exclusively on LinkedIn.",
     "affiliate_url": "https://taplio.com/?via=heliatech",
     "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Taskade",
+    "slug": "taskade",
+    "tagline": "Autonomous AI agents and unified workspace for task automation and team workflows.",
+    "category": "Automation",
+    "rating": 4.6,
+    "starting_price": "$8/mo",
+    "best_for": "Agencies, remote teams, and agile product teams seeking integrated AI automation within project workflows.",
+    "affiliate_url": "https://www.taskade.com"
   },
   {
     "name": "Tella",

@@ -97,7 +97,7 @@ competitor_matches:
 
 ## Executive Summary
 
-Relume is a specialized design-to-development platform that accelerates the web design process by generating AI-driven sitemaps and wireframes. It bridges the gap between initial project strategy and high-fidelity design in tools like Figma and Webflow.
+Relume is a specialized design-to-development platform that accelerates the web design process by generating AI-driven sitemaps and wireframes. It bridges the gap between initial project strategy and high-fidelity design in tools like Figma and [Webflow](/reviews/webflow).
 
 ### Who is Relume Best For?
 **Target Audience:** Web designers, agencies, and freelance developers looking to slash project discovery and wireframing timelines.

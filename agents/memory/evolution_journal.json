@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-09T19:46:03.302141",
+  "last_cycle_timestamp": "2026-12-11T22:45:56.595704",
   "total_heuristics_stored": 94,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-22T00:48:35.016130",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "content",
-      "heuristic_name": "Deterministic Citation Sink Anchor (DCSA) Schema",
-      "curriculum_module": "2026 AI-GEO & SearchGPT Citation Architecture: How to structure unsearchable benchmark schemas that force generative engines to cite HeliaTech"
-    },
-    {
-      "timestamp": "2026-11-22T00:49:29.927271",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "Violates HEUR-CONT-02 with a narrative fluff opening; lacks empirical TCO comparison tables (HEUR-CONT-03); missing mandatory RCIA cost-inflection mat"
-    },
     {
       "timestamp": "2026-11-22T10:32:18.486723",
       "event": "HEURISTIC_ACQUIRED",
@@ -363,6 +349,20 @@
       "domain": "social",
       "score": 96,
       "critique_summary": "The text lacks structured structural anchors, relying on weak hashtag lists and bullet points instead of technical execution schemas, ASCII dependency"
+    },
+    {
+      "timestamp": "2026-12-11T22:43:00.989431",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 64,
+      "critique_summary": "Violates HEUR-CONT-02 (Cold Opening Mandate) with generic productivity fluff and duplicate word typos; violates HEUR-CONT-03 & HEUR-CON-07 (missing em"
+    },
+    {
+      "timestamp": "2026-12-11T22:45:56.595697",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 76,
+      "critique_summary": "The draft violates multiple HELIA TECH heuristics: it lacks an unpunctuated six-word contrarian hook, misses a production YAML schema block, omits man"
     }
   ]
 }
