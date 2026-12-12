@@ -1,8 +1,8 @@
 {
   "domain": "Affiliate Revenue Engineering & Partner Arbitrage",
   "version": "6.2",
-  "last_evolution": "2026-12-09T19:43:41.508724",
-  "total_heuristics_learned": 6,
+  "last_evolution": "2026-12-12T13:00:32.217446",
+  "total_heuristics_learned": 7,
   "heuristics": [
     {
       "id": "HEUR-MON-01",
@@ -45,6 +45,13 @@
       "rule": "When producing documentation or technical teardowns detailing a vendor's free-tier functional caps, task execution quotas, or feature lockouts, insert a contextual 'Free-Tier Bottleneck Bridge' callout block directly below the restriction breakdown. This block must map the specific locked feature or quota wall directly to a higher-capacity, lower-friction Tier-1 sovereign partner alternative using standard /go/[slug] endpoints, positioning the partner as the immediate operational remedy.",
       "confidence_score": 0.95,
       "impact": "Captures enterprise users at the exact point of free-tier exhaustion, maximizing conversion rates from locked-out trial users into high-margin recurring affiliate partnerships."
+    },
+    {
+      "id": "HEUR-MON-07",
+      "name": "Breaking Change & API Failover Monetization Trigger",
+      "rule": "When publishing technical teardowns or post-mortems detailing a vendor's API deprecation, schema breaking change, or severe rate-limit enforcement, insert a 'Hot-Swap Failover Protocol' architectural block immediately following the problem statement. This block must supply production-ready migration patterns routing developer traffic to a resilient Tier-1 sovereign partner alternative via standard /go/[slug] endpoints.",
+      "confidence_score": 0.96,
+      "impact": "Captures high-intent engineering lead and developer traffic during vendor operational crises, driving immediate high-conversion SaaS migrations directly to sovereign partners."
     }
   ]
 }

@@ -41,7 +41,7 @@ Relume emerged from a clear observation: designers were spending 80% of their ti
 
 *   **AI-Driven Sitemapping:** Relume’s generative engine can turn a 200-word brief into a fully fleshed-out site structure in seconds, identifying necessary pages and hierarchy before a single pixel is placed.
 *   **The Component Library Ecosystem:** Unlike generic UI kits, Relume’s library is architected for production. These components are responsive by default, drastically reducing the time required for mobile-first optimization.
-*   **Figma-to-Webflow Sync:** By maintaining a consistent design system across both platforms, Relume eliminates the "lost in translation" phase that often occurs when designers hand off work to developers.
+*   **Figma-to-[Webflow](/reviews/webflow) Sync:** By maintaining a consistent design system across both platforms, Relume eliminates the "lost in translation" phase that often occurs when designers hand off work to developers.
 
 > [!NOTE]
 > **Executive Takeaway:** "The true measure of a design tool isn't how beautiful it makes your interface; it’s how much time it gives you back to solve the actual business problem."

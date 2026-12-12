@@ -112,7 +112,7 @@ Taskade unifies task management, custom AI agents, visual mapping, and real-time
 - **Multi-View Workspaces (Board, List, Mind Map, Action)**
 - **Real-Time Video & Chat Collaboration**
 - **AI Workflow Generator**
-- **Zapier and Make Automation Triggers**
+- **[Zapier](/reviews/zapier) and [Make](/reviews/make) Automation Triggers**
 
 ## Pricing Overview
 
@@ -147,7 +147,7 @@ Yes, Taskade provides a functional free-forever plan that includes core project 
 
 ### How does Taskade compare to Notion AI?
 
-Notion AI focuses primarily on document summarization and text editing within a wiki format, whereas Taskade centers on task automation with custom autonomous agents and visual mind-mapping.
+[Notion AI](/reviews/notion-ai) focuses primarily on document summarization and text editing within a wiki format, whereas Taskade centers on task automation with custom autonomous agents and visual mind-mapping.
 
 ### Can Taskade replace tools like Zapier?
 

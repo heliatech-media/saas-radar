@@ -150,7 +150,7 @@
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
     "affiliate_url": "https://www.capcut.com",
-    "commission_rate": "20% per sale"
+    "commission_rate": "20% - 30% per sale"
   },
   {
     "name": "Capsho",
@@ -183,6 +183,16 @@
     "starting_price": "$39/mo",
     "best_for": "Podcasters, content agencies, and digital marketers producing long-form audio or video content weekly.",
     "affiliate_url": "https://castmagic.io/?via=heliatech"
+  },
+  {
+    "name": "Chatbase",
+    "slug": "chatbase",
+    "tagline": "Custom AI chatbot builder trained on your data for seamless customer support and lead generation.",
+    "category": "AI Chatbots & Customer Support",
+    "rating": 4.4,
+    "starting_price": "$19/mo",
+    "best_for": "SaaS startups, e-commerce stores, digital agencies, and solo founders looking to automate customer inquiries without writing complex RAG code.",
+    "affiliate_url": "https://www.chatbase.co"
   },
   {
     "name": "Clay",
@@ -510,7 +520,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring (up to 1 year)"
+    "commission_rate": "30% recurring for up to 1 year"
   },
   {
     "name": "Hypefury",
@@ -627,8 +637,8 @@
     "rating": 4.6,
     "starting_price": "$45/mo",
     "best_for": "E-commerce brands, DTC merchants, and digital marketers scaling growth through behavioral segmentation.",
-    "affiliate_url": "https://www.klaviyo.com",
-    "commission_rate": "20% recurring for 12 months"
+    "affiliate_url": "https://www.klaviyo.com/?via=heliatech",
+    "commission_rate": "20% recurring (up to 12 months)"
   },
   {
     "name": "KoalaWriter",

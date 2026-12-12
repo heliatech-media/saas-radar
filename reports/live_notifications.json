@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-12 13:06:56",
+    "title": "Cycle Autonome #Chatbase",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Chatbase) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-12 13:04:26",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-12 13:03:13",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Chatbase: The Genesis of Autonomous AI Support Agents and the 15-Minute Deployment Masterclass",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Chatbase: The Genesis of Autonomous AI Support Agents and the 15-Minute Deployment Masterclass\n• **Catégorie :** AI Chatbots & Customer Support\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/chatbase-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/chatbase-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-12 13:01:11",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Chatbase",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Chatbase\n• **Catégorie :** AI Chatbots & Customer Support\n• **Note globale :** 4.4/10\n• **Cible idéale :** SaaS startups, e-commerce stores, digital agencies, and solo founders looking to automate customer inquiries without writing complex RAG code.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/chatbase/"
+  },
+  {
     "timestamp": "2026-12-11 22:45:57",
     "title": "Cycle Autonome #Taskade",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
-  },
-  {
-    "timestamp": "2026-12-04 22:17:38",
-    "title": "Cycle Autonome #Elai.io",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Elai.io) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-04 22:17:29",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-04 22:16:37",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Elai.io: The Synthetic Media Revolution and the Enterprise Playbook for Scalable Video Production in 2026",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Elai.io: The Synthetic Media Revolution and the Enterprise Playbook for Scalable Video Production in 2026\n• **Catégorie :** AI Video Generation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/elai-io-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/elai-io-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-04 22:15:59",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Elai.io",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Elai.io\n• **Catégorie :** AI Video Generation\n• **Note globale :** 4.4/10\n• **Cible idéale :** Corporate L&D teams, marketing agencies, and HR departments needing to scale video production without camera crews.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/elai-io/"
   }
 ]

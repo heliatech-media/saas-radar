@@ -1,0 +1,410 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#05050e"/>
+    </linearGradient>
+
+    <!-- Lighting Glows -->
+    <radialGradient id="glow-cyan" cx="75%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="30%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-fuchsia" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="core-spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Accent Gradients -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f0f9ff"/>
+      <stop offset="85%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="cyan-to-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="fuchsia-to-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <!-- UI Glassmorphism Gradients -->
+    <linearGradient id="glass-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="glass-card-subtle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="40%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="iso-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="iso-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+
+    <linearGradient id="iso-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151d2a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-intense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur1"/>
+      <feGaussianBlur stdDeviation="30" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="shadow-card" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+
+    <!-- Background Pattern -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.35"/>
+      <circle cx="40" cy="40" r="1" fill="#06b6d4" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dots-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- BASE BACKGROUND -->
+  <rect width="1200" height="630" fill="url(#bg-base)"/>
+  <rect width="1200" height="630" fill="url(#grid-pattern)"/>
+
+  <!-- AMBIENT GLOW ORBS -->
+  <rect width="1200" height="630" fill="url(#glow-cyan)"/>
+  <rect width="1200" height="630" fill="url(#glow-violet)"/>
+  <rect width="1200" height="630" fill="url(#glow-fuchsia)"/>
+
+  <!-- CYBER DECORATIVE BACKDROP LINES -->
+  <g opacity="0.2">
+    <line x1="0" y1="90" x2="1200" y2="90" stroke="#06b6d4" stroke-width="1" stroke-dasharray="12 12"/>
+    <line x1="0" y1="540" x2="1200" y2="540" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="8 8"/>
+    <line x1="560" y1="0" x2="560" y2="630" stroke="#38bdf8" stroke-width="0.5" stroke-dasharray="4 12"/>
+    <!-- Diagonal architectural guides -->
+    <line x1="560" y1="320" x2="1150" y2="20" stroke="#06b6d4" stroke-width="0.8" stroke-dasharray="6 6"/>
+    <line x1="560" y1="320" x2="1150" y2="620" stroke="#8b5cf6" stroke-width="0.8" stroke-dasharray="6 6"/>
+  </g>
+
+  <!-- ==================== LEFT SIDE: BRANDING & EDITORIAL TEXT ==================== -->
+  
+  <!-- Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+  <g transform="translate(80, 75)">
+    <rect width="310" height="32" rx="16" fill="#06b6d4" fill-opacity="0.08" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1"/>
+    <!-- Glowing Status Indicator Dot -->
+    <circle cx="18" cy="16" r="5" fill="#06b6d4" filter="url(#glow-soft)"/>
+    <circle cx="18" cy="16" r="2" fill="#ffffff"/>
+    <text x="34" y="20" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="2.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Tool Title: CHATBASE -->
+  <g transform="translate(78, 175)">
+    <!-- Glow Backdrop for Text -->
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="#06b6d4" opacity="0.3" filter="url(#glow-soft)" letter-spacing="-1.5">CHATBASE</text>
+    <!-- Foreground Gradient Text -->
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="url(#title-grad)" letter-spacing="-1.5">CHATBASE</text>
+    
+    <!-- Sub-badge next to title -->
+    <rect x="420" y="-48" width="85" height="22" rx="4" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-opacity="0.5"/>
+    <text x="428" y="-33" font-family="monospace" font-size="10" font-weight="700" fill="#d8b4fe" letter-spacing="1.5">v4.8 RAG</text>
+  </g>
+
+  <!-- Article Focus Headline -->
+  <g transform="translate(80, 225)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">
+      The Genesis of Autonomous AI Support Agents
+    </text>
+    <text x="0" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#38bdf8" letter-spacing="-0.2">
+      &amp; The 15-Minute Enterprise Deployment Masterclass
+    </text>
+    <text x="0" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#94a3b8" width="440">
+      Deep-dive investigation into custom vector embeddings, zero-code RAG pipelines,
+    </text>
+    <text x="0" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">
+      and multi-channel autonomous customer resolution engines.
+    </text>
+  </g>
+
+  <!-- Technical Spec Metric Cards (Left Bottom) -->
+  <g transform="translate(80, 365)">
+    <!-- Metric Card 1: Deployment Velocity -->
+    <g transform="translate(0, 0)">
+      <rect width="215" height="82" rx="12" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="1" filter="url(#shadow-card)"/>
+      <rect x="1" y="1" width="213" height="12" rx="11" fill="url(#glass-card-subtle)"/>
+      <text x="16" y="28" font-family="monospace" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1.5">DEPLOYMENT TIME</text>
+      <text x="16" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#06b6d4">15 Mins</text>
+      <text x="135" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#34d399">⚡ -94% Dev</text>
+    </g>
+
+    <!-- Metric Card 2: Resolution Accuracy -->
+    <g transform="translate(230, 0)">
+      <rect width="215" height="82" rx="12" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="1" filter="url(#shadow-card)"/>
+      <text x="16" y="28" font-family="monospace" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1.5">ACCURACY ACCREDITATION</text>
+      <text x="16" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#e879f9">99.4%</text>
+      <text x="125" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#c084fc">Zero Hallucination</text>
+    </g>
+
+    <!-- Feature Pill Tags -->
+    <g transform="translate(0, 100)">
+      <!-- Tag 1 -->
+      <rect x="0" y="0" width="138" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+      <circle cx="14" cy="14" r="4" fill="#38bdf8"/>
+      <text x="26" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Custom Vectors</text>
+
+      <!-- Tag 2 -->
+      <rect x="146" y="0" width="148" height="28" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1"/>
+      <circle cx="160" cy="14" r="4" fill="#8b5cf6"/>
+      <text x="172" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Dynamic Webhooks</text>
+
+      <!-- Tag 3 -->
+      <rect x="302" y="0" width="143" height="28" rx="14" fill="#1e293b" stroke="#d946ef" stroke-opacity="0.3" stroke-width="1"/>
+      <circle cx="316" cy="14" r="4" fill="#d946ef"/>
+      <text x="328" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Omni-Channel Sync</text>
+    </g>
+  </g>
+
+  <!-- Article Footer Branding / Metadata -->
+  <g transform="translate(80, 562)">
+    <line x1="0" y1="-12" x2="445" y2="-12" stroke="#334155" stroke-width="1"/>
+    <text x="0" y="4" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" letter-spacing="1">
+      HELIATECH.ONLINE <tspan fill="#38bdf8">•</tspan> SYSTEM ARCHITECTURE <tspan fill="#38bdf8">•</tspan> 2025
+    </text>
+  </g>
+
+  <!-- ==================== RIGHT SIDE: 3D ISOMETRIC AI ENGINE & WORKFLOW ==================== -->
+
+  <!-- ISOMETRIC CORE SYSTEM AGGREGATE (Center around X: 860, Y: 330) -->
+  <g id="isometric-system">
+
+    <!-- LAYER 0: ISOMETRIC BASE GRID & LIGHTING PLATFORM -->
+    <g id="iso-base-platform">
+      <!-- Main Isometric Outer Diamond Platform -->
+      <polygon points="860,180 1110,305 860,430 610,305" fill="url(#iso-top)" stroke="#06b6d4" stroke-opacity="0.3" stroke-width="1.5"/>
+      <!-- Platform Depth Sides -->
+      <polygon points="610,305 860,430 860,445 610,320" fill="url(#iso-left)" stroke="#06b6d4" stroke-opacity="0.2"/>
+      <polygon points="860,430 1110,305 1110,320 860,445" fill="url(#iso-right)" stroke="#06b6d4" stroke-opacity="0.2"/>
+      
+      <!-- Inner Glowing Cyber Grid Lines on Platform -->
+      <path d="M 660,305 L 860,405 L 1060,305 M 710,305 L 860,380 L 1010,305 M 760,305 L 860,355 L 960,305" fill="none" stroke="#06b6d4" stroke-opacity="0.2" stroke-width="1"/>
+      <path d="M 860,205 L 660,305 M 860,205 L 1060,305 M 860,230 L 710,305 M 860,230 L 1010,305 M 860,255 L 760,305 M 860,255 L 960,305" fill="none" stroke="#06b6d4" stroke-opacity="0.2" stroke-width="1"/>
+    </g>
+
+    <!-- LAYER 1: DATA INGESTION NODES (Left Stream ~ X: 590-730, Y: 220-380) -->
+    <g id="ingestion-stream">
+      <!-- Connection Beams to Core -->
+      <path d="M 600,210 C 650,210 720,270 790,285" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4" opacity="0.8"/>
+      <path d="M 570,330 C 630,330 700,310 790,295" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.9"/>
+      
+      <!-- Data Card 1: Documents / PDFs -->
+      <g transform="translate(520, 175)" filter="url(#shadow-card)">
+        <rect width="130" height="58" rx="8" fill="url(#glass-card)" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+        <rect x="10" y="12" width="24" height="24" rx="4" fill="#0284c7" fill-opacity="0.4"/>
+        <!-- File Icon -->
+        <path d="M 18 18 L 26 18 M 18 22 L 26 22 M 18 26 L 22 26" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="42" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f1f5f9">PDF / DOCS</text>
+        <text x="42" y="39" font-family="monospace" font-size="9" fill="#94a3b8">2.4M Tokens</text>
+        <circle cx="114" cy="18" r="3" fill="#34d399" filter="url(#glow-soft)"/>
+      </g>
+
+      <!-- Data Card 2: Live Website Scraping -->
+      <g transform="translate(480, 290)" filter="url(#shadow-card)">
+        <rect width="140" height="58" rx="8" fill="url(#glass-card)" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1"/>
+        <rect x="10" y="12" width="24" height="24" rx="4" fill="#7c3aed" fill-opacity="0.4"/>
+        <!-- Globe / URL Icon -->
+        <circle cx="22" cy="24" r="6" fill="none" stroke="#c084fc" stroke-width="1.2"/>
+        <line x1="16" y1="24" x2="28" y2="24" stroke="#c084fc" stroke-width="1"/>
+        <text x="42" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f1f5f9">WEB CRAWLER</text>
+        <text x="42" y="39" font-family="monospace" font-size="9" fill="#94a3b8">Auto-Sync URL</text>
+        <circle cx="124" cy="18" r="3" fill="#38bdf8"/>
+      </g>
+    </g>
+
+    <!-- LAYER 2: CENTRAL ISOMETRIC AI RAG CORE (Center: 860, 270) -->
+    <g id="ai-vector-core">
+      <!-- Glow Under Core -->
+      <ellipse cx="860" cy="305" rx="70" ry="35" fill="url(#glow-cyan)"/>
+      
+      <!-- Bottom Layer Stack (Vector Embeddings Store) -->
+      <polygon points="860,265 920,295 860,325 800,295" fill="#06b6d4" fill-opacity="0.25" stroke="#06b6d4" stroke-width="1.5"/>
+      <polygon points="800,295 860,325 860,335 800,305" fill="#0891b2" fill-opacity="0.4"/>
+      <polygon points="860,325 920,295 920,305 860,335" fill="#0e7490" fill-opacity="0.4"/>
+
+      <!-- Middle Glass Processing Chamber -->
+      <g transform="translate(0, -25)">
+        <!-- Vertical Energy Beams -->
+        <line x1="860" y1="290" x2="860" y2="190" stroke="#38bdf8" stroke-width="3" filter="url(#glow-intense)"/>
+        <line x1="820" y1="270" x2="820" y2="210" stroke="#d946ef" stroke-width="1" stroke-dasharray="2 4"/>
+        <line x1="900" y1="270" x2="900" y2="210" stroke="#06b6d4" stroke-width="1" stroke-dasharray="2 4"/>
+
+        <!-- Middle Iso Block -->
+        <polygon points="860,230 930,265 860,300 790,265" fill="url(#glass-card)" stroke="#38bdf8" stroke-opacity="0.8" stroke-width="1.5"/>
+        <polygon points="790,265 860,300 860,320 790,285" fill="#0f172a" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.3"/>
+        <polygon points="860,300 930,265 930,285 860,320" fill="#1e293b" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.3"/>
+
+        <!-- Floating Neural Core Orb Inside Chamber -->
+        <circle cx="860" cy="245" r="22" fill="url(#core-spark)" filter="url(#glow-intense)"/>
+        <circle cx="860" cy="245" r="9" fill="#ffffff"/>
+
+        <!-- Orbital Rings around Core -->
+        <ellipse cx="860" cy="245" rx="45" ry="16" fill="none" stroke="#d946ef" stroke-width="1.5" stroke-dasharray="15 30 10 5" transform="rotate(-15 860 245)"/>
+        <ellipse cx="860" cy="245" rx="55" ry="20" fill="none" stroke="#06b6d4" stroke-width="1.2" stroke-dasharray="40 20 8 15" transform="rotate(20 860 245)"/>
+      </g>
+
+      <!-- Floating Code/Vector Tag Badges -->
+      <g transform="translate(895, 205)" filter="url(#shadow-card)">
+        <rect width="115" height="26" rx="13" fill="#090d16" fill-opacity="0.85" stroke="#06b6d4" stroke-width="1"/>
+        <text x="12" y="17" font-family="monospace" font-size="9" font-weight="700" fill="#38bdf8">vector_index.db</text>
+      </g>
+
+      <g transform="translate(715, 230)" filter="url(#shadow-card)">
+        <rect width="125" height="26" rx="13" fill="#090d16" fill-opacity="0.85" stroke="#d946ef" stroke-width="1"/>
+        <text x="12" y="17" font-family="monospace" font-size="9" font-weight="700" fill="#f472b6">GPT-4o / RAG Core</text>
+      </g>
+    </g>
+
+    <!-- LAYER 3: AUTONOMOUS AGENT CHAT INTERFACE PANEL (Foreground Right ~ X: 760-1100, Y: 100-300) -->
+    <g id="floating-chat-ui" transform="translate(770, 75)" filter="url(#shadow-card)">
+      <!-- Glass Canvas Window -->
+      <rect width="320" height="205" rx="14" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="1.5"/>
+      
+      <!-- Top Title Bar -->
+      <path d="M 0 14 C 0 6, 6 0, 14 0 L 306 0 C 314 0, 320 6, 320 14 L 320 36 L 0 36 Z" fill="#0f172a" fill-opacity="0.8"/>
+      <circle cx="18" cy="18" r="4" fill="#ef4444"/>
+      <circle cx="32" cy="18" r="4" fill="#f59e0b"/>
+      <circle cx="46" cy="18" r="4" fill="#10b981"/>
+      <text x="64" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">Chatbase Agent Console</text>
+      <rect x="222" y="9" width="86" height="18" rx="9" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.5"/>
+      <text x="232" y="21" font-family="monospace" font-size="8" font-weight="700" fill="#38bdf8">LIVE AGENT</text>
+
+      <!-- Chat Dialogue Area -->
+      <!-- User Message Bubble -->
+      <g transform="translate(70, 52)">
+        <rect width="234" height="38" rx="10" fill="#1e293b" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+        <text x="12" y="16" font-family="system-ui, sans-serif" font-size="10" font-weight="500" fill="#e2e8f0">How do I integrate custom webhooks</text>
+        <text x="12" y="29" font-family="system-ui, sans-serif" font-size="10" font-weight="500" fill="#e2e8f0">and train on our live support docs?</text>
+      </g>
+
+      <!-- AI Agent Response Bubble -->
+      <g transform="translate(16, 102)">
+        <rect width="260" height="54" rx="10" fill="url(#cyan-to-violet)" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.5" stroke-width="1"/>
+        <!-- Mini AI Avatar -->
+        <circle cx="18" cy="18" r="8" fill="#06b6d4"/>
+        <path d="M 14 18 L 17 21 L 22 15" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+        
+        <text x="32" y="18" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#38bdf8">Chatbase AI Agent</text>
+        <text x="32" y="33" font-family="system-ui, sans-serif" font-size="10" fill="#f1f5f9">Ingest doc URLs into vector store.</text>
+        <text x="32" y="46" font-family="system-ui, sans-serif" font-size="10" fill="#f1f5f9">Triggers automatic webhook sync in 15m!</text>
+      </g>
+
+      <!-- Input Bar Simulation -->
+      <g transform="translate(16, 168)">
+        <rect width="288" height="26" rx="13" fill="#090d16" stroke="#334155" stroke-width="1"/>
+        <text x="14" y="17" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">Ask autonomous agent anything...</text>
+        <circle cx="274" cy="13" r="8" fill="#06b6d4"/>
+        <path d="M 271 13 L 277 13 M 274 10 L 277 13 L 274 16" stroke="#ffffff" stroke-width="1.2" fill="none"/>
+      </g>
+    </g>
+
+    <!-- LAYER 4: OMNI-CHANNEL DEPLOYMENT NODES & WEBHOOKS (Bottom Right ~ X: 720-1080, Y: 390-530) -->
+    <g id="omni-channel-output">
+      <!-- Dynamic Flow Lines connecting Core to Nodes -->
+      <path d="M 860,335 C 860,420 740,430 710,460" fill="none" stroke="#d946ef" stroke-width="1.8" stroke-dasharray="3 3"/>
+      <path d="M 860,335 C 860,430 890,440 910,460" fill="none" stroke="#06b6d4" stroke-width="1.8"/>
+      <path d="M 860,335 C 920,410 1030,420 1060,440" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5 5"/>
+
+      <!-- Node 1: Web Widget Output -->
+      <g transform="translate(630, 450)" filter="url(#shadow-card)">
+        <rect width="130" height="52" rx="10" fill="url(#glass-card)" stroke="#d946ef" stroke-opacity="0.5" stroke-width="1"/>
+        <circle cx="22" cy="26" r="12" fill="#d946ef" fill-opacity="0.2"/>
+        <path d="M 17 26 L 27 26 M 22 21 L 22 31" stroke="#d946ef" stroke-width="1.5"/>
+        <text x="42" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">Embed Widget</text>
+        <text x="42" y="38" font-family="monospace" font-size="9" fill="#f472b6">&lt;script/&gt; Sync</text>
+      </g>
+
+      <!-- Node 2: WhatsApp / Slack Webhooks -->
+      <g transform="translate(840, 465)" filter="url(#shadow-card)">
+        <rect width="145" height="52" rx="10" fill="url(#glass-card)" stroke="#06b6d4" stroke-opacity="0.6" stroke-width="1"/>
+        <circle cx="22" cy="26" r="12" fill="#06b6d4" fill-opacity="0.2"/>
+        <!-- Webhook Icon -->
+        <circle cx="18" cy="22" r="2" fill="#06b6d4"/>
+        <circle cx="26" cy="22" r="2" fill="#06b6d4"/>
+        <circle cx="22" cy="30" r="2" fill="#06b6d4"/>
+        <path d="M 18 22 L 22 30 L 26 22" fill="none" stroke="#06b6d4" stroke-width="1"/>
+        <text x="42" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">API Webhooks</text>
+        <text x="42" y="38" font-family="monospace" font-size="9" fill="#38bdf8">Slack / WhatsApp</text>
+      </g>
+
+      <!-- Node 3: Real-time Analytics Widget -->
+      <g transform="translate(1010, 425)" filter="url(#shadow-card)">
+        <rect width="125" height="52" rx="10" fill="url(#glass-card)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+        <circle cx="20" cy="26" r="10" fill="#38bdf8" fill-opacity="0.2"/>
+        <path d="M 15 29 L 18 24 L 22 26 L 26 20" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="36" y="24" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#f8fafc">Auto Metrics</text>
+        <text x="36" y="38" font-family="monospace" font-size="9" fill="#34d399">99.8% Resolved</text>
+      </g>
+    </g>
+
+    <!-- FLOATING PARTICLE & VECTOR ACCENTS -->
+    <g id="sparkles" filter="url(#glow-soft)">
+      <circle cx="810" cy="160" r="2" fill="#38bdf8"/>
+      <circle cx="940" cy="140" r="1.5" fill="#d946ef"/>
+      <circle cx="720" cy="280" r="2" fill="#06b6d4"/>
+      <circle cx="990" cy="310" r="2.5" fill="#38bdf8"/>
+      <circle cx="670" cy="420" r="1.5" fill="#c084fc"/>
+
+      <!-- Connecting Vector Polyline Spark -->
+      <polyline points="790,140 800,150 815,145" fill="none" stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.6"/>
+      <polyline points="1030,280 1045,270 1055,285" fill="none" stroke="#d946ef" stroke-width="0.8" stroke-opacity="0.6"/>
+    </g>
+
+  </g>
+
+</svg>

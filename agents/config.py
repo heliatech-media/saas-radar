@@ -156,7 +156,7 @@ AFFILIATE_MAP = {
     "dumpling-ai": "https://www.dumpling.ai/?via=heliatech",
     "julius-ai": "https://julius.ai/?via=heliatech",
     "sanity": "https://www.sanity.io/?ref=heliatech",
-    "klaviyo": "https://klaviyo.sjv.io/heliatech",
+    "klaviyo": "https://www.klaviyo.com/?via=heliatech",
     "kit": "https://kit.com/?via=heliatech",
     "screen-studio": "https://screen.studio/?via=heliatech",
     "descript": "https://www.descript.com/?fpr=heliatech",
