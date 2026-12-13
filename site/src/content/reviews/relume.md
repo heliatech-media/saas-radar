@@ -108,7 +108,7 @@ Relume is a specialized design-to-development platform that accelerates the web 
 - **Relume Library for Figma and [Webflow](/reviews/webflow)**
 - **Component-based design system management**
 - **Real-time collaborative editing and commenting**
-- **Export to Webflow and Figma with clean, semantic code structure**
+- **Export to [Webflow](/reviews/webflow) and Figma with clean, semantic code structure**
 
 ## Pricing Overview
 

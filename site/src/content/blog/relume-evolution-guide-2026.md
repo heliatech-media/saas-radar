@@ -51,7 +51,7 @@ Relume emerged from a clear observation: designers were spending 80% of their ti
 1.  **Define the Scope:** Log into Relume and use the AI prompt generator to describe your client’s business. Be specific about the industry (e.g., "SaaS for logistics") to get accurate page suggestions.
 2.  **Refine the Sitemap:** Drag and drop the generated pages to mirror your client's user journey. This is your project blueprint—get sign-off here before designing a single element.
 3.  **Wireframe with Components:** Navigate to the Wireframe builder. Use the library to drag in pre-built sections (Hero, Features, Pricing, CTA). Relume automatically ensures these are consistent with your global styles.
-4.  **Export to Figma/Webflow:** Utilize the official plugins to copy your wireframe directly into your design environment. Your structure, spacing, and typography will remain intact.
+4.  **Export to Figma/[Webflow](/reviews/webflow):** Utilize the official plugins to copy your wireframe directly into your design environment. Your structure, spacing, and typography will remain intact.
 
 ### 4. Critical Assessment & Trade-offs
 

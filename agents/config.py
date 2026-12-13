@@ -232,7 +232,8 @@ AFFILIATE_MAP = {
     "motion": "https://www.usemotion.com/?via=heliatech",
     "cleanvoice": "https://cleanvoice.ai?via=heliatech",
     "arcads-ai": "https://www.arcads.ai/?via=heliatech",
-    "browse-ai": "https://www.browse.ai/?fpr=heliatech"
+    "browse-ai": "https://www.browse.ai/?fpr=heliatech",
+    "chatbase": "https://www.chatbase.co/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
