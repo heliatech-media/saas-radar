@@ -178,7 +178,7 @@ AFFILIATE_MAP = {
     "senja": "https://senja.io/?via=heliatech",
     "videoask": "https://www.videoask.com/?via=heliatech",
     "minvo": "https://minvo.pro/?via=heliatech",
-    "capcut-pro": "https://capcut.pxf.io/heliatech",
+    "capcut-pro": "https://www.capcut.com/?via=heliatech",
     "capcut": "https://www.capcut.com",
     "invideo-ai": "https://invideo.io/?fpr=heliatech",
     "loops": "https://loops.so/?fp_ref=heliatech",
@@ -233,7 +233,8 @@ AFFILIATE_MAP = {
     "cleanvoice": "https://cleanvoice.ai?via=heliatech",
     "arcads-ai": "https://www.arcads.ai/?via=heliatech",
     "browse-ai": "https://www.browse.ai/?fpr=heliatech",
-    "chatbase": "https://www.chatbase.co/?via=heliatech"
+    "chatbase": "https://www.chatbase.co/?via=heliatech",
+    "firecrawl": "https://www.firecrawl.dev/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

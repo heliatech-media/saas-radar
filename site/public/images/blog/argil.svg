@@ -1,0 +1,387 @@
+<svg viewBox="0 0 1200 630" width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Color Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#05050d"/>
+    </linearGradient>
+
+    <linearGradient id="accent-cyan-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="accent-fuchsia" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+
+    <linearGradient id="card-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="border-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="timeline-track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Glow & Blur Filters -->
+    <filter id="glow-heavy" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <!-- Vector Patterns -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.6"/>
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.3"/>
+    </pattern>
+
+    <!-- Clip Paths -->
+    <clipPath id="avatar-clip">
+      <rect x="0" y="0" width="200" height="320" rx="16"/>
+    </clipPath>
+    
+    <clipPath id="phone-clip">
+      <rect x="0" y="0" width="150" height="270" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="630" fill="url(#bg-grad)"/>
+
+  <!-- Geometric Grid Overlay with Isometric Perspective Shift -->
+  <rect width="1200" height="630" fill="url(#grid-pattern)" opacity="0.8"/>
+  <rect width="1200" height="630" fill="url(#dots)" opacity="0.5"/>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="950" cy="180" r="280" fill="#d946ef" opacity="0.12" filter="url(#glow-heavy)"/>
+  <circle cx="800" cy="420" r="320" fill="#06b6d4" opacity="0.15" filter="url(#glow-heavy)"/>
+  <circle cx="250" cy="250" r="220" fill="#8b5cf6" opacity="0.1" filter="url(#glow-heavy)"/>
+
+  <!-- ==================== RIGHT SIDE: GRAPHICAL ENGINE / METAPHOR ==================== -->
+
+  <!-- Neural Connection Wave Beams (Background Layer) -->
+  <g filter="url(#glow-soft)">
+    <path d="M 550 480 Q 700 480 780 360 T 1080 180" fill="none" stroke="url(#accent-cyan-violet)" stroke-width="2" stroke-dasharray="8 4" opacity="0.6"/>
+    <path d="M 600 520 Q 750 420 850 440 T 1120 260" fill="none" stroke="#d946ef" stroke-width="1.5" opacity="0.4"/>
+    <path d="M 500 380 Q 650 250 820 280 T 1050 120" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+  </g>
+
+  <!-- 3D Neural Vector Waveform (Sound Energy Envelope) -->
+  <g transform="translate(620, 420)" opacity="0.8">
+    <!-- Waveform Bars -->
+    <path d="M0 0 L10 -15 L20 10 L30 -35 L40 25 L50 -50 L60 40 L70 -20 L80 60 L90 -40 L100 20 L110 -10 L120 0" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round" filter="url(#glow-soft)"/>
+    <path d="M130 0 L140 -25 L150 30 L160 -65 L170 45 L180 -80 L190 70 L200 -30 L210 90 L220 -50 L230 30 L240 -15 L250 0" fill="none" stroke="#d946ef" stroke-width="3" stroke-linecap="round" filter="url(#glow-soft)"/>
+    <!-- Shadow Projection -->
+    <path d="M0 40 L10 30 L20 45 L30 20 L40 50 L50 10 L60 55 L70 25 L80 65 L90 20 L100 50 L110 35 L120 40" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.3"/>
+  </g>
+
+  <!-- ISOMETRIC TIMELINE & RENDER ENGINE BOARD -->
+  <g transform="translate(610, 200)" filter="url(#card-shadow)">
+    <!-- Main Floating Canvas (Perspective Skew) -->
+    <g transform="skewX(-16) rotate(4)">
+      <!-- Board Background -->
+      <rect x="0" y="0" width="460" height="260" rx="16" fill="url(#card-glass)" stroke="url(#border-glow)" stroke-width="1.5"/>
+      <rect x="0" y="0" width="460" height="260" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+
+      <!-- Engine Header Bar -->
+      <line x1="0" y1="40" x2="460" y2="40" stroke="#334155" stroke-width="1"/>
+      <circle cx="20" cy="20" r="5" fill="#ef4444"/>
+      <circle cx="36" cy="20" r="5" fill="#eab308"/>
+      <circle cx="52" cy="20" r="5" fill="#22c55e"/>
+      <text x="75" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="1">ARGIL_NEURAL_RENDER_v4.2 // 4K 60FPS</text>
+      
+      <rect x="370" y="10" width="75" height="20" rx="10" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1"/>
+      <text x="407" y="23" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#38bdf8" text-anchor="middle">LIVE RENDER</text>
+
+      <!-- Multi-Track Timeline -->
+      <!-- Track 1: Script/LLM -->
+      <rect x="20" y="55" width="420" height="36" rx="8" fill="#1e1b4b" fill-opacity="0.6" stroke="#4338ca" stroke-width="1"/>
+      <text x="32" y="77" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#818cf8">TRACK 01: SCRIPT_LLM</text>
+      <!-- Timeline Blocks -->
+      <rect x="140" y="61" width="80" height="24" rx="4" fill="#6366f1" fill-opacity="0.4" stroke="#818cf8" stroke-width="1"/>
+      <rect x="228" y="61" width="120" height="24" rx="4" fill="#6366f1" fill-opacity="0.6" stroke="#a5b4fc" stroke-width="1"/>
+      <rect x="356" y="61" width="74" height="24" rx="4" fill="#6366f1" fill-opacity="0.3"/>
+
+      <!-- Track 2: Neural Avatar Generation -->
+      <rect x="20" y="100" width="420" height="50" rx="8" fill="#0f172a" fill-opacity="0.8" stroke="#0284c7" stroke-width="1"/>
+      <text x="32" y="122" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#38bdf8">TRACK 02: AVATAR_MESH</text>
+      <text x="32" y="138" font-family="system-ui, sans-serif" font-size="9" fill="#0284c7">4K Synthesis</text>
+
+      <!-- Dynamic Keyframe Blocks -->
+      <g transform="translate(140, 106)">
+        <rect x="0" y="0" width="180" height="38" rx="6" fill="url(#accent-cyan-violet)" opacity="0.3"/>
+        <rect x="0" y="0" width="180" height="38" rx="6" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+        <!-- Motion Vector Markers inside block -->
+        <path d="M 10 19 Q 40 5 70 19 T 130 19" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+        <circle cx="40" cy="13" r="3" fill="#ffffff" filter="url(#glow-soft)"/>
+        <circle cx="100" cy="25" r="3" fill="#d946ef" filter="url(#glow-soft)"/>
+        <!-- Scrubbing Playhead -->
+        <line x1="110" y1="-5" x2="110" y2="43" stroke="#f43f5e" stroke-width="2"/>
+        <polygon points="105,-5 115,-5 110,0" fill="#f43f5e"/>
+      </g>
+      <rect x="328" y="106" width="102" height="38" rx="6" fill="#0369a1" fill-opacity="0.4" stroke="#38bdf8" stroke-dasharray="3 3"/>
+
+      <!-- Track 3: Voice / Audio Energy -->
+      <rect x="20" y="159" width="420" height="36" rx="8" fill="#1e1035" fill-opacity="0.6" stroke="#7e22ce" stroke-width="1"/>
+      <text x="32" y="181" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#c084fc">TRACK 03: VOICE_CLONE</text>
+      <!-- Audio Wave Visual inside timeline -->
+      <path d="M 140 177 Q 155 163 170 177 T 200 177 T 230 177 T 260 177 T 290 177 T 320 177 T 350 177 T 380 177 T 410 177" fill="none" stroke="#d946ef" stroke-width="2"/>
+
+      <!-- Workflow Logic Nodes (Connectors at bottom) -->
+      <rect x="20" y="205" width="120" height="40" rx="6" fill="#0f172a" stroke="#334155"/>
+      <text x="30" y="222" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">AUTOPILOT HOOK</text>
+      <text x="30" y="234" font-family="system-ui, sans-serif" font-size="8" fill="#64748b">Trigger: Webhook</text>
+
+      <rect x="150" y="205" width="130" height="40" rx="6" fill="#0f172a" stroke="#06b6d4" stroke-width="1"/>
+      <text x="160" y="222" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#06b6d4">BATCH GENERATOR</text>
+      <text x="160" y="234" font-family="system-ui, sans-serif" font-size="8" fill="#38bdf8">100 Shorts / Min</text>
+
+      <rect x="290" y="205" width="150" height="40" rx="6" fill="#0f172a" stroke="#d946ef" stroke-width="1"/>
+      <text x="300" y="222" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#d946ef">MULTI-PLATFORM</text>
+      <text x="300" y="234" font-family="system-ui, sans-serif" font-size="8" fill="#c084fc">TikTok • Reels • Shorts</text>
+    </g>
+  </g>
+
+  <!-- FLOATING HOLOGRAPHIC 9:16 AVATAR PORTAL (MAIN VISUAL HERO) -->
+  <g transform="translate(900, 110)" filter="url(#card-shadow)">
+    <!-- Outer Glowing Frame -->
+    <rect x="-10" y="-10" width="200" height="340" rx="24" fill="none" stroke="url(#accent-cyan-violet)" stroke-width="2" filter="url(#glow-heavy)" opacity="0.8"/>
+    <rect x="0" y="0" width="180" height="320" rx="20" fill="#030712" stroke="url(#border-glow)" stroke-width="2"/>
+
+    <!-- Screen Content (Clip to Phone) -->
+    <g clip-path="url(#avatar-clip)">
+      <!-- Cyber background grid inside avatar frame -->
+      <rect x="0" y="0" width="200" height="320" fill="#0b0f19"/>
+      <path d="M 0 0 L 200 320 M 200 0 L 0 320" stroke="#1e293b" stroke-width="1" opacity="0.4"/>
+      
+      <!-- Gradient Aura behind head -->
+      <circle cx="90" cy="120" r="70" fill="url(#accent-fuchsia)" opacity="0.3" filter="url(#glow-heavy)"/>
+
+      <!-- AI Avatar Neural Wireframe Bust -->
+      <g transform="translate(90, 130)">
+        <!-- Head Contour Wireframe -->
+        <ellipse cx="0" cy="-20" rx="42" ry="55" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>
+        <ellipse cx="0" cy="-20" rx="36" ry="48" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.7"/>
+        
+        <!-- Eyes Landmark Wireframe -->
+        <circle cx="-16" cy="-28" r="6" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+        <circle cx="-16" cy="-28" r="2" fill="#38bdf8"/>
+        <circle cx="16" cy="-28" r="6" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+        <circle cx="16" cy="-28" r="2" fill="#38bdf8"/>
+        
+        <line x1="-22" y1="-28" x2="22" y2="-28" stroke="#d946ef" stroke-width="0.7" opacity="0.8"/>
+
+        <!-- Nose & Mouth Mesh -->
+        <polygon points="0,-22 -6,-8 6,-8" fill="none" stroke="#06b6d4" stroke-width="1"/>
+        <path d="M -14 10 Q 0 20 14 10 Q 0 5 -14 10 Z" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+
+        <!-- Facial Recognition Nodes & Vectors -->
+        <circle cx="0" cy="-48" r="3" fill="#06b6d4" filter="url(#glow-soft)"/>
+        <circle cx="-32" cy="-10" r="3" fill="#06b6d4"/>
+        <circle cx="32" cy="-10" r="3" fill="#06b6d4"/>
+        <circle cx="-24" cy="22" r="3" fill="#d946ef"/>
+        <circle cx="24" cy="22" r="3" fill="#d946ef"/>
+        <circle cx="0" cy="32" r="3" fill="#06b6d4" filter="url(#glow-soft)"/>
+
+        <!-- Connecting Vector Net -->
+        <path d="M 0 -48 L -16 -28 L -32 -10 L -24 22 L 0 32 L 24 22 L 32 -10 L 16 -28 Z" fill="none" stroke="#8b5cf6" stroke-width="0.8" opacity="0.6"/>
+        <path d="M -16 -28 L 0 -8 L 16 -28 M -6 -8 L -24 22 M 6 -8 L 24 22" fill="none" stroke="#38bdf8" stroke-width="0.5" opacity="0.5"/>
+
+        <!-- Neck & Shoulders -->
+        <path d="M -20 30 L -45 70 L 45 70 L 20 30" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="6 3"/>
+      </g>
+
+      <!-- Holographic Scanning Line Animation Metaphor -->
+      <line x1="0" y1="110" x2="200" y2="110" stroke="#06b6d4" stroke-width="2" filter="url(#glow-soft)"/>
+      <rect x="0" y="110" width="200" height="25" fill="url(#timeline-track)" opacity="0.5"/>
+
+      <!-- Overlay HUD Interface in Phone -->
+      <rect x="12" y="14" width="65" height="18" rx="9" fill="#000000" fill-opacity="0.6"/>
+      <text x="22" y="26" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#22c55e">● 4K RAW</text>
+
+      <!-- Floating Metrics Badge on Screen -->
+      <g transform="translate(15, 240)">
+        <rect x="0" y="0" width="150" height="65" rx="10" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+        <text x="10" y="16" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f8fafc">GEN_VELOCITY: 240 FPS</text>
+        <text x="10" y="30" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">LipSync Acc: 99.8%</text>
+        <text x="10" y="42" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">Emotion Engine: Active</text>
+
+        <!-- Mini Progress Bar -->
+        <rect x="10" y="49" width="130" height="4" rx="2" fill="#334155"/>
+        <rect x="10" y="49" width="105" height="4" rx="2" fill="url(#accent-fuchsia)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- FLOATING SHORT-FORM VIDEO CARDS (HIGH-VELOCITY OUTPUT) -->
+  <!-- Card 1: TikTok / Reels Format Mini Card -->
+  <g transform="translate(520, 100) rotate(-8)" filter="url(#card-shadow)">
+    <rect x="0" y="0" width="110" height="170" rx="12" fill="url(#card-glass)" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="8" y="8" width="94" height="120" rx="8" fill="#1e1035"/>
+    <!-- Play Icon -->
+    <circle cx="55" cy="68" r="16" fill="#06b6d4" fill-opacity="0.8" filter="url(#glow-soft)"/>
+    <polygon points="51,60 63,68 51,76" fill="#ffffff"/>
+    <!-- Stats Pill -->
+    <rect x="12" y="136" width="86" height="16" rx="8" fill="#0f172a" stroke="#8b5cf6" stroke-width="0.8"/>
+    <text x="55" y="147" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#d946ef" text-anchor="middle">⚡ 1.2M VIEWS</text>
+  </g>
+
+  <!-- Card 2: Micro Automation Pulse Node -->
+  <g transform="translate(810, 440) rotate(6)" filter="url(#card-shadow)">
+    <rect x="0" y="0" width="140" height="75" rx="12" fill="url(#card-glass)" stroke="#d946ef" stroke-width="1.5"/>
+    <text x="14" y="22" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f8fafc">AUTO_DISTRIBUTE</text>
+    <text x="14" y="36" font-family="system-ui, sans-serif" font-size="8" fill="#38bdf8">API -> Social Streams</text>
+    <rect x="14" y="46" width="112" height="16" rx="4" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="0.8"/>
+    <text x="70" y="57" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#38bdf8" text-anchor="middle">STATUS: QUEUED (2026)</text>
+  </g>
+
+  <!-- Direct Connecting Beams with Glowing Nodes -->
+  <circle cx="630" cy="180" r="5" fill="#38bdf8" filter="url(#glow-heavy)"/>
+  <line x1="630" y1="180" x2="900" y2="200" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>
+
+  <circle cx="850" cy="270" r="6" fill="#d946ef" filter="url(#glow-heavy)"/>
+  <line x1="850" y1="270" x2="810" y2="440" stroke="#d946ef" stroke-width="1.5"/>
+
+  <!-- ==================== LEFT SIDE: TYPOGRAPHY & DOSSIER BRANDING ==================== -->
+
+  <!-- TOP PILL BADGE -->
+  <g transform="translate(80, 75)">
+    <!-- Pill Container -->
+    <rect x="0" y="0" width="370" height="32" rx="16" fill="#0f172a" fill-opacity="0.9" stroke="url(#border-glow)" stroke-width="1.5" filter="url(#card-shadow)"/>
+    <!-- Glowing Dot -->
+    <circle cx="18" cy="16" r="5" fill="#06b6d4" filter="url(#glow-soft)"/>
+    <circle cx="18" cy="16" r="2" fill="#ffffff"/>
+    <!-- Badge Text -->
+    <text x="32" y="20" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f1f5f9" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+    <text x="295" y="20" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="#38bdf8" letter-spacing="1">[042]</text>
+  </g>
+
+  <!-- MAIN TITLE: ARGIL -->
+  <g transform="translate(76, 185)">
+    <!-- Background Glow for Title -->
+    <text x="0" y="0" font-family="system-ui, sans-serif" font-size="96" font-weight="900" fill="#06b6d4" opacity="0.3" filter="url(#glow-heavy)" letter-spacing="-1">ARGIL</text>
+    <!-- Foreground Gradient Title -->
+    <text x="0" y="0" font-family="system-ui, sans-serif" font-size="96" font-weight="900" fill="url(#text-grad)" letter-spacing="-1">ARGIL</text>
+  </g>
+
+  <!-- SUBTITLE / INVESTIGATION HEADLINE -->
+  <g transform="translate(80, 230)">
+    <text x="0" y="0" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#38bdf8" letter-spacing="0.5">The Genesis of AI Avatars &amp; The Blueprint</text>
+    <text x="0" y="28" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#cbd5e1" letter-spacing="0.5">for High-Velocity Short-Form Video in 2026</text>
+  </g>
+
+  <!-- CATEGORY & META CHIPS -->
+  <g transform="translate(80, 310)">
+    <!-- Chip 1: Category -->
+    <rect x="0" y="0" width="130" height="28" rx="6" fill="#1e1b4b" fill-opacity="0.8" stroke="#6366f1" stroke-width="1"/>
+    <text x="14" y="18" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#a5b4fc" letter-spacing="0.5">CATEGORY: AI VIDEO</text>
+
+    <!-- Chip 2: Domain -->
+    <rect x="140" y="0" width="150" height="28" rx="6" fill="#06202a" fill-opacity="0.8" stroke="#06b6d4" stroke-width="1"/>
+    <text x="154" y="18" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#67e8f9" letter-spacing="0.5">ENGINE: NEURAL CLONES</text>
+
+    <!-- Chip 3: Velocity -->
+    <rect x="300" y="0" width="130" height="28" rx="6" fill="#2d062e" fill-opacity="0.8" stroke="#d946ef" stroke-width="1"/>
+    <text x="314" y="18" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#f0abfc" letter-spacing="0.5">VELOCITY: 100X</text>
+  </g>
+
+  <!-- ARCHITECTURE METRICS PANEL (BOTTOM LEFT GLASS CARD) -->
+  <g transform="translate(80, 375)" filter="url(#card-shadow)">
+    <!-- Panel Base -->
+    <rect x="0" y="0" width="460" height="175" rx="14" fill="url(#card-glass)" stroke="url(#border-glow)" stroke-width="1.5"/>
+    <rect x="0" y="0" width="460" height="175" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Panel Header -->
+    <text x="20" y="28" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#f8fafc" letter-spacing="1">ARCHITECTURAL BENCHMARKS // 2026</text>
+    <line x1="20" y1="38" x2="440" y2="38" stroke="#334155" stroke-width="1"/>
+
+    <!-- Metric Columns -->
+    <!-- Col 1 -->
+    <g transform="translate(20, 55)">
+      <text x="0" y="14" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#94a3b8">AVATAR FIDELITY</text>
+      <text x="0" y="40" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#06b6d4">99.8%</text>
+      <text x="0" y="56" font-family="system-ui, sans-serif" font-size="8" fill="#64748b">Photorealistic Mesh</text>
+      <rect x="0" y="66" width="110" height="3" rx="1.5" fill="#06b6d4"/>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="155" y1="55" x2="155" y2="145" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Col 2 -->
+    <g transform="translate(175, 55)">
+      <text x="0" y="14" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#94a3b8">RENDER VELOCITY</text>
+      <text x="0" y="40" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#38bdf8">10x</text>
+      <text x="50" y="32" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#38bdf8">FASTER</text>
+      <text x="0" y="56" font-family="system-ui, sans-serif" font-size="8" fill="#64748b">Real-time Pipeline</text>
+      <rect x="0" y="66" width="110" height="3" rx="1.5" fill="#38bdf8"/>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="305" y1="55" x2="305" y2="145" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Col 3 -->
+    <g transform="translate(325, 55)">
+      <text x="0" y="14" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#94a3b8">WORKFLOW</text>
+      <text x="0" y="40" font-family="system-ui, sans-serif" font-size="22" font-weight="900" fill="#d946ef">NO-CODE</text>
+      <text x="0" y="56" font-family="system-ui, sans-serif" font-size="8" fill="#64748b">Automated B-Roll</text>
+      <rect x="0" y="66" width="105" height="3" rx="1.5" fill="#d946ef"/>
+    </g>
+
+    <!-- Card Bottom Footer Info -->
+    <rect x="0" y="147" width="460" height="28" rx="0" fill="#090d16" fill-opacity="0.6"/>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#64748b">SYSTEM: BATCH AVATAR PIPELINE</text>
+    <text x="320" y="165" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#06b6d4">VERIFIED ARCHITECTURE ✓</text>
+  </g>
+
+  <!-- CONNECTING VECTOR GRAPHIC (Panel to Central Engine) -->
+  <path d="M 540 462 C 580 462, 570 380, 610 380" fill="none" stroke="url(#accent-cyan-violet)" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="540" cy="462" r="3" fill="#06b6d4"/>
+  <circle cx="610" cy="380" r="3" fill="#8b5cf6"/>
+
+  <!-- ==================== TECH DECORATIVE ACCENTS ==================== -->
+  <!-- Top Right System Stats -->
+  <g transform="translate(1040, 30)" opacity="0.6">
+    <text x="0" y="0" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="end">LOC: 0x7E9_ARGIL</text>
+    <text x="0" y="12" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="end">LATENCY: 12ms</text>
+    <text x="0" y="24" font-family="monospace" font-size="9" fill="#06b6d4" text-anchor="end">STATUS: ACTIVE</text>
+  </g>
+
+  <!-- Crosshair Guides -->
+  <g stroke="#38bdf8" stroke-width="0.7" opacity="0.4">
+    <!-- Top Left Corner -->
+    <path d="M 30 40 L 50 40 M 40 30 L 40 50"/>
+    <!-- Bottom Right Corner -->
+    <path d="M 1160 590 L 1180 590 M 1170 580 L 1170 600"/>
+  </g>
+</svg>

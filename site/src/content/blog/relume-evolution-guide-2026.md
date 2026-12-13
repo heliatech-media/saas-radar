@@ -60,7 +60,7 @@ Relume emerged from a clear observation: designers were spending 80% of their ti
 | **Speed to Wireframe** | Exceptional | Unmatched market speed |
 | **Design Consistency** | Industry Leading | Strict component architecture |
 | **Customization** | Moderate | Limited for 'experimental' UI |
-| **Learning Curve** | Steep | Requires Webflow/Figma fluency |
+| **Learning Curve** | Steep | Requires [Webflow](/reviews/webflow)/Figma fluency |
 
 ### 5. HeliaTech Final Verdict & Recommendation
 

@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-13 05:55:35",
-  "total_links_audited": 171,
-  "healthy_links": 170,
+  "timestamp": "2026-12-13 20:45:35",
+  "total_links_audited": 172,
+  "healthy_links": 171,
   "broken_links_count": 1,
   "health_rate": "99.4%",
   "broken_links": [
@@ -53,6 +53,13 @@
       "slug": "arcads-ai",
       "target_url": "https://www.arcads.ai/?via=heliatech",
       "final_url": "https://www.arcads.ai/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "argil",
+      "target_url": "https://www.argil.com",
+      "final_url": "https://argil.com/",
       "status_code": 200,
       "healthy": true
     },
@@ -135,15 +142,15 @@
     },
     {
       "slug": "capcut",
-      "target_url": "https://www.capcut.com",
-      "final_url": "https://www.capcut.com/",
+      "target_url": "https://www.capcut.com/?via=heliatech",
+      "final_url": "https://www.capcut.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
     {
       "slug": "capcut-pro",
-      "target_url": "https://www.capcut.com",
-      "final_url": "https://www.capcut.com/",
+      "target_url": "https://www.capcut.com/?via=heliatech",
+      "final_url": "https://www.capcut.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -171,7 +178,7 @@
     {
       "slug": "chatbase",
       "target_url": "https://www.chatbase.co/?via=heliatech",
-      "final_url": "https://www.chatbase.co/?via=heliatech",
+      "final_url": "https://www.chatbase.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -304,7 +311,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=qwu854EIy2itC3&gsxid=qwu854EIy2itC3&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=XIAqt5cKEivZ4L&gsxid=XIAqt5cKEivZ4L&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -331,8 +338,8 @@
     },
     {
       "slug": "firecrawl",
-      "target_url": "https://www.firecrawl.com",
-      "final_url": "https://www.firecrawl.dev/",
+      "target_url": "https://www.firecrawl.dev/?via=heliatech",
+      "final_url": "https://www.firecrawl.dev/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -703,7 +710,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=wNYT4SnwBfDjna&gsxid=wNYT4SnwBfDjna&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=KwCpbpetOtfmFJ&gsxid=KwCpbpetOtfmFJ&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -745,7 +752,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=qPjaeIl1pxm2ht&gsxid=qPjaeIl1pxm2ht&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=NzByzak3soZ3FB&gsxid=NzByzak3soZ3FB&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },

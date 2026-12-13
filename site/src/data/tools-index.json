@@ -55,6 +55,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Argil",
+    "slug": "argil",
+    "tagline": "Train custom AI avatars and generate studio-quality, vertical video content at scale from text prompts.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$29/mo",
+    "best_for": "Content marketers, growth agencies, and solo founders producing high-volume short-form video on TikTok, Instagram Reels, and YouTube Shorts.",
+    "affiliate_url": "https://www.argil.ai"
+  },
+  {
     "name": "AudioPen",
     "slug": "audiopen",
     "tagline": "Transform messy, unscripted voice notes into clear, structured prose instantly.",
@@ -149,7 +159,7 @@
     "rating": 4.6,
     "starting_price": "$7.99/mo",
     "best_for": "Social media managers, TikTok/Reels creators, and agile remote marketing teams seeking rapid turnaround times.",
-    "affiliate_url": "https://www.capcut.com",
+    "affiliate_url": "https://www.capcut.com/?via=heliatech",
     "commission_rate": "20% per sale"
   },
   {
@@ -400,7 +410,8 @@
     "rating": 4.7,
     "starting_price": "$16/mo",
     "best_for": "AI developers, LLM engineers, and enterprise data teams building RAG pipelines, autonomous agents, and real-time web intelligence tools.",
-    "affiliate_url": "https://www.firecrawl.dev"
+    "affiliate_url": "https://www.firecrawl.dev/?via=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Fireflies.ai",

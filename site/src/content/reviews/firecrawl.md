@@ -6,7 +6,7 @@ tagline: Turn any website into clean, LLM-ready Markdown or structured data with
 category: DevTools
 rating: 4.7
 website_url: https://www.firecrawl.dev
-affiliate_url: https://www.firecrawl.dev
+affiliate_url: "https://www.firecrawl.dev/?via=heliatech"
 summary: Firecrawl is an API-first web scraping and crawling engine engineered specifically
   for LLM applications and RAG pipelines. It automatically manages dynamic client-side
   rendering, proxy rotation, CAPTCHA bypasses, and rate limits, converting raw web
