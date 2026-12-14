@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-01T02:09:31.611795",
-  "total_sent": 181,
+  "total_sent": 191,
   "dispatches": [
     {
       "type": "sponsor_outreach_followup_media_kit",
@@ -287,6 +287,96 @@
       "subject": "Softr x HeliaTech partnership (Aramayis referred me)",
       "dispatched_at": "2026-12-09T22:16:01.009353+00:00",
       "resend_id": "01a25ce0-b1f1-7283-8d97-63119e47be0a"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Fathom",
+      "recipient": "partners@fathom.video",
+      "from": "partnership@heliatech.online",
+      "subject": "Fathom review + HeliaTech Thursday Radar sponsorship",
+      "dispatched_at": "2026-12-14T23:44:34.732764+00:00",
+      "resend_id": "01a276f1-9582-7bdf-8e8e-516f59b817ac"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Fireflies.ai",
+      "recipient": "partners@fireflies.ai",
+      "from": "partnership@heliatech.online",
+      "subject": "Fireflies review + HeliaTech B2B sponsorship",
+      "dispatched_at": "2026-12-14T23:44:35.330363+00:00",
+      "resend_id": "01a276f1-97cc-78fc-a614-fd0958337259"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "PhantomBuster",
+      "recipient": "affiliates@phantombuster.com",
+      "from": "partnership@heliatech.online",
+      "subject": "PhantomBuster vs Apollo benchmark + Outbound Category Partner",
+      "dispatched_at": "2026-12-14T23:44:35.909258+00:00",
+      "resend_id": "01a276f1-9a28-7a83-a4b4-b3fff25bf7d7"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Framer",
+      "recipient": "press@framer.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Framer vs Webflow comparison + HeliaTech spotlight",
+      "dispatched_at": "2026-12-14T23:44:36.464333+00:00",
+      "resend_id": "01a276f1-9c53-7084-b8d1-aaf385a626ad"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Webflow",
+      "recipient": "press@webflow.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Framer vs Webflow benchmark + Webflow partner spotlight",
+      "dispatched_at": "2026-12-14T23:44:37.048784+00:00",
+      "resend_id": "01a276f1-9ea9-745a-a5e9-c5862bd03b17"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Gamma",
+      "recipient": "press@gamma.app",
+      "from": "partnership@heliatech.online",
+      "subject": "Gamma review + HeliaTech Thursday Radar spotlight",
+      "dispatched_at": "2026-12-14T23:44:37.622584+00:00",
+      "resend_id": "01a276f1-a0d8-7828-b552-3be3c9db5032"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Clay",
+      "recipient": "press@clay.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Clay review + HeliaTech GTM & RevOps spotlight",
+      "dispatched_at": "2026-12-14T23:44:38.195501+00:00",
+      "resend_id": "01a276f1-a31a-7ab7-9ea7-b53087a6e369"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Close",
+      "recipient": "press@close.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Close CRM review + HeliaTech Thursday Radar sponsorship",
+      "dispatched_at": "2026-12-14T23:44:38.800427+00:00",
+      "resend_id": "01a276f1-a559-7acf-963f-1a6d359f05ea"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "FlutterFlow",
+      "recipient": "press@flutterflow.io",
+      "from": "partnership@heliatech.online",
+      "subject": "FlutterFlow review + HeliaTech developer spotlight",
+      "dispatched_at": "2026-12-14T23:44:39.377081+00:00",
+      "resend_id": "01a276f1-a7b7-7df3-9229-1ba2a388d889"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Supabase",
+      "recipient": "help-events@supabase.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Supabase vs Firebase benchmark + Technical Blueprint on HeliaTech",
+      "dispatched_at": "2026-12-14T23:44:39.936884+00:00",
+      "resend_id": "01a276f1-a9f5-7c04-874e-fc14dbd3155e"
     }
   ],
   "active_campaigns": {

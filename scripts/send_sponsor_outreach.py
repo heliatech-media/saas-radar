@@ -224,6 +224,119 @@ def build_initial_pitch(lead: Dict) -> Tuple[str, str]:
             "Media kit: https://heliatech.online/media-kit/\n\n"
             "Would Softr be interested in featuring an offer in an upcoming Thursday issue?"
         )
+    elif lead_id == "lead-021":  # Fathom
+        subject = "Fathom review + HeliaTech Thursday Radar sponsorship"
+        body = (
+            f"Hello {first_name},\n\n"
+            "We feature Fathom on HeliaTech (https://heliatech.online/reviews/fathom/) for SaaS "
+            "founders, sales leaders, and remote engineering teams looking for clean call "
+            "summaries and CRM sync.\n\n"
+            "We're locking in the exclusive solo sponsor for The Thursday Radar (Dec 17 / Dec 24 "
+            "— 140+ verified CTOs & founders, 52% open rate, 85%+ US & EU) at $250 flat.\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Fathom be open to featuring an offer in an upcoming Thursday edition?"
+        )
+    elif lead_id == "lead-022":  # Fireflies.ai
+        subject = "Fireflies review + HeliaTech B2B sponsorship"
+        body = (
+            f"Hello {first_name},\n\n"
+            "We cover Fireflies.ai on HeliaTech (https://heliatech.online/reviews/fireflies-ai/) "
+            "for RevOps and engineering leaders evaluating AI meeting intelligence.\n\n"
+            "We have open solo sponsor slots in The Thursday Radar ($250 flat, 140+ CTOs & "
+            "founders, 52% open rate) and a 30-day Category Partner Spotlight ($400/mo).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Open to holding a slot for Fireflies this month?"
+        )
+    elif lead_id == "lead-023":  # PhantomBuster
+        subject = "PhantomBuster vs Apollo benchmark + Outbound Category Partner"
+        body = (
+            f"Hello {first_name},\n\n"
+            "Our comparison PhantomBuster vs. Apollo.io "
+            "(https://heliatech.online/blog/phantombuster-vs-apollo-io/) reaches B2B growth "
+            "operators and founders building automated outbound pipelines.\n\n"
+            "We're opening our B2B Outbound Category Partner Spotlight ($400/mo) and solo "
+            "placements in The Thursday Radar ($250 flat, 140+ decision-makers, 52% open rate).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would PhantomBuster like to feature an offer or claim the category spotlight?"
+        )
+    elif lead_id == "lead-024":  # Framer
+        subject = "Framer vs Webflow comparison + HeliaTech spotlight"
+        body = (
+            f"Hello Framer Team,\n\n"
+            "Our deep-dive Framer vs. Webflow (https://heliatech.online/blog/framer-vs-webflow/) "
+            "draws startup founders and product teams deciding where to launch their marketing stack.\n\n"
+            "We have open sponsorship spots in The Thursday Radar ($250 flat, 140+ CTOs & "
+            "technical founders, 52% open rate) plus a No-Code Web Category Spotlight ($400/mo).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Could I put Framer on your partnerships team's radar for December?"
+        )
+    elif lead_id == "lead-025":  # Webflow
+        subject = "Framer vs Webflow benchmark + Webflow partner spotlight"
+        body = (
+            f"Hello Webflow Team,\n\n"
+            "Our comparison Framer vs. Webflow (https://heliatech.online/blog/framer-vs-webflow/) "
+            "reaches B2B SaaS teams and growth leaders evaluating enterprise web platforms.\n\n"
+            "We offer a 30-day Category Partner Spotlight ($400/mo) as well as exclusive solo "
+            "slots in The Thursday Radar ($250 flat, 140+ CTOs & founders, 52% open rate).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Webflow's partnerships or campaigns team like to explore a placement?"
+        )
+    elif lead_id == "lead-026":  # Gamma
+        subject = "Gamma review + HeliaTech Thursday Radar spotlight"
+        body = (
+            f"Hello Gamma Team,\n\n"
+            "We feature Gamma on HeliaTech (https://heliatech.online/reviews/gamma/) for startup "
+            "founders, product leads, and GTM teams shipping pitch decks and product docs fast.\n\n"
+            "We have an open solo sponsor placement in The Thursday Radar ($250 flat, 140+ "
+            "verified founders & CTOs, 52% open rate — Dec 17 or Dec 24).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Gamma be interested in highlighting a product update or offer in an upcoming issue?"
+        )
+    elif lead_id == "lead-027":  # Clay
+        subject = "Clay review + HeliaTech GTM & RevOps spotlight"
+        body = (
+            f"Hello Clay Team,\n\n"
+            "We cover Clay on HeliaTech (https://heliatech.online/reviews/clay/) for RevOps "
+            "engineers and B2B founders building AI-enriched outbound workflows.\n\n"
+            "We're opening a B2B Outbound Category Spotlight ($400/mo) and exclusive solo slots "
+            "in The Thursday Radar ($250 flat, 140+ founders & CTOs, 52% open rate).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Clay's growth or community team be open to featuring in an upcoming dispatch?"
+        )
+    elif lead_id == "lead-028":  # Close
+        subject = "Close CRM review + HeliaTech Thursday Radar sponsorship"
+        body = (
+            f"Hello Close Team,\n\n"
+            "We feature Close on HeliaTech (https://heliatech.online/reviews/close-crm/) for "
+            "startup founders and lean B2B sales teams choosing a high-velocity CRM.\n\n"
+            "We have an open exclusive solo sponsor slot in The Thursday Radar ($250 flat, 140+ "
+            "verified founders & CTOs, 52% open rate) plus category spotlights ($400/mo).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would Close be open to a Thursday briefing spotlight this month?"
+        )
+    elif lead_id == "lead-029":  # FlutterFlow
+        subject = "FlutterFlow review + HeliaTech developer spotlight"
+        body = (
+            f"Hello FlutterFlow Team,\n\n"
+            "We cover FlutterFlow on HeliaTech (https://heliatech.online/reviews/flutterflow/) "
+            "for technical founders and mobile engineering teams shipping cross-platform apps.\n\n"
+            "We offer exclusive solo sponsorships in The Thursday Radar ($250 flat, 140+ CTOs & "
+            "founders, 52% open rate) and permanent Technical Blueprints ($950).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Would FlutterFlow's developer marketing team like to explore a Thursday placement?"
+        )
+    elif lead_id == "lead-030":  # Supabase
+        subject = "Supabase vs Firebase benchmark + Technical Blueprint on HeliaTech"
+        body = (
+            f"Hello {first_name},\n\n"
+            "We showcase Supabase on HeliaTech via both our repo audit "
+            "(https://heliatech.online/repos/supabase/) and Supabase vs. Firebase benchmark "
+            "(https://heliatech.online/blog/supabase-vs-firebase/).\n\n"
+            "We're opening placements in The Thursday Radar ($250 flat, 140+ CTOs & founders, "
+            "52% open rate) as well as commissioned Technical Blueprints ($950 permanent guide).\n"
+            "Media kit: https://heliatech.online/media-kit/\n\n"
+            "Could you route this to the right DevRel or sponsorship lead for December/Q1?"
+        )
     else:
         url = lead.get("review_url") or "https://heliatech.online/sponsor/"
         fmt = lead.get("target_format", "The Thursday Radar Solo Sponsor ($250)")

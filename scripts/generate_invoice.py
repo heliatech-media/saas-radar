@@ -17,7 +17,7 @@ OUTPUT_DIR = ROOT_DIR / "reports" / "invoices"
 TIERS_CONFIG = {
     "newsletter": {
         "title": "The Thursday Radar — Exclusive Solo Sponsorship",
-        "description": "Exclusive solo sponsor placement in HeliaTech's executive weekly briefing. Includes 120-word executive pitch, official brand logo, and primary Call-to-Action button delivered to 14,000+ verified CTOs, founders, and engineering leaders.",
+        "description": "Exclusive solo sponsor placement in HeliaTech's executive weekly briefing. Includes 120-word executive pitch, official brand logo, and primary Call-to-Action button delivered to 140+ verified CTOs, founders, and engineering leaders (52% average open rate).",
         "amount": "250.00",
         "period": "Next Available Thursday (09:00 AM EST)"
     },
