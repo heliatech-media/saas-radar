@@ -916,7 +916,14 @@
       "title": "Chatbase: The Genesis of Autonomous AI Support Agents and the 15-Minute Deployment Masterclass",
       "tool_slug": "chatbase",
       "canonical_url": "https://heliatech.online/blog/chatbase-evolution-guide-2026"
+    },
+    "firecrawl-evolution-guide-2026": {
+      "published_at": "2026-12-14T09:24:46.317879",
+      "share_urn": "urn:li:share:7538172120502190080",
+      "title": "Firecrawl: The Death of Scraper Maintenance and the Rise of LLM-Ready Data Pipelines",
+      "tool_slug": "firecrawl",
+      "canonical_url": "https://heliatech.online/blog/firecrawl-evolution-guide-2026"
     }
   },
-  "last_publish": "2026-12-13T20:48:32.421733"
+  "last_publish": "2026-12-14T09:24:46.317885"
 }

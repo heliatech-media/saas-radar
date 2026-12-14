@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-14 09:24:46",
+    "title": "Cycle Autonome #TypingMind",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-14 09:24:01",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-14 09:21:58",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Interface Revolution and the Future of AI-Driven Enterprise Velocity",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Interface Revolution and the Future of AI-Driven Enterprise Velocity\n• **Catégorie :** AI Productivity\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-14 09:20:33",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Productivity\n• **Note globale :** 4.7/10\n• **Cible idéale :** Power users, AI-driven agencies, and developers who need a centralized, privacy-focused hub for LLM interactions.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/typing-mind/"
+  },
+  {
     "timestamp": "2026-12-13 20:48:32",
     "title": "Cycle Autonome #Argil",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 5 lien(s) d'affiliation en anomalie :\n• `audiopen, hypefury, lemlist, runway, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-06 04:58:43",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Beehiiv: The Newsletter Infrastructure Revolution and the 15-Minute Growth Blueprint",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Beehiiv: The Newsletter Infrastructure Revolution and the 15-Minute Growth Blueprint\n• **Catégorie :** Newsletter SaaS\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/beehiiv-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/beehiiv-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-06 04:58:35",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Beehiiv",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Beehiiv\n• **Catégorie :** Newsletter SaaS\n• **Note globale :** 4.7/10\n• **Cible idéale :** Content creators, media startups, and B2B marketers focused on rapid audience growth and monetization.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/beehiiv/"
-  },
-  {
-    "timestamp": "2026-12-05 22:08:36",
-    "title": "Cycle Autonome #Toplyne",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Toplyne) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-05 22:08:27",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
   }
 ]

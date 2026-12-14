@@ -1331,13 +1331,12 @@
   {
     "name": "TypingMind",
     "slug": "typing-mind",
-    "tagline": "A powerful, privacy-focused UI wrapper for LLMs that turns chaotic AI chats into a structured workspace.",
+    "tagline": "The ultimate UI wrapper for LLMs with advanced prompt management and team collaboration.",
     "category": "AI Productivity",
     "rating": 4.7,
     "starting_price": "$39",
-    "best_for": "Power users, developers, and AI-driven teams who want to manage multiple LLM providers under one unified, local-first interface.",
-    "affiliate_url": "https://typingmind.com/?via=heliatech",
-    "commission_rate": "30% recurring"
+    "best_for": "Power users, AI-driven agencies, and developers who need a centralized, privacy-focused hub for LLM interactions.",
+    "affiliate_url": "https://www.typingmind.com"
   },
   {
     "name": "VEED",

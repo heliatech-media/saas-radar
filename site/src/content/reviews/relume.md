@@ -128,7 +128,7 @@ Relume is a specialized design-to-development platform that accelerates the web 
 - Excellent collaborative features for client-facing project approval
 
 ### Cons
-- High learning curve for users not already familiar with Webflow or Figma component structures
+- High learning curve for users not already familiar with [Webflow](/reviews/webflow) or Figma component structures
 - Limited customization options for highly bespoke or experimental UI designs
 - Premium pricing tiers can be prohibitive for solo freelancers not working on high-volume client projects
 

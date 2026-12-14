@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-13 20:45:14 UTC",
+  "last_updated": "2026-12-14 09:23:45 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 140,
+    "total_monetized_tools": 142,
     "total_published_investigations": 331,
     "reviews_audited": 140,
     "masterclasses_and_duels": 191,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$49,000 USD",
+    "projected_monthly_mrr": "$49,700 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -98,6 +98,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "argil",
+      "destination": "https://www.argil.ai",
+      "type": "Catalog Edge Hop"
+    },
+    {
       "slug": "audiopen",
       "destination": "https://audiopen.ai/?via=heliatech",
       "type": "Commission Partner"
@@ -138,12 +143,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "capcut-pro",
+      "slug": "capcut",
       "destination": "https://www.capcut.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "capcut",
+      "slug": "capcut-pro",
       "destination": "https://www.capcut.com/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -168,22 +173,22 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "clay-com",
-      "destination": "https://clay.com/?via=heliatech",
-      "type": "Commission Partner"
-    },
-    {
       "slug": "clay",
       "destination": "https://clay.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "cleanvoice-ai",
-      "destination": "https://cleanvoice.ai?via=heliatech",
+      "slug": "clay-com",
+      "destination": "https://clay.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
       "slug": "cleanvoice",
+      "destination": "https://cleanvoice.ai?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "cleanvoice-ai",
       "destination": "https://cleanvoice.ai?via=heliatech",
       "type": "Commission Partner"
     },
@@ -283,13 +288,13 @@
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "gamma-app",
-      "destination": "https://gamma.app/signup?r=heliatech",
+      "slug": "gamma",
+      "destination": "https://gamma.app/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "gamma",
-      "destination": "https://gamma.app/?via=heliatech",
+      "slug": "gamma-app",
+      "destination": "https://gamma.app/signup?r=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -308,6 +313,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "headshotpro",
+      "destination": "https://www.headshotpro.com/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "heyflow",
       "destination": "https://heyflow.com/?via=heliatech",
       "type": "Commission Partner"
@@ -319,7 +329,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://hubspot.sjv.io/heliatech",
+      "destination": "https://www.hubspot.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -333,22 +343,22 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "invideo-ai",
-      "destination": "https://invideo.io/?fpr=heliatech",
-      "type": "Commission Partner"
-    },
-    {
       "slug": "invideo",
       "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "jasper-ai",
-      "destination": "https://jasper.ai/?fpr=heliatech",
+      "slug": "invideo-ai",
+      "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
       "slug": "jasper",
+      "destination": "https://jasper.ai/?fpr=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "jasper-ai",
       "destination": "https://jasper.ai/?fpr=heliatech",
       "type": "Commission Partner"
     },
@@ -563,12 +573,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "riverside-fm",
+      "slug": "riverside",
       "destination": "https://riverside.fm/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "riverside",
+      "slug": "riverside-fm",
       "destination": "https://riverside.fm/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -648,12 +658,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "tally-so",
+      "slug": "tally",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "tally",
+      "slug": "tally-so",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -683,12 +693,12 @@
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "transistor-fm",
+      "slug": "transistor",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "transistor",
+      "slug": "transistor-fm",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -713,12 +723,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "veed-io",
+      "slug": "veed",
       "destination": "https://www.veed.io/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "veed",
+      "slug": "veed-io",
       "destination": "https://www.veed.io/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -775,39 +785,39 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-06 22:18:55",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-12-06 04:59:40",
+      "title": "Cycle Autonome #Beehiiv Alternative",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Beehiiv Alternative) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-12-06 04:59:30",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 5 lien(s) d'affiliation en anomalie :\n• `audiopen, hypefury, lemlist, runway, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-12-06 04:58:43",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Beehiiv: The Newsletter Infrastructure Revolution and the 15-Minute Growth Blueprint",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Beehiiv: The Newsletter Infrastructure Revolution and the 15-Minute Growth Blueprint\n• **Catégorie :** Newsletter SaaS\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/beehiiv-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/beehiiv-evolution-guide-2026/"
+    },
+    {
       "timestamp": "2026-12-06 04:58:35",
       "title": "⭐ NOUVELLE REVUE LOGICIEL : Beehiiv",
       "category": "REVIEW",
       "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Beehiiv\n• **Catégorie :** Newsletter SaaS\n• **Note globale :** 4.7/10\n• **Cible idéale :** Content creators, media startups, and B2B marketers focused on rapid audience growth and monetization.\n\n👉 Lire la fiche d'audit complète :",
       "link": "https://heliatech.online/reviews/beehiiv/"
-    },
-    {
-      "timestamp": "2026-12-05 22:08:36",
-      "title": "Cycle Autonome #Toplyne",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Toplyne) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-05 22:08:27",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 16 lien(s) d'affiliation en anomalie :\n• `brevo, capcut, capcut-pro, clickup, descript, hubspot, jasper-ai, kittl, klaviyo, lusha, printify, semrush, typeform, voiceflow, webflow, writesonic`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-05 22:07:44",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Toplyne: The Genesis of Product-Led Sales and the Enterprise Blueprint for Monetizing User Intent in 2026",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Toplyne: The Genesis of Product-Led Sales and the Enterprise Blueprint for Monetizing User Intent in 2026\n• **Catégorie :** Product-Led Sales Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/toplyne-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/toplyne-evolution-guide-2026/"
-    },
-    {
-      "timestamp": "2026-12-05 22:06:47",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Toplyne",
-      "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Toplyne\n• **Catégorie :** Product-Led Sales Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** PLG (Product-Led Growth) companies with high user volume and sales teams needing lead prioritization.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/toplyne/"
     }
   ]
 }
