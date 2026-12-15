@@ -2578,7 +2578,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       { id: 'view-general', label: 'Vue Générale (Cockpit)', tag: 'Pilotage' },
       { id: 'view-sponsorships', label: 'Sponsoring, Factures B2B & Clients', tag: 'Revenus' },
       { id: 'view-newsletter', label: 'Newsletter & Abonnés D1', tag: 'Production' },
-      { id: 'view-approvals', label: "File d'Approbation & Diff", tag: 'Pilotage' },
+      { id: 'view-approvals', label: "File d'Approbation & Diff", tag: 'Pilotage', subtab: 'queue' },
+      { id: 'view-approvals', label: 'Règles de Gouvernance & SLA', tag: 'Gouvernance', subtab: 'rules' },
+      { id: 'view-approvals', label: 'Simulateur de Règles (Dry-Run)', tag: 'Gouvernance', subtab: 'sim' },
       { id: 'view-agents', label: 'Les 24 Agents IA', tag: 'Pilotage' },
       { id: 'view-content', label: 'Contenus (Articles & Fiches)', tag: 'Production' },
       { id: 'view-deals', label: 'Deals & Promos (48h)', tag: 'Production' },
@@ -2613,7 +2615,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       if (!box) return;
       const items = COMMAND_ITEMS.filter(it => !q || it.label.toLowerCase().includes(q) || it.tag.toLowerCase().includes(q));
       box.innerHTML = items.length
-        ? items.map(it => `<button onclick="showSection('${it.id}');closeCommandPalette();" class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg hover:bg-slate-800/80 text-left text-slate-200 transition-colors">
+        ? items.map(it => `<button onclick="showSection('${it.id}');${it.subtab ? `switchApprovalsSubtab('${it.subtab}');` : ''}closeCommandPalette();" class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg hover:bg-slate-800/80 text-left text-slate-200 transition-colors">
             <span class="font-medium">${it.label}</span>
             <span class="px-1.5 py-0.5 rounded bg-slate-900 border border-slate-800 text-cyan-400 font-mono text-[10px]">${it.tag}</span>
           </button>`).join('')
