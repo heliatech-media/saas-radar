@@ -6,7 +6,7 @@ tagline: Train custom AI avatars and generate studio-quality, vertical video con
 category: AI Video
 rating: 4.4
 website_url: https://www.argil.ai
-affiliate_url: https://www.argil.ai
+affiliate_url: "https://www.argil.ai?via=heliatech"
 summary: Argil is an AI video generation platform designed for creators, B2B marketers,
   and growth teams to build hyper-personalized AI avatars from short video uploads.
   The platform automates scriptwriting, voice cloning, camera angles, B-roll insertion,

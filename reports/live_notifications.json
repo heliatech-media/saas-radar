@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-15 09:22:59",
+    "title": "Cycle Autonome #Supademo",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Supademo) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-15 09:19:20",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-15 09:18:40",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Supademo: The Next-Gen Interactive Demo Engine Disrupting Enterprise Presales in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Supademo: The Next-Gen Interactive Demo Engine Disrupting Enterprise Presales in 2026\n• **Catégorie :** Interactive Demos & Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/supademo-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/supademo-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-15 09:15:27",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Supademo",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Supademo\n• **Catégorie :** Interactive Demos & Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Product marketers, SaaS founders, presales engineers, and customer success managers seeking lightweight interactive demo creation without enterprise overhead.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/supademo/"
+  },
+  {
     "timestamp": "2026-12-14 09:24:46",
     "title": "Cycle Autonome #TypingMind",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-06 22:19:41",
-    "title": "Cycle Autonome #Cloud Growth Refresh",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-06 22:18:55",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-06 04:59:40",
-    "title": "Cycle Autonome #Beehiiv Alternative",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Beehiiv Alternative) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-06 04:59:30",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 5 lien(s) d'affiliation en anomalie :\n• `audiopen, hypefury, lemlist, runway, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
   }
 ]

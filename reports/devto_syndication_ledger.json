@@ -1568,6 +1568,19 @@
         "saas",
         "automation"
       ]
+    },
+    "resend-vs-brevo": {
+      "id": 5270682,
+      "url": "https://dev.to/heliatech/resend-vs-brevo-2026-which-one-wins-4b16",
+      "title": "Resend vs Brevo (2026): Which One Wins?",
+      "canonical_url": "https://heliatech.online/blog/resend-vs-brevo",
+      "published": true,
+      "tags": [
+        "resend",
+        "brevo",
+        "resendvsbrevo",
+        "comparison"
+      ]
     }
   },
   "last_sync": null

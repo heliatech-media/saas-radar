@@ -115,7 +115,7 @@ AFFILIATE_MAP = {
     "getimg-ai": "https://getimg.ai/?via=heliatech",
     "heygen": "https://www.heygen.com/?via=heliatech",
     "linear": "https://linear.app/?via=heliatech",
-    "lusha": "https://www.lusha.com",
+    "lusha": "https://lusha.partnerstack.com/heliatech",
     "memberstack": "https://www.memberstack.com/?via=heliatech",
     "monday-com": "https://monday.com/?ref=heliatech",
     "framer": "https://framer.partnerstack.com/heliatech",
@@ -234,7 +234,8 @@ AFFILIATE_MAP = {
     "arcads-ai": "https://www.arcads.ai/?via=heliatech",
     "browse-ai": "https://www.browse.ai/?fpr=heliatech",
     "chatbase": "https://www.chatbase.co/?via=heliatech",
-    "firecrawl": "https://www.firecrawl.dev/?via=heliatech"
+    "firecrawl": "https://www.firecrawl.dev/?via=heliatech",
+    "argil": "https://www.argil.ai?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

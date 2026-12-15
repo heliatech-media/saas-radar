@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bgRadial" cx="50%" cy="40%" r="60%" fx="30%" fy="20%">
+      <stop offset="0%" stop-color="#0b1226"/>
+      <stop offset="60%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#010308"/>
+    </radialGradient>
+    
+    <!-- Ambient Lighting Orbs -->
+    <radialGradient id="cyanOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="fuchsiaOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blueOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Accents & Text Gradients -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#e0f2fe"/>
+      <stop offset="70%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Glassmorphism Styles -->
+    <linearGradient id="glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="cardFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1527" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#050a14" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Flow Line Gradients -->
+    <linearGradient id="flowLine1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="hotspotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="cyberGrid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4"/>
+      <circle cx="50" cy="0" r="1.5" fill="#06b6d4" fill-opacity="0.3"/>
+    </pattern>
+    
+    <pattern id="dotsPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.4"/>
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowIntense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur1"/>
+      <feGaussianBlur stdDeviation="30" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="25" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- ================= BACKGROUND LAYER ================= -->
+  <rect width="1200" height="630" fill="url(#bgRadial)"/>
+  
+  <!-- Cybernetic Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#cyberGrid)"/>
+  
+  <!-- Perspective Floor Grid (Isometric hint) -->
+  <g transform="translate(600, 450) scale(1, 0.35) rotate(45)" opacity="0.25">
+    <rect x="-600" y="-600" width="1200" height="1200" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="10 15"/>
+  </g>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="950" cy="180" r="380" fill="url(#cyanOrb)"/>
+  <circle cx="800" cy="480" r="320" fill="url(#fuchsiaOrb)"/>
+  <circle cx="300" cy="250" r="350" fill="url(#blueOrb)"/>
+
+  <!-- Top Accent Light Beam -->
+  <path d="M 0 0 L 1200 0 L 1200 4 L 0 0 Z" fill="url(#accentGrad)" opacity="0.8"/>
+
+  <!-- ================= LEFT COLUMN: TYPOGRAPHY & BRANDING ================= -->
+  
+  <!-- Dossier Pill Badge -->
+  <g transform="translate(80, 75)">
+    <rect x="0" y="0" width="310" height="32" rx="16" fill="url(#pillGrad)" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="16" cy="16" r="4" fill="#06b6d4" filter="url(#glow)"/>
+    <text x="30" y="20" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="2">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Title: SUPADEMO -->
+  <g transform="translate(80, 175)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" fill="url(#titleGrad)" letter-spacing="-1">SUPADEMO</text>
+    <!-- Title Underline Accent -->
+    <rect x="0" y="15" width="140" height="5" rx="2.5" fill="url(#accentGrad)" filter="url(#glow)"/>
+  </g>
+
+  <!-- Subtitle & Category -->
+  <g transform="translate(80, 230)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#8b5cf6" letter-spacing="3">NEXT-GEN INTERACTIVE DEMO ENGINE</text>
+    <text x="0" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#94a3b8" letter-spacing="0.5">Disrupting Enterprise Presales &amp; Automation in 2026</text>
+  </g>
+
+  <!-- Feature Metric Cards (Stacked Vertical Left Side) -->
+  <g transform="translate(80, 310)">
+    <!-- Card 1: Interactive Flow -->
+    <g transform="translate(0, 0)" filter="url(#shadow)">
+      <rect x="0" y="0" width="380" height="64" rx="12" fill="url(#cardFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="64" rx="2" fill="#06b6d4"/>
+      <circle cx="32" cy="32" r="16" fill="#06b6d4" fill-opacity="0.15"/>
+      <!-- Hotspot Icon -->
+      <circle cx="32" cy="32" r="6" fill="#06b6d4" filter="url(#glow)"/>
+      <circle cx="32" cy="32" r="10" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <text x="64" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Automated Click-Path Telemetry</text>
+      <text x="64" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#64748b">Zero-code interactive HTML5 canvas capture</text>
+    </g>
+
+    <!-- Card 2: Personalization Engine -->
+    <g transform="translate(0, 80)" filter="url(#shadow)">
+      <rect x="0" y="0" width="380" height="64" rx="12" fill="url(#cardFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="64" rx="2" fill="#8b5cf6"/>
+      <circle cx="32" cy="32" r="16" fill="#8b5cf6" fill-opacity="0.15"/>
+      <!-- AI/Node Icon -->
+      <path d="M 26 32 L 32 26 L 38 32 L 32 38 Z" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+      <circle cx="32" cy="32" r="3" fill="#8b5cf6" filter="url(#glow)"/>
+      <text x="64" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Dynamic AI Presales Orchestration</text>
+      <text x="64" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#64748b">Hyper-personalized buyer branch logic</text>
+    </g>
+
+    <!-- Card 3: High Conversion Metric -->
+    <g transform="translate(0, 160)" filter="url(#shadow)">
+      <rect x="0" y="0" width="380" height="64" rx="12" fill="url(#cardFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="64" rx="2" fill="#d946ef"/>
+      <circle cx="32" cy="32" r="16" fill="#d946ef" fill-opacity="0.15"/>
+      <!-- Graph Icon -->
+      <path d="M 25 36 L 29 31 L 33 33 L 39 26" fill="none" stroke="#d946ef" stroke-width="2" stroke-linecap="round"/>
+      <text x="64" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">+340% Deal Velocity Benchmark</text>
+      <text x="64" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#64748b">Enterprise CRM integration &amp; live signals</text>
+    </g>
+  </g>
+
+  <!-- Architectural Metadata Footer Left -->
+  <g transform="translate(80, 575)" opacity="0.6">
+    <text x="0" y="0" font-family="monospace" font-size="10" fill="#64748b" letter-spacing="1">SYS_REF: SPD-2026-EXEC</text>
+    <text x="170" y="0" font-family="monospace" font-size="10" fill="#64748b" letter-spacing="1">STATUS: DISRUPTIVE</text>
+    <text x="310" y="0" font-family="monospace" font-size="10" fill="#06b6d4" letter-spacing="1">REGION: GLOBAL</text>
+  </g>
+
+  <!-- ================= RIGHT COLUMN: 3D ISOMETRIC DEMO ENGINE ================= -->
+
+  <!-- Isometric Assembly Group with subtle rotation transform for depth -->
+  <g transform="translate(520, 40)">
+    
+    <!-- Deep Ambient Glow behind Engine -->
+    <ellipse cx="320" cy="270" rx="280" ry="200" fill="url(#cyanOrb)" opacity="0.7"/>
+
+    <!-- BACKDROP BOARD / GRID STAGE -->
+    <g transform="translate(40, 60)" filter="url(#shadow)">
+      <!-- Stage Outer Frame -->
+      <rect x="0" y="0" width="560" height="420" rx="20" fill="url(#glassFill)" stroke="url(#glassBorder)" stroke-width="1.5"/>
+      
+      <!-- Studio UI Top Bar -->
+      <path d="M 0 20 C 0 8, 8 0, 20 0 L 540 0 C 552 0, 560 8, 560 20 L 560 40 L 0 40 Z" fill="#0b132b" fill-opacity="0.8"/>
+      <circle cx="25" cy="20" r="5" fill="#ef4444" fill-opacity="0.8"/>
+      <circle cx="40" cy="20" r="5" fill="#f59e0b" fill-opacity="0.8"/>
+      <circle cx="55" cy="20" r="5" fill="#10b981" fill-opacity="0.8"/>
+      
+      <!-- URL / Breadcrumb Bar -->
+      <rect x="80" y="10" width="300" height="20" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="95" y="24" font-family="monospace" font-size="10" fill="#06b6d4">app.supademo.com/editor/v5/enterprise-flow</text>
+      
+      <!-- Top Right Status Badge -->
+      <rect x="440" y="10" width="100" height="20" rx="10" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1"/>
+      <text x="455" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#38bdf8">● LIVE ENGINE</text>
+
+      <!-- Main Canvas Internal Layout -->
+      <!-- Left Sidebar (Steps Visualizer) -->
+      <rect x="16" y="56" width="110" height="348" rx="8" fill="#070d19" fill-opacity="0.7"/>
+      <text x="28" y="78" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748b" letter-spacing="1">DEMO STEPS</text>
+      
+      <!-- Step Items -->
+      <!-- Step 1 Active -->
+      <rect x="24" y="90" width="94" height="36" rx="6" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1"/>
+      <circle cx="38" cy="108" r="8" fill="#06b6d4"/>
+      <text x="35" y="111" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#030712">1</text>
+      <text x="52" y="106" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#f8fafc">Intro Modal</text>
+      <text x="52" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#06b6d4">Auto-trigger</text>
+
+      <!-- Step 2 -->
+      <rect x="24" y="134" width="94" height="36" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="38" cy="152" r="8" fill="#1e293b"/>
+      <text x="35" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">2</text>
+      <text x="52" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Feature Tour</text>
+      <text x="52" y="161" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#64748b">Hotspot Click</text>
+
+      <!-- Step 3 -->
+      <rect x="24" y="178" width="94" height="36" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="38" cy="196" r="8" fill="#1e293b"/>
+      <text x="35" y="199" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">3</text>
+      <text x="52" y="194" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">AI Sandbox</text>
+      <text x="52" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#64748b">Interactive</text>
+
+      <!-- Step Connection Line -->
+      <line x1="38" y1="220" x2="38" y2="380" stroke="#1e293b" stroke-width="2" stroke-dasharray="4 4"/>
+
+      <!-- Mock Application Main Viewport -->
+      <rect x="136" y="56" width="408" height="348" rx="8" fill="#050b14" stroke="#1e293b" stroke-width="1"/>
+      
+      <!-- Embedded Mock App Graphics -->
+      <!-- App Header -->
+      <rect x="150" y="70" width="380" height="30" rx="4" fill="#0f172a"/>
+      <rect x="160" y="80" width="80" height="10" rx="3" fill="#334155"/>
+      <rect x="470" y="77" width="50" height="16" rx="4" fill="#8b5cf6" fill-opacity="0.4"/>
+
+      <!-- App Hero / Data Charts Wireframe -->
+      <rect x="150" y="110" width="240" height="140" rx="6" fill="#0b1324" stroke="#1e293b" stroke-width="1"/>
+      <!-- Waveform / Analytics inside app -->
+      <path d="M 160 210 Q 200 160, 230 180 T 300 140 T 380 190 L 380 240 L 160 240 Z" fill="url(#cyanOrb)" opacity="0.4"/>
+      <path d="M 160 210 Q 200 160, 230 180 T 300 140 T 380 190" fill="none" stroke="#06b6d4" stroke-width="2.5"/>
+
+      <!-- App Sidebar Cards -->
+      <rect x="400" y="110" width="130" height="65" rx="6" fill="#0b1324" stroke="#1e293b" stroke-width="1"/>
+      <rect x="410" y="122" width="60" height="8" rx="2" fill="#38bdf8" fill-opacity="0.7"/>
+      <rect x="410" y="136" width="90" height="6" rx="2" fill="#334155"/>
+      <rect x="410" y="148" width="40" height="12" rx="3" fill="#06b6d4"/>
+
+      <rect x="400" y="185" width="130" height="65" rx="6" fill="#0b1324" stroke="#1e293b" stroke-width="1"/>
+      <rect x="410" y="197" width="70" height="8" rx="2" fill="#d946ef" fill-opacity="0.7"/>
+      <rect x="410" y="211" width="80" height="6" rx="2" fill="#334155"/>
+    </g>
+
+    <!-- FLOATING 3D HOTSPOT 1 (Primary Callout) -->
+    <g transform="translate(360, 240)" filter="url(#glowIntense)">
+      <!-- Animated Concentric Rings -->
+      <circle cx="0" cy="0" r="35" fill="url(#hotspotGrad)" fill-opacity="0.15"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#d946ef" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="0" cy="0" r="14" fill="url(#hotspotGrad)" fill-opacity="0.4"/>
+      <circle cx="0" cy="0" r="6" fill="#ffffff"/>
+    </g>
+
+    <!-- Connector Arc Line from Hotspot to Tooltip Card -->
+    <path d="M 360 240 C 380 180, 430 160, 470 160" fill="none" stroke="url(#flowLine1)" stroke-width="2" stroke-dasharray="4 2" filter="url(#glow)"/>
+    <circle cx="470" cy="160" r="3" fill="#d946ef"/>
+
+    <!-- FLOATING TOOLTIP CARD (High Layer Glassmorphism) -->
+    <g transform="translate(450, 90)" filter="url(#shadow)">
+      <rect x="0" y="0" width="220" height="90" rx="12" fill="#09101f" fill-opacity="0.9" stroke="url(#glassBorder)" stroke-width="1.5"/>
+      <!-- Card Header Badge -->
+      <rect x="12" y="12" width="70" height="18" rx="9" fill="#d946ef" fill-opacity="0.2" stroke="#d946ef" stroke-width="1"/>
+      <text x="22" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#f472b6">HOTSPOT #1</text>
+      
+      <text x="12" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Smart Lead Capture</text>
+      <text x="12" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#94a3b8">Triggers Salesforce sync &amp; AI voice</text>
+
+      <!-- Glowing Pulse Indicator Top Right -->
+      <circle cx="200" cy="20" r="4" fill="#06b6d4" filter="url(#glow)"/>
+    </g>
+
+    <!-- FLOATING 3D HOTSPOT 2 (Secondary on App Canvas) -->
+    <g transform="translate(230, 310)" filter="url(#glow)">
+      <circle cx="0" cy="0" r="20" fill="#06b6d4" fill-opacity="0.2"/>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#06b6d4" stroke-width="2"/>
+      <circle cx="0" cy="0" r="4" fill="#38bdf8"/>
+    </g>
+
+    <!-- AUTOMATION WORKFLOW NODES (Overlay Floating Platform Bottom Right) -->
+    <g transform="translate(180, 370)" filter="url(#shadow)">
+      <!-- Glass Base for Workflow Engine -->
+      <rect x="0" y="0" width="380" height="120" rx="16" fill="#070e1e" fill-opacity="0.85" stroke="url(#glassBorder)" stroke-width="1.5"/>
+      
+      <text x="20" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1">AUTOMATION PIPELINE</text>
+
+      <!-- Node 1: Event Trigger -->
+      <g transform="translate(30, 45)">
+        <rect x="0" y="0" width="80" height="50" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1"/>
+        <text x="10" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#64748b">TRIGGER</text>
+        <text x="10" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">User Click</text>
+      </g>
+
+      <!-- Connecting Flow Vector 1 -> 2 -->
+      <path d="M 110 70 L 140 70" fill="none" stroke="#06b6d4" stroke-width="2" stroke-dasharray="3 3"/>
+      <polygon points="140,67 146,70 140,73" fill="#06b6d4"/>
+
+      <!-- Node 2: AI Processing -->
+      <g transform="translate(148, 45)">
+        <rect x="0" y="0" width="95" height="50" rx="8" fill="#0f172a" stroke="#8b5cf6" stroke-width="1"/>
+        <text x="10" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#8b5cf6">AI ENGINE</text>
+        <text x="10" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">Personalize</text>
+      </g>
+
+      <!-- Connecting Flow Vector 2 -> 3 -->
+      <path d="M 243 70 L 273 70" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+      <polygon points="273,67 279,70 273,73" fill="#8b5cf6"/>
+
+      <!-- Node 3: CRM Action -->
+      <g transform="translate(280, 45)">
+        <rect x="0" y="0" width="80" height="50" rx="8" fill="#0f172a" stroke="#d946ef" stroke-width="1"/>
+        <text x="10" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#d946ef">ACTION</text>
+        <text x="10" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">CRM Sync</text>
+      </g>
+    </g>
+
+    <!-- VECTOR CURSOR OVERLAY (Interactive Touch Point) -->
+    <g transform="translate(345, 235)" filter="url(#glow)">
+      <!-- Motion Trail -->
+      <path d="M -30 40 L 0 0" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="2 4"/>
+      <!-- Cursor Polygon -->
+      <polygon points="0,0 0,22 6,16 14,24 18,20 10,12 18,10" fill="#06b6d4" stroke="#ffffff" stroke-width="1.5"/>
+    </g>
+    
+    <!-- Floating Data Pill Badges Top Left of Main Canvas -->
+    <g transform="translate(10, 20)" filter="url(#shadow)">
+      <rect x="0" y="0" width="140" height="36" rx="18" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1.5"/>
+      <circle cx="20" cy="18" r="6" fill="#06b6d4" filter="url(#glow)"/>
+      <text x="34" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="0.5">AUTO-CAPTURE</text>
+    </g>
+
+    <!-- Floating Sparkles / Energy Particles -->
+    <circle cx="120" cy="140" r="2" fill="#38bdf8" filter="url(#glow)"/>
+    <circle cx="480" cy="310" r="3" fill="#d946ef" filter="url(#glow)"/>
+    <circle cx="150" cy="330" r="1.5" fill="#06b6d4"/>
+    <circle cx="580" cy="220" r="2.5" fill="#8b5cf6" filter="url(#glow)"/>
+  </g>
+
+  <!-- Decorative Outer Frame Overlay Border (Cyber Luxury Touch) -->
+  <rect x="20" y="20" width="1160" height="590" rx="16" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.6"/>
+  <!-- Corner Tech Accents -->
+  <path d="M 20 40 L 20 20 L 40 20" fill="none" stroke="#06b6d4" stroke-width="2"/>
+  <path d="M 1180 40 L 1180 20 L 1160 20" fill="none" stroke="#06b6d4" stroke-width="2"/>
+  <path d="M 20 590 L 20 610 L 40 610" fill="none" stroke="#d946ef" stroke-width="2"/>
+  <path d="M 1180 590 L 1180 610 L 1160 610" fill="none" stroke="#d946ef" stroke-width="2"/>
+</svg>

@@ -62,7 +62,8 @@
     "rating": 4.4,
     "starting_price": "$29/mo",
     "best_for": "Content marketers, growth agencies, and solo founders producing high-volume short-form video on TikTok, Instagram Reels, and YouTube Shorts.",
-    "affiliate_url": "https://www.argil.ai"
+    "affiliate_url": "https://www.argil.ai?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "AudioPen",
@@ -725,7 +726,7 @@
     "rating": 4.3,
     "starting_price": "$39/mo",
     "best_for": "Outbound sales development reps, account executives, and tech recruiters looking for high-accuracy contact data.",
-    "affiliate_url": "https://www.lusha.com",
+    "affiliate_url": "https://lusha.partnerstack.com/heliatech",
     "commission_rate": "25% recurring"
   },
   {
@@ -1180,6 +1181,16 @@
     "commission_rate": "20% for 12 months"
   },
   {
+    "name": "Supademo",
+    "slug": "supademo",
+    "tagline": "Build AI-powered interactive product demos and self-guided walkthroughs in minutes.",
+    "category": "Interactive Demos & Automation",
+    "rating": 4.7,
+    "starting_price": "$27/mo",
+    "best_for": "Product marketers, SaaS founders, presales engineers, and customer success managers seeking lightweight interactive demo creation without enterprise overhead.",
+    "affiliate_url": "https://supademo.com"
+  },
+  {
     "name": "Surfer SEO",
     "slug": "surfer-seo",
     "tagline": "Data-driven content optimization and SERP analysis platform powered by NLP metrics.",
@@ -1209,7 +1220,7 @@
     "rating": 4.6,
     "starting_price": "$22/mo",
     "best_for": "Enterprise Learning & Development teams, global enablement managers, and corporate communications specialists requiring scalable video content across multiple languages.",
-    "affiliate_url": "https://www.synthesia.io/?fpr=heliatech",
+    "affiliate_url": "https://www.synthesia.io",
     "commission_rate": "20% recurring"
   },
   {
