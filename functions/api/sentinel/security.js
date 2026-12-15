@@ -154,25 +154,24 @@ export async function onRequestPost(context) {
 
     if (action === "PROBE_HEADERS") {
       const start = Date.now();
-      let headersPolicyText = "";
+      let assetHeaders = new Headers();
+      let httpStatus = 200;
       if (context.env?.ASSETS) {
         try {
-          const assetResp = await context.env.ASSETS.fetch(new Request(new URL("/_headers", context.request.url)));
-          if (assetResp.ok) headersPolicyText = await assetResp.text();
+          const assetResp = await context.env.ASSETS.fetch(new Request(new URL("/", context.request.url), { method: "HEAD" }));
+          httpStatus = assetResp.status;
+          assetHeaders = assetResp.headers;
         } catch (_) {}
       }
 
-      const globalBlock = headersPolicyText.split(/\n\/[a-z*]/i)[0] || headersPolicyText;
       const results = EXPECTED_HEADERS.map(h => {
-        const re = new RegExp(`^\\s*${h.key}\\s*:\\s*(.+)$`, "im");
-        const m = globalBlock.match(re);
-        const val = m ? m[1].trim() : null;
+        const val = assetHeaders.get(h.key);
         return {
           name: h.label,
           header_key: h.key,
           present: Boolean(val),
           value_preview: val ? val.slice(0, 120) : null,
-          status: val ? "CONFIGURED_IN_EDGE_HEADERS" : "MISSING_HEADER"
+          status: val ? "VERIFIED_ASSETS_EDGE" : "MISSING_HEADER"
         };
       });
 
@@ -181,7 +180,7 @@ export async function onRequestPost(context) {
       return new Response(JSON.stringify({
         success: true,
         url: "https://heliatech.online/",
-        http_status: 200,
+        http_status: httpStatus,
         latency_ms: latencyMs,
         score,
         results,
