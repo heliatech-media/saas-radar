@@ -106,13 +106,18 @@ export async function onRequestGet(context) {
       ORDER BY
         CASE status
           WHEN 'Positive Reply' THEN 1
-          WHEN 'Invoiced' THEN 2
-          WHEN 'Paid' THEN 3
-          WHEN 'Scheduled' THEN 4
-          WHEN 'Warm Referral Contacted' THEN 5
-          WHEN 'Contacted' THEN 6
-          WHEN 'Ready to Contact' THEN 7
-          ELSE 8
+          WHEN 'Payment Pending' THEN 2
+          WHEN 'Invoiced' THEN 3
+          WHEN 'Paid' THEN 4
+          WHEN 'Scheduled' THEN 5
+          WHEN 'Published' THEN 6
+          WHEN 'Warm Referral Contacted' THEN 7
+          WHEN 'Contacted' THEN 8
+          WHEN 'Followed Up' THEN 9
+          WHEN 'Portal Redirected' THEN 10
+          WHEN 'Ready to Contact' THEN 11
+          WHEN 'Passed' THEN 12
+          ELSE 13
         END,
         updated_at DESC
     `).all();
