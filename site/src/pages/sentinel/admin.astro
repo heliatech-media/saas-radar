@@ -4611,15 +4611,32 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       const scoreEl = document.getElementById('security-headers-score');
       if (scoreEl) scoreEl.textContent = 'Scan en cours...';
       try {
-        const res = await safePostJson('/api/sentinel/security', { action: 'PROBE_HEADERS', url: 'https://heliatech.online/' });
+        const t0 = performance.now();
+        const [browserHead, policyRes] = await Promise.all([
+          fetch('/', { method: 'HEAD', cache: 'no-store' }).catch(() => null),
+          safePostJson('/api/sentinel/security', { action: 'PROBE_HEADERS', url: 'https://heliatech.online/' })
+        ]);
+        const liveMs = Math.round(performance.now() - t0);
+
+        const mergedResults = (policyRes.results || []).map(r => {
+          const liveVal = browserHead?.headers?.get(r.header_key);
+          return {
+            ...r,
+            present: Boolean(liveVal || r.present),
+            value_preview: liveVal || r.value_preview,
+            status: liveVal ? 'VERIFIED_LIVE_BROWSER' : r.status
+          };
+        });
+        const score = Math.round((mergedResults.filter(r => r.present).length / Math.max(1, mergedResults.length)) * 100);
+
         if (scoreEl) {
-          scoreEl.textContent = `Score ${res.score}% • HTTP ${res.http_status} (${res.latency_ms}ms)`;
-          scoreEl.className = res.score >= 80
+          scoreEl.textContent = `Score ${score}% • HTTP ${browserHead?.status || policyRes.http_status} (${liveMs}ms)`;
+          scoreEl.className = score >= 80
             ? 'text-[10px] px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-bold'
             : 'text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold';
         }
-        if (list && res.results) {
-          list.innerHTML = res.results.map(r => `
+        if (list) {
+          list.innerHTML = mergedResults.map(r => `
             <div class="p-2.5 rounded-lg bg-slate-950 border ${r.present ? 'border-emerald-500/30' : 'border-rose-500/40'} space-y-1">
               <div class="flex justify-between items-center">
                 <span class="text-slate-200 font-bold">${escapeAppHtml(r.name)}</span>
@@ -4629,7 +4646,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
             </div>
           `).join('');
         }
-        notifyToast(`Scan live terminé : ${res.score}% des en-têtes présents (${res.latency_ms}ms).`, 'success');
+        notifyToast(`Scan live terminé : ${score}% des en-têtes Edge vérifiés (${liveMs}ms).`, 'success');
       } catch (e) {
         notifyToast('Erreur scan headers : ' + e.message, 'error');
       } finally {

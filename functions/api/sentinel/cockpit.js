@@ -139,8 +139,8 @@ export async function onRequestGet(context) {
           COUNT(*) as total_cnt,
           SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%posit%' OR LOWER(COALESCE(status, '')) LIKE '%répondu%' OR LOWER(COALESCE(status, '')) LIKE '%paid%' OR LOWER(COALESCE(status, '')) LIKE '%payé%' THEN 1 ELSE 0 END) as pos_cnt,
           SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%paiement%' OR LOWER(COALESCE(status, '')) LIKE '%payment%' OR LOWER(COALESCE(status, '')) LIKE '%factur%' THEN 1 ELSE 0 END) as pending_pay_cnt,
-          SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%paid%' OR LOWER(COALESCE(status, '')) LIKE '%payé%' THEN COALESCE(deal_value_usd, 0) ELSE 0 END) as paid_sum,
-          SUM(COALESCE(deal_value_usd, 0)) as total_pipe
+          SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%paid%' OR LOWER(COALESCE(status, '')) LIKE '%payé%' THEN COALESCE(amount_usd, 0) ELSE 0 END) as paid_sum,
+          SUM(COALESCE(amount_usd, 0)) as total_pipe
         FROM sponsor_clients
       `).first();
       if (sp) {
