@@ -79,7 +79,7 @@ class RedditInfiltratorAgent:
                 "pain_point": "Founders frustrated by 'Contact Sales' gates and hidden FX spreads.",
                 "solution_tool": "Papaya Global",
                 "solution_url": "https://heliatech.online/blog/papaya-global-2026-pricing-rate-card-leaks",
-                "calculator_url": "https://heliatech.online/reviews/papaya-global",
+                "calculator_url": "https://heliatech.online/blog/papaya-global-2026-pricing-rate-card-leaks/",
                 "key_metrics": "Direct Tier-1 banking rails eliminate 1.5% - 3.2% correspondent banking spreads; $25/contractor vs $540/mo EOR base."
             },
             {

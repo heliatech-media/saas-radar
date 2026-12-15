@@ -111,6 +111,7 @@ const ogImageUrl = socialImage.startsWith('http') ? socialImage : `https://helia
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
     <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" type="application/rss+xml" title="HeliaTech Media RSS Feed" href="https://heliatech.online/rss.xml" />
 
     
 
@@ -166,7 +167,19 @@ const ogImageUrl = socialImage.startsWith('http') ? socialImage : `https://helia
 
     <meta name="twitter:image:alt" content={`${title} - 2026 HeliaTech Teardown`} />
 
-    <meta name="robots" content={effectiveNoindex ? "noindex, nofollow" : "index, follow"} />
+    <meta name="robots" content={effectiveNoindex ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "HeliaTech Media",
+      "url": "https://heliatech.online/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://heliatech.online/blog/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    })} />
 
     {jsonLd && (
 

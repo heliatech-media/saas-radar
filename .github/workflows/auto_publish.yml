@@ -94,6 +94,10 @@ jobs:
           node scripts/build.js
           npx wrangler deploy
 
+      - name: Ping IndexNow (Bing / ChatGPT Search / Perplexity / Yandex)
+        continue-on-error: true
+        run: python scripts/submit_indexnow.py
+
       - name: Commit & Push Autonomous Growth to GitHub
         run: |
           git config --global user.name "Helia [Autonomous Cloud Fleet]"

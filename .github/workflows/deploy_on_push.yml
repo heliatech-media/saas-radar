@@ -42,3 +42,7 @@ jobs:
         run: |
           node scripts/build.js
           npx wrangler deploy
+
+      - name: Ping IndexNow (Bing / ChatGPT Search / Perplexity / Yandex)
+        continue-on-error: true
+        run: python scripts/submit_indexnow.py

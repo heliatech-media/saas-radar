@@ -33,7 +33,9 @@ export async function onRequest(context) {
     '/blog/resend': '/blog/resend-evolution-guide-2026/',
     '/blog/resend/': '/blog/resend-evolution-guide-2026/',
     '/blog/screenstudio-evolution-guide-2026': '/blog/screen-studio-evolution-guide-2026/',
-    '/blog/screenstudio-evolution-guide-2026/': '/blog/screen-studio-evolution-guide-2026/'
+    '/blog/screenstudio-evolution-guide-2026/': '/blog/screen-studio-evolution-guide-2026/',
+    '/reviews/papaya-global': '/blog/papaya-global-2026-pricing-rate-card-leaks/',
+    '/reviews/papaya-global/': '/blog/papaya-global-2026-pricing-rate-card-leaks/'
   };
 
   const cleanPath = url.pathname.replace(/\/+$/, '') || '/';

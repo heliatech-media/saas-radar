@@ -59,8 +59,19 @@ def parse_frontmatter(content: str) -> tuple[dict, str]:
     return frontmatter, body
 
 
+def _syndication_priority(slug: str) -> tuple[int, str]:
+    """Ranks high-CTR comparison duels, pricing leaks, and core DevTools ahead of generic guides."""
+    high_intent_markers = ("-vs-", "pricing-rate-card", "price-shock", "alternatives-", "-benchmark", "showdown", "token-limit")
+    flagship_tools = ("cursor", "supabase", "resend", "dub", "postiz", "cal-com", "n8n", "lovable", "linear", "sanity", "retool", "softr", "typing-mind", "elevenlabs")
+    if any(m in slug for m in high_intent_markers):
+        return (0, slug)
+    if any(t in slug for t in flagship_tools):
+        return (1, slug)
+    return (2, slug)
+
+
 def get_monetized_queue() -> list[str]:
-    """Returns a list of blog slugs that have active monetization in AFFILIATE_MAP."""
+    """Returns a prioritized list of monetized blog slugs sorted by expected organic CTR."""
     from agents.config import AFFILIATE_MAP
     monetized_slugs = []
 
@@ -85,7 +96,7 @@ def get_monetized_queue() -> list[str]:
         except Exception:
             continue
 
-    return sorted(monetized_slugs)
+    return sorted(monetized_slugs, key=_syndication_priority)
 
 
 def syndicate_next_monetized_article() -> dict:
