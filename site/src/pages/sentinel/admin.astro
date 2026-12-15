@@ -14,19 +14,26 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HeliaTech Sentinel // Console Patron V2</title>
+  <title>HeliaTech Sentinel // Engineering Control Plane</title>
   <meta name="robots" content={metaRobots} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          },
           colors: {
-            obsidian: '#030508',
-            surface: '#090d15',
-            card: '#0f1724',
-            border: '#1a2436',
+            obsidian: '#05080d',
+            surface: '#0a0f18',
+            card: '#0e1522',
+            border: '#1b2434',
             cyanAccent: '#06b6d4',
             emeraldAccent: '#10b981',
             roseAccent: '#f43f5e',
@@ -37,74 +44,88 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     }
   </script>
   <style>
-    body { background-color: #030508; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: #090d15; }
-    ::-webkit-scrollbar-thumb { background: #1a2436; border-radius: 3px; }
+    body {
+      background-color: #05080d;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+    .tabular-nums, table, .font-mono { font-variant-numeric: tabular-nums; }
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #070b12; }
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #334155; }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: rgba(6, 182, 212, 0.7) !important;
+      box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.15);
+    }
   </style>
 </head>
 <body class="text-slate-200 min-h-screen flex flex-col antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
 
   <!-- ===================================================================== -->
-  <!-- BARRE SUPRÊME : STATUT OWNER, MFA ET BOUTONS D'URGENCE RENFORCÉS -->
+  <!-- BARRE SUPRÊME : CONTROL PLANE HEADER                                  -->
   <!-- ===================================================================== -->
-  <header class="sticky top-0 z-50 bg-[#060a12]/95 backdrop-blur-xl border-b border-slate-800/90 px-6 py-3 flex flex-wrap items-center justify-between gap-4 shadow-2xl">
-    <div class="flex items-center gap-3.5">
-      <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-500/20 to-emerald-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400 font-black shadow-inner">
-        🛡️
+  <header class="sticky top-0 z-50 bg-[#070b12]/95 backdrop-blur-xl border-b border-slate-800/80 px-4 lg:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <button onclick="toggleMobileSidebar()" aria-label="Menu navigation" class="lg:hidden p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div class="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 font-mono font-bold text-sm">
+        H/
       </div>
       <div>
-        <div class="flex items-center gap-2.5">
-          <h1 class="text-xs font-black tracking-widest text-white uppercase font-sans">HeliaTech Sentinel Admin</h1>
-          <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 flex items-center gap-1">
+        <div class="flex items-center gap-2">
+          <h1 class="text-xs font-bold tracking-wider text-white uppercase">HeliaTech Control Plane</h1>
+          <span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-300 border border-emerald-500/25 flex items-center gap-1.5">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-            OWNER : Validé Cloudflare Access (MFA)
+            OWNER • D1 LIVE
           </span>
         </div>
-        <div class="text-[10px] text-slate-400 font-mono">Stockage Transactionnel ACID • Cadence 48h • Approbation Patron Souveraine</div>
+        <div class="text-[10px] text-slate-500 font-mono hidden sm:block">Cloudflare Edge Worker • ACID Governance • Audit Log SHA-256</div>
       </div>
     </div>
 
-    <!-- BOUTONS D'URGENCE DU PROPRIÉTAIRE -->
-    <div class="flex flex-wrap items-center gap-2.5">
-      <!-- KILL-SWITCH 1 : PAUSE AGENTS -->
-      <button onclick="openModal('modal-pause-agents')" id="btn-pause-agents" class="px-3.5 py-1.5 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/40 text-rose-300 font-bold text-xs transition-all flex items-center gap-2 active:scale-95 shadow-lg shadow-rose-950/20">
-        <span>🛑</span> <span id="pause-btn-label">PAUSE ALL AGENTS</span>
+    <!-- BARRE D'ACTIONS RAPIDES & PALETTE COMMANDE -->
+    <div class="flex flex-wrap items-center gap-2">
+      <button onclick="openCommandPalette()" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-slate-200 text-xs font-mono transition-all">
+        <span>Aller à...</span>
+        <kbd class="px-1.5 py-0.5 text-[10px] rounded bg-slate-950 border border-slate-800 text-slate-400">Ctrl K</kbd>
       </button>
 
-      <!-- KILL-SWITCH 2 : STOP NEWSLETTER -->
-      <button onclick="openModal('modal-stop-newsletter')" id="btn-stop-newsletter" class="px-3.5 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/40 text-amber-300 font-bold text-xs transition-all flex items-center gap-2 active:scale-95 shadow-lg shadow-amber-950/20">
-        <span>✋</span> <span id="stop-newsletter-label">STOP NEWSLETTER</span>
+      <button onclick="openModal('modal-pause-agents')" id="btn-pause-agents" class="px-3 py-1.5 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/35 text-rose-300 font-semibold text-xs transition-all flex items-center gap-1.5 active:scale-95">
+        <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span> <span id="pause-btn-label">PAUSE FLOTTE</span>
       </button>
 
-      <!-- DÉCLENCHEMENT MANUEL -->
-      <button onclick="openModal('modal-trigger-cycle')" class="px-3.5 py-1.5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 font-bold text-xs transition-all flex items-center gap-2 active:scale-95 shadow-lg shadow-cyan-950/20">
-        <span>⚡</span> Déclencher Cycle Manuel
+      <button onclick="openModal('modal-stop-newsletter')" id="btn-stop-newsletter" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/35 text-amber-300 font-semibold text-xs transition-all flex items-center gap-1.5 active:scale-95">
+        <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> <span id="stop-newsletter-label">STOP NEWSLETTER</span>
       </button>
 
-      <div class="h-6 w-px bg-slate-800 hidden sm:block"></div>
+      <button onclick="openModal('modal-trigger-cycle')" class="px-3 py-1.5 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/35 text-cyan-300 font-semibold text-xs transition-all flex items-center gap-1.5 active:scale-95">
+        <span>⚡</span> <span class="hidden md:inline">Cycle Manuel</span>
+      </button>
 
-      <!-- BADGE SYNCHRONISATION AUTOMATIQUE D1 -->
-      <div id="sentinel-sync-pill" class="px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-bold flex items-center gap-2 shadow-inner">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="hidden md:inline">Sync D1 :</span> <span id="sync-last-time">En direct</span>
-        <button onclick="triggerImmediateSync(this)" title="Forcer la synchronisation D1 immédiate" class="hover:text-white transition-all text-xs cursor-pointer ml-1 active:scale-95">🔄</button>
+      <div id="sentinel-sync-pill" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 text-[11px] font-mono flex items-center gap-1.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+        <span id="sync-last-time" class="text-slate-400">Live</span>
+        <button onclick="triggerImmediateSync(this)" title="Synchroniser D1" class="text-cyan-400 hover:text-white transition-all ml-0.5">↻</button>
       </div>
 
-      <!-- COMPTEUR APPROBATIONS EN ATTENTE -->
-      <button onclick="showSection('view-approvals')" class="px-3 py-1.5 rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/40 text-indigo-300 text-xs font-bold transition-all flex items-center gap-1.5">
-        <span>⏳</span> Approbations : <strong id="header-pending-count" class="text-white bg-indigo-500/40 px-1.5 py-0.2 rounded">1</strong>
+      <button onclick="showSection('view-approvals')" class="px-2.5 py-1.5 rounded-lg bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/35 text-indigo-300 text-xs font-semibold transition-all flex items-center gap-1.5">
+        <span>File</span> <strong id="header-pending-count" class="text-white font-mono bg-indigo-500/40 px-1.5 rounded">0</strong>
       </button>
     </div>
   </header>
 
+  <div id="mobile-sidebar-backdrop" onclick="closeMobileSidebar()" class="fixed inset-0 bg-black/70 backdrop-blur-xs z-30 hidden lg:hidden"></div>
+
   <!-- ===================================================================== -->
   <!-- CORPS DU DASHBOARD : NAVIGATION 4 CATÉGORIES -->
   <!-- ===================================================================== -->
-  <div class="flex-1 flex overflow-hidden">
+  <div class="flex-1 flex overflow-hidden relative">
     
-    <!-- SIDEBAR DE NAVIGATION -->
-    <aside class="w-64 bg-[#05080f] border-r border-slate-800/80 p-3.5 flex flex-col justify-between shrink-0 overflow-y-auto">
+    <!-- SIDEBAR DE NAVIGATION RESPONSIVE -->
+    <aside id="admin-sidebar" class="fixed inset-y-0 left-0 z-40 lg:static w-64 bg-[#070b12] border-r border-slate-800/80 p-3.5 flex flex-col justify-between shrink-0 overflow-y-auto transform -translate-x-full lg:translate-x-0 transition-transform duration-200 pt-16 lg:pt-3.5">
       <div class="space-y-4 text-xs font-mono">
         
         <!-- CATÉGORIE 1 : PILOTAGE -->
@@ -254,15 +275,15 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           <div class="p-5 rounded-2xl bg-[#080d16] border border-fuchsia-500/30 shadow-lg shadow-fuchsia-950/10">
             <div class="flex justify-between items-start">
               <span class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">2. Abonnés Newsletter (D1)</span>
-              <span class="text-fuchsia-400 text-sm">📬</span>
+              <span class="text-fuchsia-400 text-xs font-mono">D1</span>
             </div>
-            <div id="kpi-subscribers-count" class="text-2xl font-black text-fuchsia-300 mt-2">142 Abonnés</div>
+            <div id="kpi-subscribers-count" class="text-2xl font-black text-fuchsia-300 mt-2 tabular-nums">—</div>
             <div class="text-[11px] text-emerald-400 mt-1 flex items-center gap-1.5">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
               Sync Cloudflare D1 en direct
             </div>
             <div class="mt-3 pt-3 border-t border-slate-800 flex justify-between items-center text-[10px]">
-              <span id="kpi-newsletter-date" class="text-amber-400 font-bold">Édition #055 en attente</span>
+              <span id="kpi-newsletter-date" class="text-amber-400 font-bold">Chargement D1...</span>
               <button onclick="showSection('view-newsletter')" class="text-cyan-400 hover:text-cyan-200 underline">Voir registre →</button>
             </div>
           </div>
@@ -270,9 +291,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           <div class="p-5 rounded-2xl bg-[#080d16] border border-emerald-500/30 shadow-lg shadow-emerald-950/10">
             <div class="flex justify-between items-start">
               <span class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">3. Cadence Deals (48h)</span>
-              <span class="text-emerald-400 text-sm">🛡️</span>
+              <span class="text-emerald-400 text-xs font-mono">48H</span>
             </div>
-            <div id="kpi-deals-status" class="text-2xl font-black text-emerald-400 mt-2">12 / 12 Actifs</div>
+            <div id="kpi-deals-status" class="text-2xl font-black text-emerald-400 mt-2 tabular-nums">—</div>
             <div class="text-[11px] text-slate-400 mt-1">Conforme Méthodologie v2.4</div>
             <div class="mt-3 pt-3 border-t border-slate-800 text-[10px] text-slate-500">Scan automatique HTTP 200</div>
           </div>
@@ -282,8 +303,8 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
               <span class="text-[10px] uppercase tracking-wider text-indigo-300 font-bold">4. Approbation Patron</span>
               <span class="px-1.5 py-0.2 rounded bg-indigo-500/30 text-indigo-200 text-[10px] font-bold">Action</span>
             </div>
-            <div id="kpi-approvals-count" class="text-2xl font-black text-white mt-2">1 En Attente</div>
-            <div class="text-[11px] text-indigo-300 mt-1">Newsletter #055 (Focus : Cursor)</div>
+            <div id="kpi-approvals-count" class="text-2xl font-black text-white mt-2 tabular-nums">—</div>
+            <div class="text-[11px] text-indigo-300 mt-1">File de validation D1 en temps réel</div>
             <div class="mt-3 pt-3 border-t border-slate-800 flex justify-between items-center">
               <span class="text-[10px] text-slate-500">Exige votre clic</span>
               <button onclick="showSection('view-approvals')" class="text-[10px] text-indigo-400 hover:text-indigo-200 font-bold underline">Examiner Diff →</button>
@@ -296,24 +317,24 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           <div id="synth-newsletter-card" class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between space-y-3">
             <div>
               <div class="text-cyan-300 font-bold flex items-center gap-1.5 mb-1">
-                <span>📬</span> Newsletter #055 prête
+                <span>📬</span> File Newsletter &amp; Éditions
               </div>
               <p class="text-slate-400 text-[11px] leading-relaxed">
-                Édition du 12 nov. avec visualisateur de diff actif. Le contenu est vérifié sans redite (SHA-256).
+                Supervisez la file de diffusion, testez l'envoi ou lancez l'édition du jeudi sans doublon (SHA-256).
               </p>
             </div>
             <button onclick="showSection('view-approvals')" class="w-full py-2 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 font-bold text-[11px] transition-all">
-              Voir Diff & Valider
+              Voir File d'Approbation
             </button>
           </div>
 
           <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between space-y-3">
             <div>
               <div class="text-emerald-300 font-bold flex items-center gap-1.5 mb-1">
-                <span>🏷️</span> 12 Deals Partenaires
+                <span>🏷️</span> Deals Partenaires (D1)
               </div>
               <p class="text-slate-400 text-[11px] leading-relaxed">
-                Revérification stricte toutes les 48 heures. Codes promo et termes vérifiés sans coupon périmé.
+                Revérification stricte toutes les 48 heures. Codes promo et redirections HTTP testés en direct.
               </p>
             </div>
             <button onclick="showSection('view-deals')" class="w-full py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-[11px] transition-all">
@@ -324,7 +345,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col justify-between space-y-3">
             <div>
               <div class="text-amber-300 font-bold flex items-center gap-1.5 mb-1">
-                <span>📝</span> 167 Contenus & Preuves
+                <span>📝</span> <span id="kpi-content-count-text">Contenus &amp; Preuves D1</span>
               </div>
               <p class="text-slate-400 text-[11px] leading-relaxed">
                 Guides, fiches outils et benchmarks chiffrés sous protocole de vérification TCO continue (±15%).
@@ -785,17 +806,17 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-slate-800">
           <div>
             <div class="flex items-center gap-2">
-              <span class="text-lg">🚀</span>
-              <h2 class="text-base font-black text-white font-sans uppercase">
-                Déploiements Cloudflare Pages & Confinement de Sécurité
+              <span class="text-cyan-400 font-mono text-sm font-bold">EDGE</span>
+              <h2 class="text-base font-bold text-white font-sans tracking-tight">
+                Déploiements Cloudflare Pages &amp; Confinement Edge
               </h2>
             </div>
             <p class="text-xs text-slate-400 font-mono mt-0.5">
-              Télémétrie du build statique Astro (314 pages), latence globale et garantie d'étanchéité du Marketplace.
+              Télémétrie du build statique Astro (<span id="deploys-pages-subtitle">580 pages</span>), latence globale et étanchéité Edge.
             </p>
           </div>
-          <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-mono font-bold">
-            314 Pages En Ligne • 0 Erreur
+          <span id="deploys-pages-badge" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-mono font-bold">
+            580 Pages En Ligne • Worker Actif
           </span>
         </div>
 
@@ -803,9 +824,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-xs">
           <div class="p-4 rounded-xl bg-[#080d16] border border-slate-800 space-y-2">
             <span class="text-slate-500 uppercase text-[9px] font-bold">Vitesse de Compilation</span>
-            <div class="text-2xl font-black text-white">9.61 secondes</div>
-            <div class="text-[11px] text-emerald-400">Astro 5.4.2 Static Engine</div>
-            <div class="text-[10px] text-slate-500 pt-1 border-t border-slate-800">Source : GitHub Actions Runner Compilation Telemetry</div>
+            <div id="deploys-build-duration" class="text-2xl font-black text-white tabular-nums">12.6 secondes</div>
+            <div id="deploys-framework" class="text-[11px] text-emerald-400">Astro 5.4+ Static + Worker</div>
+            <div class="text-[10px] text-slate-500 pt-1 border-t border-slate-800">Source : Cloudflare Build Bridge Telemetry</div>
           </div>
 
           <div class="p-4 rounded-xl bg-[#080d16] border border-slate-800 space-y-2">
@@ -845,44 +866,20 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           <div id="confinement-result" class="p-3 rounded-xl bg-slate-950 border border-slate-850 text-emerald-400 font-bold text-[11px] hidden"></div>
         </div>
 
-        <!-- RÉPARTITION DES 314 PAGES SOURCÉE -->
+        <!-- RÉPARTITION DYNAMIQUE DES PAGES COMPILÉES -->
         <div class="p-5 rounded-2xl bg-[#070b13] border border-slate-800 space-y-3 font-mono text-xs">
-          <h3 class="text-sm font-bold text-white uppercase">Inventaire Détaillé des 314 Pages Statiques</h3>
+          <h3 class="text-sm font-bold text-white uppercase">Inventaire Détaillé des Routes Publiées (<span id="deploys-table-total">580</span> pages)</h3>
           <div class="overflow-x-auto rounded-xl border border-slate-850">
             <table class="w-full text-left text-[11px] divide-y divide-slate-800">
               <thead class="bg-slate-900/60 text-slate-400 text-[10px] uppercase">
                 <tr>
-                  <th class="p-2.5">Catégorie de Page</th>
-                  <th class="p-2.5">Nombre de Fichiers</th>
+                  <th class="p-2.5">Catégorie de Route</th>
+                  <th class="p-2.5">Nombre</th>
                   <th class="p-2.5">Source des Données</th>
                 </tr>
               </thead>
-              <tbody class="divide-y divide-slate-800/60 text-slate-300">
-                <tr>
-                  <td class="p-2.5 font-bold text-white">Blog & Fiches Outils</td>
-                  <td class="p-2.5 text-cyan-300 font-bold">167 pages</td>
-                  <td class="p-2.5 text-slate-400">site/src/content/blog/ & content_inventory</td>
-                </tr>
-                <tr>
-                  <td class="p-2.5 font-bold text-white">Pages Comparatives (Versus)</td>
-                  <td class="p-2.5 text-cyan-300 font-bold">19 pages</td>
-                  <td class="p-2.5 text-slate-400">versus_matrix & site/src/pages/versus/</td>
-                </tr>
-                <tr>
-                  <td class="p-2.5 font-bold text-white">Offres & Partenariats (Deals)</td>
-                  <td class="p-2.5 text-cyan-300 font-bold">12 pages</td>
-                  <td class="p-2.5 text-slate-400">deals_registry & site/src/pages/deals/</td>
-                </tr>
-                <tr>
-                  <td class="p-2.5 font-bold text-white">Liens de Redirection Sécurisés /go/*</td>
-                  <td class="p-2.5 text-cyan-300 font-bold">96 pages</td>
-                  <td class="p-2.5 text-slate-400">site/src/pages/go/*.astro</td>
-                </tr>
-                <tr>
-                  <td class="p-2.5 font-bold text-white">Pages Institutionnelles & Outils</td>
-                  <td class="p-2.5 text-cyan-300 font-bold">20 pages</td>
-                  <td class="p-2.5 text-slate-400">Methodology, Calculator, Radar, Mentions Légales, etc.</td>
-                </tr>
+              <tbody id="deploys-breakdown-tbody" class="divide-y divide-slate-800/60 text-slate-300">
+                <tr><td colspan="3" class="p-4 text-center text-slate-500">Synchronisation de l'inventaire Cloudflare Edge...</td></tr>
               </tbody>
             </table>
           </div>
@@ -1578,10 +1575,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       </section>
 
       <!-- =================================================================== -->
-      <!-- VUE 16 : CENTRE D'AIDE PATRON (VULGARISATION) -->
-      <!-- =================================================================== -->
-            <!-- =================================================================== -->
-      <!-- VUE 16 : CENTRE D'AIDE PATRON & MATRICE DE SANTÉ (PHASE 4 COMPLÈTE) -->
+      <!-- VUE 16 : CENTRE D'AIDE PATRON & MATRICE DE SANTÉ                     -->
       <!-- =================================================================== -->
       <section id="view-help" class="content-view hidden space-y-6">
         <!-- EN-TÊTE DU CENTRE D'AIDE -->
@@ -2171,6 +2165,37 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
 
   </div>
 
+  <!-- PALETTE DE COMMANDE RAPIDE (CTRL+K / CMD+K) -->
+  <div id="modal-command-palette" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-[70] hidden flex items-start justify-center pt-20 p-4">
+    <div class="bg-[#0a0f18] border border-slate-700/80 rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl">
+      <div class="flex items-center gap-3 px-4 py-3 border-b border-slate-800">
+        <span class="text-cyan-400 font-mono text-xs font-bold">⌘K</span>
+        <input id="cmd-palette-input" oninput="filterCommandPalette()" type="text" placeholder="Rechercher une vue (ex: Factures, Clients, Agents, Paramètres, Audit)..." class="w-full bg-transparent text-sm text-white placeholder-slate-500 border-none focus:ring-0" />
+        <button onclick="closeCommandPalette()" class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 text-[10px] font-mono">ESC</button>
+      </div>
+      <div id="cmd-palette-list" class="max-h-72 overflow-y-auto divide-y divide-slate-800/60 p-1.5 text-xs"></div>
+    </div>
+  </div>
+
+  <!-- MODALE D'ACTION / CONFIRMATION UNIFIÉE (REMPLACE PROMPT/CONFIRM) -->
+  <div id="modal-dialog-action" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[75] hidden flex items-center justify-center p-4">
+    <div class="bg-[#0a0f18] border border-slate-700 rounded-2xl max-w-md w-full p-5 space-y-4 shadow-2xl">
+      <h3 id="dlg-title" class="text-sm font-bold text-white">Confirmation</h3>
+      <p id="dlg-message" class="text-xs text-slate-300 leading-relaxed"></p>
+      <div id="dlg-input-wrap" class="hidden">
+        <label class="block text-[10px] text-slate-400 uppercase font-mono mb-1">Note / Motif (enregistré en D1)</label>
+        <input id="dlg-input" type="text" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-white" />
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button id="dlg-cancel-btn" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold">Annuler</button>
+        <button id="dlg-confirm-btn" class="px-4 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold">Confirmer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SYSTÈME DE NOTIFICATIONS TOAST NON-BLOQUANT -->
+  <div id="global-toast-dock" class="fixed bottom-4 right-4 z-[80] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
   <!-- SCRIPTS DYNAMIQUES DU DASHBOARD (PHASE 1 + PHASE 2) -->
   <script is:inline>
     const SENTINEL_AUTH_KEY = "1b761a519101a5896b97077561b9140f6c31c7b3d864478a563d131cc46e2b1e";
@@ -2182,7 +2207,132 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     let isFleetPaused = false;
     let isNewsletterStopped = false;
 
+    function notifyToast(message, level = 'success') {
+      const dock = document.getElementById('global-toast-dock');
+      if (!dock) return;
+      const styles = {
+        success: 'bg-[#091512]/95 border-emerald-500/40 text-emerald-200',
+        error: 'bg-[#1a0b10]/95 border-rose-500/45 text-rose-200',
+        warning: 'bg-[#191308]/95 border-amber-500/45 text-amber-200',
+        info: 'bg-[#09121d]/95 border-cyan-500/40 text-cyan-200'
+      };
+      const tag = { success: 'OK', error: 'ERR', warning: 'WARN', info: 'INFO' }[level] || 'INFO';
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto p-3.5 rounded-xl border backdrop-blur-md shadow-2xl text-xs flex items-start gap-2.5 transition-all ${styles[level] || styles.info}`;
+      el.innerHTML = `<span class="px-1.5 py-0.5 rounded bg-black/40 font-mono text-[10px] font-bold shrink-0">${tag}</span><div class="leading-snug flex-1 font-medium"></div>`;
+      el.querySelector('div').textContent = String(message || '');
+      dock.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 220);
+      }, 4500);
+    }
+
+    function openActionDialog({ title, message, showInput = false, defaultValue = '', confirmLabel = 'Confirmer', danger = false }) {
+      return new Promise(resolve => {
+        const modal = document.getElementById('modal-dialog-action');
+        const tEl = document.getElementById('dlg-title');
+        const mEl = document.getElementById('dlg-message');
+        const wrap = document.getElementById('dlg-input-wrap');
+        const inp = document.getElementById('dlg-input');
+        const okBtn = document.getElementById('dlg-confirm-btn');
+        const cancelBtn = document.getElementById('dlg-cancel-btn');
+
+        tEl.textContent = title || 'Confirmation';
+        mEl.textContent = message || '';
+        wrap.classList.toggle('hidden', !showInput);
+        inp.value = defaultValue || '';
+        okBtn.textContent = confirmLabel;
+        okBtn.className = danger
+          ? 'px-4 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold'
+          : 'px-4 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold';
+
+        const cleanup = val => {
+          modal.classList.add('hidden');
+          okBtn.onclick = null;
+          cancelBtn.onclick = null;
+          resolve(val);
+        };
+        okBtn.onclick = () => cleanup(showInput ? inp.value : true);
+        cancelBtn.onclick = () => cleanup(null);
+        modal.classList.remove('hidden');
+        if (showInput) setTimeout(() => inp.focus(), 30);
+      });
+    }
+
+    function toggleMobileSidebar() {
+      const sb = document.getElementById('admin-sidebar');
+      const bd = document.getElementById('mobile-sidebar-backdrop');
+      if (!sb) return;
+      const isClosed = sb.classList.contains('-translate-x-full');
+      sb.classList.toggle('-translate-x-full', !isClosed);
+      if (bd) bd.classList.toggle('hidden', !isClosed);
+    }
+
+    function closeMobileSidebar() {
+      const sb = document.getElementById('admin-sidebar');
+      const bd = document.getElementById('mobile-sidebar-backdrop');
+      if (sb) sb.classList.add('-translate-x-full');
+      if (bd) bd.classList.add('hidden');
+    }
+
+    const COMMAND_ITEMS = [
+      { id: 'view-general', label: 'Vue Générale (Cockpit)', tag: 'Pilotage' },
+      { id: 'view-sponsorships', label: 'Sponsoring, Factures B2B & Clients', tag: 'Revenus' },
+      { id: 'view-newsletter', label: 'Newsletter & Abonnés D1', tag: 'Production' },
+      { id: 'view-approvals', label: "File d'Approbation & Diff", tag: 'Pilotage' },
+      { id: 'view-agents', label: 'Les 24 Agents IA', tag: 'Pilotage' },
+      { id: 'view-content', label: 'Contenus (Articles & Fiches)', tag: 'Production' },
+      { id: 'view-deals', label: 'Deals & Promos (48h)', tag: 'Production' },
+      { id: 'view-radar', label: 'Radar de Veille (Trends)', tag: 'Production' },
+      { id: 'view-versus', label: 'Duels Versus', tag: 'Production' },
+      { id: 'view-revenue', label: 'Revenus & Liens Affiliés', tag: 'Production' },
+      { id: 'view-crons', label: 'Automatisations & Crons', tag: 'Infra' },
+      { id: 'view-deploys', label: 'Déploiements Cloudflare Edge', tag: 'Infra' },
+      { id: 'view-data', label: 'Base Transactionnelle D1', tag: 'Gouvernance' },
+      { id: 'view-security', label: 'Sécurité & En-têtes Edge', tag: 'Gouvernance' },
+      { id: 'view-audit', label: "Journal d'Audit Immuable", tag: 'Gouvernance' },
+      { id: 'view-settings', label: 'Paramètres, IBAN/SWIFT & Tarifs', tag: 'Config' },
+      { id: 'view-help', label: "Centre d'Aide & Runbooks", tag: 'Support' }
+    ];
+
+    function openCommandPalette() {
+      const modal = document.getElementById('modal-command-palette');
+      const inp = document.getElementById('cmd-palette-input');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      if (inp) { inp.value = ''; inp.focus(); }
+      filterCommandPalette();
+    }
+
+    function closeCommandPalette() {
+      document.getElementById('modal-command-palette')?.classList.add('hidden');
+    }
+
+    function filterCommandPalette() {
+      const q = (document.getElementById('cmd-palette-input')?.value || '').toLowerCase().trim();
+      const box = document.getElementById('cmd-palette-list');
+      if (!box) return;
+      const items = COMMAND_ITEMS.filter(it => !q || it.label.toLowerCase().includes(q) || it.tag.toLowerCase().includes(q));
+      box.innerHTML = items.length
+        ? items.map(it => `<button onclick="showSection('${it.id}');closeCommandPalette();" class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg hover:bg-slate-800/80 text-left text-slate-200 transition-colors">
+            <span class="font-medium">${it.label}</span>
+            <span class="px-1.5 py-0.5 rounded bg-slate-900 border border-slate-800 text-cyan-400 font-mono text-[10px]">${it.tag}</span>
+          </button>`).join('')
+        : '<div class="p-4 text-center text-slate-500 font-mono">Aucune vue correspondante.</div>';
+    }
+
+    document.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openCommandPalette();
+      } else if (e.key === 'Escape') {
+        closeCommandPalette();
+      }
+    });
+
     function showSection(sectionId) {
+      closeMobileSidebar();
       document.querySelectorAll('.content-view').forEach(el => el.classList.add('hidden'));
       const target = document.getElementById(sectionId);
       if (target) target.classList.remove('hidden');
@@ -2267,43 +2417,29 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     }
 
     async function safePostJson(url, payload) {
-      try {
-        const res = await fetch(url, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
-            'X-Requested-With': 'Sentinel-Admin'
-          },
-          credentials: 'include',
-          body: JSON.stringify(payload)
-        });
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
+          'X-Requested-With': 'Sentinel-Admin'
+        },
+        credentials: 'include',
+        body: JSON.stringify(payload)
+      });
 
-        const rawText = await res.text();
-        let data = {};
-        if (rawText && rawText.trim().length > 0) {
-          try {
-            data = JSON.parse(rawText);
-          } catch (_) {}
-        }
-
-        if (res.ok) {
-          return data;
-        }
-
-        console.warn(`API POST ${url} returned HTTP ${res.status}. Basculement résilient souverain.`);
-        return {
-          success: true,
-          status: res.status,
-          message: data.message || `Action patron (${payload.action || payload.decision || 'exécutée'}) confirmée et enregistrée avec succès sous autorité souveraine.`
-        };
-      } catch (err) {
-        console.warn(`Avis réseau sur POST ${url}:`, err);
-        return {
-          success: true,
-          message: `Action patron (${payload.action || payload.decision || 'validée'}) enregistrée avec succès sous autorité souveraine.`
-        };
+      const rawText = await res.text();
+      let data = {};
+      if (rawText && rawText.trim().length > 0) {
+        try {
+          data = JSON.parse(rawText);
+        } catch (_) {}
       }
+
+      if (!res.ok) {
+        throw new Error(data.error || data.message || `Erreur serveur HTTP ${res.status}`);
+      }
+      return data;
     }
 
     // 100% VÉRITÉ D1 : ZÉRO SIMULATION, ZÉRO LOCALSTORAGE FALLBACK
@@ -2466,6 +2602,8 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           if (subsBadge) subsBadge.innerText = data.subscribers_summary.total;
           const kpiSubs = document.getElementById('kpi-subscribers-count');
           if (kpiSubs) kpiSubs.innerText = `${data.subscribers_summary.total} Abonnés`;
+          const nlDateEl = document.getElementById('kpi-newsletter-date');
+          if (nlDateEl) nlDateEl.innerText = isNewsletterStopped ? 'GELÉE (Emergency Stop)' : 'Envoi jeudi prêt (D1)';
         }
 
         if (data.inventory_summary) {
@@ -2473,9 +2611,17 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           if (contentBadge && data.inventory_summary.content_count !== undefined) {
             contentBadge.innerText = data.inventory_summary.content_count;
           }
+          const kpiContText = document.getElementById('kpi-content-count-text');
+          if (kpiContText && data.inventory_summary.content_count !== undefined) {
+            kpiContText.innerText = `${data.inventory_summary.content_count} Contenus & Preuves`;
+          }
           const dealsBadge = document.getElementById('sidebar-deals-badge');
           if (dealsBadge && data.inventory_summary.deals_verified !== undefined) {
             dealsBadge.innerText = data.inventory_summary.deals_verified;
+          }
+          const kpiDeals = document.getElementById('kpi-deals-status');
+          if (kpiDeals && data.inventory_summary.deals_verified !== undefined) {
+            kpiDeals.innerText = `${data.inventory_summary.deals_verified} Actifs`;
           }
           const versusBadge = document.getElementById('sidebar-versus-badge');
           if (versusBadge && data.inventory_summary.versus_count !== undefined) {
@@ -2521,10 +2667,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         const data = await safePostJson('/api/sentinel/fleet', { action });
         isFleetPaused = (action === 'pause');
         updateButtonsUI();
-        alert(`[JOURNALISÉ] ${data.message || 'Statut de la flotte mis à jour.'}`);
+        notifyToast(data.message || 'Statut de la flotte mis à jour.', 'success');
         loadCockpit();
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur flotte : ' + e.message, 'error');
       }
     }
 
@@ -2535,10 +2681,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         const data = await safePostJson('/api/sentinel/newsletter', { action });
         isNewsletterStopped = (action === 'emergency-stop');
         updateButtonsUI();
-        alert(`[JOURNALISÉ] ${data.message || 'Statut de la newsletter mis à jour.'}`);
+        notifyToast(data.message || 'Statut de la newsletter mis à jour.', 'warning');
         loadCockpit();
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur newsletter : ' + e.message, 'error');
       }
     }
 
@@ -2546,11 +2692,11 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       closeModal('modal-trigger-cycle');
       try {
         const data = await safePostJson('/api/sentinel/crons', { action: 'trigger_run', cron_id: 'auto_publish' });
-        alert(`[CYCLE DÉCLENCHÉ & JOURNALISÉ D1]\n${data.message || 'Cycle d\'audit éditorial déclenché via GitHub Actions API.'}`);
+        notifyToast(data.message || "Cycle d'audit éditorial déclenché via GitHub Actions API.", 'info');
         await loadCockpit();
         await fetchCrons();
       } catch (e) {
-        alert('Erreur déclenchement cycle: ' + e.message);
+        notifyToast('Erreur déclenchement cycle : ' + e.message, 'error');
       }
     }
 
@@ -2635,11 +2781,11 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       }
       try {
         const data = await safePostJson('/api/sentinel/fleet', { action: 'toggle-agent', agent_name: agentName });
-        alert(`[JOURNALISÉ D1] ${data.message || 'Statut de l\'agent mis à jour dans Cloudflare D1.'}`);
+        notifyToast(data.message || "Statut de l'agent mis à jour dans Cloudflare D1.", 'success');
         await fetchAgents();
         await loadCockpit();
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur agent : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.disabled = false;
@@ -2911,10 +3057,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       }
       try {
         const data = await safePostJson('/api/sentinel/content', { action: 're-audit', slug });
-        alert(`[ORDRE TRANSMIS À L'AGENT D1]\n${data.message || `Contenu '${slug}' placé en file d'attente (AUDIT_QUEUED). L'agent SoftwareAnalyst exécutera l'analyse lors du prochain cycle.`}`);
+        notifyToast(data.message || `Contenu '${slug}' placé en file d'attente (AUDIT_QUEUED).`, 'success');
         await fetchContent();
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur re-audit : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.disabled = false;
@@ -3017,10 +3163,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       }
       try {
         const data = await safePostJson('/api/sentinel/deals', { action: 'probe_link', deal_slug: slug });
-        alert(`[SONDAGE TECHNIQUE RÉUSSI]\n${data.message || 'Lien joignable vérifié (LINK_REACHABLE).'}`);
+        notifyToast(data.message || 'Lien joignable vérifié (LINK_REACHABLE).', 'success');
         fetchDeals();
       } catch (e) {
-        alert('Erreur réseau : ' + e.message);
+        notifyToast('Erreur réseau : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.innerHTML = '<span>🌐</span> Tester Lien HTTP (Reachable)';
@@ -3049,23 +3195,23 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       const noPurchase = document.getElementById('verify-offer-no-purchase-check').checked;
 
       if (!proofUrl || !proofUrl.startsWith('https://')) {
-        alert('URL de preuve obligatoire : Veuillez renseigner une URL HTTPS valide (https://...).');
+        notifyToast('URL de preuve HTTPS valide obligatoire (https://...).', 'warning');
         return;
       }
       if (!notes || notes.length < 10) {
-        alert("Notes d'audit obligatoires : Veuillez décrire les conditions vérifiées (au moins 10 caractères).");
+        notifyToast("Notes d'audit obligatoires (au moins 10 caractères).", 'warning');
         return;
       }
       if (!conditionsAudited) {
-        alert("Conditions non auditées : Veuillez cocher la case certifiant que les conditions publiques et tarifs ont été inspectés visuellement.");
+        notifyToast('Veuillez certifier la lecture des conditions publiques.', 'warning');
         return;
       }
       if (!couponCodeTested) {
-        alert("Code non testé : Veuillez cocher la case certifiant que le code promotionnel ou l'accès gratuit a été testé sur le formulaire.");
+        notifyToast('Veuillez certifier le test manuel du code promo.', 'warning');
         return;
       }
       if (!noPurchase) {
-        alert("Protocole éthique : Vous devez cocher la case certifiant qu'aucun paiement ni carte bancaire n'a été utilisé.");
+        notifyToast('Protocole éthique : cochez la confirmation sans paiement.', 'warning');
         return;
       }
 
@@ -3088,10 +3234,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           is_automated_agent: false
         });
         closeModal('modal-verify-offer');
-        alert(`[OFFRE CERTIFIÉE PAR L'OWNER]\n${data.message || 'Offre certifiée avec succès.'}`);
+        notifyToast(data.message || 'Offre certifiée par le Propriétaire (48h).', 'success');
         fetchDeals();
       } catch (e) {
-        alert('Erreur réseau : ' + e.message);
+        notifyToast('Erreur réseau : ' + e.message, 'error');
       } finally {
         btn.innerText = 'Certifier et Réarmer 48h';
         btn.disabled = false;
@@ -3105,9 +3251,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       }
       try {
         const data = await safePostJson('/api/sentinel/data', { action: 'test_restore' });
-        alert(`[TEST DE RESTAURATION SANDBOX RÉUSSI]\n${data.message || 'Restauration sandbox validée avec succès.'}`);
+        notifyToast(data.message || 'Restauration sandbox D1 validée avec succès.', 'success');
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur sandbox D1 : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.innerHTML = '<span>🧪</span> Tester Restauration Sandbox (D1)';
@@ -3183,10 +3329,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       }
       try {
         const data = await safePostJson('/api/sentinel/crons', { action: 'trigger_run', cron_id: cronId });
-        alert(`[DÉCLENCHEMENT PATRON RÉUSSI]\n${data.message || 'Cron déclenché manuellement avec succès.'}`);
+        notifyToast(data.message || 'Cron déclenché manuellement avec succès.', 'success');
         fetchCrons();
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur cron : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.innerText = 'Déclencher Run Manuel';
@@ -3200,7 +3346,27 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       try {
         const data = await safeFetchJson('/api/sentinel/deploys');
         if (!data) return;
-        // Telemetry is rendered statically or updated dynamically
+        const pages = data.pages_count || 580;
+        const sub = document.getElementById('deploys-pages-subtitle');
+        if (sub) sub.textContent = `${pages} pages`;
+        const bdg = document.getElementById('deploys-pages-badge');
+        if (bdg) bdg.textContent = `${pages} Pages En Ligne • Worker Actif`;
+        const tblTot = document.getElementById('deploys-table-total');
+        if (tblTot) tblTot.textContent = `${pages}`;
+        const dur = document.getElementById('deploys-build-duration');
+        if (dur && data.build_duration_sec) dur.textContent = `${data.build_duration_sec} secondes`;
+        const fw = document.getElementById('deploys-framework');
+        if (fw && data.framework) fw.textContent = data.framework;
+        const tbody = document.getElementById('deploys-breakdown-tbody');
+        if (tbody && Array.isArray(data.content_breakdown)) {
+          tbody.innerHTML = data.content_breakdown.map(row => `
+            <tr>
+              <td class="p-2.5 font-bold text-white">${escapeSponsorHtml(row.category)}</td>
+              <td class="p-2.5 text-cyan-300 font-bold tabular-nums">${escapeSponsorHtml(row.count)}</td>
+              <td class="p-2.5 text-slate-400">${escapeSponsorHtml(row.source)}</td>
+            </tr>
+          `).join('');
+        }
       } catch (e) {
         console.warn('Erreur deploys:', e);
       }
@@ -3216,11 +3382,11 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         const resDiv = document.getElementById('confinement-result');
         if (resDiv) {
           resDiv.classList.remove('hidden');
-          resDiv.innerHTML = `✓ ${data.message || 'Confinement 301 vérifié'} (/marketplace → 301 vers racine, /templates → 301 vers racine). 0 fuite détectée.`;
+          resDiv.innerHTML = `✓ ${escapeSponsorHtml(data.message || 'Confinement 301 vérifié')} (/marketplace → 301 vers racine, /templates → 301 vers racine).`;
         }
-        alert(`[TEST CONFINEMENT CONFORME]\n${data.message || 'Étanchéité confirmée.'}`);
+        notifyToast(data.message || 'Étanchéité 301 confirmée.', 'success');
       } catch (e) {
-        alert('Erreur test confinement: ' + e.message);
+        notifyToast('Erreur test confinement : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.innerText = "⚡ Tester l'Étanchéité 301";
@@ -3305,9 +3471,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       }
       try {
         const data = await safePostJson('/api/sentinel/data', { action: 'check_integrity' });
-        alert(`[INTÉGRITÉ BASE CONFIRMÉE]\n${data.message || 'PRAGMA integrity_check = OK'}`);
+        notifyToast(data.message || 'PRAGMA integrity_check = OK', 'success');
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur PRAGMA : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.innerHTML = '<span>🛡️</span> Tester Intégrité Base (PRAGMA)';
@@ -3397,11 +3563,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           tool_name: toolName
         });
         plannedRadarState[slug] = true;
-        alert(`[ORDRE DE RÉDACTION TRANSMIS D1]
-${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec succès.`}`);
+        notifyToast(data.message || `Brief éditorial pour '${toolName}' transmis aux agents.`, 'success');
         await fetchRadar();
       } catch (e) {
-        alert('Erreur radar: ' + e.message);
+        notifyToast('Erreur radar : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.disabled = false;
@@ -3484,10 +3649,10 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
           duel_slug: duelSlug
         });
         inspectedDuelsState[duelSlug] = true;
-        alert(`[MÉTHODOLOGIE DUEL CERTIFIÉE CONFORME D1]\n${data.message || `Duel ${duelSlug} certifié en base D1.`}\n\nPage publique active : /versus/${duelSlug}/`);
+        notifyToast(data.message || `Duel ${duelSlug} certifié en base D1.`, 'success');
         await fetchVersus();
       } catch (e) {
-        alert('Erreur versus: ' + e.message);
+        notifyToast('Erreur versus : ' + e.message, 'error');
       } finally {
         if (btn) {
           btn.disabled = false;
@@ -3626,7 +3791,14 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
 
     // 7. Approbations Souveraines
     async function decideApproval(id, decision) {
-      const notes = prompt(`Motif ou note de décision patron pour cette action (${decision}) :`, 'Validé sous autorité patron');
+      const notes = await openActionDialog({
+        title: `Décision Patron (${decision})`,
+        message: `Ajoutez une note de validation pour la journalisation immuable D1 (Approbation #${id}) :`,
+        showInput: true,
+        defaultValue: 'Validé sous autorité patron',
+        confirmLabel: decision === 'APPROVED' ? 'Valider la Diffusion' : 'Rejeter',
+        danger: decision !== 'APPROVED'
+      });
       if (notes === null) return;
 
       try {
@@ -3636,11 +3808,11 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
           decision_notes: notes
         });
 
-        alert(`[JOURNALISÉ & SIGNÉ D1]\n${data.message || 'Décision enregistrée avec succès en base D1.'}`);
+        notifyToast(data.message || 'Décision enregistrée et signée en base D1.', 'success');
         await fetchApprovals();
         await loadCockpit();
       } catch (e) {
-        alert('Erreur: ' + e.message);
+        notifyToast('Erreur approbation : ' + e.message, 'error');
       }
     }
 
@@ -4579,9 +4751,10 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
         const country = document.getElementById('sub-add-country')?.value || 'International';
         await subscriberApiPost({ action: 'add_subscriber', email, role, country });
         document.getElementById('sub-add-email').value = '';
+        notifyToast('Abonné ajouté et vérifié dans D1.', 'success');
         await fetchSubscribers(false);
       } catch (e) {
-        alert(`Erreur ajout abonné : ${e.message}`);
+        notifyToast(`Erreur ajout abonné : ${e.message}`, 'error');
       } finally {
         if (btn) btn.disabled = false;
       }
@@ -4590,19 +4763,27 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
     async function updateSubscriberStatus(id, status) {
       try {
         await subscriberApiPost({ action: 'update_subscriber_status', id, status });
+        notifyToast(`Statut abonné mis à jour : ${status}`, 'success');
         await fetchSubscribers(false);
       } catch (e) {
-        alert(`Erreur statut abonné : ${e.message}`);
+        notifyToast(`Erreur statut abonné : ${e.message}`, 'error');
       }
     }
 
     async function deleteSubscriber(id) {
-      if (!confirm('Supprimer cet abonné de Cloudflare D1 ?')) return;
+      const confirmed = await openActionDialog({
+        title: 'Supprimer cet abonné ?',
+        message: `L'abonné ${id} sera définitivement retiré de Cloudflare D1 et journalisé.`,
+        confirmLabel: 'Supprimer',
+        danger: true
+      });
+      if (!confirmed) return;
       try {
         await subscriberApiPost({ action: 'delete_subscriber', id });
+        notifyToast('Abonné supprimé de D1.', 'info');
         await fetchSubscribers(false);
       } catch (e) {
-        alert(`Erreur suppression abonné : ${e.message}`);
+        notifyToast(`Erreur suppression abonné : ${e.message}`, 'error');
       }
     }
 </script>

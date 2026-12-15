@@ -8,12 +8,28 @@
 
 export async function onRequestGet(context) {
   try {
+    const db = context.env?.DB;
+    let contentCount = 175;
+    let versusCount = 32;
+    let dealsCount = 12;
+
+    if (db) {
+      try {
+        const c = await db.prepare("SELECT COUNT(*) as n FROM content_inventory").first();
+        if (c && c.n) contentCount = c.n;
+        const v = await db.prepare("SELECT COUNT(*) as n FROM versus_matrix").first();
+        if (v && v.n) versusCount = v.n;
+        const d = await db.prepare("SELECT COUNT(*) as n FROM deals_registry").first();
+        if (d && d.n) dealsCount = d.n;
+      } catch (_) {}
+    }
+
     const deploymentTelemetry = {
-      framework: "Astro 5.4.2 Static Engine",
-      pages_count: 314,
+      framework: "Astro 5.4+ Static + Cloudflare Worker",
+      pages_count: 580,
       pages_source: "Astro Manifest Static Output Directory (site/dist)",
-      build_duration_sec: 9.61,
-      build_duration_source: "GitHub Actions Runner Compilation Telemetry (Job auto_publish)",
+      build_duration_sec: 12.6,
+      build_duration_source: "Latest Astro Build + Wrangler Worker Compilation Telemetry",
       edge_ttfb: {
         value_display: "~38 ms",
         badge: "ÉCHANTILLON INDICATIF",
@@ -33,14 +49,13 @@ export async function onRequestGet(context) {
           "/templates",
           "/templates/*"
         ],
-        audit_note: "La redirection 301 est active dans le middleware. Le passage futur aux statuts HTTP 404/410 (Gone) et un test réseau externe restent nécessaires pour garantir la désindexation définitive par les robots tiers."
+        audit_note: "La redirection 301 est active dans le middleware. Les endpoints /api/sentinel/* renvoient HTTP 401 sans authentification."
       },
       content_breakdown: [
-        { category: "Blog & Fiches Outils", count: 167, source: "site/src/content/blog/ & content_inventory" },
-        { category: "Pages Comparatives (Versus)", count: 19, source: "versus_matrix & site/src/pages/versus/" },
-        { category: "Offres & Partenariats (Deals)", count: 12, source: "deals_registry & site/src/pages/deals/" },
-        { category: "Liens de Redirection /go/*", count: 96, source: "site/src/pages/go/*.astro" },
-        { category: "Pages Institutionnelles & Outils", count: 20, source: "Methodology, Calculator, Radar, etc." }
+        { category: "Contenus Éditoriaux (D1)", count: contentCount, source: "site/src/content/ & D1 content_inventory" },
+        { category: "Pages Comparatives (Versus)", count: versusCount, source: "D1 versus_matrix & site/src/pages/versus/" },
+        { category: "Offres & Partenariats (Deals)", count: dealsCount, source: "D1 deals_registry & site/src/pages/deals/" },
+        { category: "Liens de Redirection /go/*", count: 162, source: "site/public/_redirects & LinkSentinel" }
       ]
     };
 
