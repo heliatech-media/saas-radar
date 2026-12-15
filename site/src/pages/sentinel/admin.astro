@@ -157,6 +157,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
             <button onclick="showSection('view-revenue')" class="nav-btn w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-left text-slate-400 hover:text-white hover:bg-slate-900 transition-all" data-section="view-revenue">
               <span>💰</span> Revenus & Partenariats <span class="ml-auto text-[10px] text-emerald-400">96 liens</span>
             </button>
+            <button onclick="showSection('view-sponsorships')" class="nav-btn w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-left text-slate-400 hover:text-white hover:bg-slate-900 transition-all" data-section="view-sponsorships">
+              <span>🧾</span> Sponsoring & Factures <span id="sidebar-sponsor-badge" class="ml-auto text-[10px] px-1.5 py-0.2 rounded bg-cyan-500/20 text-cyan-300 font-bold">CRM</span>
+            </button>
           </div>
         </div>
 
@@ -945,6 +948,303 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
                 <tr><td colspan="4" class="p-4 text-center text-slate-500">Chargement du portefeuille d'affiliation...</td></tr>
               </tbody>
             </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- VUE 12B : SPONSORING, CLIENTS, LIVRABLES & FACTURES B2B            -->
+      <!-- =================================================================== -->
+      <section id="view-sponsorships" class="content-view hidden space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-slate-800">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-lg">🧾</span>
+              <h2 class="text-base font-black text-white font-sans uppercase">
+                Régie Sponsoring Direct, Livrables &amp; Facturation B2B
+              </h2>
+            </div>
+            <p class="text-xs text-slate-400 font-mono mt-0.5">
+              Gestion centralisée des clients SaaS, emplacements (Newsletters, Articles, Spotlights) et factures officielles en base Cloudflare D1.
+            </p>
+          </div>
+          <button onclick="fetchSponsorships()" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 border border-cyan-500/30 text-xs font-mono font-bold flex items-center gap-1.5 shrink-0">
+            <span>🔄</span> Actualiser D1
+          </button>
+        </div>
+
+        <div id="sponsor-toast" class="hidden p-3 rounded-xl border text-xs font-mono"></div>
+
+        <!-- KPIs SPONSORING D1 -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
+          <div class="p-4 rounded-2xl bg-[#080d16] border border-emerald-500/30">
+            <div class="text-[10px] text-slate-400 uppercase font-bold">Encaissé (Factures Payées)</div>
+            <div id="sp-kpi-paid" class="text-2xl font-black text-emerald-400 mt-1">$0.00</div>
+            <div class="text-[10px] text-slate-500 mt-1">Virements SEPA / IBAN / SWIFT confirmés</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#080d16] border border-amber-500/30">
+            <div class="text-[10px] text-slate-400 uppercase font-bold">Factures en Attente</div>
+            <div id="sp-kpi-pending" class="text-2xl font-black text-amber-300 mt-1">$0.00</div>
+            <div id="sp-kpi-inv-count" class="text-[10px] text-slate-500 mt-1">0 facture émise</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#080d16] border border-cyan-500/30">
+            <div class="text-[10px] text-slate-400 uppercase font-bold">Clients &amp; Réponses Chaudes</div>
+            <div id="sp-kpi-clients" class="text-2xl font-black text-cyan-300 mt-1">0</div>
+            <div id="sp-kpi-positive" class="text-[10px] text-emerald-400 mt-1">0 réponse positive</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#080d16] border border-indigo-500/30">
+            <div class="text-[10px] text-slate-400 uppercase font-bold">Newsletters &amp; Articles Clients</div>
+            <div id="sp-kpi-deliverables" class="text-2xl font-black text-indigo-300 mt-1">0</div>
+            <div class="text-[10px] text-slate-500 mt-1">Slots Radar, Spotlights &amp; Blueprints</div>
+          </div>
+        </div>
+
+        <!-- SOUS-ONGLETS INTERNES -->
+        <div class="flex flex-wrap gap-2 border-b border-slate-800 pb-3 font-mono text-xs">
+          <button onclick="switchSponsorTab('invoices')" id="sp-tab-btn-invoices" class="px-4 py-2 rounded-xl bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 font-bold transition-all">
+            🧾 Factures B2B &amp; Générateur
+          </button>
+          <button onclick="switchSponsorTab('deliverables')" id="sp-tab-btn-deliverables" class="px-4 py-2 rounded-xl bg-slate-900 text-slate-400 hover:text-white border border-slate-800 font-bold transition-all">
+            📰 Newsletters, Articles &amp; Spotlights
+          </button>
+          <button onclick="switchSponsorTab('clients')" id="sp-tab-btn-clients" class="px-4 py-2 rounded-xl bg-slate-900 text-slate-400 hover:text-white border border-slate-800 font-bold transition-all">
+            🤝 Clients &amp; Pipeline SaaS
+          </button>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- ONGLET 1 : FACTURES B2B & GÉNÉRATEUR                            -->
+        <!-- =============================================================== -->
+        <div id="sp-panel-invoices" class="space-y-6 font-mono text-xs">
+          <div class="p-5 rounded-2xl bg-[#080d16] border border-cyan-500/30 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+              <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                <span>➕</span> Émettre une Facture Sponsoring B2B
+              </h3>
+              <div class="flex items-center gap-2">
+                <label class="text-[11px] text-slate-400">Pré-remplir depuis client :</label>
+                <select id="inv-prefill-client" onchange="prefillInvoiceFromClient()" class="bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-cyan-300 text-xs">
+                  <option value="">-- Sélectionner un client D1 --</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Raison sociale / Entreprise *</label>
+                <input id="inv-company" type="text" placeholder="Ex: Softr Platforms GmbH" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Contact &amp; Email Facturation *</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <input id="inv-contact" type="text" placeholder="Boris Murdjev" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-white" />
+                  <input id="inv-email" type="email" placeholder="boris.murdjev@softr.io" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-white" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Pack / Formule</label>
+                <select id="inv-tier" onchange="applyInvoiceTierDefaults()" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-cyan-300 font-bold">
+                  <option value="newsletter">The Thursday Radar — Solo Sponsor ($250)</option>
+                  <option value="newsletter_bundle">The Thursday Radar — Pack 4 Éditions ($750)</option>
+                  <option value="spotlight">Category Partner Spotlight — 30 Jours ($400)</option>
+                  <option value="masterclass">Technical Masterclass &amp; Blueprint ($950)</option>
+                  <option value="custom">Prestation Sur-Mesure</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Intitulé de la prestation *</label>
+                <input id="inv-title" type="text" value="The Thursday Radar — Exclusive Solo Sponsorship" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Montant (USD $) &amp; Période *</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <input id="inv-amount" type="number" step="0.01" value="250" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-emerald-300 font-bold" />
+                  <input id="inv-period" type="text" value="Thursday, Dec 17, 2026" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-white" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Adresse &amp; N° TVA / Tax ID</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <input id="inv-address" type="text" placeholder="Berlin, Germany" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-white" />
+                  <input id="inv-tax" type="text" value="N/A (Reverse Charge B2B)" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-white" />
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 items-end">
+              <div class="md:col-span-2">
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Description détaillée (affichée sur le PDF)</label>
+                <input id="inv-desc" type="text" value="Exclusive solo sponsor placement in HeliaTech's weekly executive briefing (140+ verified CTOs & founders, 52% open rate). Includes 120-word pitch, logo, and tracked CTA." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-slate-300" />
+              </div>
+              <div class="flex gap-2">
+                <input id="inv-client-id" type="hidden" value="" />
+                <button onclick="createSponsorInvoice(this)" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black shadow-lg shadow-emerald-950/30 transition-all">
+                  🧾 Générer la Facture B2B
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- TABLEAU DES FACTURES -->
+          <div class="p-5 rounded-2xl bg-[#070b13] border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold text-white">Historique &amp; Suivi des Factures</h3>
+              <span class="text-[10px] text-slate-500">Paiement par Virement SEPA / IBAN / SWIFT • Reverse Charge B2B</span>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-slate-800 bg-[#05080f]">
+              <table class="w-full text-left text-[11px] divide-y divide-slate-800">
+                <thead class="bg-slate-900/70 text-slate-400 text-[10px] uppercase">
+                  <tr>
+                    <th class="p-3">Facture</th>
+                    <th class="p-3">Client</th>
+                    <th class="p-3">Prestation &amp; Créneau</th>
+                    <th class="p-3 text-right">Montant</th>
+                    <th class="p-3 text-center">Statut</th>
+                    <th class="p-3 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="sp-invoices-tbody" class="divide-y divide-slate-800/60 text-slate-300">
+                  <tr><td colspan="6" class="p-6 text-center text-slate-500">Chargement des factures D1...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- ONGLET 2 : NEWSLETTERS, ARTICLES & SPOTLIGHTS CLIENTS           -->
+        <!-- =============================================================== -->
+        <div id="sp-panel-deliverables" class="hidden space-y-6 font-mono text-xs">
+          <div class="p-5 rounded-2xl bg-[#080d16] border border-indigo-500/30 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+              <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                <span>📰</span> Ajouter / Éditer un Livrable Sponsorisé (Newsletter, Article, Spotlight)
+              </h3>
+              <button onclick="resetDeliverableForm()" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[11px]">Nouveau Livrable</button>
+            </div>
+            <input id="deliv-id" type="hidden" value="" />
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Client Associé *</label>
+                <select id="deliv-client-select" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-cyan-300">
+                  <option value="custom">Autre / Sponsor Externe</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Type de Format *</label>
+                <select id="deliv-type" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white">
+                  <option value="newsletter_solo">Newsletter — The Thursday Radar Solo ($250)</option>
+                  <option value="category_spotlight">Category Partner Spotlight 30j ($400)</option>
+                  <option value="technical_blueprint">Article Technical Blueprint / Masterclass ($950)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Date / Créneau / Statut</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <input id="deliv-slot" type="text" placeholder="2026-12-17" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-white" />
+                  <select id="deliv-status" class="bg-slate-950 border border-slate-800 rounded-lg px-2 py-2 text-amber-300 font-bold">
+                    <option value="DRAFT">DRAFT</option>
+                    <option value="CLIENT_REVIEW">CLIENT_REVIEW</option>
+                    <option value="APPROVED">APPROVED</option>
+                    <option value="SCHEDULED">SCHEDULED</option>
+                    <option value="PUBLISHED">PUBLISHED</option>
+                  </select>
+                </div>
+              </div>
+              <div class="md:col-span-2">
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Titre du Livrable / Édition / Article *</label>
+                <input id="deliv-title" type="text" placeholder="Ex: The Thursday Radar #056 — Softr Solo" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Lien UTM Client / URL Publiée</label>
+                <input id="deliv-utm" type="url" placeholder="https://www.softr.io/?utm_source=heliatech..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div class="md:col-span-2">
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Texte / Contenu Sponsorisé (Pitch Newsletter ou Résumé Article)</label>
+                <textarea id="deliv-copy" rows="3" placeholder="Collez ou éditez le pitch validé avec le client..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-slate-200"></textarea>
+              </div>
+              <div class="flex flex-col justify-between gap-2">
+                <div>
+                  <label class="block text-[10px] text-slate-400 uppercase mb-1">URL Publiée sur heliatech.online</label>
+                  <input id="deliv-pub-url" type="text" placeholder="https://heliatech.online/blog/..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300" />
+                </div>
+                <button onclick="saveSponsorDeliverable(this)" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-black transition-all">
+                  💾 Enregistrer le Livrable
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="sp-deliverables-list" class="grid grid-cols-1 gap-4">
+            <div class="p-6 text-center text-slate-500 rounded-2xl bg-[#070b13] border border-slate-800">Chargement des livrables...</div>
+          </div>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- ONGLET 3 : CLIENTS & PIPELINE SAAS                              -->
+        <!-- =============================================================== -->
+        <div id="sp-panel-clients" class="hidden space-y-6 font-mono text-xs">
+          <div class="p-5 rounded-2xl bg-[#080d16] border border-emerald-500/30 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+              <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                <span>🤝</span> Ajouter / Mettre à jour un Client ou Prospect Sponsor
+              </h3>
+            </div>
+            <input id="cli-id" type="hidden" value="" />
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+              <input id="cli-company" type="text" placeholder="Entreprise *" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              <input id="cli-contact" type="text" placeholder="Nom du contact" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              <input id="cli-email" type="email" placeholder="Email pro *" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              <select id="cli-status" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300 font-bold">
+                <option value="Positive Reply">Positive Reply</option>
+                <option value="Invoiced">Invoiced</option>
+                <option value="Paid">Paid</option>
+                <option value="Scheduled">Scheduled</option>
+                <option value="Published">Published</option>
+                <option value="Contacted">Contacted</option>
+                <option value="Ready to Contact">Ready to Contact</option>
+                <option value="Passed">Passed</option>
+              </select>
+              <input id="cli-category" type="text" placeholder="Catégorie (ex: No-Code)" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              <input id="cli-format" type="text" value="The Thursday Radar Solo Sponsor ($250)" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              <input id="cli-amount" type="number" value="250" placeholder="Budget ($)" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-cyan-300" />
+              <button onclick="saveSponsorClient(this)" class="py-2 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black transition-all">
+                💾 Enregistrer Client
+              </button>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#070b13] border border-slate-800 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h3 class="text-sm font-bold text-white">Pipeline Commercial Direct (Cloudflare D1)</h3>
+              <div class="flex gap-2">
+                <input id="sp-client-search" oninput="renderSponsorClients()" type="text" placeholder="🔍 Filtrer SaaS / email..." class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-white text-xs" />
+                <select id="sp-client-filter" onchange="renderSponsorClients()" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-slate-300 text-xs">
+                  <option value="ALL">Tous les statuts</option>
+                  <option value="Positive Reply">Réponses Positives</option>
+                  <option value="Invoiced">Facturés</option>
+                  <option value="Paid">Payés</option>
+                  <option value="Contacted">Contactés</option>
+                  <option value="Ready to Contact">Prêts à contacter</option>
+                </select>
+              </div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-slate-800 bg-[#05080f]">
+              <table class="w-full text-left text-[11px] divide-y divide-slate-800">
+                <thead class="bg-slate-900/70 text-slate-400 text-[10px] uppercase">
+                  <tr>
+                    <th class="p-3">Entreprise &amp; Catégorie</th>
+                    <th class="p-3">Décideur / Email</th>
+                    <th class="p-3">Offre Ciblée</th>
+                    <th class="p-3 text-center">Statut</th>
+                    <th class="p-3 text-right">Actions Rapides</th>
+                  </tr>
+                </thead>
+                <tbody id="sp-clients-tbody" class="divide-y divide-slate-800/60 text-slate-300">
+                  <tr><td colspan="5" class="p-6 text-center text-slate-500">Chargement des clients D1...</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </section>
@@ -1783,6 +2083,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       if (sectionId === 'view-crons') fetchCrons();
       if (sectionId === 'view-deploys') fetchDeploys();
       if (sectionId === 'view-revenue') fetchRevenue();
+      if (sectionId === 'view-sponsorships') fetchSponsorships();
       if (sectionId === 'view-data') fetchData();
       if (sectionId === 'view-security') fetchSecurity();
       if (sectionId === 'view-help') fetchHealth();
@@ -3295,6 +3596,7 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
       loadCockpit();
       fetchSubscribers(false); // Pré-charge les abonnés dès l'ouverture
       fetchApprovals();         // Pré-charge les approbations
+      fetchSponsorships();      // Pré-charge Sponsoring, Livrables & Factures D1
 
       // Démarrage de la boucle de synchronisation automatique (toutes les 15s)
       setInterval(() => {
@@ -3432,6 +3734,552 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
           el.classList.add('hidden');
         }
       });
+    }
+
+    // =========================================================================
+    // MODULE SPONSORING, CLIENTS, LIVRABLES & FACTURATION B2B (D1)
+    // =========================================================================
+    let sponsorState = { clients: [], deliverables: [], invoices: [] };
+
+    function escapeSponsorHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showSponsorToast(msg, isError = false) {
+      const el = document.getElementById('sponsor-toast');
+      if (!el) return;
+      el.className = isError
+        ? 'p-3 rounded-xl border border-rose-500/40 bg-rose-950/30 text-rose-300 text-xs font-mono'
+        : 'p-3 rounded-xl border border-emerald-500/40 bg-emerald-950/30 text-emerald-300 text-xs font-mono';
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 6000);
+    }
+
+    async function sponsorApiPost(payload) {
+      const res = await fetch('/api/sentinel/sponsorships', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
+          'X-Requested-With': 'Sentinel-Admin'
+        },
+        credentials: 'include',
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(data.error || `Erreur HTTP ${res.status}`);
+      }
+      return data;
+    }
+
+    function switchSponsorTab(tabName) {
+      ['invoices', 'deliverables', 'clients'].forEach(t => {
+        const panel = document.getElementById('sp-panel-' + t);
+        const btn = document.getElementById('sp-tab-btn-' + t);
+        if (panel) panel.classList.toggle('hidden', t !== tabName);
+        if (btn) {
+          if (t === tabName) {
+            btn.className = 'px-4 py-2 rounded-xl bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 font-bold transition-all';
+          } else {
+            btn.className = 'px-4 py-2 rounded-xl bg-slate-900 text-slate-400 hover:text-white border border-slate-800 font-bold transition-all';
+          }
+        }
+      });
+    }
+
+    async function fetchSponsorships() {
+      try {
+        const res = await fetch('/api/sentinel/sponsorships', {
+          headers: {
+            'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
+            'X-Requested-With': 'Sentinel-Admin'
+          },
+          credentials: 'include'
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+
+        sponsorState.clients = data.clients || [];
+        sponsorState.deliverables = data.deliverables || [];
+        sponsorState.invoices = data.invoices || [];
+
+        const s = data.summary || {};
+        const elPaid = document.getElementById('sp-kpi-paid');
+        const elPend = document.getElementById('sp-kpi-pending');
+        const elInvCnt = document.getElementById('sp-kpi-inv-count');
+        const elCli = document.getElementById('sp-kpi-clients');
+        const elPos = document.getElementById('sp-kpi-positive');
+        const elDeliv = document.getElementById('sp-kpi-deliverables');
+        const sbBadge = document.getElementById('sidebar-sponsor-badge');
+
+        if (elPaid) elPaid.textContent = `$${Number(s.total_paid_usd || 0).toFixed(2)}`;
+        if (elPend) elPend.textContent = `$${Number(s.total_pending_usd || 0).toFixed(2)}`;
+        if (elInvCnt) elInvCnt.textContent = `${s.total_invoices || 0} facture(s) émise(s)`;
+        if (elCli) elCli.textContent = `${s.total_clients || 0}`;
+        if (elPos) elPos.textContent = `${s.positive_replies || 0} réponse(s) positive(s)`;
+        if (elDeliv) elDeliv.textContent = `${s.total_deliverables || 0}`;
+        if (sbBadge) sbBadge.textContent = `${s.positive_replies || 0} chauds`;
+
+        populateClientDropdowns();
+        renderSponsorInvoices();
+        renderSponsorDeliverables();
+        renderSponsorClients();
+      } catch (e) {
+        showSponsorToast(`Erreur chargement D1 Sponsoring : ${e.message}`, true);
+      }
+    }
+
+    function populateClientDropdowns() {
+      const invSel = document.getElementById('inv-prefill-client');
+      const delSel = document.getElementById('deliv-client-select');
+      [invSel, delSel].forEach((sel, idx) => {
+        if (!sel) return;
+        const prev = sel.value;
+        sel.innerHTML = idx === 0
+          ? '<option value="">-- Sélectionner un client D1 --</option>'
+          : '<option value="custom">Autre / Sponsor Externe</option>';
+        sponsorState.clients.forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c.id;
+          opt.textContent = `${c.company} (${c.status})`;
+          sel.appendChild(opt);
+        });
+        if (prev) sel.value = prev;
+      });
+    }
+
+    function prefillInvoiceFromClient(clientIdOverride) {
+      const sel = document.getElementById('inv-prefill-client');
+      const cid = clientIdOverride || (sel ? sel.value : '');
+      const c = sponsorState.clients.find(x => x.id === cid);
+      if (!c) return;
+      document.getElementById('inv-client-id').value = c.id;
+      document.getElementById('inv-company').value = c.billing_name || c.company || '';
+      document.getElementById('inv-contact').value = c.contact_person || 'Partnerships Team';
+      document.getElementById('inv-email').value = c.billing_email || c.contact_email || '';
+      document.getElementById('inv-address').value = c.billing_address || 'International B2B Client';
+      document.getElementById('inv-tax').value = c.tax_id || 'N/A (International)';
+      const fmt = (c.target_format || '').toLowerCase();
+      const tierEl = document.getElementById('inv-tier');
+      if (fmt.includes('masterclass') || fmt.includes('blueprint')) tierEl.value = 'masterclass';
+      else if (fmt.includes('spotlight') || fmt.includes('category')) tierEl.value = 'spotlight';
+      else if (fmt.includes('750') || fmt.includes('4')) tierEl.value = 'newsletter_bundle';
+      else tierEl.value = 'newsletter';
+      applyInvoiceTierDefaults();
+      if (c.amount_usd) document.getElementById('inv-amount').value = c.amount_usd;
+    }
+
+    function applyInvoiceTierDefaults() {
+      const tier = document.getElementById('inv-tier')?.value;
+      const map = {
+        newsletter: {
+          title: 'The Thursday Radar — Exclusive Solo Sponsorship',
+          amount: 250,
+          period: 'Thursday, Dec 17, 2026',
+          desc: "Exclusive solo sponsor placement in HeliaTech's weekly executive briefing (140+ verified CTOs & founders, 52% open rate). Includes 120-word pitch, logo, and tracked CTA."
+        },
+        newsletter_bundle: {
+          title: 'The Thursday Radar — 4-Issue Solo Sponsor Bundle',
+          amount: 750,
+          period: '4 Consecutive Thursday Issues',
+          desc: '4 consecutive exclusive solo sponsor placements in The Thursday Radar weekly executive briefing (140+ verified CTOs & founders, 52% open rate).'
+        },
+        spotlight: {
+          title: 'Category Partner Spotlight (30 Days)',
+          amount: 400,
+          period: '30-Day Monthly Rotation',
+          desc: 'Exclusive 30-day category partner banner and featured offer placement across relevant software comparisons and reviews on HeliaTech.online.'
+        },
+        masterclass: {
+          title: 'Technical Masterclass & Architecture Blueprint',
+          amount: 950,
+          period: 'Permanent Indexation',
+          desc: 'Commissioned permanent hands-on engineering tutorial on HeliaTech.online with interactive architecture diagrams, deployment workflow, and tracked CTA.'
+        }
+      };
+      const cfg = map[tier];
+      if (!cfg) return;
+      document.getElementById('inv-title').value = cfg.title;
+      document.getElementById('inv-amount').value = cfg.amount;
+      document.getElementById('inv-period').value = cfg.period;
+      document.getElementById('inv-desc').value = cfg.desc;
+    }
+
+    async function createSponsorInvoice(btn) {
+      if (btn) btn.disabled = true;
+      try {
+        const payload = {
+          action: 'create_invoice',
+          client_id: document.getElementById('inv-client-id').value,
+          client_company: document.getElementById('inv-company').value,
+          client_contact: document.getElementById('inv-contact').value,
+          client_email: document.getElementById('inv-email').value,
+          client_address: document.getElementById('inv-address').value,
+          client_tax_id: document.getElementById('inv-tax').value,
+          tier: document.getElementById('inv-tier').value,
+          item_title: document.getElementById('inv-title').value,
+          item_description: document.getElementById('inv-desc').value,
+          item_period: document.getElementById('inv-period').value,
+          amount_usd: Number(document.getElementById('inv-amount').value)
+        };
+        const res = await sponsorApiPost(payload);
+        showSponsorToast(res.message || 'Facture générée.');
+        await fetchSponsorships();
+      } catch (e) {
+        showSponsorToast(`Erreur création facture : ${e.message}`, true);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function updateInvoiceStatus(invNum, status) {
+      try {
+        const res = await sponsorApiPost({ action: 'update_invoice_status', invoice_number: invNum, status });
+        showSponsorToast(res.message);
+        await fetchSponsorships();
+      } catch (e) {
+        showSponsorToast(`Erreur MAJ facture : ${e.message}`, true);
+      }
+    }
+
+    function openPrintableInvoice(invNum) {
+      const inv = sponsorState.invoices.find(x => x.invoice_number === invNum);
+      if (!inv) return;
+      const esc = escapeSponsorHtml;
+      const amt = Number(inv.amount_usd || 0).toFixed(2);
+      const statusColors = {
+        PAID: 'background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;',
+        SENT: 'background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;',
+        PENDING: 'background:#fffbeb;border:1px solid #fde68a;color:#b45309;',
+        CANCELLED: 'background:#fff1f2;border:1px solid #fecdd3;color:#be123c;'
+      };
+      const stStyle = statusColors[inv.status] || statusColors.PENDING;
+      const html = `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Invoice #${esc(inv.invoice_number)} | HeliaTech Media</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#030712;color:#0f172a;padding:32px 16px;line-height:1.5;}
+  .toolbar{max-width:800px;margin:0 auto 14px auto;display:flex;justify-content:flex-end;gap:10px;}
+  .btn{background:#0284c7;color:#fff;border:none;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;}
+  .wrap{max-width:800px;margin:0 auto;background:#fff;border-radius:16px;padding:44px 50px;position:relative;overflow:hidden;}
+  .bar{position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#06b6d4,#3b82f6,#6366f1);}
+  .hdr{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #e2e8f0;padding-bottom:24px;margin-bottom:28px;}
+  .logo{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .badge{width:32px;height:32px;background:#0284c7;color:#fff;border-radius:8px;font-weight:900;font-size:16px;line-height:32px;text-align:center;}
+  .brand{font-size:22px;font-weight:900;letter-spacing:-0.03em;}
+  .sub{font-size:11px;font-weight:700;color:#64748b;letter-spacing:0.1em;text-transform:uppercase;}
+  .meta{text-align:right;}
+  .inv-title{font-size:26px;font-weight:900;}
+  .inv-num{font-family:monospace;font-size:14px;color:#0284c7;font-weight:700;margin:4px 0 8px 0;}
+  .st{display:inline-block;padding:4px 12px;border-radius:9999px;font-size:11px;font-weight:800;letter-spacing:0.06em;${stStyle}}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:28px;font-size:13px;color:#475569;}
+  .ptitle{font-size:11px;font-family:monospace;font-weight:800;letter-spacing:0.08em;color:#94a3b8;text-transform:uppercase;margin-bottom:6px;}
+  .pname{font-size:16px;font-weight:800;color:#0f172a;margin-bottom:4px;}
+  table{width:100%;border-collapse:collapse;margin-bottom:28px;}
+  th{font-family:monospace;font-size:11px;font-weight:800;text-transform:uppercase;color:#64748b;padding:10px 12px;background:#f8fafc;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;text-align:left;}
+  td{padding:16px 12px;border-bottom:1px solid #f1f5f9;font-size:13px;vertical-align:top;}
+  .r{text-align:right;} .m{font-family:monospace;}
+  .totals{display:flex;justify-content:flex-end;margin-bottom:30px;}
+  .tbox{width:320px;font-size:13px;color:#64748b;}
+  .trow{display:flex;justify-content:space-between;padding:6px 0;}
+  .gtotal{display:flex;justify-content:space-between;padding-top:12px;margin-top:8px;border-top:2px solid #0f172a;font-size:18px;font-weight:900;color:#0f172a;}
+  .gtotal span:last-child{color:#0284c7;font-family:monospace;}
+  .foot{border-top:1px solid #e2e8f0;padding-top:20px;text-align:center;font-size:11px;color:#94a3b8;}
+  @media print{.toolbar{display:none;}body{background:#fff;padding:0;}.wrap{box-shadow:none;padding:20px;}}
+</style></head><body>
+<div class="toolbar"><button class="btn" onclick="window.print()">🖨️ Imprimer / Enregistrer PDF</button></div>
+<div class="wrap"><div class="bar"></div>
+  <div class="hdr">
+    <div><div class="logo"><div class="badge">H</div><div class="brand">HELIATECH</div></div>
+    <div class="sub">RESEARCH &amp; MEDIA DIVISION</div>
+    <div style="font-size:12px;color:#475569;margin-top:6px;">https://heliatech.online &bull; partnership@heliatech.online</div></div>
+    <div class="meta"><div class="inv-title">INVOICE</div><div class="inv-num">#${esc(inv.invoice_number)}</div><div class="st">${esc(inv.status)}</div></div>
+  </div>
+  <div class="grid">
+    <div><div class="ptitle">BILLED TO (SPONSOR)</div><div class="pname">${esc(inv.client_company)}</div>
+      <strong>Attn:</strong> ${esc(inv.client_contact)}<br>${esc(inv.client_address)}<br><strong>Tax / VAT ID:</strong> ${esc(inv.client_tax_id)}<br><strong>Email:</strong> ${esc(inv.client_email)}</div>
+    <div><div class="ptitle">INVOICE DETAILS</div>
+      <strong>Invoice Date:</strong> <span class="m">${esc(inv.issued_date)}</span><br>
+      <strong>Due Date:</strong> <span class="m">${esc(inv.due_date)}</span><br>
+      <strong>Payment Method:</strong> ${esc(inv.payment_method)}<br>
+      <strong>Currency:</strong> ${esc(inv.currency || 'USD')}</div>
+  </div>
+  <table><thead><tr><th style="width:52%;">SERVICE DESCRIPTION</th><th class="r">PERIOD / SLOT</th><th class="r">RATE</th><th class="r">TOTAL</th></tr></thead>
+  <tbody><tr><td><strong>${esc(inv.item_title)}</strong><div style="font-size:12px;color:#64748b;margin-top:4px;">${esc(inv.item_description)}</div></td>
+  <td class="r m">${esc(inv.item_period)}</td><td class="r m">$${amt}</td><td class="r m" style="font-weight:800;color:#0284c7;">$${amt}</td></tr></tbody></table>
+  <div class="totals"><div class="tbox">
+    <div class="trow"><span>Subtotal:</span><span class="m">$${amt}</span></div>
+    <div class="trow"><span>VAT (0% Reverse Charge B2B):</span><span class="m">$0.00</span></div>
+    <div class="gtotal"><span>TOTAL DUE:</span><span>$${amt} ${esc(inv.currency || 'USD')}</span></div>
+  </div></div>
+  <div class="foot"><strong>HeliaTech Research &amp; Media Division</strong><br>
+  Digital Advertising &amp; B2B Media Placement Services. Reverse charge applies per Art. 44 &amp; 196 EU VAT Directive.<br>
+  Terms: https://heliatech.online/terms</div>
+</div></body></html>`;
+      const win = window.open('', '_blank');
+      if (win) {
+        win.document.open();
+        win.document.write(html);
+        win.document.close();
+      }
+    }
+
+    function copyInvoiceEmail(invNum) {
+      const inv = sponsorState.invoices.find(x => x.invoice_number === invNum);
+      if (!inv) return;
+      const amt = Number(inv.amount_usd || 0).toFixed(2);
+      const firstName = (inv.client_contact || 'Team').split(' ')[0];
+      const mailText = `Hey ${firstName},\n\nAttached is your official HeliaTech commercial invoice (#${inv.invoice_number}) for $${amt} ${inv.currency || 'USD'} (${inv.item_title} — ${inv.item_period}).\n\nBank Wire Details (SEPA / IBAN / SWIFT):\n• Account Holder: Hamza El Fahsi\n• IBAN: [VOTRE_IBAN]\n• BIC / SWIFT: [VOTRE_SWIFT]\n• Reference: ${inv.invoice_number}\n\nLet me know once processed or if your finance team needs any extra details!\n\nBest regards,\nHamza El Fahsi • HeliaTech Media\npartnership@heliatech.online`;
+      navigator.clipboard?.writeText(mailText);
+      showSponsorToast(`Email d'accompagnement copié pour #${inv.invoice_number} (pensez à remplacer [VOTRE_IBAN] / [VOTRE_SWIFT]).`);
+    }
+
+    function renderSponsorInvoices() {
+      const tbody = document.getElementById('sp-invoices-tbody');
+      if (!tbody) return;
+      if (!sponsorState.invoices.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="p-6 text-center text-slate-500">Aucune facture émise pour l’instant. Utilisez le formulaire ci-dessus (ex: sélectionner Softr) pour générer la première.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = sponsorState.invoices.map(inv => {
+        const badgeMap = {
+          PAID: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+          SENT: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40',
+          PENDING: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+          CANCELLED: 'bg-rose-500/20 text-rose-300 border-rose-500/40'
+        };
+        const stCls = badgeMap[inv.status] || badgeMap.PENDING;
+        return `<tr class="hover:bg-slate-900/40">
+          <td class="p-3 font-bold text-cyan-300 whitespace-nowrap">#${escapeSponsorHtml(inv.invoice_number)}<div class="text-[10px] text-slate-500 font-normal">Émise : ${escapeSponsorHtml(inv.issued_date)}</div></td>
+          <td class="p-3"><div class="font-bold text-white">${escapeSponsorHtml(inv.client_company)}</div><div class="text-[10px] text-slate-400">${escapeSponsorHtml(inv.client_email)}</div></td>
+          <td class="p-3"><div class="text-slate-200">${escapeSponsorHtml(inv.item_title)}</div><div class="text-[10px] text-slate-500">${escapeSponsorHtml(inv.item_period)}</div></td>
+          <td class="p-3 text-right font-black text-white whitespace-nowrap">$${Number(inv.amount_usd || 0).toFixed(2)}</td>
+          <td class="p-3 text-center"><span class="px-2 py-0.5 rounded-full border text-[10px] font-bold ${stCls}">${escapeSponsorHtml(inv.status)}</span></td>
+          <td class="p-3 text-right whitespace-nowrap space-x-1">
+            <button onclick="openPrintableInvoice('${escapeSponsorHtml(inv.invoice_number)}')" class="px-2 py-1 rounded bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-500/30 text-[10px] font-bold">🖨️ PDF</button>
+            <button onclick="copyInvoiceEmail('${escapeSponsorHtml(inv.invoice_number)}')" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-[10px]">📧 Mail</button>
+            ${inv.status === 'PENDING' ? `<button onclick="updateInvoiceStatus('${escapeSponsorHtml(inv.invoice_number)}','SENT')" class="px-2 py-1 rounded bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 text-[10px] font-bold">Envoyée</button>` : ''}
+            ${inv.status !== 'PAID' && inv.status !== 'CANCELLED' ? `<button onclick="updateInvoiceStatus('${escapeSponsorHtml(inv.invoice_number)}','PAID')" class="px-2 py-1 rounded bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 border border-emerald-500/40 text-[10px] font-bold">✅ Payée</button>` : ''}
+          </td>
+        </tr>`;
+      }).join('');
+    }
+
+    function resetDeliverableForm() {
+      document.getElementById('deliv-id').value = '';
+      document.getElementById('deliv-title').value = '';
+      document.getElementById('deliv-utm').value = '';
+      document.getElementById('deliv-slot').value = '';
+      document.getElementById('deliv-copy').value = '';
+      document.getElementById('deliv-pub-url').value = '';
+      document.getElementById('deliv-status').value = 'DRAFT';
+    }
+
+    function editSponsorDeliverable(delivId) {
+      const d = sponsorState.deliverables.find(x => x.id === delivId);
+      if (!d) return;
+      document.getElementById('deliv-id').value = d.id;
+      document.getElementById('deliv-client-select').value = d.client_id || 'custom';
+      document.getElementById('deliv-type').value = d.deliverable_type || 'newsletter_solo';
+      document.getElementById('deliv-title').value = d.title || '';
+      document.getElementById('deliv-utm').value = d.utm_url || d.target_url || '';
+      document.getElementById('deliv-slot').value = d.slot_date || '';
+      document.getElementById('deliv-copy').value = d.draft_copy || '';
+      document.getElementById('deliv-pub-url').value = d.published_url || '';
+      document.getElementById('deliv-status').value = d.status || 'DRAFT';
+      switchSponsorTab('deliverables');
+    }
+
+    async function saveSponsorDeliverable(btn) {
+      if (btn) btn.disabled = true;
+      try {
+        const cid = document.getElementById('deliv-client-select').value;
+        const cObj = sponsorState.clients.find(x => x.id === cid);
+        const payload = {
+          action: 'upsert_deliverable',
+          id: document.getElementById('deliv-id').value || undefined,
+          client_id: cid,
+          client_company: cObj ? cObj.company : 'Sponsor Externe',
+          deliverable_type: document.getElementById('deliv-type').value,
+          title: document.getElementById('deliv-title').value,
+          target_url: document.getElementById('deliv-utm').value,
+          utm_url: document.getElementById('deliv-utm').value,
+          slot_date: document.getElementById('deliv-slot').value,
+          draft_copy: document.getElementById('deliv-copy').value,
+          published_url: document.getElementById('deliv-pub-url').value,
+          status: document.getElementById('deliv-status').value
+        };
+        const res = await sponsorApiPost(payload);
+        showSponsorToast(res.message);
+        resetDeliverableForm();
+        await fetchSponsorships();
+      } catch (e) {
+        showSponsorToast(`Erreur enregistrement livrable : ${e.message}`, true);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function updateDeliverableStatus(id, status) {
+      try {
+        const res = await sponsorApiPost({ action: 'update_deliverable_status', id, status });
+        showSponsorToast(res.message);
+        await fetchSponsorships();
+      } catch (e) {
+        showSponsorToast(`Erreur statut livrable : ${e.message}`, true);
+      }
+    }
+
+    function copyDeliverableText(id) {
+      const d = sponsorState.deliverables.find(x => x.id === id);
+      if (!d) return;
+      navigator.clipboard?.writeText(d.draft_copy || '');
+      showSponsorToast(`Texte copié pour "${d.title}".`);
+    }
+
+    function renderSponsorDeliverables() {
+      const box = document.getElementById('sp-deliverables-list');
+      if (!box) return;
+      if (!sponsorState.deliverables.length) {
+        box.innerHTML = '<div class="p-6 text-center text-slate-500 rounded-2xl bg-[#070b13] border border-slate-800">Aucun livrable enregistré.</div>';
+        return;
+      }
+      const typeLabel = {
+        newsletter_solo: '📬 Newsletter Solo',
+        category_spotlight: '⭐ Category Spotlight',
+        technical_blueprint: '📘 Article Technical Blueprint'
+      };
+      const stBadge = {
+        PUBLISHED: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+        SCHEDULED: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40',
+        APPROVED: 'bg-sky-500/20 text-sky-300 border-sky-500/40',
+        CLIENT_REVIEW: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+        DRAFT: 'bg-slate-800 text-slate-300 border-slate-700'
+      };
+      box.innerHTML = sponsorState.deliverables.map(d => {
+        const cls = stBadge[d.status] || stBadge.DRAFT;
+        return `<div class="p-5 rounded-2xl bg-[#070b13] border border-slate-800 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-[10px] font-bold">${escapeSponsorHtml(typeLabel[d.deliverable_type] || d.deliverable_type)}</span>
+              <span class="font-bold text-white text-sm">${escapeSponsorHtml(d.title)}</span>
+              <span class="text-slate-400 text-[11px]">• ${escapeSponsorHtml(d.client_company)} (${escapeSponsorHtml(d.slot_date || 'À planifier')})</span>
+            </div>
+            <span class="px-2 py-0.5 rounded-full border text-[10px] font-bold ${cls}">${escapeSponsorHtml(d.status)}</span>
+          </div>
+          ${d.draft_copy ? `<pre class="p-3 rounded-xl bg-slate-950 border border-slate-800 text-[11px] text-slate-300 whitespace-pre-wrap font-sans leading-relaxed">${escapeSponsorHtml(d.draft_copy)}</pre>` : ''}
+          <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] pt-1">
+            <div class="text-slate-500 truncate max-w-xl">UTM : <span class="text-cyan-400">${escapeSponsorHtml(d.utm_url || d.target_url || 'Non renseigné')}</span></div>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="copyDeliverableText('${escapeSponsorHtml(d.id)}')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold">📋 Copier Texte</button>
+              <button onclick="editSponsorDeliverable('${escapeSponsorHtml(d.id)}')" class="px-2.5 py-1 rounded bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 border border-indigo-500/30 font-bold">✏️ Éditer</button>
+              <button onclick="updateDeliverableStatus('${escapeSponsorHtml(d.id)}','APPROVED')" class="px-2.5 py-1 rounded bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 font-bold">✓ Approuvé</button>
+              <button onclick="updateDeliverableStatus('${escapeSponsorHtml(d.id)}','PUBLISHED')" class="px-2.5 py-1 rounded bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 font-bold">🚀 Publié</button>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    async function saveSponsorClient(btn) {
+      if (btn) btn.disabled = true;
+      try {
+        const payload = {
+          action: 'upsert_client',
+          id: document.getElementById('cli-id').value || undefined,
+          company: document.getElementById('cli-company').value,
+          contact_person: document.getElementById('cli-contact').value,
+          contact_email: document.getElementById('cli-email').value,
+          status: document.getElementById('cli-status').value,
+          category: document.getElementById('cli-category').value,
+          target_format: document.getElementById('cli-format').value,
+          amount_usd: Number(document.getElementById('cli-amount').value || 250)
+        };
+        const res = await sponsorApiPost(payload);
+        showSponsorToast(res.message);
+        document.getElementById('cli-id').value = '';
+        document.getElementById('cli-company').value = '';
+        document.getElementById('cli-contact').value = '';
+        document.getElementById('cli-email').value = '';
+        await fetchSponsorships();
+      } catch (e) {
+        showSponsorToast(`Erreur enregistrement client : ${e.message}`, true);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function quickClientStatus(id, status) {
+      try {
+        const res = await sponsorApiPost({ action: 'update_client_status', id, status });
+        showSponsorToast(res.message);
+        await fetchSponsorships();
+      } catch (e) {
+        showSponsorToast(`Erreur statut client : ${e.message}`, true);
+      }
+    }
+
+    function invoiceThisClient(id) {
+      switchSponsorTab('invoices');
+      prefillInvoiceFromClient(id);
+    }
+
+    function addDeliverableForClient(id) {
+      resetDeliverableForm();
+      const sel = document.getElementById('deliv-client-select');
+      if (sel) sel.value = id;
+      switchSponsorTab('deliverables');
+    }
+
+    function renderSponsorClients() {
+      const tbody = document.getElementById('sp-clients-tbody');
+      if (!tbody) return;
+      const q = (document.getElementById('sp-client-search')?.value || '').toLowerCase().trim();
+      const flt = document.getElementById('sp-client-filter')?.value || 'ALL';
+      const rows = sponsorState.clients.filter(c => {
+        if (flt !== 'ALL' && c.status !== flt) return false;
+        if (q) {
+          const hay = `${c.company} ${c.contact_person} ${c.contact_email} ${c.category}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (!rows.length) {
+        tbody.innerHTML = '<tr><td colspan="5" class="p-6 text-center text-slate-500">Aucun client correspondant au filtre.</td></tr>';
+        return;
+      }
+
+      const stBadge = {
+        'Positive Reply': 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+        'Invoiced': 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40',
+        'Paid': 'bg-emerald-600/30 text-emerald-200 border-emerald-400/50',
+        'Warm Referral Contacted': 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+        'Contacted': 'bg-slate-800 text-sky-300 border-slate-700',
+        'Ready to Contact': 'bg-slate-900 text-slate-400 border-slate-700'
+      };
+
+      tbody.innerHTML = rows.map(c => {
+        const cls = stBadge[c.status] || 'bg-slate-800 text-slate-300 border-slate-700';
+        return `<tr class="hover:bg-slate-900/40">
+          <td class="p-3"><div class="font-bold text-white">${escapeSponsorHtml(c.company)}</div><div class="text-[10px] text-slate-500">${escapeSponsorHtml(c.category)}</div></td>
+          <td class="p-3"><div class="text-slate-200">${escapeSponsorHtml(c.contact_person)}</div><div class="text-[10px] text-cyan-400">${escapeSponsorHtml(c.contact_email)}</div></td>
+          <td class="p-3"><div class="text-slate-300">${escapeSponsorHtml(c.target_format)}</div><div class="text-[10px] text-slate-500">${escapeSponsorHtml(c.date_contacted || '')}</div></td>
+          <td class="p-3 text-center"><span class="px-2 py-0.5 rounded-full border text-[10px] font-bold ${cls}">${escapeSponsorHtml(c.status)}</span></td>
+          <td class="p-3 text-right whitespace-nowrap space-x-1">
+            <button onclick="invoiceThisClient('${escapeSponsorHtml(c.id)}')" class="px-2 py-1 rounded bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 border border-emerald-500/40 text-[10px] font-bold">🧾 Facturer</button>
+            <button onclick="addDeliverableForClient('${escapeSponsorHtml(c.id)}')" class="px-2 py-1 rounded bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 border border-indigo-500/30 text-[10px] font-bold">📰 + Livrable</button>
+            ${c.status !== 'Positive Reply' ? `<button onclick="quickClientStatus('${escapeSponsorHtml(c.id)}','Positive Reply')" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-emerald-300 text-[10px]">👍 Chaud</button>` : ''}
+          </td>
+        </tr>`;
+      }).join('');
     }
 </script>
 </body>
