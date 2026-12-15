@@ -76,3 +76,77 @@ export async function onRequestGet(context) {
     return new Response(JSON.stringify({ error: err.message, subscribers: [], total: 0 }), { status: 500 });
   }
 }
+
+export async function onRequestPost(context) {
+  try {
+    const db = context.env?.DB;
+    if (!db) {
+      return new Response(JSON.stringify({ error: "Base D1 non connectée." }), { status: 503 });
+    }
+
+    const body = await context.request.json();
+    const action = body.action;
+    const actorEmail = context.request.headers.get("Cf-Access-Authenticated-User-Email") || "owner@heliatech.online";
+
+    if (action === "add_subscriber") {
+      const email = String(body.email || "").trim().toLowerCase();
+      if (!email || !email.includes("@")) {
+        return new Response(JSON.stringify({ error: "Email valide requis." }), { status: 400 });
+      }
+      const role = String(body.role || "Décisionnaire SaaS").trim();
+      const country = String(body.country || "International").trim();
+      const id = `sub_${Date.now()}`;
+
+      await db.prepare(`
+        INSERT INTO subscribers (id, email, role, country, country_code, signup_date, source_path, lead_magnet, status)
+        VALUES (?, ?, ?, ?, 'INT', datetime('now'), '/sentinel/admin', 'Manual Owner Entry', 'Verified')
+      `).bind(id, email, role, country).run();
+
+      await db.prepare(`
+        INSERT INTO sentinel_audit_logs (timestamp, actor_email, actor_role, action, target, details_json, previous_state, new_state, signature)
+        VALUES (datetime('now'), ?, 'owner', 'ADD_SUBSCRIBER', ?, '{"source":"admin"}', '', 'Verified', 'sig_sub_add')
+      `).bind(actorEmail, `subscriber:${id}`).run();
+
+      return new Response(JSON.stringify({ success: true, id, message: `Abonné ${maskEmail(email)} ajouté en D1.` }), {
+        status: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "no-store, private" }
+      });
+    }
+
+    if (action === "update_subscriber_status") {
+      const { id, status } = body;
+      if (!id || !status) {
+        return new Response(JSON.stringify({ error: "id et status requis." }), { status: 400 });
+      }
+      await db.prepare("UPDATE subscribers SET status = ? WHERE id = ?").bind(status, id).run();
+      await db.prepare(`
+        INSERT INTO sentinel_audit_logs (timestamp, actor_email, actor_role, action, target, details_json, previous_state, new_state, signature)
+        VALUES (datetime('now'), ?, 'owner', 'UPDATE_SUBSCRIBER_STATUS', ?, ?, '', ?, 'sig_sub_status')
+      `).bind(actorEmail, `subscriber:${id}`, JSON.stringify({ status }), status).run();
+
+      return new Response(JSON.stringify({ success: true, message: `Statut abonné mis à jour : ${status}` }), {
+        status: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "no-store, private" }
+      });
+    }
+
+    if (action === "delete_subscriber") {
+      const { id } = body;
+      if (!id) return new Response(JSON.stringify({ error: "id requis." }), { status: 400 });
+      await db.prepare("DELETE FROM subscribers WHERE id = ?").bind(id).run();
+      await db.prepare(`
+        INSERT INTO sentinel_audit_logs (timestamp, actor_email, actor_role, action, target, details_json, previous_state, new_state, signature)
+        VALUES (datetime('now'), ?, 'owner', 'DELETE_SUBSCRIBER', ?, '{}', 'EXISTS', 'DELETED', 'sig_sub_del')
+      `).bind(actorEmail, `subscriber:${id}`).run();
+
+      return new Response(JSON.stringify({ success: true, message: "Abonné supprimé de D1." }), {
+        status: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "no-store, private" }
+      });
+    }
+
+    return new Response(JSON.stringify({ error: `Action inconnue: ${action}` }), { status: 400 });
+  } catch (err) {
+    return new Response(JSON.stringify({ error: err.message }), { status: 500 });
+  }
+}

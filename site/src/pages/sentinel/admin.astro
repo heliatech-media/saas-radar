@@ -668,10 +668,28 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
             </p>
           </div>
           <div class="flex items-center gap-2">
-            <button onclick="fetchSubscribers(true)" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-mono font-bold border border-slate-700 flex items-center gap-1.5">
+            <button id="btn-reveal-subscribers" onclick="fetchSubscribers(true)" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-mono font-bold border border-slate-700 flex items-center gap-1.5">
               <span>👁️</span> Démasquer Emails (Audit Log)
             </button>
           </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-[#080d16] border border-fuchsia-500/30 grid grid-cols-1 md:grid-cols-4 gap-3 font-mono text-xs items-end">
+          <div>
+            <label class="block text-[10px] text-slate-400 uppercase mb-1">Ajouter un abonné manuellement *</label>
+            <input id="sub-add-email" type="email" placeholder="cto@entreprise.com" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-[10px] text-slate-400 uppercase mb-1">Rôle / Poste</label>
+            <input id="sub-add-role" type="text" value="CTO / Founder" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-[10px] text-slate-400 uppercase mb-1">Pays</label>
+            <input id="sub-add-country" type="text" value="United States" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <button onclick="addManualSubscriber(this)" class="py-2 px-4 rounded-lg bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-bold transition-all">
+            ➕ Ajouter l'Abonné
+          </button>
         </div>
 
         <div class="overflow-x-auto rounded-xl border border-slate-800 bg-[#070b13]">
@@ -683,7 +701,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
                 <th class="p-3">Rôle / Entreprise</th>
                 <th class="p-3">Pays</th>
                 <th class="p-3">Date d'Inscription</th>
-                <th class="p-3 text-right">Source Lead</th>
+                <th class="p-3 text-right">Source &amp; Gestion</th>
               </tr>
             </thead>
             <tbody id="subscribers-tbody" class="divide-y divide-slate-800/60">
@@ -1401,7 +1419,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       </section>
 
       <!-- =================================================================== -->
-      <!-- VUE 15 : PARAMÈTRES & RÔLES SOUVERAINS -->
+      <!-- VUE 15 : PARAMÈTRES GLOBAUX, FACTURATION & CONTRÔLE PATRON (D1)     -->
       <!-- =================================================================== -->
       <section id="view-settings" class="content-view hidden space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-slate-800">
@@ -1409,53 +1427,151 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
             <div class="flex items-center gap-2">
               <span class="text-lg">⚙️</span>
               <h2 class="text-base font-black text-white font-sans uppercase">
-                Paramètres Système & Gouvernance Souveraine
+                Paramètres Globaux, Coordonnées Bancaires &amp; Pilotage Système
               </h2>
             </div>
             <p class="text-xs text-slate-400 font-mono mt-0.5">
-              Règles immuables de pilotage sous protocole Sentinel v2.4.
+              Tous ces paramètres sont sauvegardés en base Cloudflare D1 privée et appliqués aux factures, emails et règles de gouvernance.
             </p>
           </div>
+          <button onclick="saveAdminSettings(this)" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-mono font-black text-xs shadow-lg shadow-emerald-950/30 transition-all">
+            💾 Enregistrer Paramètres D1
+          </button>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 font-mono text-xs">
-          <div class="p-5 rounded-2xl bg-[#080d16] border border-slate-800 space-y-3">
-            <h3 class="text-xs font-bold text-white uppercase border-b border-slate-800 pb-2">Règles d'Exécution Immuables</h3>
-            <ul class="space-y-2 text-[11px] text-slate-300">
-              <li class="flex items-start gap-2">
-                <span class="text-cyan-400 font-bold">1.</span>
-                <span><strong>Approbation Patron Obligatoire :</strong> Aucun article, deal, changement de score ou newsletter ne part sans le clic de l'Owner.</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="text-cyan-400 font-bold">2.</span>
-                <span><strong>Cadence 48h des Offres :</strong> Chaque offre partenaire expire après 48h si elle n'a pas été revalidée par l'Owner.</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="text-cyan-400 font-bold">3.</span>
-                <span><strong>Séparation Technique vs Commercial :</strong> Le test HTTP (Reachable) ne valide JAMAIS l'offre commerciale.</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="text-cyan-400 font-bold">4.</span>
-                <span><strong>Confinement Marketplace 301 :</strong> /marketplace/* et /templates/* redirigent strictement vers la racine.</span>
-              </li>
-            </ul>
+        <div id="settings-toast" class="hidden p-3 rounded-xl border text-xs font-mono"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 font-mono text-xs">
+          <!-- BLOC 1 : IDENTITÉ & COORDONNÉES BANCAIRES FACTURATION -->
+          <div class="p-5 rounded-2xl bg-[#080d16] border border-cyan-500/30 space-y-3">
+            <h3 class="text-xs font-bold text-cyan-300 uppercase border-b border-slate-800 pb-2">🏦 Facturation B2B &amp; Coordonnées Bancaires</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Nom Légal / Média</label>
+                <input id="set-legal-name" type="text" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Email Partenariats</label>
+                <input id="set-partner-email" type="email" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Titulaire Compte Bancaire</label>
+                <input id="set-bank-holder" type="text" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Code BIC / SWIFT</label>
+                <input id="set-bank-swift" type="text" placeholder="Ex: BMCEMAMC..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-cyan-300 uppercase" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">IBAN / RIB International (injecté auto dans mails &amp; PDF)</label>
+                <input id="set-bank-iban" type="text" placeholder="Ex: MA64 ... / FR76 ... (jamais exposé publiquement)" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300 font-bold uppercase" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Conditions légales par défaut sur facture</label>
+                <input id="set-inv-terms" type="text" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-slate-300" />
+              </div>
+            </div>
           </div>
 
+          <!-- BLOC 2 : TARIFS OFFICIELS SPONSORING -->
+          <div class="p-5 rounded-2xl bg-[#080d16] border border-emerald-500/30 space-y-3">
+            <h3 class="text-xs font-bold text-emerald-300 uppercase border-b border-slate-800 pb-2">💵 Grille Tarifaire Sponsoring (USD $)</h3>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Thursday Radar Solo</label>
+                <input id="set-price-solo" type="number" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300 font-bold" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Pack 4 Éditions Radar</label>
+                <input id="set-price-bundle" type="number" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300 font-bold" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Category Spotlight (30j)</label>
+                <input id="set-price-spotlight" type="number" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300 font-bold" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Technical Blueprint</label>
+                <input id="set-price-blueprint" type="number" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-emerald-300 font-bold" />
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-400 pt-1">
+              Les montants enregistrés ici mettent automatiquement à jour le Générateur de Factures B2B dans l'onglet <em>Sponsoring &amp; Factures</em>.
+            </p>
+          </div>
+
+          <!-- BLOC 3 : PILOTAGE ÉDITORIAL & CANAUX DE DIFFUSION -->
+          <div class="p-5 rounded-2xl bg-[#080d16] border border-indigo-500/30 space-y-3">
+            <h3 class="text-xs font-bold text-indigo-300 uppercase border-b border-slate-800 pb-2">🤖 Cadence, Validation &amp; Canaux de Diffusion</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Cadence Deals (h)</label>
+                <input id="set-deals-cadence" type="number" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Articles max / cycle</label>
+                <input id="set-max-articles" type="number" min="1" max="10" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 uppercase mb-1">Mode Newsletter Jeudi</label>
+                <select id="set-nl-mode" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-amber-300 font-bold">
+                  <option value="test">🟡 Test Patron uniquement</option>
+                  <option value="broadcast">🔴 Broadcast Tous Abonnés</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-2 text-[11px]">
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-950 border border-slate-800 cursor-pointer">
+                <input id="set-req-approval" type="checkbox" class="accent-cyan-400" />
+                <span>Validation Patron 1-Clic</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-950 border border-slate-800 cursor-pointer">
+                <input id="set-devto" type="checkbox" class="accent-cyan-400" />
+                <span>DEV.to Auto</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-950 border border-slate-800 cursor-pointer">
+                <input id="set-linkedin" type="checkbox" class="accent-cyan-400" />
+                <span>LinkedIn Auto</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-950 border border-slate-800 cursor-pointer">
+                <input id="set-twitter" type="checkbox" class="accent-cyan-400" />
+                <span>X / Twitter Auto</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-950 border border-slate-800 cursor-pointer">
+                <input id="set-telegram" type="checkbox" class="accent-cyan-400" />
+                <span>Alertes Telegram</span>
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-950 border border-slate-800 cursor-pointer">
+                <input id="set-indexnow" type="checkbox" class="accent-cyan-400" />
+                <span>IndexNow SEO Auto</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- BLOC 4 : RÔLES, RÈGLES & INTERRUPTEURS SOUVERAINS -->
           <div class="p-5 rounded-2xl bg-[#080d16] border border-slate-800 space-y-3">
-            <h3 class="text-xs font-bold text-white uppercase border-b border-slate-800 pb-2">Politique de Rôles & Accès</h3>
+            <h3 class="text-xs font-bold text-white uppercase border-b border-slate-800 pb-2">🛡️ Gouvernance &amp; Rôles Souverains</h3>
             <div class="space-y-2 text-[11px]">
               <div class="flex justify-between p-2 rounded bg-slate-950 border border-slate-800">
                 <span class="text-white font-bold">Rôle 'owner'</span>
-                <span class="text-emerald-400 font-bold">Accès Total + Signature Cryptographique</span>
+                <span class="text-emerald-400 font-bold">Accès Total + Signature D1</span>
               </div>
               <div class="flex justify-between p-2 rounded bg-slate-950 border border-slate-800">
-                <span class="text-slate-300">Rôle 'editor'</span>
-                <span class="text-slate-400">Préparation & Propositions Uniquement</span>
+                <span class="text-slate-300">Confinement Marketplace / Templates</span>
+                <span class="text-cyan-300 font-bold">301 Strict Actif</span>
               </div>
               <div class="flex justify-between p-2 rounded bg-slate-950 border border-slate-800">
                 <span class="text-slate-300">Authentification</span>
-                <span class="text-cyan-300">Cloudflare Access Zero Trust MFA</span>
+                <span class="text-cyan-300">Cloudflare Access Zero Trust + Sentinel Edge</span>
               </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              <button onclick="openModal('modal-pause-agents')" class="py-2 px-3 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/40 text-rose-300 font-bold text-[11px]">
+                🛑 Basculer Pause Flotte
+              </button>
+              <button onclick="openModal('modal-stop-newsletter')" class="py-2 px-3 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 font-bold text-[11px]">
+                ✋ Basculer Stop Newsletter
+              </button>
             </div>
           </div>
         </div>
@@ -2093,6 +2209,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       if (sectionId === 'view-deploys') fetchDeploys();
       if (sectionId === 'view-revenue') fetchRevenue();
       if (sectionId === 'view-sponsorships') fetchSponsorships();
+      if (sectionId === 'view-settings') fetchSettings();
       if (sectionId === 'view-data') fetchData();
       if (sectionId === 'view-security') fetchSecurity();
       if (sectionId === 'view-help') fetchHealth();
@@ -3472,16 +3589,24 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
         data.subscribers.forEach(s => {
           const tr = document.createElement('tr');
           tr.className = 'hover:bg-slate-900/40';
+          const statusOpts = ['Verified', 'Pending', 'Unsubscribed']
+            .map(st => `<option value="${st}" ${s.status === st ? 'selected' : ''}>${st}</option>`)
+            .join('');
           tr.innerHTML = `
             <td class="p-3 font-bold text-slate-300 whitespace-nowrap">
-              <span class="text-cyan-400">${s.id}</span>
-              <span class="ml-1.5 px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">${s.status}</span>
+              <span class="text-cyan-400">${escapeSponsorHtml(s.id)}</span>
+              <select onchange="updateSubscriberStatus('${escapeSponsorHtml(s.id)}', this.value)" class="ml-1.5 px-1.5 py-0.5 rounded bg-slate-900 border border-slate-700 text-emerald-300 text-[10px] font-bold">
+                ${statusOpts}
+              </select>
             </td>
-            <td class="p-3 text-white font-mono whitespace-nowrap">${s.email}</td>
-            <td class="p-3 text-slate-300">${s.role || 'Décisionnaire SaaS'}</td>
-            <td class="p-3 text-slate-400 whitespace-nowrap">${s.country || 'International'}</td>
+            <td class="p-3 text-white font-mono whitespace-nowrap">${escapeSponsorHtml(s.email)}</td>
+            <td class="p-3 text-slate-300">${escapeSponsorHtml(s.role || 'Décisionnaire SaaS')}</td>
+            <td class="p-3 text-slate-400 whitespace-nowrap">${escapeSponsorHtml(s.country || 'International')}</td>
             <td class="p-3 text-slate-500 whitespace-nowrap">${new Date(s.signup_date).toLocaleDateString('fr-FR')}</td>
-            <td class="p-3 text-right text-cyan-400 font-mono text-[11px]">${s.source_path || '/calculator'}</td>
+            <td class="p-3 text-right whitespace-nowrap text-cyan-400 font-mono text-[11px]">
+              <span>${escapeSponsorHtml(s.source_path || '/calculator')}</span>
+              <button onclick="deleteSubscriber('${escapeSponsorHtml(s.id)}')" title="Supprimer abonné" class="ml-2 px-1.5 py-0.5 rounded bg-rose-500/15 hover:bg-rose-500/30 text-rose-300 border border-rose-500/30 text-[10px]">🗑️</button>
+            </td>
           `;
           tbody.appendChild(tr);
         });
@@ -3606,6 +3731,7 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
       fetchSubscribers(false); // Pré-charge les abonnés dès l'ouverture
       fetchApprovals();         // Pré-charge les approbations
       fetchSponsorships();      // Pré-charge Sponsoring, Livrables & Factures D1
+      fetchSettings();          // Pré-charge Paramètres, IBAN & Grille Tarifaire D1
 
       // Démarrage de la boucle de synchronisation automatique (toutes les 15s)
       setInterval(() => {
@@ -3887,28 +4013,29 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
 
     function applyInvoiceTierDefaults() {
       const tier = document.getElementById('inv-tier')?.value;
+      const st = window.adminSettings || {};
       const map = {
         newsletter: {
           title: 'The Thursday Radar — Exclusive Solo Sponsorship',
-          amount: 250,
+          amount: Number(st.price_newsletter_solo || 250),
           period: 'Thursday, Dec 17, 2026',
           desc: "Exclusive solo sponsor placement in HeliaTech's weekly executive briefing (140+ verified CTOs & founders, 52% open rate). Includes 120-word pitch, logo, and tracked CTA."
         },
         newsletter_bundle: {
           title: 'The Thursday Radar — 4-Issue Solo Sponsor Bundle',
-          amount: 750,
+          amount: Number(st.price_newsletter_bundle || 750),
           period: '4 Consecutive Thursday Issues',
           desc: '4 consecutive exclusive solo sponsor placements in The Thursday Radar weekly executive briefing (140+ verified CTOs & founders, 52% open rate).'
         },
         spotlight: {
           title: 'Category Partner Spotlight (30 Days)',
-          amount: 400,
+          amount: Number(st.price_category_spotlight || 400),
           period: '30-Day Monthly Rotation',
           desc: 'Exclusive 30-day category partner banner and featured offer placement across relevant software comparisons and reviews on HeliaTech.online.'
         },
         masterclass: {
           title: 'Technical Masterclass & Architecture Blueprint',
-          amount: 950,
+          amount: Number(st.price_technical_blueprint || 950),
           period: 'Permanent Indexation',
           desc: 'Commissioned permanent hands-on engineering tutorial on HeliaTech.online with interactive architecture diagrams, deployment workflow, and tracked CTA.'
         }
@@ -4043,11 +4170,16 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
     function copyInvoiceEmail(invNum) {
       const inv = sponsorState.invoices.find(x => x.invoice_number === invNum);
       if (!inv) return;
+      const st = window.adminSettings || {};
+      const holder = st.bank_account_holder || 'Hamza El Fahsi';
+      const iban = st.bank_iban || '[VOTRE_IBAN]';
+      const swift = st.bank_swift || '[VOTRE_SWIFT]';
+      const partnerEmail = st.partnership_email || 'partnership@heliatech.online';
       const amt = Number(inv.amount_usd || 0).toFixed(2);
       const firstName = (inv.client_contact || 'Team').split(' ')[0];
-      const mailText = `Hey ${firstName},\n\nAttached is your official HeliaTech commercial invoice (#${inv.invoice_number}) for $${amt} ${inv.currency || 'USD'} (${inv.item_title} — ${inv.item_period}).\n\nBank Wire Details (SEPA / IBAN / SWIFT):\n• Account Holder: Hamza El Fahsi\n• IBAN: [VOTRE_IBAN]\n• BIC / SWIFT: [VOTRE_SWIFT]\n• Reference: ${inv.invoice_number}\n\nLet me know once processed or if your finance team needs any extra details!\n\nBest regards,\nHamza El Fahsi • HeliaTech Media\npartnership@heliatech.online`;
+      const mailText = `Hey ${firstName},\n\nAttached is your official HeliaTech commercial invoice (#${inv.invoice_number}) for $${amt} ${inv.currency || 'USD'} (${inv.item_title} — ${inv.item_period}).\n\nBank Wire Details (SEPA / IBAN / SWIFT):\n• Account Holder: ${holder}\n• IBAN: ${iban}\n• BIC / SWIFT: ${swift}\n• Reference: ${inv.invoice_number}\n\nLet me know once processed or if your finance team needs any extra details!\n\nBest regards,\n${holder} • HeliaTech Media\n${partnerEmail}`;
       navigator.clipboard?.writeText(mailText);
-      showSponsorToast(`Email d'accompagnement copié pour #${inv.invoice_number} (pensez à remplacer [VOTRE_IBAN] / [VOTRE_SWIFT]).`);
+      showSponsorToast(st.bank_iban ? `Email d'accompagnement copié pour #${inv.invoice_number} avec vos coordonnées bancaires enregistrées !` : `Email copié pour #${inv.invoice_number} (ajoutez votre IBAN/SWIFT dans ⚙️ Paramètres pour pré-remplissage auto).`);
     }
 
     function renderSponsorInvoices() {
@@ -4317,6 +4449,161 @@ ${data.message || `Brief éditorial pour '${toolName}' transmis aux agents avec 
           </td>
         </tr>`;
       }).join('');
+    }
+
+    // =========================================================================
+    // MODULE PARAMÈTRES GLOBAUX & GESTION ABONNÉS (D1)
+    // =========================================================================
+    window.adminSettings = {};
+
+    function showSettingsToast(msg, isError = false) {
+      const el = document.getElementById('settings-toast');
+      if (!el) return;
+      el.className = isError
+        ? 'p-3 rounded-xl border border-rose-500/40 bg-rose-950/30 text-rose-300 text-xs font-mono'
+        : 'p-3 rounded-xl border border-emerald-500/40 bg-emerald-950/30 text-emerald-300 text-xs font-mono';
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 6000);
+    }
+
+    async function fetchSettings() {
+      try {
+        const res = await fetch('/api/sentinel/settings', {
+          headers: { 'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY, 'X-Requested-With': 'Sentinel-Admin' },
+          credentials: 'include'
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+        const s = data.settings || {};
+        window.adminSettings = s;
+
+        const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v ?? ''; };
+        const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = Boolean(v); };
+
+        setVal('set-legal-name', s.company_legal_name);
+        setVal('set-partner-email', s.partnership_email);
+        setVal('set-bank-holder', s.bank_account_holder);
+        setVal('set-bank-swift', s.bank_swift);
+        setVal('set-bank-iban', s.bank_iban);
+        setVal('set-inv-terms', s.invoice_payment_terms);
+        setVal('set-price-solo', s.price_newsletter_solo);
+        setVal('set-price-bundle', s.price_newsletter_bundle);
+        setVal('set-price-spotlight', s.price_category_spotlight);
+        setVal('set-price-blueprint', s.price_technical_blueprint);
+        setVal('set-deals-cadence', s.deals_cadence_hours);
+        setVal('set-max-articles', s.max_articles_per_cycle);
+        setVal('set-nl-mode', s.thursday_newsletter_mode || 'test');
+
+        setChk('set-req-approval', s.require_owner_approval);
+        setChk('set-devto', s.devto_auto_syndicate);
+        setChk('set-linkedin', s.linkedin_auto_broadcast);
+        setChk('set-twitter', s.twitter_auto_broadcast);
+        setChk('set-telegram', s.telegram_alerts_enabled);
+        setChk('set-indexnow', s.indexnow_auto_ping);
+      } catch (e) {
+        showSettingsToast(`Erreur chargement paramètres D1 : ${e.message}`, true);
+      }
+    }
+
+    async function saveAdminSettings(btn) {
+      if (btn) btn.disabled = true;
+      try {
+        const val = id => document.getElementById(id)?.value || '';
+        const chk = id => Boolean(document.getElementById(id)?.checked);
+        const settings = {
+          company_legal_name: val('set-legal-name'),
+          partnership_email: val('set-partner-email'),
+          bank_account_holder: val('set-bank-holder'),
+          bank_swift: val('set-bank-swift'),
+          bank_iban: val('set-bank-iban'),
+          invoice_payment_terms: val('set-inv-terms'),
+          price_newsletter_solo: Number(val('set-price-solo') || 250),
+          price_newsletter_bundle: Number(val('set-price-bundle') || 750),
+          price_category_spotlight: Number(val('set-price-spotlight') || 400),
+          price_technical_blueprint: Number(val('set-price-blueprint') || 950),
+          deals_cadence_hours: Number(val('set-deals-cadence') || 48),
+          max_articles_per_cycle: Number(val('set-max-articles') || 1),
+          thursday_newsletter_mode: val('set-nl-mode') || 'test',
+          require_owner_approval: chk('set-req-approval'),
+          devto_auto_syndicate: chk('set-devto'),
+          linkedin_auto_broadcast: chk('set-linkedin'),
+          twitter_auto_broadcast: chk('set-twitter'),
+          telegram_alerts_enabled: chk('set-telegram'),
+          indexnow_auto_ping: chk('set-indexnow')
+        };
+
+        const res = await fetch('/api/sentinel/settings', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
+            'X-Requested-With': 'Sentinel-Admin'
+          },
+          credentials: 'include',
+          body: JSON.stringify({ settings })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+        window.adminSettings = data.settings;
+        applyInvoiceTierDefaults();
+        showSettingsToast(data.message || 'Paramètres sauvegardés.');
+      } catch (e) {
+        showSettingsToast(`Erreur sauvegarde D1 : ${e.message}`, true);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function subscriberApiPost(payload) {
+      const res = await fetch('/api/sentinel/subscribers', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
+          'X-Requested-With': 'Sentinel-Admin'
+        },
+        credentials: 'include',
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      return data;
+    }
+
+    async function addManualSubscriber(btn) {
+      if (btn) btn.disabled = true;
+      try {
+        const email = document.getElementById('sub-add-email')?.value || '';
+        const role = document.getElementById('sub-add-role')?.value || 'CTO / Founder';
+        const country = document.getElementById('sub-add-country')?.value || 'International';
+        await subscriberApiPost({ action: 'add_subscriber', email, role, country });
+        document.getElementById('sub-add-email').value = '';
+        await fetchSubscribers(false);
+      } catch (e) {
+        alert(`Erreur ajout abonné : ${e.message}`);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function updateSubscriberStatus(id, status) {
+      try {
+        await subscriberApiPost({ action: 'update_subscriber_status', id, status });
+        await fetchSubscribers(false);
+      } catch (e) {
+        alert(`Erreur statut abonné : ${e.message}`);
+      }
+    }
+
+    async function deleteSubscriber(id) {
+      if (!confirm('Supprimer cet abonné de Cloudflare D1 ?')) return;
+      try {
+        await subscriberApiPost({ action: 'delete_subscriber', id });
+        await fetchSubscribers(false);
+      } catch (e) {
+        alert(`Erreur suppression abonné : ${e.message}`);
+      }
     }
 </script>
 </body>
