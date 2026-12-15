@@ -113,6 +113,59 @@ export async function onRequestGet(context) {
       console.error("D1 versus_matrix query error:", e);
     }
 
+    // 7. Synthèse avancée : statuts contenus, pipeline sponsoring, règles actives, derniers audits
+    let contentBreakdown = { verified: 0, queued: 0, needs_reaudit: 0 };
+    try {
+      const cb = await db.prepare(`
+        SELECT
+          SUM(CASE WHEN audit_status = 'VERIFIED' THEN 1 ELSE 0 END) as verified_cnt,
+          SUM(CASE WHEN audit_status = 'AUDIT_QUEUED' THEN 1 ELSE 0 END) as queued_cnt,
+          SUM(CASE WHEN audit_status = 'NEEDS_REAUDIT' THEN 1 ELSE 0 END) as reaudit_cnt
+        FROM content_inventory
+      `).first();
+      if (cb) {
+        contentBreakdown = {
+          verified: Number(cb.verified_cnt || 0),
+          queued: Number(cb.queued_cnt || 0),
+          needs_reaudit: Number(cb.reaudit_cnt || 0)
+        };
+      }
+    } catch (_) {}
+
+    let sponsorshipSummary = { total_clients: 0, positive_clients: 0, payment_pending: 0, paid_usd: 0, pipeline_usd: 0 };
+    try {
+      const sp = await db.prepare(`
+        SELECT
+          COUNT(*) as total_cnt,
+          SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%posit%' OR LOWER(COALESCE(status, '')) LIKE '%répondu%' OR LOWER(COALESCE(status, '')) LIKE '%paid%' OR LOWER(COALESCE(status, '')) LIKE '%payé%' THEN 1 ELSE 0 END) as pos_cnt,
+          SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%paiement%' OR LOWER(COALESCE(status, '')) LIKE '%payment%' OR LOWER(COALESCE(status, '')) LIKE '%factur%' THEN 1 ELSE 0 END) as pending_pay_cnt,
+          SUM(CASE WHEN LOWER(COALESCE(status, '')) LIKE '%paid%' OR LOWER(COALESCE(status, '')) LIKE '%payé%' THEN COALESCE(deal_value_usd, 0) ELSE 0 END) as paid_sum,
+          SUM(COALESCE(deal_value_usd, 0)) as total_pipe
+        FROM sponsor_clients
+      `).first();
+      if (sp) {
+        sponsorshipSummary = {
+          total_clients: Number(sp.total_cnt || 0),
+          positive_clients: Number(sp.pos_cnt || 0),
+          payment_pending: Number(sp.pending_pay_cnt || 0),
+          paid_usd: Number(sp.paid_sum || 0),
+          pipeline_usd: Number(sp.total_pipe || 0)
+        };
+      }
+    } catch (_) {}
+
+    let activeRulesCount = 0;
+    try {
+      const ar = await db.prepare("SELECT COUNT(*) as cnt FROM approval_rules WHERE enabled = 1").first();
+      if (ar) activeRulesCount = Number(ar.cnt || 0);
+    } catch (_) {}
+
+    let recentAudit = [];
+    try {
+      const ra = await db.prepare("SELECT id, timestamp, actor_email, action, target, new_state FROM sentinel_audit_logs ORDER BY id DESC LIMIT 5").all();
+      if (ra?.results) recentAudit = ra.results;
+    } catch (_) {}
+
     const activeAgentsCount = fleetStatus === "PAUSED" ? 3 : Math.max(0, 24 - suspendedAgents.length);
 
     const payload = {
@@ -135,6 +188,7 @@ export async function onRequestGet(context) {
         pending_count: pendingApprovalsCount,
         pending_only: pendingOnlyCount,
         modification_requested_count: modificationRequestedCount,
+        active_rules_count: activeRulesCount,
         critical_alert: pendingApprovalsCount > 0 ? `${pendingApprovalsCount} action(s) souveraine(s) requise(s)` : null
       },
       subscribers_summary: {
@@ -144,8 +198,11 @@ export async function onRequestGet(context) {
       inventory_summary: {
         content_count: contentCount,
         deals_verified: verifiedDealsCount,
-        versus_count: versusCount
-      }
+        versus_count: versusCount,
+        content_breakdown: contentBreakdown
+      },
+      sponsorship_summary: sponsorshipSummary,
+      recent_audit: recentAudit
     };
 
     return new Response(JSON.stringify(payload), {

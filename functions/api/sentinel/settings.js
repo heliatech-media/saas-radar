@@ -27,6 +27,18 @@ const DEFAULT_SETTINGS = {
   indexnow_auto_ping: true
 };
 
+async function sha256Hex(text) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(text ?? "")));
+  return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+function maskBankValue(val) {
+  const s = String(val || "").trim();
+  if (!s) return "";
+  if (s.length <= 8) return "••••••••";
+  return `${s.slice(0, 4)} •••• •••• ${s.slice(-4)}`;
+}
+
 async function ensureTable(db) {
   await db.prepare(`
     CREATE TABLE IF NOT EXISTS sentinel_settings (
@@ -61,9 +73,34 @@ export async function onRequestGet(context) {
       if (fc) fleetControls = fc;
     } catch (_) {}
 
+    let settingsHistory = [];
+    try {
+      const hist = await db.prepare("SELECT id, timestamp, actor_email, details_json, signature FROM sentinel_audit_logs WHERE action = 'UPDATE_SYSTEM_SETTINGS' ORDER BY id DESC LIMIT 8").all();
+      if (hist?.results) settingsHistory = hist.results;
+    } catch (_) {}
+
+    const merged = { ...DEFAULT_SETTINGS, ...stored };
+    const runtimeSecretsPresence = {
+      DB_BINDING: Boolean(context.env?.DB),
+      CLOUDFLARE_API_TOKEN: Boolean(context.env?.CLOUDFLARE_API_TOKEN),
+      GEMINI_API_KEY: Boolean(context.env?.GEMINI_API_KEY),
+      RESEND_API_KEY: Boolean(context.env?.RESEND_API_KEY),
+      TELEGRAM_BOT_TOKEN: Boolean(context.env?.TELEGRAM_BOT_TOKEN),
+      TELEGRAM_CHAT_ID: Boolean(context.env?.TELEGRAM_CHAT_ID),
+      SENTINEL_ADMIN_KEY: Boolean(context.env?.SENTINEL_ADMIN_KEY)
+    };
+
     return new Response(JSON.stringify({
       success: true,
-      settings: { ...DEFAULT_SETTINGS, ...stored },
+      settings: merged,
+      masked_bank_preview: {
+        iban_masked: maskBankValue(merged.bank_iban),
+        swift_masked: merged.bank_swift ? `${merged.bank_swift.slice(0, 4)}••••` : "",
+        iban_configured: Boolean(merged.bank_iban),
+        swift_configured: Boolean(merged.bank_swift)
+      },
+      runtime_secrets_presence: runtimeSecretsPresence,
+      settings_history: settingsHistory,
       fleet_controls: fleetControls,
       updated_at: row?.updated_at || null,
       updated_by: row?.updated_by || "owner@heliatech.online"
@@ -127,17 +164,25 @@ export async function onRequestPost(context) {
     `).bind(JSON.stringify(sanitized), actorEmail).run();
 
     try {
-      const safeSummary = { ...sanitized, bank_iban: sanitized.bank_iban ? "***SET***" : "", bank_swift: sanitized.bank_swift ? "***SET***" : "" };
+      const safeSummary = { ...sanitized, bank_iban: maskBankValue(sanitized.bank_iban), bank_swift: sanitized.bank_swift ? `${sanitized.bank_swift.slice(0, 4)}••••` : "" };
+      const ts = new Date().toISOString();
+      const sig = await sha256Hex(`${ts}|${actorEmail}|UPDATE_SYSTEM_SETTINGS|${JSON.stringify(safeSummary)}`);
       await db.prepare(`
         INSERT INTO sentinel_audit_logs (timestamp, actor_email, actor_role, action, target, details_json, previous_state, new_state, signature)
-        VALUES (datetime('now'), ?, 'owner', 'UPDATE_SYSTEM_SETTINGS', 'sentinel_settings', ?, 'PREVIOUS', 'UPDATED', 'sig_settings_owner')
-      `).bind(actorEmail, JSON.stringify(safeSummary)).run();
+        VALUES (?, ?, 'owner', 'UPDATE_SYSTEM_SETTINGS', 'sentinel_settings', ?, 'PREVIOUS', 'UPDATED', ?)
+      `).bind(ts, actorEmail, JSON.stringify(safeSummary), sig).run();
     } catch (_) {}
 
     return new Response(JSON.stringify({
       success: true,
       settings: sanitized,
-      message: "Paramètres système et facturation enregistrés dans Cloudflare D1."
+      masked_bank_preview: {
+        iban_masked: maskBankValue(sanitized.bank_iban),
+        swift_masked: sanitized.bank_swift ? `${sanitized.bank_swift.slice(0, 4)}••••` : "",
+        iban_configured: Boolean(sanitized.bank_iban),
+        swift_configured: Boolean(sanitized.bank_swift)
+      },
+      message: "Paramètres système et facturation enregistrés et signés SHA-256 dans Cloudflare D1."
     }), {
       status: 200,
       headers: { "Content-Type": "application/json", "Cache-Control": "no-store, private" }
