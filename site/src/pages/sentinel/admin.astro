@@ -158,7 +158,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           </div>
           <div class="space-y-0.5 mt-1">
             <button onclick="showSection('view-approvals')" class="nav-btn w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-left text-indigo-300 hover:bg-slate-900 transition-all font-bold" data-section="view-approvals">
-              <span>⚖️</span> File d'Approbation <span id="sidebar-pending-badge" class="ml-auto text-[10px] px-1.5 py-0.2 rounded bg-indigo-500/30 text-indigo-200">1</span>
+              <span>⚖️</span> File d'Approbation <span id="sidebar-pending-badge" class="ml-auto text-[10px] px-1.5 py-0.2 rounded bg-indigo-500/30 text-indigo-200 tabular-nums">—</span>
             </button>
             <button onclick="showSection('view-content')" class="nav-btn w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-left text-slate-400 hover:text-white hover:bg-slate-900 transition-all" data-section="view-content">
               <span>📝</span> Contenus (Articles & Fiches) <span id="sidebar-content-badge" class="ml-auto text-[10px] text-slate-500">—</span>
@@ -400,29 +400,187 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       </section>
 
       <!-- =================================================================== -->
-      <!-- VUE 3 : FILE D'APPROBATION ENRICHIE (DIFF VIEWER) -->
+      <!-- VUE 3 : FILE D'APPROBATION SOUVERAINE, DIFF & RÈGLES DE GOUVERNANCE -->
       <!-- =================================================================== -->
-      <section id="view-approvals" class="content-view hidden space-y-6">
-        <div class="flex items-center justify-between pb-2 border-b border-slate-800">
+      <section id="view-approvals" class="content-view hidden space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-3 border-b border-slate-800">
           <div>
-            <div class="flex items-center gap-2">
+            <div class="flex items-center gap-2.5">
               <span class="text-lg">⚖️</span>
-              <h2 class="text-base font-black text-white font-sans uppercase">
-                File d'Approbation Patron avec Visualisateur de Diff
+              <h2 class="text-base font-black text-white font-sans uppercase tracking-tight">
+                File d'Approbation Souveraine, Diff & Règles SLA
               </h2>
+              <span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 text-[10px] font-mono font-bold">
+                SHA-256 + D1 ACID
+              </span>
             </div>
-            <p class="text-xs text-slate-400 font-mono mt-0.5">
-              Inspectez ligne par ligne les différences éditoriales avant toute validation publique.
+            <p class="text-xs text-slate-400 font-mono mt-1">
+              Contrôle patron Human-in-the-Loop : comparateur Avant/Après ligne par ligne, règles automatiques de priorité/SLA et audit cryptographique.
             </p>
           </div>
-          <span class="px-2.5 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 text-xs font-mono font-bold">
-            Rôle Requis : owner
-          </span>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="openSubmitApprovalModal()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold shadow-lg shadow-indigo-950/40 transition-all">
+              + Nouvelle Demande
+            </button>
+            <button onclick="openRuleModal()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-cyan-500/30 text-xs font-bold transition-all">
+              + Nouvelle Règle
+            </button>
+            <button onclick="fetchApprovals()" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 text-xs font-mono">
+              ↻ Sync D1
+            </button>
+          </div>
         </div>
 
-        <div id="approvals-container" class="space-y-4 font-mono text-xs">
-          <div class="p-8 rounded-2xl bg-[#090e18] border border-slate-800 text-center text-slate-500">
-            Synchronisation de la file d'approbation depuis Cloudflare D1...
+        <!-- BARRE KPI FILE & GOUVERNANCE -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-xs">
+          <div class="p-3 rounded-xl bg-[#0a0f18] border border-slate-800/90">
+            <div class="text-[10px] text-slate-400 font-mono uppercase">En Attente</div>
+            <div id="app-kpi-pending" class="text-lg font-black text-amber-400 mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#0a0f18] border border-slate-800/90">
+            <div class="text-[10px] text-slate-400 font-mono uppercase">Modifs Demandées</div>
+            <div id="app-kpi-mods" class="text-lg font-black text-fuchsia-400 mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#0a0f18] border border-slate-800/90">
+            <div class="text-[10px] text-slate-400 font-mono uppercase">Approuvés</div>
+            <div id="app-kpi-approved" class="text-lg font-black text-emerald-400 mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#0a0f18] border border-slate-800/90">
+            <div class="text-[10px] text-slate-400 font-mono uppercase">Rejetés</div>
+            <div id="app-kpi-rejected" class="text-lg font-black text-rose-400 mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#0a0f18] border border-slate-800/90">
+            <div class="text-[10px] text-slate-400 font-mono uppercase">SLA Dépassés / Risque</div>
+            <div id="app-kpi-sla" class="text-lg font-black text-cyan-300 mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#0a0f18] border border-slate-800/90">
+            <div class="text-[10px] text-slate-400 font-mono uppercase">Règles Actives</div>
+            <div id="app-kpi-rules" class="text-lg font-black text-indigo-300 mt-0.5 tabular-nums">—</div>
+          </div>
+        </div>
+
+        <!-- SOUS-ONGLETS DE PILOTAGE -->
+        <div class="flex flex-wrap items-center gap-2 border-b border-slate-800 pb-2.5 text-xs font-mono">
+          <button id="app-tab-btn-queue" onclick="switchApprovalsSubtab('queue')" class="px-3.5 py-1.5 rounded-lg bg-indigo-500/25 text-indigo-200 border border-indigo-500/40 font-bold">
+            File de Décision & Diff
+          </button>
+          <button id="app-tab-btn-rules" onclick="switchApprovalsSubtab('rules')" class="px-3.5 py-1.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white border border-slate-800 font-bold">
+            Règles de Gouvernance & SLA
+          </button>
+          <button id="app-tab-btn-sim" onclick="switchApprovalsSubtab('sim')" class="px-3.5 py-1.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white border border-slate-800 font-bold">
+            Simulateur de Règles (Dry-Run)
+          </button>
+        </div>
+
+        <!-- PANNEAU 1 : FILE DE DÉCISION -->
+        <div id="app-panel-queue" class="space-y-4">
+          <div class="p-3 rounded-xl bg-[#090e18] border border-slate-800 flex flex-col lg:flex-row gap-2.5 items-stretch lg:items-center justify-between text-xs">
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="app-filter-status" onchange="fetchApprovals()" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 font-mono">
+                <option value="ACTIONABLE">Action requise (Pending + Modifs)</option>
+                <option value="PENDING">PENDING uniquement</option>
+                <option value="MODIFICATION_REQUESTED">MODIFICATION_REQUESTED</option>
+                <option value="APPROVED">Historique : APPROVED</option>
+                <option value="REJECTED">Historique : REJECTED</option>
+                <option value="ALL">Tout l'historique D1</option>
+              </select>
+              <select id="app-filter-type" onchange="fetchApprovals()" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 font-mono">
+                <option value="ALL">Tous types</option>
+                <option value="newsletter_edition">newsletter_edition</option>
+                <option value="sponsor_deliverable">sponsor_deliverable</option>
+                <option value="deal_update">deal_update</option>
+                <option value="score_change">score_change</option>
+                <option value="article">article</option>
+              </select>
+              <input id="app-filter-search" oninput="debounceFetchApprovals()" type="text" placeholder="Filtrer par titre, ref, agent..." class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 min-w-[200px]" />
+            </div>
+
+            <div id="app-bulk-bar" class="flex flex-wrap items-center gap-2">
+              <label class="flex items-center gap-1.5 text-[11px] text-slate-400 font-mono cursor-pointer px-2 py-1 rounded bg-slate-950 border border-slate-800">
+                <input id="app-select-all" type="checkbox" onchange="toggleAllApprovals(this.checked)" class="rounded border-slate-700 bg-slate-900" />
+                <span>Tout sélectionner (<span id="app-selected-count" class="tabular-nums">0</span>)</span>
+              </label>
+              <button id="app-bulk-approve-btn" onclick="bulkDecideApprovals('APPROVED')" disabled class="px-3 py-1.5 rounded-lg bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 text-[11px] font-bold disabled:opacity-40 hover:bg-emerald-600/35 transition-all">
+                ✓ Approuver Lot
+              </button>
+              <button id="app-bulk-reject-btn" onclick="bulkDecideApprovals('REJECTED')" disabled class="px-3 py-1.5 rounded-lg bg-rose-600/20 border border-rose-500/40 text-rose-300 text-[11px] font-bold disabled:opacity-40 hover:bg-rose-600/35 transition-all">
+                ✕ Rejeter Lot
+              </button>
+            </div>
+          </div>
+
+          <div id="approvals-container" class="space-y-4 font-mono text-xs">
+            <div class="p-8 rounded-2xl bg-[#090e18] border border-slate-800 text-center text-slate-500">
+              Synchronisation de la file d'approbation depuis Cloudflare D1...
+            </div>
+          </div>
+        </div>
+
+        <!-- PANNEAU 2 : RÈGLES DE GOUVERNANCE -->
+        <div id="app-panel-rules" class="hidden space-y-4">
+          <div class="p-4 rounded-xl bg-indigo-950/20 border border-indigo-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+            <div>
+              <div class="font-bold text-indigo-200">Moteur de Règles D1 (<code class="text-cyan-300">approval_rules</code>)</div>
+              <p class="text-slate-400 mt-0.5">Chaque soumission est automatiquement évaluée contre ces politiques pour fixer priorité, SLA, niveau de risque et exigence de note.</p>
+            </div>
+            <button onclick="openRuleModal()" class="px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold shrink-0">
+              + Ajouter une Règle
+            </button>
+          </div>
+          <div class="overflow-x-auto rounded-xl border border-slate-800 bg-[#090e18]">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-slate-950 text-[10px] font-mono uppercase text-slate-400 border-b border-slate-800">
+                <tr>
+                  <th class="p-3">État</th>
+                  <th class="p-3">Règle & Description</th>
+                  <th class="p-3">Cible (Type / Mots-clés)</th>
+                  <th class="p-3">Priorité & Risque</th>
+                  <th class="p-3">SLA</th>
+                  <th class="p-3">Mode / Garde-fou</th>
+                  <th class="p-3 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="approval-rules-tbody" class="divide-y divide-slate-800/70"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- PANNEAU 3 : SIMULATEUR DRY-RUN -->
+        <div id="app-panel-sim" class="hidden space-y-4">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-[#090e18] border border-slate-800 space-y-3 text-xs">
+              <h3 class="text-sm font-bold text-white">Testeur de Politique (Dry-Run sans écriture D1)</h3>
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Type d'élément</label>
+                  <select id="sim-item-type" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+                    <option value="newsletter_edition">newsletter_edition</option>
+                    <option value="sponsor_deliverable">sponsor_deliverable</option>
+                    <option value="deal_update">deal_update</option>
+                    <option value="score_change">score_change</option>
+                    <option value="article">article</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Référence</label>
+                  <input id="sim-item-ref" type="text" value="test:softr-sponsor-slot" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Titre simulé</label>
+                <input id="sim-title" type="text" value="Article Sponsorisé Softr + Facture Q4" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Payload / Contenu simulé</label>
+                <textarea id="sim-payload" rows="4" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">{'{"discount":"20%","partner":"softr","target_url":"/go/softr"}'}</textarea>
+              </div>
+              <button onclick="runPolicyDryRun()" class="w-full py-2 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-bold">
+                Exécuter l'évaluation des Règles D1
+              </button>
+            </div>
+            <div id="sim-result-box" class="p-4 rounded-xl bg-[#070b14] border border-slate-800 text-xs font-mono flex flex-col justify-center text-slate-400">
+              Cliquez sur « Exécuter l'évaluation » pour simuler le routage, les règles déclenchées, le SLA et le score de risque calculés par le Worker.
+            </div>
           </div>
         </div>
       </section>
@@ -2193,6 +2351,146 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     </div>
   </div>
 
+  <!-- MODALE SOUMISSION / ÉDITION DEMANDE D'APPROBATION -->
+  <div id="modal-approval-submit" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[74] hidden flex items-center justify-center p-4">
+    <div class="bg-[#0a0f18] border border-indigo-500/40 rounded-2xl max-w-2xl w-full p-5 space-y-3.5 shadow-2xl max-h-[90vh] overflow-y-auto text-xs">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+        <h3 id="app-form-modal-title" class="text-sm font-bold text-white">Nouvelle Demande d'Approbation Souveraine</h3>
+        <button onclick="document.getElementById('modal-approval-submit').classList.add('hidden')" class="text-slate-400 hover:text-white font-mono">✕</button>
+      </div>
+      <input type="hidden" id="app-form-id" value="" />
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Type</label>
+          <select id="app-form-type" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+            <option value="newsletter_edition">newsletter_edition</option>
+            <option value="sponsor_deliverable">sponsor_deliverable</option>
+            <option value="deal_update">deal_update</option>
+            <option value="score_change">score_change</option>
+            <option value="article">article</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Priorité Initiale</label>
+          <select id="app-form-priority" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+            <option value="CRITICAL">CRITICAL</option>
+            <option value="HIGH">HIGH</option>
+            <option value="MEDIUM" selected>MEDIUM</option>
+            <option value="LOW">LOW</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Référence / Slug / Slot</label>
+          <input id="app-form-ref" type="text" placeholder="ex: softr-spotlight-2026" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono" />
+        </div>
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Titre de la demande *</label>
+        <input id="app-form-title" type="text" placeholder="Ex: Publication revue sponsorisée Softr Q4" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white" />
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Résumé / Impact opérationnel *</label>
+        <input id="app-form-summary" type="text" placeholder="Impact SEO, liens /go/, ou diffusion abonnés..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white" />
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">État AVANT (Diff Base)</label>
+          <textarea id="app-form-before" rows="4" placeholder="Anciennes lignes / configuration..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-rose-200 font-mono"></textarea>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">État APRÈS (Proposition)</label>
+          <textarea id="app-form-after" rows="4" placeholder="Nouvelles lignes / proposition..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-emerald-200 font-mono"></textarea>
+        </div>
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Payload JSON complémentaire (optionnel)</label>
+        <textarea id="app-form-json" rows="3" placeholder='{"target_url":"/reviews/softr/","amount_usd":400}' class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-cyan-200 font-mono"></textarea>
+      </div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-slate-800">
+        <button onclick="document.getElementById('modal-approval-submit').classList.add('hidden')" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold">Annuler</button>
+        <button onclick="submitApprovalForm()" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold">Enregistrer & Signer SHA-256</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE CRÉATION / ÉDITION RÈGLE DE GOUVERNANCE -->
+  <div id="modal-approval-rule" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[74] hidden flex items-center justify-center p-4">
+    <div class="bg-[#0a0f18] border border-cyan-500/40 rounded-2xl max-w-lg w-full p-5 space-y-3.5 shadow-2xl text-xs">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+        <h3 id="rule-modal-title" class="text-sm font-bold text-white">Configurer une Règle de Gouvernance</h3>
+        <button onclick="document.getElementById('modal-approval-rule').classList.add('hidden')" class="text-slate-400 hover:text-white font-mono">✕</button>
+      </div>
+      <input type="hidden" id="rule-form-id" value="" />
+      <div>
+        <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Nom de la Règle *</label>
+        <input id="rule-form-name" type="text" placeholder="Ex: Contrôle Tarifs & Sponsoring" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white" />
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Description</label>
+        <input id="rule-form-desc" type="text" placeholder="Exige vérification patron et note d'audit..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white" />
+      </div>
+      <div class="grid grid-cols-2 gap-2.5">
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Type Ciblé</label>
+          <select id="rule-form-type" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+            <option value="*">* (Tous types)</option>
+            <option value="newsletter_edition">newsletter_edition</option>
+            <option value="sponsor_deliverable">sponsor_deliverable</option>
+            <option value="deal_update">deal_update</option>
+            <option value="score_change">score_change</option>
+            <option value="article">article</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Mots-clés déclencheurs (a|b)</label>
+          <input id="rule-form-keywords" type="text" placeholder="sponsor|invoice|price" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono" />
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-2.5">
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Priorité Min</label>
+          <select id="rule-form-priority" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+            <option value="CRITICAL">CRITICAL</option>
+            <option value="HIGH">HIGH</option>
+            <option value="MEDIUM" selected>MEDIUM</option>
+            <option value="LOW">LOW</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Risque</label>
+          <select id="rule-form-risk" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+            <option value="CRITICAL">CRITICAL</option>
+            <option value="HIGH">HIGH</option>
+            <option value="MEDIUM" selected>MEDIUM</option>
+            <option value="LOW">LOW</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">SLA Max (heures)</label>
+          <input id="rule-form-sla" type="number" min="1" max="720" value="24" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono" />
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5 items-center">
+        <div>
+          <label class="block text-[10px] text-slate-400 font-mono uppercase mb-1">Mode d'exécution</label>
+          <select id="rule-form-mode" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-white font-mono">
+            <option value="REQUIRE_OWNER">REQUIRE_OWNER</option>
+            <option value="REQUIRE_DUAL_CHECK">REQUIRE_DUAL_CHECK</option>
+            <option value="AUTO_APPROVE_LOW_RISK">AUTO_APPROVE_LOW_RISK</option>
+          </select>
+        </div>
+        <label class="flex items-center gap-2 pt-4 text-slate-200 font-mono cursor-pointer">
+          <input id="rule-form-notes" type="checkbox" class="rounded border-slate-700 bg-slate-950" />
+          <span>Note d'audit obligatoire</span>
+        </label>
+      </div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-slate-800">
+        <button onclick="document.getElementById('modal-approval-rule').classList.add('hidden')" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold">Annuler</button>
+        <button onclick="saveApprovalRule()" class="px-4 py-2 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-bold">Sauvegarder Règle D1</button>
+      </div>
+    </div>
+  </div>
+
   <!-- SYSTÈME DE NOTIFICATIONS TOAST NON-BLOQUANT -->
   <div id="global-toast-dock" class="fixed bottom-4 right-4 z-[80] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
 
@@ -2442,128 +2740,309 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       return data;
     }
 
-    // 100% VÉRITÉ D1 : ZÉRO SIMULATION, ZÉRO LOCALSTORAGE FALLBACK
+    let approvalState = {
+      items: [],
+      rules: [],
+      selectedIds: new Set(),
+      searchTimer: null
+    };
+
+    function escapeAppHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function switchApprovalsSubtab(tab) {
+      ['queue', 'rules', 'sim'].forEach(t => {
+        const panel = document.getElementById(`app-panel-${t}`);
+        const btn = document.getElementById(`app-tab-btn-${t}`);
+        const active = t === tab;
+        if (panel) panel.classList.toggle('hidden', !active);
+        if (btn) {
+          btn.className = active
+            ? 'px-3.5 py-1.5 rounded-lg bg-indigo-500/25 text-indigo-200 border border-indigo-500/40 font-bold'
+            : 'px-3.5 py-1.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white border border-slate-800 font-bold';
+        }
+      });
+    }
+
+    function debounceFetchApprovals() {
+      clearTimeout(approvalState.searchTimer);
+      approvalState.searchTimer = setTimeout(() => fetchApprovals(), 240);
+    }
+
+    function renderLineDiff(beforeText, afterText) {
+      const bStr = String(beforeText || '').trim();
+      const aStr = String(afterText || '').trim();
+      if (!bStr && !aStr) {
+        return `<div class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-slate-400 text-[11px]">Aucun delta Avant/Après fourni dans ce payload. Consultez l'onglet <strong>Aperçu Structuré</strong> ou <strong>JSON &amp; Hash</strong>, ou cliquez sur <strong>Éditer</strong> pour saisir un diff.</div>`;
+      }
+      const bLines = bStr ? bStr.split(/\r?\n/) : [];
+      const aLines = aStr ? aStr.split(/\r?\n/) : [];
+      const maxLen = Math.max(bLines.length, aLines.length);
+      let rowsHtml = '';
+      for (let i = 0; i < maxLen; i++) {
+        const bl = bLines[i];
+        const al = aLines[i];
+        if (bl === al && bl !== undefined) {
+          rowsHtml += `<div class="flex gap-2 px-3 py-0.5 text-slate-400 border-b border-slate-900/60"><span class="w-6 text-right text-slate-600 select-none">${i + 1}</span><span class="w-3 text-slate-600"> </span><span class="flex-1 whitespace-pre-wrap break-all">${escapeAppHtml(bl)}</span></div>`;
+        } else {
+          if (bl !== undefined) {
+            rowsHtml += `<div class="flex gap-2 px-3 py-0.5 bg-rose-950/35 text-rose-200 border-b border-rose-900/30"><span class="w-6 text-right text-rose-500/70 select-none">${i + 1}</span><span class="w-3 font-bold text-rose-400">-</span><span class="flex-1 whitespace-pre-wrap break-all">${escapeAppHtml(bl)}</span></div>`;
+          }
+          if (al !== undefined) {
+            rowsHtml += `<div class="flex gap-2 px-3 py-0.5 bg-emerald-950/35 text-emerald-200 border-b border-emerald-900/30"><span class="w-6 text-right text-emerald-500/70 select-none">${i + 1}</span><span class="w-3 font-bold text-emerald-400">+</span><span class="flex-1 whitespace-pre-wrap break-all">${escapeAppHtml(al)}</span></div>`;
+          }
+        }
+      }
+      return `<div class="rounded-xl border border-slate-800 bg-[#04070e] overflow-hidden font-mono text-[11px] max-h-72 overflow-y-auto">${rowsHtml}</div>`;
+    }
+
+    function renderStructuredPayload(item) {
+      const p = item.parsed_payload || {};
+      const skipKeys = new Set(['before', 'after', 'previous', 'proposed', 'raw_text']);
+      const entries = Object.entries(p).filter(([k, v]) => !skipKeys.has(k) && v !== undefined && v !== null && v !== '');
+      if (entries.length === 0) {
+        return `<div class="p-3 rounded-xl bg-slate-950 border border-slate-800 text-slate-400 text-[11px]">Aucune métadonnée structurée supplémentaire.</div>`;
+      }
+      const grid = entries.slice(0, 12).map(([k, v]) => {
+        const displayVal = typeof v === 'object' ? JSON.stringify(v) : String(v);
+        return `
+          <div class="p-2.5 rounded-lg bg-slate-900/70 border border-slate-800/90">
+            <div class="text-[10px] text-cyan-400 font-bold uppercase">${escapeAppHtml(k)}</div>
+            <div class="text-slate-200 text-[11px] mt-0.5 break-words">${escapeAppHtml(displayVal)}</div>
+          </div>
+        `;
+      }).join('');
+      return `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2">${grid}</div>`;
+    }
+
+    function switchApprovalCardTab(itemId, tabName) {
+      ['diff', 'preview', 'json', 'rules'].forEach(t => {
+        const pane = document.getElementById(`app-card-${itemId}-pane-${t}`);
+        const btn = document.getElementById(`app-card-${itemId}-tab-${t}`);
+        const isActive = t === tabName;
+        if (pane) pane.classList.toggle('hidden', !isActive);
+        if (btn) {
+          btn.className = isActive
+            ? 'px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-200 border border-cyan-500/40 font-bold text-[10px]'
+            : 'px-2.5 py-1 rounded bg-slate-900 text-slate-400 hover:text-white border border-slate-800 text-[10px]';
+        }
+      });
+    }
+
+    function updateBulkButtonsUI() {
+      const n = approvalState.selectedIds.size;
+      const cntEl = document.getElementById('app-selected-count');
+      const okBtn = document.getElementById('app-bulk-approve-btn');
+      const noBtn = document.getElementById('app-bulk-reject-btn');
+      if (cntEl) cntEl.textContent = String(n);
+      if (okBtn) okBtn.disabled = n === 0;
+      if (noBtn) noBtn.disabled = n === 0;
+    }
+
+    function toggleApprovalSelection(id, checked) {
+      if (checked) approvalState.selectedIds.add(Number(id));
+      else approvalState.selectedIds.delete(Number(id));
+      updateBulkButtonsUI();
+    }
+
+    function toggleAllApprovals(checked) {
+      approvalState.selectedIds.clear();
+      document.querySelectorAll('.app-row-checkbox').forEach(cb => {
+        cb.checked = checked;
+        if (checked) approvalState.selectedIds.add(Number(cb.value));
+      });
+      updateBulkButtonsUI();
+    }
+
+    async function copyAppHash(hashVal) {
+      try {
+        await navigator.clipboard.writeText(hashVal);
+        notifyToast('Empreinte SHA-256 copiée dans le presse-papiers.', 'info');
+      } catch (_) {
+        notifyToast('Copie impossible sur ce navigateur.', 'warning');
+      }
+    }
+
+    // 100% VÉRITÉ D1 : FILE D'APPROBATION + RÈGLES + DIFF VIEWER
     async function fetchApprovals() {
       const container = document.getElementById('approvals-container');
-      try {
-        const data = await safeFetchJson('/api/sentinel/approvals');
-        if (!container) return;
+      const statusVal = document.getElementById('app-filter-status')?.value || 'ACTIONABLE';
+      const typeVal = document.getElementById('app-filter-type')?.value || 'ALL';
+      const searchVal = document.getElementById('app-filter-search')?.value || '';
 
-        if (!data || !data.approvals || data.approvals.length === 0) {
+      try {
+        const qs = new URLSearchParams({ status: statusVal, type: typeVal, q: searchVal }).toString();
+        const data = await safeFetchJson(`/api/sentinel/approvals?${qs}`);
+        approvalState.items = data.approvals || [];
+        approvalState.rules = data.rules || [];
+        approvalState.selectedIds.clear();
+        const selectAllCb = document.getElementById('app-select-all');
+        if (selectAllCb) selectAllCb.checked = false;
+        updateBulkButtonsUI();
+
+        const c = data.counts || {};
+        const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = String(v ?? 0); };
+        setTxt('app-kpi-pending', c.pending ?? 0);
+        setTxt('app-kpi-mods', c.modification_requested ?? 0);
+        setTxt('app-kpi-approved', c.approved ?? 0);
+        setTxt('app-kpi-rejected', c.rejected ?? 0);
+        setTxt('app-kpi-sla', `${c.sla_breached ?? 0} / ${c.high_risk ?? 0}`);
+        setTxt('app-kpi-rules', `${data.active_rules_count ?? 0} / ${(data.rules || []).length}`);
+
+        renderApprovalRules(data.rules || []);
+
+        if (!container) return;
+        if (approvalState.items.length === 0) {
           container.innerHTML = `
             <div class="p-8 rounded-2xl bg-emerald-950/15 border border-emerald-500/30 text-center font-mono space-y-2">
               <div class="text-emerald-400 font-bold text-sm flex items-center justify-center gap-2">
-                <span>✓</span> File d'Approbation Vide (0 demande en attente)
+                <span>✓</span> Aucun élément correspondant dans ce filtre D1
               </div>
-              <p class="text-slate-400 text-xs">
-                Tous les créneaux et contenus sont conformes ou déjà validés en base Cloudflare D1. Aucun agent ne peut diffuser sans nouvelle soumission formelle.
+              <p class="text-slate-400 text-xs max-w-xl mx-auto">
+                La table Cloudflare D1 <code class="text-cyan-300">owner_approvals</code> est propre pour le filtre actif. Utilisez <strong>+ Nouvelle Demande</strong> pour tester ou soumettre une validation patron, ou consultez l'historique complet via le sélecteur de statut.
               </p>
             </div>
           `;
           return;
         }
 
-        container.innerHTML = '';
-        data.approvals.forEach(item => {
-          let payload = {};
-          try {
-            payload = typeof item.content_payload === 'string' ? JSON.parse(item.content_payload) : (item.content_payload || {});
-          } catch (_) {}
+        const prioClass = {
+          CRITICAL: 'bg-rose-500/20 text-rose-300 border-rose-500/40',
+          HIGH: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+          MEDIUM: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40',
+          LOW: 'bg-slate-700/40 text-slate-300 border-slate-600'
+        };
+        const statusClass = {
+          PENDING: 'bg-amber-950/60 text-amber-300 border-amber-500/40',
+          MODIFICATION_REQUESTED: 'bg-fuchsia-950/60 text-fuchsia-300 border-fuchsia-500/40',
+          APPROVED: 'bg-emerald-950/60 text-emerald-300 border-emerald-500/40',
+          REJECTED: 'bg-rose-950/60 text-rose-300 border-rose-500/40',
+          CANCELLED: 'bg-slate-900 text-slate-400 border-slate-700'
+        };
 
+        container.innerHTML = '';
+        approvalState.items.forEach(item => {
           const card = document.createElement('div');
           card.id = `approval-item-${item.id}`;
-          card.className = 'p-6 rounded-2xl bg-[#090e18] border border-indigo-500/50 shadow-xl space-y-4 font-mono text-xs transition-all';
-          
-          let previewHtml = '';
-          if (item.item_type === 'newsletter_edition' || payload.subject) {
-            previewHtml = `
-              <div class="mt-3 p-4 rounded-xl border border-fuchsia-500/40 bg-[#060a14] space-y-3 font-mono">
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-fuchsia-400 animate-pulse"></span>
-                    <span class="text-fuchsia-300 font-bold uppercase tracking-wider text-[11px]">📨 Aperçu Électoral de l'Édition #${payload.issue_number || '055'}</span>
-                  </div>
-                  <div class="text-[11px] text-slate-400">Objet : <strong class="text-cyan-300">${payload.subject || 'The Thursday Radar'}</strong></div>
-                </div>
+          const isOpen = item.status === 'PENDING' || item.status === 'MODIFICATION_REQUESTED';
+          const borderAccent = item.sla_breached
+            ? 'border-rose-500/70'
+            : (item.status === 'MODIFICATION_REQUESTED' ? 'border-fuchsia-500/60' : 'border-indigo-500/45');
+          card.className = `p-5 rounded-2xl bg-[#090e18] border ${borderAccent} shadow-xl space-y-3.5 font-mono text-xs transition-all`;
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-[11px]">
-                  <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-800">
-                    <div class="text-cyan-400 font-bold mb-1">🔍 Teardown Phare</div>
-                    <div class="text-white font-bold">${payload.focus || 'Cursor 0.43 (Context Engine)'}</div>
-                    <div class="text-slate-400 text-[10px] mt-1">Audit forensique multi-fichiers</div>
-                  </div>
-                  <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-800">
-                    <div class="text-amber-400 font-bold mb-1">⚔️ Duel de la Semaine</div>
-                    <div class="text-white font-bold">Cursor vs GitHub Copilot</div>
-                    <div class="text-slate-400 text-[10px] mt-1">Benchmark Vélocité & TCO</div>
-                  </div>
-                  <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-800">
-                    <div class="text-emerald-400 font-bold mb-1">💎 Offre Monétisée</div>
-                    <div class="text-white font-bold">Cursor Rules Masterpack ($19)</div>
-                    <div class="text-slate-400 text-[10px] mt-1">Next.js 15, Tailwind & Supabase</div>
-                  </div>
-                </div>
+          const beforeTxt = item.before_snapshot || item.parsed_payload?.before || '';
+          const afterTxt = item.after_snapshot || item.parsed_payload?.after || '';
+          const diffHtml = renderLineDiff(beforeTxt, afterTxt);
+          const structuredHtml = renderStructuredPayload(item);
+          const rawJsonStr = escapeAppHtml(JSON.stringify(item.parsed_payload || {}, null, 2));
 
-                <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800/80 text-[11px] space-y-1">
-                  <div class="text-slate-400"><strong class="text-slate-300">Audience ciblée :</strong> ${payload.recipients_estimated || 142} abonnés certifiés D1 + direction</div>
-                  <div class="text-slate-400"><strong class="text-slate-300">Accroche Éditoriale :</strong> "We analyzed 450+ multi-file refactoring workflows across engineering teams. Here is how Cursor's context indexer cuts PR review cycles by 40%."</div>
+          const matchedRulesHtml = (item.matched_rules || []).length > 0
+            ? item.matched_rules.map(r => `
+                <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 flex items-center justify-between gap-2">
+                  <div>
+                    <div class="font-bold text-indigo-200">${escapeAppHtml(r.name)}</div>
+                    <div class="text-[10px] text-slate-400">Déclencheur : <span class="text-cyan-300">${escapeAppHtml(r.match_reason)}</span> • Mode : ${escapeAppHtml(r.enforcement_mode)} • SLA ${r.sla_hours}h</div>
+                  </div>
+                  ${r.require_notes ? '<span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[10px]">NOTE REQUISE</span>' : '<span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-[10px]">STANDARD</span>'}
                 </div>
+              `).join('')
+            : '<div class="text-slate-400 text-[11px]">Aucune règle spécifique déclenchée (politique standard owner).</div>';
 
-                <div id="newsletter-full-text-${item.id}" class="hidden p-3.5 rounded-xl border border-slate-800 bg-[#02050c] text-slate-300 text-[11px] leading-relaxed space-y-3">
-                  <div class="text-amber-300 font-bold border-b border-slate-800 pb-1.5 flex items-center justify-between">
-                    <span>📄 Corps Complet du Courriel (#${payload.issue_number || '055'})</span>
-                    <span class="text-[10px] text-slate-500">Expéditeur : partnership@heliatech.online</span>
-                  </div>
-                  <div><strong>Titre :</strong> The Autonomous IDE Shift: Why High-Velocity Teams Are Leaving Copilot for Cursor</div>
-                  <div><strong>Synthèse Forensique :</strong> Standard inline autocompletion is obsolete. Cursor's deep multi-file repository graph indexing allows developers to write production full-stack code in minutes with zero context fragmentation.</div>
-                  <div class="grid grid-cols-3 gap-2 text-center text-[10px] py-1 bg-slate-900/60 rounded">
-                    <div><span class="text-slate-500">Vélocité ROI :</span> <strong class="text-emerald-400">98%</strong></div>
-                    <div><span class="text-slate-500">Friction Dev :</span> <strong class="text-cyan-400">9.5/10 (Basse)</strong></div>
-                    <div><span class="text-slate-500">Note Globale :</span> <strong class="text-amber-400">9.9/10</strong></div>
-                  </div>
-                  <div><strong>Duel & Vainqueur :</strong> Cursor gagne de façon décisive avec une résolution de tâche 3.2x plus rapide et l'application native des fichiers <code>.cursorrules</code>.</div>
-                  <div><strong>Blueprint & Deal :</strong> Pack de règles Next.js 15, Tailwind & Supabase ($19) via <code>/templates/cursor-rules-nextjs-tailwind-supabase-masterpack/</code></div>
-                  <div class="text-slate-500 text-[10px] pt-1.5 border-t border-slate-850">Conforme CAN-SPAM / RGPD : lien de désinscription un-clic <code>/newsletter/unsubscribe</code> intégré.</div>
-                </div>
-              </div>
+          const slaBadge = isOpen
+            ? (item.sla_breached
+                ? `<span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-500/40 text-[10px] font-bold">SLA DÉPASSÉ (${item.age_hours}h / ${item.sla_hours}h)</span>`
+                : `<span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[10px]">SLA OK (${item.age_hours}h / ${item.sla_hours}h)</span>`)
+            : '';
+
+          const hashBadge = item.hash_verified
+            ? `<button onclick="copyAppHash('${escapeAppHtml(item.computed_hash)}')" class="px-2 py-0.5 rounded bg-emerald-950/60 text-emerald-300 border border-emerald-500/30 text-[10px]" title="Cliquer pour copier SHA-256">SHA-256 OK</button>`
+            : `<button onclick="copyAppHash('${escapeAppHtml(item.computed_hash)}')" class="px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-500/30 text-[10px]" title="Cliquer pour copier SHA-256 calculé">HASH RECALCULÉ</button>`;
+
+          const actionButtons = isOpen
+            ? `
+              <button onclick="openEditApprovalModal(${item.id})" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-cyan-500/30 font-bold text-[11px] transition-all">
+                Éditer Payload
+              </button>
+              <button onclick="decideApproval(${item.id}, 'MODIFICATION_REQUESTED', ${item.require_notes ? 'true' : 'false'})" class="px-3 py-1.5 rounded-lg bg-fuchsia-950/60 hover:bg-fuchsia-900/60 text-fuchsia-200 border border-fuchsia-500/40 font-bold text-[11px] transition-all">
+                Demander Modif
+              </button>
+              <button onclick="decideApproval(${item.id}, 'REJECTED', ${item.require_notes ? 'true' : 'false'})" class="px-3.5 py-1.5 rounded-lg bg-rose-950/60 hover:bg-rose-900/70 text-rose-200 border border-rose-500/40 font-bold text-[11px] transition-all">
+                Rejeter
+              </button>
+              <button onclick="decideApproval(${item.id}, 'APPROVED', ${item.require_notes ? 'true' : 'false'})" class="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-black text-[11px] shadow-lg shadow-emerald-950/40 transition-all">
+                ✓ Valider Souverain
+              </button>
+            `
+            : `
+              <span class="text-[10px] text-slate-400">Décidé par <strong class="text-slate-200">${escapeAppHtml(item.decided_by || 'owner')}</strong> le ${item.decided_at ? new Date(item.decided_at).toLocaleString('fr-FR') : '—'}</span>
+              <button onclick="decideApproval(${item.id}, 'PENDING', false)" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold text-[11px]">
+                ↺ Réouvrir en PENDING
+              </button>
             `;
-          }
 
           card.innerHTML = `
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-800 pb-3">
-              <div>
-                <div class="flex items-center gap-2 mb-1">
-                  <span class="px-2 py-0.5 rounded bg-fuchsia-500/20 text-fuchsia-300 font-bold text-[10px]">${item.item_type || 'NEWSLETTER_EDITION'}</span>
-                  <span class="font-black text-white text-sm">${item.title || item.summary || item.item_ref}</span>
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-3 border-b border-slate-800 pb-3">
+              <div class="flex items-start gap-2.5">
+                <input type="checkbox" value="${item.id}" onchange="toggleApprovalSelection(${item.id}, this.checked)" class="app-row-checkbox mt-1 rounded border-slate-700 bg-slate-950" />
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                    <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[10px] font-bold">#${item.id}</span>
+                    <span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 font-bold text-[10px]">${escapeAppHtml(item.item_type)}</span>
+                    <span class="px-2 py-0.5 rounded border text-[10px] font-bold ${prioClass[item.priority] || prioClass.MEDIUM}">${escapeAppHtml(item.priority || 'MEDIUM')}</span>
+                    <span class="px-2 py-0.5 rounded border text-[10px] font-bold ${statusClass[item.status] || statusClass.PENDING}">${escapeAppHtml(item.status)}</span>
+                    ${slaBadge}
+                    ${hashBadge}
+                  </div>
+                  <div class="font-sans font-black text-white text-sm">${escapeAppHtml(item.title || item.item_ref)}</div>
+                  <div class="text-slate-400 text-[11px] mt-0.5">
+                    Ref : <strong class="text-cyan-300">${escapeAppHtml(item.item_ref)}</strong> • Agent : <span class="text-amber-300">${escapeAppHtml(item.author_agent || 'Agent')}</span> • Risque : <strong class="text-slate-200">${item.risk_score}/100</strong>${item.revision_count ? ` • Rév. #${item.revision_count}` : ''}
+                  </div>
                 </div>
-                <div class="text-slate-400 text-xs">Créneau : <strong class="text-cyan-300">${item.item_ref}</strong> • Proposé par : <span class="text-amber-300">${item.author_agent || item.proposed_by || 'NewsletterEngine'}</span></div>
               </div>
-              <div class="flex items-center gap-2">
-                <span class="text-[10px] text-amber-400 font-bold bg-amber-950/40 px-2 py-1 rounded border border-amber-500/30">STATUT : PENDING</span>
+              <div class="text-[10px] text-slate-500 shrink-0">
+                Soumis le ${item.created_at ? new Date(String(item.created_at).includes('T') ? item.created_at : String(item.created_at).replace(' ', 'T') + 'Z').toLocaleString('fr-FR') : '—'}
               </div>
             </div>
 
             <div class="p-3 rounded-xl border border-slate-800 bg-[#05080f] text-slate-300 text-[11px] leading-relaxed">
-              <div class="font-bold text-slate-400 mb-1">Détails de l'élément soumis :</div>
-              <div>${item.summary || 'Soumission automatique par agent autonome. Vérification patron requise.'}</div>
-              <div class="text-[10px] text-slate-500 mt-2">Soumis le : ${new Date(item.created_at || Date.now()).toLocaleString('fr-FR')}</div>
+              <div>${escapeAppHtml(item.summary || 'Demande en attente de décision patron.')}</div>
+              ${item.decision_notes ? `<div class="mt-2 pt-2 border-t border-slate-800/80 text-amber-300"><strong>Note / Consigne enregistrée :</strong> ${escapeAppHtml(item.decision_notes)}</div>` : ''}
             </div>
 
-            ${previewHtml}
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button id="app-card-${item.id}-tab-diff" onclick="switchApprovalCardTab(${item.id}, 'diff')" class="px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-200 border border-cyan-500/40 font-bold text-[10px]">
+                Diff Avant / Après
+              </button>
+              <button id="app-card-${item.id}-tab-preview" onclick="switchApprovalCardTab(${item.id}, 'preview')" class="px-2.5 py-1 rounded bg-slate-900 text-slate-400 hover:text-white border border-slate-800 text-[10px]">
+                Aperçu Structuré
+              </button>
+              <button id="app-card-${item.id}-tab-json" onclick="switchApprovalCardTab(${item.id}, 'json')" class="px-2.5 py-1 rounded bg-slate-900 text-slate-400 hover:text-white border border-slate-800 text-[10px]">
+                JSON &amp; SHA-256
+              </button>
+              <button id="app-card-${item.id}-tab-rules" onclick="switchApprovalCardTab(${item.id}, 'rules')" class="px-2.5 py-1 rounded bg-slate-900 text-slate-400 hover:text-white border border-slate-800 text-[10px]">
+                Règles déclenchées (${(item.matched_rules || []).length})
+              </button>
+            </div>
 
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-800">
-              <span class="text-[11px] text-slate-400">Verrouillage transactionnel ACID : décision écrite immédiatement dans Cloudflare D1.</span>
-              <div class="flex items-center gap-2.5">
-                <button onclick="const el = document.getElementById('newsletter-full-text-${item.id}'); if (el) el.classList.toggle('hidden');" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-cyan-300 font-bold text-[11px] border border-cyan-500/30 transition-all">
-                  👁️ Déplier / Masquer le Contenu Email
-                </button>
-                <button onclick="decideApproval(${item.id}, 'REJECTED')" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold transition-all">
-                  Rejeter / Annuler
-                </button>
-                <button onclick="decideApproval(${item.id}, 'APPROVED')" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black shadow-lg shadow-emerald-950/30 flex items-center gap-1.5 transition-all">
-                  <span>✓</span> Valider la Diffusion (Souverain Patron)
-                </button>
+            <div id="app-card-${item.id}-pane-diff">${diffHtml}</div>
+            <div id="app-card-${item.id}-pane-preview" class="hidden">${structuredHtml}</div>
+            <div id="app-card-${item.id}-pane-json" class="hidden space-y-2">
+              <div class="text-[10px] text-slate-400 flex items-center justify-between gap-2 bg-slate-950 p-2 rounded-lg border border-slate-800">
+                <span class="truncate">SHA-256 : <code class="text-cyan-300">${escapeAppHtml(item.computed_hash)}</code></span>
+                <button onclick="copyAppHash('${escapeAppHtml(item.computed_hash)}')" class="px-2 py-0.5 rounded bg-slate-800 text-slate-200 shrink-0">Copier</button>
               </div>
+              <pre class="p-3 rounded-xl bg-[#04070e] border border-slate-800 text-[11px] text-cyan-200 overflow-x-auto max-h-64">${rawJsonStr}</pre>
+            </div>
+            <div id="app-card-${item.id}-pane-rules" class="hidden space-y-2">${matchedRulesHtml}</div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2.5 pt-2.5 border-t border-slate-800">
+              <span class="text-[10px] text-slate-500">Audit immuable D1 • Mode : ${escapeAppHtml(item.enforcement_mode || 'REQUIRE_OWNER')}</span>
+              <div class="flex flex-wrap items-center gap-2">${actionButtons}</div>
             </div>
           `;
           container.appendChild(card);
@@ -2571,8 +3050,232 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       } catch (e) {
         console.warn('Erreur approvals:', e);
         if (container) {
-          container.innerHTML = `<div class="p-6 rounded-xl bg-rose-950/20 border border-rose-500/30 text-rose-300 font-mono text-xs">Erreur technique D1 : ${e.message}</div>`;
+          container.innerHTML = `<div class="p-6 rounded-xl bg-rose-950/20 border border-rose-500/30 text-rose-300 font-mono text-xs">Erreur technique D1 : ${escapeAppHtml(e.message)}</div>`;
         }
+      }
+    }
+
+    function renderApprovalRules(rules) {
+      const tbody = document.getElementById('approval-rules-tbody');
+      if (!tbody) return;
+      if (!rules || rules.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" class="p-6 text-center text-slate-500">Aucune règle configurée.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = rules.map(r => `
+        <tr class="hover:bg-slate-900/40">
+          <td class="p-3">
+            <button onclick="toggleApprovalRule(${r.id}, ${r.enabled ? 'false' : 'true'})" class="px-2 py-0.5 rounded text-[10px] font-mono font-bold ${r.enabled ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'bg-slate-800 text-slate-400 border border-slate-700'}">
+              ${r.enabled ? 'ACTIVE' : 'OFF'}
+            </button>
+          </td>
+          <td class="p-3">
+            <div class="font-bold text-white">${escapeAppHtml(r.name)}</div>
+            <div class="text-[11px] text-slate-400">${escapeAppHtml(r.description || '')}</div>
+          </td>
+          <td class="p-3 font-mono text-[11px]">
+            <div class="text-cyan-300">${escapeAppHtml(r.item_type)}</div>
+            ${r.keyword_pattern ? `<div class="text-[10px] text-slate-400">${escapeAppHtml(r.keyword_pattern)}</div>` : '<div class="text-[10px] text-slate-600">Tous mots-clés</div>'}
+          </td>
+          <td class="p-3 font-mono text-[11px]">
+            <span class="text-amber-300 font-bold">${escapeAppHtml(r.min_priority)}</span>
+            <span class="text-slate-500">/ ${escapeAppHtml(r.risk_level)}</span>
+          </td>
+          <td class="p-3 font-mono text-white tabular-nums">${r.sla_hours}h</td>
+          <td class="p-3 font-mono text-[10px]">
+            <div class="text-indigo-300">${escapeAppHtml(r.enforcement_mode)}</div>
+            ${r.require_notes ? '<span class="text-amber-300">Note obligatoire</span>' : '<span class="text-slate-500">Note optionnelle</span>'}
+          </td>
+          <td class="p-3 text-right space-x-1.5 whitespace-nowrap">
+            <button onclick="openRuleModal(${r.id})" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 text-[10px] font-bold">Éditer</button>
+            <button onclick="deleteApprovalRule(${r.id}, '${escapeAppHtml(r.name)}')" class="px-2 py-1 rounded bg-rose-950/60 hover:bg-rose-900 text-rose-300 text-[10px] font-bold">Suppr.</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function openSubmitApprovalModal() {
+      document.getElementById('app-form-id').value = '';
+      document.getElementById('app-form-modal-title').textContent = "Nouvelle Demande d'Approbation Souveraine";
+      document.getElementById('app-form-type').value = 'sponsor_deliverable';
+      document.getElementById('app-form-priority').value = 'HIGH';
+      document.getElementById('app-form-ref').value = '';
+      document.getElementById('app-form-title').value = '';
+      document.getElementById('app-form-summary').value = '';
+      document.getElementById('app-form-before').value = '';
+      document.getElementById('app-form-after').value = '';
+      document.getElementById('app-form-json').value = '';
+      document.getElementById('modal-approval-submit').classList.remove('hidden');
+    }
+
+    function openEditApprovalModal(id) {
+      const item = approvalState.items.find(x => Number(x.id) === Number(id));
+      if (!item) return;
+      document.getElementById('app-form-id').value = String(item.id);
+      document.getElementById('app-form-modal-title').textContent = `Éditer le Payload (#${item.id})`;
+      document.getElementById('app-form-type').value = item.item_type || 'article';
+      document.getElementById('app-form-priority').value = item.priority || 'MEDIUM';
+      document.getElementById('app-form-ref').value = item.item_ref || '';
+      document.getElementById('app-form-title').value = item.title || '';
+      document.getElementById('app-form-summary').value = item.summary || '';
+      document.getElementById('app-form-before').value = item.before_snapshot || item.parsed_payload?.before || '';
+      document.getElementById('app-form-after').value = item.after_snapshot || item.parsed_payload?.after || '';
+      document.getElementById('app-form-json').value = JSON.stringify(item.parsed_payload || {}, null, 2);
+      document.getElementById('modal-approval-submit').classList.remove('hidden');
+    }
+
+    async function submitApprovalForm() {
+      const editId = document.getElementById('app-form-id').value;
+      const body = {
+        action: editId ? 'UPDATE_PAYLOAD' : 'SUBMIT_REQUEST',
+        approval_id: editId ? Number(editId) : undefined,
+        item_type: document.getElementById('app-form-type').value,
+        priority: document.getElementById('app-form-priority').value,
+        item_ref: document.getElementById('app-form-ref').value.trim(),
+        title: document.getElementById('app-form-title').value.trim(),
+        summary: document.getElementById('app-form-summary').value.trim(),
+        before_snapshot: document.getElementById('app-form-before').value,
+        after_snapshot: document.getElementById('app-form-after').value,
+        content_payload: document.getElementById('app-form-json').value.trim()
+      };
+      try {
+        const res = await safePostJson('/api/sentinel/approvals', body);
+        document.getElementById('modal-approval-submit').classList.add('hidden');
+        notifyToast(res.message || 'Opération enregistrée en D1.', 'success');
+        await fetchApprovals();
+        await loadCockpit();
+      } catch (e) {
+        notifyToast('Erreur demande : ' + e.message, 'error');
+      }
+    }
+
+    function openRuleModal(ruleId = null) {
+      const existing = ruleId ? approvalState.rules.find(r => Number(r.id) === Number(ruleId)) : null;
+      document.getElementById('rule-form-id').value = existing ? String(existing.id) : '';
+      document.getElementById('rule-modal-title').textContent = existing ? `Éditer la règle : ${existing.name}` : 'Nouvelle Règle de Gouvernance';
+      document.getElementById('rule-form-name').value = existing?.name || '';
+      document.getElementById('rule-form-desc').value = existing?.description || '';
+      document.getElementById('rule-form-type').value = existing?.item_type || '*';
+      document.getElementById('rule-form-keywords').value = existing?.keyword_pattern || '';
+      document.getElementById('rule-form-priority').value = existing?.min_priority || 'HIGH';
+      document.getElementById('rule-form-risk').value = existing?.risk_level || 'HIGH';
+      document.getElementById('rule-form-sla').value = String(existing?.sla_hours || 24);
+      document.getElementById('rule-form-mode').value = existing?.enforcement_mode || 'REQUIRE_OWNER';
+      document.getElementById('rule-form-notes').checked = Boolean(existing?.require_notes);
+      document.getElementById('modal-approval-rule').classList.remove('hidden');
+    }
+
+    async function saveApprovalRule() {
+      const payload = {
+        action: 'SAVE_RULE',
+        id: document.getElementById('rule-form-id').value ? Number(document.getElementById('rule-form-id').value) : null,
+        name: document.getElementById('rule-form-name').value.trim(),
+        description: document.getElementById('rule-form-desc').value.trim(),
+        item_type: document.getElementById('rule-form-type').value,
+        keyword_pattern: document.getElementById('rule-form-keywords').value.trim(),
+        min_priority: document.getElementById('rule-form-priority').value,
+        risk_level: document.getElementById('rule-form-risk').value,
+        sla_hours: Number(document.getElementById('rule-form-sla').value || 24),
+        enforcement_mode: document.getElementById('rule-form-mode').value,
+        require_notes: document.getElementById('rule-form-notes').checked,
+        enabled: true
+      };
+      try {
+        const res = await safePostJson('/api/sentinel/approvals', payload);
+        document.getElementById('modal-approval-rule').classList.add('hidden');
+        notifyToast(res.message || 'Règle enregistrée.', 'success');
+        await fetchApprovals();
+      } catch (e) {
+        notifyToast('Erreur règle : ' + e.message, 'error');
+      }
+    }
+
+    async function toggleApprovalRule(ruleId, enabled) {
+      try {
+        const res = await safePostJson('/api/sentinel/approvals', { action: 'TOGGLE_RULE', rule_id: ruleId, enabled });
+        notifyToast(res.message || 'Statut règle mis à jour.', 'info');
+        await fetchApprovals();
+      } catch (e) {
+        notifyToast('Erreur toggle règle : ' + e.message, 'error');
+      }
+    }
+
+    async function deleteApprovalRule(ruleId, name) {
+      const ok = await openActionDialog({
+        title: 'Supprimer la règle de gouvernance',
+        message: `Confirmer la suppression définitive de « ${name} » dans D1 ?`,
+        confirmLabel: 'Supprimer',
+        danger: true
+      });
+      if (!ok) return;
+      try {
+        const res = await safePostJson('/api/sentinel/approvals', { action: 'DELETE_RULE', rule_id: ruleId });
+        notifyToast(res.message || 'Règle supprimée.', 'success');
+        await fetchApprovals();
+      } catch (e) {
+        notifyToast('Erreur suppression règle : ' + e.message, 'error');
+      }
+    }
+
+    async function bulkDecideApprovals(decision) {
+      const ids = Array.from(approvalState.selectedIds);
+      if (ids.length === 0) return;
+      const notes = await openActionDialog({
+        title: `Traitement par lot (${decision}) — ${ids.length} élément(s)`,
+        message: `Saisissez la note d'audit commune appliquée aux ${ids.length} éléments sélectionnés :`,
+        showInput: true,
+        defaultValue: decision === 'APPROVED' ? 'Lot validé sous autorité patron' : 'Lot rejeté lors de la revue patron',
+        confirmLabel: decision === 'APPROVED' ? `Valider (${ids.length})` : `Rejeter (${ids.length})`,
+        danger: decision !== 'APPROVED'
+      });
+      if (notes === null) return;
+      try {
+        const res = await safePostJson('/api/sentinel/approvals', {
+          action: 'BULK_DECIDE',
+          approval_ids: ids,
+          decision,
+          decision_notes: notes
+        });
+        notifyToast(res.message || 'Lot traité en D1.', 'success');
+        await fetchApprovals();
+        await loadCockpit();
+      } catch (e) {
+        notifyToast('Erreur traitement par lot : ' + e.message, 'error');
+      }
+    }
+
+    async function runPolicyDryRun() {
+      const box = document.getElementById('sim-result-box');
+      if (box) box.innerHTML = '<div class="text-cyan-300">Évaluation en cours côté Worker...</div>';
+      try {
+        const res = await safePostJson('/api/sentinel/approvals', {
+          action: 'DRY_RUN_RULES',
+          item_type: document.getElementById('sim-item-type').value,
+          item_ref: document.getElementById('sim-item-ref').value,
+          title: document.getElementById('sim-title').value,
+          content_payload: document.getElementById('sim-payload').value
+        });
+        const ev = res.evaluation || {};
+        const list = (ev.matched_rules || []).map(r => `<li class="text-indigo-200">• ${escapeAppHtml(r.name)} <span class="text-slate-400">(${escapeAppHtml(r.match_reason)}, SLA ${r.sla_hours}h)</span></li>`).join('') || '<li class="text-slate-500">Aucune règle spécifique</li>';
+        if (box) {
+          box.innerHTML = `
+            <div class="space-y-2.5 text-left w-full">
+              <div class="text-emerald-300 font-bold">Résultat Dry-Run Moteur D1</div>
+              <div class="grid grid-cols-2 gap-2 text-[11px]">
+                <div class="p-2 rounded bg-slate-900 border border-slate-800">Priorité calculée : <strong class="text-amber-300">${escapeAppHtml(ev.priority)}</strong></div>
+                <div class="p-2 rounded bg-slate-900 border border-slate-800">SLA cible : <strong class="text-cyan-300">${ev.sla_hours}h</strong></div>
+                <div class="p-2 rounded bg-slate-900 border border-slate-800">Score risque : <strong class="text-rose-300">${ev.risk_score}/100 (${escapeAppHtml(ev.risk_level)})</strong></div>
+                <div class="p-2 rounded bg-slate-900 border border-slate-800">Note requise : <strong class="text-white">${ev.require_notes ? 'OUI' : 'NON'}</strong></div>
+              </div>
+              <div class="p-2.5 rounded bg-slate-950 border border-slate-800">
+                <div class="text-[10px] text-slate-400 uppercase mb-1">Règles déclenchées (${(ev.matched_rules || []).length})</div>
+                <ul class="space-y-1 text-[11px]">${list}</ul>
+              </div>
+            </div>
+          `;
+        }
+      } catch (e) {
+        if (box) box.innerHTML = `<div class="text-rose-300">Erreur Dry-Run : ${escapeAppHtml(e.message)}</div>`;
       }
     }
 
@@ -3790,19 +4493,31 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     }
 
     // 7. Approbations Souveraines
-    async function decideApproval(id, decision) {
+    async function decideApproval(id, decision, requireNotes = false) {
+      const cfg = {
+        APPROVED: { label: 'Valider la Diffusion', def: 'Validé sous autorité patron', danger: false },
+        REJECTED: { label: 'Rejeter', def: 'Rejeté après revue patron', danger: true },
+        MODIFICATION_REQUESTED: { label: 'Demander Modif', def: 'Révision éditoriale demandée avant validation', danger: false },
+        PENDING: { label: 'Réouvrir en PENDING', def: 'Réouvert pour ré-évaluation patron', danger: false }
+      }[decision] || { label: 'Confirmer', def: '', danger: false };
+
       const notes = await openActionDialog({
         title: `Décision Patron (${decision})`,
-        message: `Ajoutez une note de validation pour la journalisation immuable D1 (Approbation #${id}) :`,
+        message: `${requireNotes ? '[Note obligatoire par règle active] ' : ''}Ajoutez une note d'audit D1 pour l'élément #${id} :`,
         showInput: true,
-        defaultValue: 'Validé sous autorité patron',
-        confirmLabel: decision === 'APPROVED' ? 'Valider la Diffusion' : 'Rejeter',
-        danger: decision !== 'APPROVED'
+        defaultValue: requireNotes ? '' : cfg.def,
+        confirmLabel: cfg.label,
+        danger: cfg.danger
       });
       if (notes === null) return;
+      if (requireNotes && !String(notes).trim()) {
+        notifyToast('Une règle de gouvernance impose de saisir une note non vide.', 'warning');
+        return;
+      }
 
       try {
         const data = await safePostJson('/api/sentinel/approvals', {
+          action: 'DECIDE',
           approval_id: id,
           decision,
           decision_notes: notes

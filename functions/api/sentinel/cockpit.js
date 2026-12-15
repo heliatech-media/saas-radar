@@ -61,10 +61,21 @@ export async function onRequestGet(context) {
       console.error("D1 fleet_controls query error:", e);
     }
 
-    // 2. Approbations réelles en attente
+    // 2. Approbations réelles en attente ou en révision
+    let modificationRequestedCount = 0;
+    let pendingOnlyCount = 0;
     try {
-      const appRow = await db.prepare("SELECT COUNT(*) as count FROM owner_approvals WHERE status = 'PENDING'").first();
-      if (appRow && appRow.count !== undefined) pendingApprovalsCount = appRow.count;
+      const appRow = await db.prepare(`
+        SELECT
+          SUM(CASE WHEN status = 'PENDING' THEN 1 ELSE 0 END) as pending_cnt,
+          SUM(CASE WHEN status = 'MODIFICATION_REQUESTED' THEN 1 ELSE 0 END) as mod_cnt
+        FROM owner_approvals
+      `).first();
+      if (appRow) {
+        pendingOnlyCount = Number(appRow.pending_cnt || 0);
+        modificationRequestedCount = Number(appRow.mod_cnt || 0);
+        pendingApprovalsCount = pendingOnlyCount + modificationRequestedCount;
+      }
     } catch (e) {
       console.error("D1 owner_approvals query error:", e);
     }
@@ -122,6 +133,8 @@ export async function onRequestGet(context) {
       },
       approvals: {
         pending_count: pendingApprovalsCount,
+        pending_only: pendingOnlyCount,
+        modification_requested_count: modificationRequestedCount,
         critical_alert: pendingApprovalsCount > 0 ? `${pendingApprovalsCount} action(s) souveraine(s) requise(s)` : null
       },
       subscribers_summary: {
