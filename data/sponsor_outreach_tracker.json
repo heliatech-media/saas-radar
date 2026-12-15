@@ -362,12 +362,12 @@
       "role": "Partnerships",
       "email": "partners@fathom.video",
       "target_format": "The Thursday Radar Solo Sponsor ($250)",
-      "status": "Contacted",
+      "status": "Portal Redirected",
       "date_contacted": "2026-12-14",
-      "follow_up_date": "2026-12-17",
+      "follow_up_date": null,
       "invoice_id": null,
       "amount": 250,
-      "notes": "Verified partner email partners@fathom.video; live review 200 OK.",
+      "notes": "Fathom replied 2026-12-15 redirecting to https://fathom.ai/partner-programs (treated as creator/influencer request).",
       "resend_id": "01a276f1-9582-7bdf-8e8e-516f59b817ac"
     },
     {
