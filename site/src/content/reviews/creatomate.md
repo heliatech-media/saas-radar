@@ -130,7 +130,7 @@ Creatomate is a media rendering platform designed for automating dynamic video g
 
 - **REST API & Node.js SDK for programmatic rendering**
 - **Visual Online Template Builder with dynamic fields**
-- **Zapier & Make integrations for no-code automation**
+- **[Zapier](/reviews/zapier) & [Make](/reviews/make) integrations for no-code automation**
 - **Automated AI subtitle and voiceover generation**
 - **Dynamic dynamic-canvas sizing for multi-platform formats**
 

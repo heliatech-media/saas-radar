@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-16T16:35:38.701542",
+  "timestamp": "2026-12-16T23:46:35.238591",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 336,
+    "total_content_files_scanned": 338,
     "total_redirects_active": 175,
-    "new_redirects_healed": 32,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -112,11 +112,6 @@
       "source_file": "best-deel-alternatives-2026.md"
     },
     {
-      "slug": "apify",
-      "target_url": "https://www.apify.com",
-      "source_file": "apify-evolution-guide-2026.md"
-    },
-    {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
       "source_file": "best-elevenlabs-alternatives-2026.md"
@@ -173,12 +168,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "hubspot",
-      "dead_target": "https://hubspot.sjv.io/heliatech",
-      "healed_target": "https://www.hubspot.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

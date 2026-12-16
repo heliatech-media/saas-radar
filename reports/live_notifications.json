@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-16 23:47:52",
+    "title": "Cycle Autonome #Tavus",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Tavus) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-16 23:46:39",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-16 23:45:02",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Tavus: The Phoenix Engine Revolutionizing Enterprise AI Video Outreach and Real-Time Conversational Avatars",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Tavus: The Phoenix Engine Revolutionizing Enterprise AI Video Outreach and Real-Time Conversational Avatars\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tavus-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/tavus-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-16 23:43:37",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Tavus",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Tavus\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** B2B sales leaders, growth marketers, enterprise SDR teams, and product managers executing high-touch personalized outreach or real-time avatar interactions.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/tavus/"
+  },
+  {
     "timestamp": "2026-12-16 16:40:22",
     "title": "Cycle Autonome #Apify",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Cycle Autonome #Arcads AI",
     "category": "CYCLE",
     "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Arcads AI) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-08 17:31:55",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `elai-io, sanity, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-08 17:31:19",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Arcads AI: The Genesis of AI-Driven UGC Ad Creation and the Hands-on Guide to Performance Scale in 2026",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Arcads AI: The Genesis of AI-Driven UGC Ad Creation and the Hands-on Guide to Performance Scale in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/arcads-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/arcads-ai-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-08 17:29:12",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Arcads AI",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Arcads AI\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** E-commerce performance marketers, media buyers, DTC brands, and growth agencies producing high-volume UGC ad creatives for TikTok, Meta, and YouTube.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/arcads-ai/"
-  },
-  {
-    "timestamp": "2026-12-08 05:57:42",
-    "title": "Cycle Autonome #Cloud Growth Refresh",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
     "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

@@ -1607,6 +1607,19 @@
         "supabasevsretool",
         "comparison"
       ]
+    },
+    "typeform-vs-tally": {
+      "id": 5287841,
+      "url": "https://dev.to/heliatech/typeform-vs-tally-forms-2026-which-one-wins-ci",
+      "title": "Typeform vs Tally Forms (2026): Which One Wins?",
+      "canonical_url": "https://heliatech.online/blog/typeform-vs-tally",
+      "published": true,
+      "tags": [
+        "typeform",
+        "tally",
+        "typeformvstally",
+        "comparison"
+      ]
     }
   },
   "last_sync": null

@@ -40,7 +40,8 @@
     "rating": 4.7,
     "starting_price": "$49/mo",
     "best_for": "Data engineers, software developers, AI startups, and growth teams requiring scalable programmatic data extraction and browser automation.",
-    "affiliate_url": "https://apify.com"
+    "affiliate_url": "https://apify.com/?fpr=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Apollo.io",
@@ -1285,6 +1286,16 @@
     "starting_price": "$8/mo",
     "best_for": "Agencies, remote teams, and agile product teams seeking integrated AI automation within project workflows.",
     "affiliate_url": "https://www.taskade.com"
+  },
+  {
+    "name": "Tavus",
+    "slug": "tavus",
+    "tagline": "Generative AI video platform for hyper-personalized 1-to-1 video outreach and real-time conversational avatars.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$0/mo",
+    "best_for": "B2B sales leaders, growth marketers, enterprise SDR teams, and product managers executing high-touch personalized outreach or real-time avatar interactions.",
+    "affiliate_url": "https://www.tavus.io"
   },
   {
     "name": "Tella",

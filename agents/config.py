@@ -236,7 +236,8 @@ AFFILIATE_MAP = {
     "chatbase": "https://www.chatbase.co/?via=heliatech",
     "firecrawl": "https://www.firecrawl.dev/?via=heliatech",
     "argil": "https://www.argil.ai?via=heliatech",
-    "creatomate": "https://creatomate.com/?via=heliatech"
+    "creatomate": "https://creatomate.com/?via=heliatech",
+    "apify": "https://apify.com/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

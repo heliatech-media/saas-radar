@@ -6,7 +6,7 @@ tagline: Serverless web scraping, data extraction, and web automation platform b
 category: DevTools & Web Scraping Automation
 rating: 4.7
 website_url: https://apify.com
-affiliate_url: https://apify.com
+affiliate_url: "https://apify.com/?fpr=heliatech"
 summary: Apify is a cloud-based web scraping and automation platform that enables
   developers to build, deploy, and scale serverless web scrapers called Actors. It
   combines compute infrastructure, automated proxy rotation, and anti-bot bypass mechanisms
