@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-15 09:19:21",
-  "total_articles_scanned": 333,
-  "average_authenticity_score": "92.3/100",
+  "timestamp": "2026-12-16 05:32:07",
+  "total_articles_scanned": 334,
+  "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 20,
   "status": "APPROVED_HIGH_INTEGRITY",
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "supademo-evolution-guide-2026",
-      "file": "supademo-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "supademo"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

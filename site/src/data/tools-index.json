@@ -306,6 +306,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Creatomate",
+    "slug": "creatomate",
+    "tagline": "Scale video rendering via webhooks, REST APIs, and automated dynamic template workflows.",
+    "category": "AI Video",
+    "rating": 4.6,
+    "starting_price": "$49/mo",
+    "best_for": "SaaS developers, growth marketers, and video automation engineers scaling personalized or programmatic media workflows.",
+    "affiliate_url": "https://creatomate.com"
+  },
+  {
     "name": "Cursor",
     "slug": "cursor",
     "tagline": "The AI-first code editor built for maximum engineering velocity and deep codebase understanding.",

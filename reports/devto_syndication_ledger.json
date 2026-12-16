@@ -1581,6 +1581,19 @@
         "resendvsbrevo",
         "comparison"
       ]
+    },
+    "supabase-vs-firebase": {
+      "id": 5279328,
+      "url": "https://dev.to/heliatech/supabase-vs-firebase-2026-open-source-backend-showdown-2n1o",
+      "title": "Supabase vs Firebase (2026): Open-Source Backend Showdown",
+      "canonical_url": "https://heliatech.online/blog/supabase-vs-firebase",
+      "published": true,
+      "tags": [
+        "supabase",
+        "firebase",
+        "supabasevsfirebase",
+        "comparison"
+      ]
     }
   },
   "last_sync": null
