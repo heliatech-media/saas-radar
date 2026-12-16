@@ -1594,6 +1594,19 @@
         "supabasevsfirebase",
         "comparison"
       ]
+    },
+    "supabase-vs-retool": {
+      "id": 5284958,
+      "url": "https://dev.to/heliatech/supabase-vs-retool-2026-which-one-wins-12m",
+      "title": "Supabase vs Retool (2026): Which One Wins?",
+      "canonical_url": "https://heliatech.online/blog/supabase-vs-retool",
+      "published": true,
+      "tags": [
+        "supabase",
+        "retool",
+        "supabasevsretool",
+        "comparison"
+      ]
     }
   },
   "last_sync": null

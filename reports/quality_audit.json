@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-16 05:32:07",
-  "total_articles_scanned": 334,
-  "average_authenticity_score": "92.4/100",
+  "timestamp": "2026-12-16 16:35:43",
+  "total_articles_scanned": 336,
+  "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 20,
   "status": "APPROVED_HIGH_INTEGRITY",
@@ -11,5 +11,18 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": []
+  "flagged_files": [
+    {
+      "slug": "apify-evolution-guide-2026",
+      "file": "apify-evolution-guide-2026.md",
+      "authenticity_score": 75,
+      "has_honest_tradeoffs": true,
+      "has_empirical_table": false,
+      "cliche_matches_count": 0,
+      "cliches_found": [],
+      "invalid_go_links": [
+        "apify"
+      ]
+    }
+  ]
 }

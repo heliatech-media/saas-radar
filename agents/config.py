@@ -121,7 +121,7 @@ AFFILIATE_MAP = {
     "framer": "https://framer.partnerstack.com/heliatech",
     "n8n": "https://n8n.io/?via=heliatech",
     "lemlist": "https://lemlist.com/?via=heliatech",
-    "notion-ai": "https://www.notion.so/product/ai",
+    "notion-ai": "https://www.notion.so/?via=heliatech",
     "opus-clip": "https://www.opus.pro/?via=heliatech",
     "partnerstack": "https://partnerstack.com/?via=heliatech",
     "phantombuster": "https://phantombuster.com/?via=heliatech",
@@ -235,7 +235,8 @@ AFFILIATE_MAP = {
     "browse-ai": "https://www.browse.ai/?fpr=heliatech",
     "chatbase": "https://www.chatbase.co/?via=heliatech",
     "firecrawl": "https://www.firecrawl.dev/?via=heliatech",
-    "argil": "https://www.argil.ai?via=heliatech"
+    "argil": "https://www.argil.ai?via=heliatech",
+    "creatomate": "https://creatomate.com/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

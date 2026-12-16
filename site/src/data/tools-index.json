@@ -33,6 +33,16 @@
     "commission_rate": "Performance-based / CPA per paid plan conversion"
   },
   {
+    "name": "Apify",
+    "slug": "apify",
+    "tagline": "Serverless web scraping, data extraction, and web automation platform built for developers.",
+    "category": "DevTools & Web Scraping Automation",
+    "rating": 4.7,
+    "starting_price": "$49/mo",
+    "best_for": "Data engineers, software developers, AI startups, and growth teams requiring scalable programmatic data extraction and browser automation.",
+    "affiliate_url": "https://apify.com"
+  },
+  {
     "name": "Apollo.io",
     "slug": "apollo-io",
     "tagline": "The all-in-one B2B sales intelligence and engagement platform to find, contact, and close your ideal buyers.",
@@ -313,7 +323,8 @@
     "rating": 4.6,
     "starting_price": "$49/mo",
     "best_for": "SaaS developers, growth marketers, and video automation engineers scaling personalized or programmatic media workflows.",
-    "affiliate_url": "https://creatomate.com"
+    "affiliate_url": "https://creatomate.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Cursor",
@@ -844,8 +855,8 @@
     "rating": 4.6,
     "starting_price": "$10",
     "best_for": "Teams and individuals already heavily invested in the Notion ecosystem who manage vast amounts of internal documentation.",
-    "affiliate_url": "https://www.notion.so/product/ai",
-    "commission_rate": "50% for the first year of Plus and Business plans"
+    "affiliate_url": "https://www.notion.so/?via=heliatech",
+    "commission_rate": "50% recurring for 12 months"
   },
   {
     "name": "OpusClip",

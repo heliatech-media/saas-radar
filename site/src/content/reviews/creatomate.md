@@ -6,7 +6,7 @@ tagline: Scale video rendering via webhooks, REST APIs, and automated dynamic te
 category: AI Video
 rating: 4.6
 website_url: https://creatomate.com
-affiliate_url: https://creatomate.com
+affiliate_url: "https://creatomate.com/?via=heliatech"
 summary: Creatomate is a media rendering platform designed for automating dynamic
   video generation at scale through APIs, Zapier, and Make. It allows developers and
   growth teams to build data-driven video workflows using dynamic template editors,
@@ -121,7 +121,7 @@ competitor_matches:
 
 ## Executive Summary
 
-Creatomate is a media rendering platform designed for automating dynamic video generation at scale through APIs, Zapier, and Make. It allows developers and growth teams to build data-driven video workflows using dynamic template editors, JSON payloads, and automated AI voiceover integrations. While highly effective for scalable programmatic content, non-technical users may encounter a learning curve when configuring complex rendering logic.
+Creatomate is a media rendering platform designed for automating dynamic video generation at scale through APIs, [Zapier](/reviews/zapier), and [Make](/reviews/make). It allows developers and growth teams to build data-driven video workflows using dynamic template editors, JSON payloads, and automated AI voiceover integrations. While highly effective for scalable programmatic content, non-technical users may encounter a learning curve when configuring complex rendering logic.
 
 ### Who is Creatomate Best For?
 **Target Audience:** SaaS developers, growth marketers, and video automation engineers scaling personalized or programmatic media workflows.

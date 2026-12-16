@@ -144,7 +144,7 @@ Ultimately, if you are a professional agency or a high-volume freelancer, Relume
 
 ### Does Relume replace Webflow?
 
-No, Relume is a companion tool. It handles the strategy, sitemap, and wireframe phase, which you then export into Webflow for final development.
+No, Relume is a companion tool. It handles the strategy, sitemap, and wireframe phase, which you then export into [Webflow](/reviews/webflow) for final development.
 
 ### Can I use Relume without knowing how to code?
 
