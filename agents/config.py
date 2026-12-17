@@ -128,7 +128,7 @@ AFFILIATE_MAP = {
     "podia": "https://www.podia.com/?via=heliatech",
     "printify": "https://printify.com/?ref=heliatech",
     "retool": "https://retool.com/?fpr=heliatech",
-    "rewardful": "https://www.rewardful.com/?via=heliatech",
+    "rewardful": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
     "tweethunter": "https://tweethunter.io/?via=helia",
     "riverside-fm": "https://riverside.fm/?via=heliatech",
     "transistor-fm": "https://transistor.fm/?via=heliatech",
@@ -239,7 +239,8 @@ AFFILIATE_MAP = {
     "creatomate": "https://creatomate.com/?via=heliatech",
     "apify": "https://apify.com/?fpr=heliatech",
     "relume": "https://www.relume.io/?via=heliatech",
-    "plainly": "https://plainlyvideos.com/?via=heliatech"
+    "plainly": "https://plainlyvideos.com/?via=heliatech",
+    "bardeen": "https://www.bardeen.ai/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

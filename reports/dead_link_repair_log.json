@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-17T12:27:34.451564",
+  "timestamp": "2026-12-17T19:35:08.399298",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 342,
     "total_redirects_active": 178,
-    "new_redirects_healed": 32,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
     "external_targets_repaired": 1,
     "content_files_modified": 0
@@ -110,11 +110,6 @@
       "slug": "velocity-global",
       "target_url": "https://hellopebl.com/",
       "source_file": "best-deel-alternatives-2026.md"
-    },
-    {
-      "slug": "bardeen",
-      "target_url": "https://www.bardeen.com",
-      "source_file": "bardeen-evolution-guide-2026.md"
     },
     {
       "slug": "playht",
