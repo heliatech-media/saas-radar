@@ -1,0 +1,394 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#070c1a"/>
+      <stop offset="100%" stop-color="#05050f"/>
+    </linearGradient>
+
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="glow-heavy" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Component Gradients -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#38bdf8"/>
+      <stop offset="80%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="glass-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="cyan-fuchsia-wire" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="laser-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#d946ef" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Isometric Cube Gradients -->
+    <linearGradient id="cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="cube-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="cube-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.6"/>
+      <circle cx="40" cy="40" r="1" fill="#06b6d4" fill-opacity="0.4"/>
+    </pattern>
+
+    <pattern id="dot-matrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas & Background -->
+  <rect width="1200" height="630" fill="url(#bg-base)"/>
+
+  <!-- Cyber Grid Layer -->
+  <rect width="1200" height="630" fill="url(#cyber-grid)"/>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="850" cy="280" r="320" fill="url(#orb-cyan)"/>
+  <circle cx="700" cy="420" r="280" fill="url(#orb-violet)"/>
+  <circle cx="1020" cy="180" r="220" fill="url(#orb-fuchsia)"/>
+  <circle cx="200" cy="150" r="250" fill="url(#orb-cyan)" opacity="0.5"/>
+
+  <!-- Perspective Floor Grid (Isometric / Geometric lines) -->
+  <g opacity="0.35">
+    <path d="M -100 550 L 1300 550" stroke="#06b6d4" stroke-width="1" stroke-dasharray="8 6"/>
+    <path d="M -100 590 L 1300 590" stroke="#8b5cf6" stroke-width="1.5"/>
+    <path d="M 400 630 L 700 400" stroke="#334155" stroke-width="1"/>
+    <path d="M 600 630 L 850 400" stroke="#334155" stroke-width="1"/>
+    <path d="M 800 630 L 1000 400" stroke="#334155" stroke-width="1"/>
+    <path d="M 1000 630 L 1150 400" stroke="#334155" stroke-width="1"/>
+  </g>
+
+  <!-- ==================== LEFT SIDE: BRANDING & TYPOGRAPHY ==================== -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 75)">
+    <rect width="320" height="30" rx="15" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="1.2"/>
+    <circle cx="16" cy="15" r="4" fill="#06b6d4" filter="url(#glow-soft)"/>
+    <text x="30" y="19" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="2.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Title Section -->
+  <g transform="translate(80, 175)">
+    <!-- Main Tool Title -->
+    <text x="0" y="0" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" fill="url(#title-grad)" letter-spacing="-1.5">BARDEEN</text>
+    
+    <!-- Category Subtitle Tag -->
+    <g transform="translate(365, -55)">
+      <rect width="130" height="24" rx="6" fill="#1e1b4b" stroke="#6d28d9" stroke-width="1"/>
+      <text x="65" y="16" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="800" fill="#c084fc" letter-spacing="1.5" text-anchor="middle">AUTOMATION</text>
+    </g>
+
+    <!-- Subtitle Lines -->
+    <text x="0" y="42" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
+      The Browser-Native Automation Revolution
+    </text>
+    <text x="0" y="70" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">
+      &amp; The Enterprise Guide to AI Web Scraping in 2026
+    </text>
+
+    <!-- Decorative Accent Line under Title -->
+    <path d="M 0 90 L 480 90" stroke="url(#cyan-fuchsia-wire)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="480" cy="90" r="3" fill="#d946ef" filter="url(#glow-soft)"/>
+  </g>
+
+  <!-- Architectural Feature Matrix (HUD Cards Left Side) -->
+  <g transform="translate(80, 315)">
+    <!-- Card 1: Context Engine -->
+    <g transform="translate(0, 0)">
+      <rect width="220" height="74" rx="10" fill="url(#glass-card)" stroke="#1e293b" stroke-width="1.5"/>
+      <rect width="220" height="74" rx="10" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.3"/>
+      <text x="16" y="24" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="700" fill="#38bdf8" letter-spacing="1">DOM EXECUTION</text>
+      <text x="16" y="44" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">In-Browser Spatial AI</text>
+      <text x="16" y="60" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="400" fill="#64748b">Zero-Latency Client Scrape</text>
+      <circle cx="198" cy="22" r="3" fill="#06b6d4" filter="url(#glow-soft)"/>
+    </g>
+
+    <!-- Card 2: Autonomous Flow -->
+    <g transform="translate(240, 0)">
+      <rect width="220" height="74" rx="10" fill="url(#glass-card)" stroke="#1e293b" stroke-width="1.5"/>
+      <rect width="220" height="74" rx="10" fill="none" stroke="#8b5cf6" stroke-width="1" stroke-opacity="0.3"/>
+      <text x="16" y="24" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="700" fill="#c084fc" letter-spacing="1">WORKFLOW GRAPH</text>
+      <text x="16" y="44" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Autonomous Agents</text>
+      <text x="16" y="60" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="400" fill="#64748b">Self-Healing Selectors</text>
+      <circle cx="198" cy="22" r="3" fill="#8b5cf6" filter="url(#glow-soft)"/>
+    </g>
+
+    <!-- Metric HUD Strip -->
+    <g transform="translate(0, 94)">
+      <rect width="460" height="42" rx="8" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+      <!-- Dots & Status -->
+      <text x="16" y="25" font-family="'JetBrains Mono', monospace, monospace" font-size="11" font-weight="500" fill="#64748b">
+        <tspan fill="#06b6d4">SYS_STATUS:</tspan> OPTIMIZED  <tspan fill="#64748b">|</tspan>  <tspan fill="#8b5cf6">PARSER:</tspan> HEURISTIC_v6  <tspan fill="#64748b">|</tspan>  <tspan fill="#d946ef">NODE:</tspan> ACTIVE
+      </text>
+    </g>
+  </g>
+
+  <!-- Technical Spec Footer Code Tag -->
+  <g transform="translate(80, 525)">
+    <text x="0" y="0" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="1">
+      DOSSIER_REF // HELIA-2026-BD01
+    </text>
+    <text x="0" y="16" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569" letter-spacing="1">
+      TARGET // BROWSER_NATIVE_SCRAPING_ARCHITECTURE
+    </text>
+  </g>
+
+  <!-- ==================== RIGHT SIDE: 3D ISOMETRIC ARTWORK ==================== -->
+
+  <!-- Outer Isometric Vector Group with Floating Perspective -->
+  <g transform="translate(570, 40)">
+
+    <!-- Ambient Shadow / Ground Glow -->
+    <ellipse cx="280" cy="460" rx="260" ry="70" fill="#000000" opacity="0.6"/>
+    <ellipse cx="280" cy="450" rx="220" ry="50" fill="url(#orb-cyan)" opacity="0.3"/>
+
+    <!-- Dynamic Curved Data Stream Conduits (Behind Browser) -->
+    <g opacity="0.8">
+      <!-- Path 1: Browser to Node Right -->
+      <path d="M 220 250 C 350 200, 420 150, 480 180" fill="none" stroke="url(#cyan-fuchsia-wire)" stroke-width="2" stroke-dasharray="6 4"/>
+      <!-- Path 2: Browser to Database Cube -->
+      <path d="M 280 320 C 380 360, 420 400, 440 450" fill="none" stroke="#06b6d4" stroke-width="2.5" filter="url(#glow-soft)"/>
+      <!-- Flow Particles -->
+      <circle cx="340" cy="345" r="4" fill="#38bdf8" filter="url(#glow-heavy)"/>
+      <circle cx="450" cy="172" r="3.5" fill="#d946ef" filter="url(#glow-heavy)"/>
+      <circle cx="415" cy="390" r="3" fill="#06b6d4" filter="url(#glow-soft)"/>
+    </g>
+
+    <!-- 1. FLOATING 3D GLASS BROWSER VIEWPORT (Angled Matrix Transform) -->
+    <g transform="translate(80, 100) rotate(-10) skewX(16) scale(0.9, 0.85)">
+      
+      <!-- Window Shadow -->
+      <rect x="15" y="15" width="420" height="280" rx="16" fill="#000000" opacity="0.5" filter="url(#glow-heavy)"/>
+      
+      <!-- Main Glass Window Body -->
+      <rect x="0" y="0" width="420" height="280" rx="16" fill="url(#glass-card)" stroke="url(#glass-border)" stroke-width="2"/>
+      
+      <!-- Header Bar -->
+      <rect x="0" y="0" width="420" height="38" rx="16" fill="#0f172a" fill-opacity="0.8"/>
+      <!-- Window Controls -->
+      <circle cx="20" cy="19" r="5" fill="#ef4444" opacity="0.8"/>
+      <circle cx="36" cy="19" r="5" fill="#f59e0b" opacity="0.8"/>
+      <circle cx="52" cy="19" r="5" fill="#10b981" opacity="0.8"/>
+      
+      <!-- Address Bar / URL Pill -->
+      <rect x="75" y="8" width="250" height="22" rx="11" fill="#030712" fill-opacity="0.6" stroke="#1e293b" stroke-width="1"/>
+      <text x="90" y="23" font-family="'JetBrains Mono', monospace" font-size="9" fill="#06b6d4">bardeen.ai/exec/ai_scraper</text>
+      
+      <!-- Extension Badge Indicator -->
+      <rect x="335" y="9" width="70" height="20" rx="6" fill="url(#cyan-fuchsia-wire)"/>
+      <text x="370" y="23" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">ACTIVE</text>
+
+      <!-- Webpage Mockup & AI DOM Mesh inside Browser -->
+      <g transform="translate(20, 50)">
+        <!-- Grid Canvas on Page -->
+        <rect width="380" height="210" rx="8" fill="#070a14" fill-opacity="0.7"/>
+        <rect width="380" height="210" rx="8" fill="url(#dot-matrix)"/>
+
+        <!-- DOM Elements Being Scraped (Glowing Highlight Boxes) -->
+        <!-- Target 1: Product Card -->
+        <rect x="15" y="20" width="105" height="75" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <rect x="25" y="30" width="45" height="8" rx="3" fill="#334155"/>
+        <rect x="25" y="45" width="70" height="6" rx="2" fill="#1e293b"/>
+        <rect x="25" y="57" width="55" height="6" rx="2" fill="#1e293b"/>
+        <!-- Cyan Target Overlay -->
+        <rect x="12" y="17" width="111" height="81" rx="8" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4 2" filter="url(#glow-soft)"/>
+        <circle cx="123" cy="17" r="4" fill="#06b6d4"/>
+
+        <!-- Target 2: Data Table -->
+        <g transform="translate(135, 20)">
+          <rect width="215" height="140" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+          <!-- Table Rows -->
+          <line x1="10" y1="30" x2="205" y2="30" stroke="#1e293b" stroke-width="1"/>
+          <line x1="10" y1="60" x2="205" y2="60" stroke="#1e293b" stroke-width="1"/>
+          <line x1="10" y1="90" x2="205" y2="90" stroke="#1e293b" stroke-width="1"/>
+          <line x1="10" y1="120" x2="205" y2="120" stroke="#1e293b" stroke-width="1"/>
+          
+          <!-- Pulsing Data Vector Lines -->
+          <line x1="20" y1="45" x2="80" y2="45" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+          <line x1="100" y1="45" x2="160" y2="45" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/>
+          <line x1="20" y1="75" x2="110" y2="75" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+          <line x1="130" y1="75" x2="180" y2="75" stroke="#d946ef" stroke-width="3" stroke-linecap="round"/>
+          <line x1="20" y1="105" x2="90" y2="105" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+        </g>
+
+        <!-- AI Laser Scanner Line sweeping over Browser -->
+        <g transform="translate(0, 70)">
+          <line x1="0" y1="0" x2="380" y2="0" stroke="url(#laser-beam)" stroke-width="3" filter="url(#glow-heavy)"/>
+          <polygon points="0,0 380,0 380,-30 0,-10" fill="url(#laser-beam)" opacity="0.15"/>
+        </g>
+      </g>
+    </g> <!-- End Glass Browser -->
+
+
+    <!-- 2. ISOMETRIC WORKFLOW LOGIC NODES (Foreground Left & Center) -->
+    
+    <!-- Trigger Node (Floating Polygon Hexagon Left) -->
+    <g transform="translate(40, 290)">
+      <!-- Drop Shadow -->
+      <polygon points="40,0 80,23 80,68 40,91 0,68 0,23" fill="#000" opacity="0.5" transform="translate(0, 15)"/>
+      <!-- Main Hex Node -->
+      <polygon points="40,0 80,23 80,68 40,91 0,68 0,23" fill="url(#glass-card)" stroke="#06b6d4" stroke-width="2" filter="url(#glow-soft)"/>
+      <!-- Inner Icon / Symbol -->
+      <circle cx="40" cy="455" r="14" fill="#06b6d4" opacity="0.2"/>
+      <path d="M 35 38 L 48 45.5 L 35 53 Z" fill="#06b6d4"/>
+      <!-- Label -->
+      <rect x="-10" y="98" width="100" height="20" rx="4" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+      <text x="40" y="111" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="700" fill="#38bdf8" text-anchor="middle">TRIGGER: WEB</text>
+    </g>
+
+    <!-- Flow Conduit from Trigger to AI Engine -->
+    <path d="M 120 335 Q 180 340, 220 380" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-dasharray="5 3"/>
+
+    <!-- Central AI Processing Node (3D Layered Cylinder/Prism) -->
+    <g transform="translate(220, 330)">
+      <!-- Outer Glow Ring -->
+      <ellipse cx="45" cy="45" rx="55" ry="30" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="6 4" filter="url(#glow-soft)"/>
+      
+      <!-- Base Cylinder Surface -->
+      <ellipse cx="45" cy="55" rx="42" ry="22" fill="#0f172a" stroke="#7c3aed" stroke-width="2"/>
+      <path d="M 3 45 C 3 65, 87 65, 87 45 L 87 25 C 87 45, 3 45, 3 25 Z" fill="url(#glass-card)" stroke="#8b5cf6" stroke-width="1.5"/>
+      <ellipse cx="45" cy="25" rx="42" ry="22" fill="#1e1b4b" stroke="#a855f7" stroke-width="2" filter="url(#glow-soft)"/>
+
+      <!-- Core AI Orb -->
+      <circle cx="45" cy="25" r="16" fill="url(#title-grad)" filter="url(#glow-heavy)"/>
+      <text x="45" y="29" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="900" fill="#030712" text-anchor="middle">AI</text>
+
+      <!-- Label -->
+      <rect x="-5" y="78" width="100" height="20" rx="4" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+      <text x="45" y="91" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="700" fill="#c084fc" text-anchor="middle">NEURAL EXTRACTOR</text>
+    </g>
+
+    <!-- 3. ISOMETRIC 3D DATA CUBES (Target Output - Right Side) -->
+    
+    <!-- Primary Multi-Faceted Cube (Structured Data Output) -->
+    <g transform="translate(420, 310)">
+      <!-- Top Face -->
+      <polygon points="40,0 80,20 40,40 0,20" fill="url(#cube-top)" stroke="#38bdf8" stroke-width="1"/>
+      <!-- Left Face -->
+      <polygon points="0,20 40,40 40,90 0,70" fill="url(#cube-left)" stroke="#0284c7" stroke-width="1"/>
+      <!-- Right Face -->
+      <polygon points="40,40 80,20 80,70 40,90" fill="url(#cube-right)" stroke="#6d28d9" stroke-width="1"/>
+      
+      <!-- Floating Inner Data Icon (JSON / Struct) -->
+      <g transform="translate(26, 32)" opacity="0.9">
+        <text x="14" y="16" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">{ }</text>
+      </g>
+
+      <!-- Connection Glow Dot -->
+      <circle cx="40" cy="0" r="4" fill="#d946ef" filter="url(#glow-heavy)"/>
+
+      <!-- Label -->
+      <rect x="-10" y="98" width="100" height="20" rx="4" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+      <text x="40" y="111" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="700" fill="#f43f5e" text-anchor="middle">PAYLOAD [JSON]</text>
+    </g>
+
+    <!-- Secondary Small Floating Data Cubes -->
+    <!-- Floating Cube Upper Right -->
+    <g transform="translate(470, 140) scale(0.65)">
+      <polygon points="40,0 80,20 40,40 0,20" fill="url(#cube-top)" stroke="#38bdf8" stroke-width="1.5"/>
+      <polygon points="0,20 40,40 40,80 0,60" fill="url(#cube-left)" stroke="#06b6d4" stroke-width="1.5"/>
+      <polygon points="40,40 80,20 80,60 40,80" fill="url(#cube-right)" stroke="#d946ef" stroke-width="1.5"/>
+    </g>
+    
+    <!-- Floating Cube High Left -->
+    <g transform="translate(30, 80) scale(0.5)" opacity="0.7">
+      <polygon points="40,0 80,20 40,40 0,20" fill="url(#cube-top)" stroke="#8b5cf6" stroke-width="1.5"/>
+      <polygon points="0,20 40,40 40,80 0,60" fill="url(#cube-left)" stroke="#7c3aed" stroke-width="1.5"/>
+      <polygon points="40,40 80,20 80,60 40,80" fill="url(#cube-right)" stroke="#38bdf8" stroke-width="1.5"/>
+    </g>
+
+    <!-- Dynamic Flow Conduit from AI Engine to Payload Cube -->
+    <path d="M 305 355 C 340 355, 370 320, 420 310" fill="none" stroke="url(#cyan-fuchsia-wire)" stroke-width="3" filter="url(#glow-soft)"/>
+
+    <!-- Interactive Pulse Sparkles & Nodes -->
+    <g transform="translate(360, 335)">
+      <circle cx="0" cy="0" r="6" fill="#ffffff" filter="url(#glow-heavy)"/>
+      <circle cx="0" cy="0" r="2" fill="#d946ef"/>
+    </g>
+  </g>
+
+  <!-- ==================== HUD ACCENTS & TECH OVERLAYS ==================== -->
+
+  <!-- Top-Right Tech Coordinates & Status -->
+  <g transform="translate(1020, 40)" opacity="0.6">
+    <text x="100" y="0" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" text-anchor="end">LOC: 37.7749° N, 122.4194° W</text>
+    <text x="100" y="14" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" text-anchor="end">FRAMEWORK // BROWSER_NATIVE</text>
+    <text x="100" y="28" font-family="'JetBrains Mono', monospace" font-size="9" fill="#06b6d4" text-anchor="end">AUTONOMOUS_SCRAPE_MODE</text>
+  </g>
+
+  <!-- Frame Corner Framing Elements -->
+  <!-- Top Left Corner -->
+  <path d="M 30 50 L 30 30 L 50 30" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Top Right Corner -->
+  <path d="M 1170 50 L 1170 30 L 1150 30" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Bottom Left Corner -->
+  <path d="M 30 580 L 30 600 L 50 600" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Bottom Right Corner -->
+  <path d="M 1170 580 L 1170 600 L 1150 600" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Top Decorative Gradient Header Edge Line -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#title-grad)"/>
+
+</svg>

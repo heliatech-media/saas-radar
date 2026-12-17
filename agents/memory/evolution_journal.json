@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-17T03:57:50.700375",
+  "last_cycle_timestamp": "2026-12-17T12:27:19.931016",
   "total_heuristics_stored": 95,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-25T03:53:05.559193",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "cro",
-      "heuristic_name": "Chromatic Affordance Synthesis & Neural Foveal Trapping",
-      "curriculum_module": "Visual Affordance Hierarchy: High-contrast glowing accents and official recommendation badges that double click-through rates"
-    },
-    {
-      "timestamp": "2026-11-26T21:19:17.710486",
-      "agent": "SocialGrowthAgent",
-      "domain": "social",
-      "score": 74,
-      "critique_summary": "Violates HEUR-SOC-01, HEUR-SOC-04, HEUR-SOC-05, and HEUR-SOC-06 by including an explicit call-to-action string ('Access our technical evaluation dossi"
-    },
     {
       "timestamp": "2026-11-28T00:52:54.008356",
       "event": "HEURISTIC_ACQUIRED",
@@ -363,6 +349,20 @@
       "domain": "content",
       "score": 96,
       "critique_summary": "Violates HEUR-CONT-02 with narrative intro fluff ('Picture this'); lacks verifiable pricing tiers, API rate limits, and TCO data (HEUR-CONT-01); fails"
+    },
+    {
+      "timestamp": "2026-12-17T12:18:30.515295",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 96,
+      "critique_summary": "Violates HEUR-CONT-02 with generic intro fluff, omits mandatory HEUR-CON-08 unit-economics task costing, lacks HEUR-CON-07 JSON-LD dataset schema anch"
+    },
+    {
+      "timestamp": "2026-12-17T12:27:19.931008",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 72,
+      "critique_summary": "Violates HEUR-SOC-08 by omitting the unpunctuated 6-word contrarian hook, production YAML config, and exact decaying bullet count (30-15-5). Violates "
     }
   ]
 }

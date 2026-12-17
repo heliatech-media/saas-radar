@@ -121,6 +121,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Bardeen",
+    "slug": "bardeen",
+    "tagline": "Browser-native AI workflow automation and scraper that eliminates repetitive manual web tasks.",
+    "category": "Automation",
+    "rating": 4.6,
+    "starting_price": "$10/mo",
+    "best_for": "Recruiters, sales ops teams, growth marketers, and researchers who spend hours manually copy-pasting data across browser tabs.",
+    "affiliate_url": "https://www.bardeen.ai"
+  },
+  {
     "name": "Beehiiv",
     "slug": "beehiiv",
     "tagline": "The all-in-one newsletter platform built for growth and monetization.",
@@ -954,7 +964,8 @@
     "rating": 4.6,
     "starting_price": "$299/mo",
     "best_for": "Marketing teams, SaaS companies, and agencies producing high volumes of personalized or data-driven video content.",
-    "affiliate_url": "https://plainlyvideos.com/"
+    "affiliate_url": "https://plainlyvideos.com/?via=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Podcastle",
@@ -1007,8 +1018,8 @@
     "rating": 4.6,
     "starting_price": "$29/mo",
     "best_for": "E-commerce entrepreneurs, creators, and brands wanting to launch custom merchandise without upfront inventory costs.",
-    "affiliate_url": "https://printify.com",
-    "commission_rate": "10% commission on sales for 12 months"
+    "affiliate_url": "https://printify.com/?ref=heliatech",
+    "commission_rate": "5% per sale for 12 months"
   },
   {
     "name": "Rask AI",

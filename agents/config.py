@@ -126,7 +126,7 @@ AFFILIATE_MAP = {
     "partnerstack": "https://partnerstack.com/?via=heliatech",
     "phantombuster": "https://phantombuster.com/?via=heliatech",
     "podia": "https://www.podia.com/?via=heliatech",
-    "printify": "https://printify.com",
+    "printify": "https://printify.com/?ref=heliatech",
     "retool": "https://retool.com/?fpr=heliatech",
     "rewardful": "https://www.rewardful.com/?via=heliatech",
     "tweethunter": "https://tweethunter.io/?via=helia",
@@ -238,7 +238,8 @@ AFFILIATE_MAP = {
     "argil": "https://www.argil.ai?via=heliatech",
     "creatomate": "https://creatomate.com/?via=heliatech",
     "apify": "https://apify.com/?fpr=heliatech",
-    "relume": "https://www.relume.io/?via=heliatech"
+    "relume": "https://www.relume.io/?via=heliatech",
+    "plainly": "https://plainlyvideos.com/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

@@ -958,7 +958,14 @@
       "title": "Apify: The Genesis of Serverless Web Scraping and the Executive Guide to Enterprise Data Automation in 2026",
       "tool_slug": "apify",
       "canonical_url": "https://heliatech.online/blog/apify-evolution-guide-2026"
+    },
+    "relume-evolution-guide-2026": {
+      "published_at": "2026-12-17T12:35:25.803132",
+      "share_urn": "urn:li:share:7539307264751435776",
+      "title": "Relume: The AI Architect Redefining Web Development Velocity",
+      "tool_slug": "relume",
+      "canonical_url": "https://heliatech.online/blog/relume-evolution-guide-2026"
     }
   },
-  "last_publish": "2026-12-17T03:59:26.831607"
+  "last_publish": "2026-12-17T12:35:25.803145"
 }

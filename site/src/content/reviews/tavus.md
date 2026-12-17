@@ -159,7 +159,7 @@ Tavus uses proprietary neural voice and video cloning engines. You record a sing
 
 ### Is Tavus difficult to set up for a sales team?
 
-Initial setup requires recording a 2 to 5-minute baseline video following strict lighting and audio guidelines. Once your digital replica is approved, integrating Tavus with your CRM or outreach sequence via Zapier or API takes less than an hour.
+Initial setup requires recording a 2 to 5-minute baseline video following strict lighting and audio guidelines. Once your digital replica is approved, integrating Tavus with your CRM or outreach sequence via [Zapier](/reviews/zapier) or API takes less than an hour.
 
 ### How does Tavus compare to HeyGen and Synthesia?
 

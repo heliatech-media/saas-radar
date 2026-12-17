@@ -6,7 +6,7 @@ tagline: Automate your video production workflow with dynamic templates and API-
 category: Video Automation
 rating: 4.6
 website_url: https://plainlyvideos.com/
-affiliate_url: https://plainlyvideos.com/
+affiliate_url: "https://plainlyvideos.com/?via=heliatech"
 summary: Plainly is a powerful video automation platform that allows teams to create
   dynamic video templates in After Effects and render them at scale via API or a simple
   web interface. It eliminates the manual bottleneck of repetitive video editing by

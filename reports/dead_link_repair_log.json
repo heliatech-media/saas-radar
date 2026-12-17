@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-17T03:59:12.180723",
+  "timestamp": "2026-12-17T12:27:34.451564",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 340,
-    "total_redirects_active": 177,
+    "total_content_files_scanned": 342,
+    "total_redirects_active": 178,
     "new_redirects_healed": 32,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 0,
+    "external_targets_repaired": 1,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -72,11 +72,6 @@
       "source_file": "supabase-vs-firebase.md"
     },
     {
-      "slug": "plainly",
-      "target_url": "https://www.plainly.com",
-      "source_file": "plainly-evolution-guide-2026.md"
-    },
-    {
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
@@ -115,6 +110,11 @@
       "slug": "velocity-global",
       "target_url": "https://hellopebl.com/",
       "source_file": "best-deel-alternatives-2026.md"
+    },
+    {
+      "slug": "bardeen",
+      "target_url": "https://www.bardeen.com",
+      "source_file": "bardeen-evolution-guide-2026.md"
     },
     {
       "slug": "playht",
@@ -173,5 +173,12 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": []
+  "healed_targets": [
+    {
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.sjv.io/heliatech",
+      "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    }
+  ]
 }
