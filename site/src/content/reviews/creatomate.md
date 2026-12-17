@@ -146,7 +146,7 @@ Creatomate is a media rendering platform designed for automating dynamic video g
 ## Pros & Cons
 
 ### Pros
-- Native Zapier and Make integration allows non-developers to automate video creation without writing backend code.
+- Native [Zapier](/reviews/zapier) and [Make](/reviews/make) integration allows non-developers to automate video creation without writing backend code.
 - Flexible browser-based template editor with support for dynamic tags, animations, and responsive layout scaling.
 - Robust REST API and Node.js SDK enabling programmatic batch video rendering via simple JSON inputs.
 - Integrated AI text-to-speech and automatic transcription support for rapid short-form subtitle generation.

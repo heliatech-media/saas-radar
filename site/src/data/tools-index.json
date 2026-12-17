@@ -947,6 +947,16 @@
     "commission_rate": "N/A (No active public affiliate program)"
   },
   {
+    "name": "Plainly",
+    "slug": "plainly",
+    "tagline": "Automate your video production workflow with dynamic templates and API-driven rendering.",
+    "category": "Video Automation",
+    "rating": 4.6,
+    "starting_price": "$299/mo",
+    "best_for": "Marketing teams, SaaS companies, and agencies producing high volumes of personalized or data-driven video content.",
+    "affiliate_url": "https://plainlyvideos.com/"
+  },
+  {
     "name": "Podcastle",
     "slug": "podcastle",
     "tagline": "AI-powered creation suite for studio-quality podcasting, recording, and editing.",
@@ -1019,7 +1029,8 @@
     "rating": 4.7,
     "starting_price": "$38/mo",
     "best_for": "Web designers, agencies, and freelance developers looking to slash project discovery and wireframing timelines.",
-    "affiliate_url": "https://www.relume.io"
+    "affiliate_url": "https://www.relume.io/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Replicate",

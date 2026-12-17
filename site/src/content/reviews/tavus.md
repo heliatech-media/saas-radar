@@ -134,7 +134,7 @@ Tavus is an enterprise-grade AI video generation platform that enables revenue, 
 ### Pros
 - Phoenix neural engine offers photorealistic lip-syncing and facial expression alignment
 - Real-Time Conversational Video API allows interactive 1-on-1 human-like avatar dialogue
-- Native integration with HubSpot, Salesforce, and Zapier for automated workflow triggers
+- Native integration with HubSpot, Salesforce, and [Zapier](/reviews/zapier) for automated workflow triggers
 - Dynamic background and variable replacement without re-recording source footage
 - Robust security protocols including SOC 2 Type II compliance and content moderation controls
 
@@ -163,4 +163,4 @@ Initial setup requires recording a 2 to 5-minute baseline video following strict
 
 ### How does Tavus compare to HeyGen and Synthesia?
 
-Synthesia focuses primarily on internal corporate training with stock avatars, whereas HeyGen offers general avatar creation. Tavus specializes in deep personalized video outreach at scale and low-latency interactive conversational video APIs using custom replica models.
+Synthesia focuses primarily on internal corporate training with stock avatars, whereas [HeyGen](/reviews/heygen) offers general avatar creation. Tavus specializes in deep personalized video outreach at scale and low-latency interactive conversational video APIs using custom replica models.

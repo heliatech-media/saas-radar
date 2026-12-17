@@ -5,7 +5,7 @@ tagline: The AI-powered site builder for rapid sitemap and wireframe development
 category: DevTools
 rating: 4.7
 website_url: https://www.relume.io
-affiliate_url: https://www.relume.io
+affiliate_url: "https://www.relume.io/?via=heliatech"
 summary: Relume is a specialized design-to-development platform that accelerates the
   web design process by generating AI-driven sitemaps and wireframes. It bridges the
   gap between initial project strategy and high-fidelity design in tools like Figma

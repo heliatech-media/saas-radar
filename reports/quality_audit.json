@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16 23:46:40",
-  "total_articles_scanned": 338,
+  "timestamp": "2026-12-17 03:59:18",
+  "total_articles_scanned": 340,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 22,
@@ -11,20 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "tavus-evolution-guide-2026",
-      "file": "tavus-evolution-guide-2026.md",
-      "authenticity_score": 60,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 2,
-      "cliches_found": [
-        "unprecedented"
-      ],
-      "invalid_go_links": [
-        "tavus"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

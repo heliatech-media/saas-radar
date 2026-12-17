@@ -237,7 +237,8 @@ AFFILIATE_MAP = {
     "firecrawl": "https://www.firecrawl.dev/?via=heliatech",
     "argil": "https://www.argil.ai?via=heliatech",
     "creatomate": "https://creatomate.com/?via=heliatech",
-    "apify": "https://apify.com/?fpr=heliatech"
+    "apify": "https://apify.com/?fpr=heliatech",
+    "relume": "https://www.relume.io/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
