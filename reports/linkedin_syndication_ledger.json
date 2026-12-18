@@ -986,7 +986,14 @@
       "title": "Resend Review (2026): Developer Speed & Cost",
       "tool_slug": "resend",
       "canonical_url": "https://heliatech.online/blog/resend-evolution-guide-2026"
+    },
+    "resend-vs-brevo": {
+      "published_at": "2026-12-18T16:09:20.529959",
+      "share_urn": "urn:li:share:7539723485321809920",
+      "title": "Resend vs Brevo (2026): Which One Wins?",
+      "tool_slug": "resend",
+      "canonical_url": "https://heliatech.online/blog/resend-vs-brevo"
     }
   },
-  "last_publish": "2026-12-18T09:22:55.263476"
+  "last_publish": "2026-12-18T16:09:20.529970"
 }

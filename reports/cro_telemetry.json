@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-18 09:15:50",
-  "total_pages_audited": 198,
-  "monetized_pages": 193,
-  "total_ctas_tracked": 839,
-  "average_cro_score": "89.0/100",
+  "timestamp": "2026-12-18 16:08:57",
+  "total_pages_audited": 199,
+  "monetized_pages": 194,
+  "total_ctas_tracked": 843,
+  "average_cro_score": "88.9/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",
     "Floating Sticky Affiliate Bar (StickyAffiliateBar.astro)",

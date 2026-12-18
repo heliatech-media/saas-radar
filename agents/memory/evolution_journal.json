@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-18T09:22:54.778508",
+  "last_cycle_timestamp": "2026-12-18T15:59:38.257990",
   "total_heuristics_stored": 95,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,13 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-28T01:01:34.919193",
-      "agent": "SocialGrowthAgent",
-      "domain": "social",
-      "score": 78,
-      "critique_summary": "The draft uses superficial emoji bullets (⚡) instead of quantitative data structures, violating HEUR-SOC-04 and HEUR-SOC-06 by failing to provide an A"
-    },
     {
       "timestamp": "2026-11-28T11:11:22.209311",
       "agent": "BlogAgent",
@@ -363,6 +356,13 @@
       "domain": "social",
       "score": 76,
       "critique_summary": "Violates key HELIA B2B heuristics: missing an unpunctuated six-word contrarian hook (HEUR-SOC-08), lacks a production YAML configuration block (HEUR-S"
+    },
+    {
+      "timestamp": "2026-12-18T15:59:38.257980",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 45,
+      "critique_summary": "Violates HEUR-CONT-02 with a generic intro and typo ('S the friction'); violates HEUR-CONT-01 and HEUR-CON-08 by lacking normalized unit-economics tas"
     }
   ]
 }

@@ -1183,6 +1183,16 @@
     "affiliate_url": "https://www.screen.studio/?via=heliatech"
   },
   {
+    "name": "Screenity",
+    "slug": "screenity",
+    "tagline": "The most powerful screen recorder for Chrome with advanced annotation capabilities.",
+    "category": "Screen Recording & Annotation",
+    "rating": 4.7,
+    "starting_price": "Free",
+    "best_for": "Developers, designers, educators, and customer support teams needing quick, visual feedback loops.",
+    "affiliate_url": "https://screenity.io/"
+  },
+  {
     "name": "Semrush",
     "slug": "semrush",
     "tagline": "The all-in-one visibility management platform for digital marketing and SEO professionals.",
