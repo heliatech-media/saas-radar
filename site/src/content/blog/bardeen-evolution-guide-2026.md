@@ -103,7 +103,7 @@ flowchart LR
 
 ## 3. Empirical Feature & Limits Benchmark
 
-| Architectural Benchmark | Bardeen Agent Engine | Zapier Enterprise | Make.com Pro | Custom Playwright Script |
+| Architectural Benchmark | Bardeen Agent Engine | [Zapier](/reviews/zapier) Enterprise | [Make](/reviews/make).com Pro | Custom Playwright Script |
 | :--- | :--- | :--- | :--- | :--- |
 | **Execution Environment** | Client Browser (V8 Engine) | Centralized AWS Cloud | Centralized Cloud | Serverless Containers |
 | **Session Auth Handling** | Native Browser Session | OAuth / Webhooks Only | OAuth / Webhooks Only | Custom Cookie Ingestion |

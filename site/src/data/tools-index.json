@@ -1158,7 +1158,8 @@
     "rating": 4.4,
     "starting_price": "$9/mo",
     "best_for": "Product managers, remote sales reps, customer support teams, and agencies needing fast video documentation and automated transcript summaries.",
-    "affiliate_url": "https://screenapp.io"
+    "affiliate_url": "https://screenapp.io?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "ScreenClip",
@@ -1489,6 +1490,16 @@
     "best_for": "Growth-stage startups, modern remote agencies, and tech-forward teams looking to optimize operations.",
     "affiliate_url": "https://www.voiceflow.com",
     "commission_rate": "20% recurring for up to 12 months"
+  },
+  {
+    "name": "Voicenotes",
+    "slug": "voicenotes",
+    "tagline": "AI-native voice recording and transcription tool that converts spontaneous spoken thoughts into structured, searchable knowledge.",
+    "category": "Audio & Voice AI",
+    "rating": 4.6,
+    "starting_price": "$10/mo",
+    "best_for": "Executives, content creators, researchers, founders, and professionals who express ideas faster by speaking than typing.",
+    "affiliate_url": "https://voicenotes.com"
   },
   {
     "name": "WATI",

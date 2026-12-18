@@ -6,7 +6,7 @@ tagline: AI-powered cloud screen recording, automated transcription, and video k
 category: AI Video
 rating: 4.4
 website_url: https://screenapp.io
-affiliate_url: https://screenapp.io
+affiliate_url: "https://screenapp.io?via=heliatech"
 summary: ScreenApp is a browser-native screen recorder that combines video capture
   with automated AI transcription, meeting summaries, and semantic search. Designed
   to convert raw video recordings into actionable knowledge, it allows teams to document

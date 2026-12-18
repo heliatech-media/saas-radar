@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-18 00:04:28 UTC",
+  "last_updated": "2026-12-18 09:15:50 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 147,
-    "total_published_investigations": 344,
-    "reviews_audited": 147,
-    "masterclasses_and_duels": 197,
+    "total_monetized_tools": 148,
+    "total_published_investigations": 346,
+    "reviews_audited": 148,
+    "masterclasses_and_duels": 198,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$51,450 USD",
+    "projected_monthly_mrr": "$51,800 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -339,7 +339,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://www.hubspot.com",
+      "destination": "https://hubspot.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -618,6 +618,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "screenapp",
+      "destination": "https://screenapp.io?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "screenclip",
       "destination": "https://screenclip.com/?via=heliatech",
       "type": "Commission Partner"
@@ -810,39 +815,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-11 22:43:50",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Taskade: The Genesis of Autonomous AI Workspaces and the Blueprint for Enterprise Velocity",
+      "timestamp": "2026-12-12 13:03:13",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Chatbase: The Genesis of Autonomous AI Support Agents and the 15-Minute Deployment Masterclass",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Taskade: The Genesis of Autonomous AI Workspaces and the Blueprint for Enterprise Velocity\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/taskade-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/taskade-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Chatbase: The Genesis of Autonomous AI Support Agents and the 15-Minute Deployment Masterclass\n• **Catégorie :** AI Chatbots & Customer Support\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/chatbase-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/chatbase-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-11 22:42:05",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Taskade",
+      "timestamp": "2026-12-12 13:01:11",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Chatbase",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Taskade\n• **Catégorie :** Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Agencies, remote teams, and agile product teams seeking integrated AI automation within project workflows.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/taskade/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Chatbase\n• **Catégorie :** AI Chatbots & Customer Support\n• **Note globale :** 4.4/10\n• **Cible idéale :** SaaS startups, e-commerce stores, digital agencies, and solo founders looking to automate customer inquiries without writing complex RAG code.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/chatbase/"
     },
     {
-      "timestamp": "2026-12-11 05:02:18",
-      "title": "Cycle Autonome #Relume",
+      "timestamp": "2026-12-11 22:45:57",
+      "title": "Cycle Autonome #Taskade",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Relume) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Taskade) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-11 05:01:44",
+      "timestamp": "2026-12-11 22:44:17",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-11 05:01:16",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Relume: The AI Architect Redefining Web Development Velocity",
+      "timestamp": "2026-12-11 22:43:50",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Taskade: The Genesis of Autonomous AI Workspaces and the Blueprint for Enterprise Velocity",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Relume: The AI Architect Redefining Web Development Velocity\n• **Catégorie :** DevTools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/relume-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/relume-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Taskade: The Genesis of Autonomous AI Workspaces and the Blueprint for Enterprise Velocity\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/taskade-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/taskade-evolution-guide-2026/"
     }
   ]
 }

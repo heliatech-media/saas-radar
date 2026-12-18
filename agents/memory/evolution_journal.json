@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-17T12:27:19.931016",
+  "last_cycle_timestamp": "2026-12-18T09:22:54.778508",
   "total_heuristics_stored": 95,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-28T00:52:54.008356",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "content",
-      "heuristic_name": "Generative Citation Schema Anchoring",
-      "curriculum_module": "2026 AI-GEO & SearchGPT Citation Architecture: How to structure unsearchable benchmark schemas that force generative engines to cite HeliaTech"
-    },
-    {
-      "timestamp": "2026-11-28T00:59:06.947053",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 58,
-      "critique_summary": "Violates HEUR-CONT-02 with a generic 'knowledge workers' fluff intro; lacks an empirical markdown benchmark table (HEUR-CONT-03) and JSON-LD dataset s"
-    },
     {
       "timestamp": "2026-11-28T01:01:34.919193",
       "agent": "SocialGrowthAgent",
@@ -363,6 +349,20 @@
       "domain": "social",
       "score": 72,
       "critique_summary": "Violates HEUR-SOC-08 by omitting the unpunctuated 6-word contrarian hook, production YAML config, and exact decaying bullet count (30-15-5). Violates "
+    },
+    {
+      "timestamp": "2026-12-18T09:12:38.284727",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 68,
+      "critique_summary": "Violates HEUR-CONT-02 (Cold Opening Fluff with generic prose about QWERTY buffers), HEUR-CONT-03 (Markdown table is qualitative rather than empirical)"
+    },
+    {
+      "timestamp": "2026-12-18T09:22:54.778499",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 76,
+      "critique_summary": "Violates key HELIA B2B heuristics: missing an unpunctuated six-word contrarian hook (HEUR-SOC-08), lacks a production YAML configuration block (HEUR-S"
     }
   ]
 }

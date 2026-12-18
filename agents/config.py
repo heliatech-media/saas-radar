@@ -240,7 +240,8 @@ AFFILIATE_MAP = {
     "apify": "https://apify.com/?fpr=heliatech",
     "relume": "https://www.relume.io/?via=heliatech",
     "plainly": "https://plainlyvideos.com/?via=heliatech",
-    "bardeen": "https://www.bardeen.ai/?fpr=heliatech"
+    "bardeen": "https://www.bardeen.ai/?fpr=heliatech",
+    "screenapp": "https://screenapp.io?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

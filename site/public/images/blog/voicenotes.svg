@@ -1,0 +1,352 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Color Gradients -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#050914" />
+    </linearGradient>
+
+    <linearGradient id="accent-cyan-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="accent-violet-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="text-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+
+    <linearGradient id="hero-title-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="glass-panel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="glass-panel-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5" />
+    </linearGradient>
+
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="30%" stop-color="#06b6d4" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#d946ef" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Radial Lighting -->
+    <radialGradient id="orb-glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-glow-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.4" />
+      <stop offset="60%" stop-color="#d946ef" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="core-brain-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="40%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="80%" stop-color="#d946ef" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow-heavy" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Patterns -->
+    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.5" />
+      <circle cx="40" cy="0" r="1" fill="#38bdf8" fill-opacity="0.3" />
+    </pattern>
+
+    <pattern id="dots-dense" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.3" />
+    </pattern>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="630" fill="url(#bg-gradient)" />
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="880" cy="315" r="380" fill="url(#orb-glow-violet)" />
+  <circle cx="750" cy="280" r="280" fill="url(#orb-glow-cyan)" />
+  <circle cx="250" cy="450" r="300" fill="url(#orb-glow-cyan)" opacity="0.5" />
+
+  <!-- Grid Overlay with Masking -->
+  <rect width="1200" height="630" fill="url(#cyber-grid)" opacity="0.8" />
+  
+  <!-- Perspective Floor Grid (3D feel) -->
+  <g opacity="0.3" transform="translate(600, 315)">
+    <path d="M -800 315 L 800 315" stroke="#38bdf8" stroke-width="1" />
+    <path d="M -600 315 L -1000 630" stroke="#06b6d4" stroke-width="1" />
+    <path d="M -300 315 L -500 630" stroke="#06b6d4" stroke-width="1" />
+    <path d="M 0 315 L 0 630" stroke="#06b6d4" stroke-width="1" />
+    <path d="M 300 315 L 500 630" stroke="#06b6d4" stroke-width="1" />
+    <path d="M 600 315 L 1000 630" stroke="#06b6d4" stroke-width="1" />
+  </g>
+
+  <!-- ==================== LEFT COLUMN: TYPOGRAPHY & DOSSIER METADATA ==================== -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 56)">
+    <rect width="320" height="30" rx="15" fill="#0f172a" fill-opacity="0.8" stroke="url(#accent-cyan-sky)" stroke-width="1.5" />
+    <circle cx="18" cy="15" r="4" fill="#38bdf8" filter="url(#glow-soft)" />
+    <circle cx="18" cy="15" r="2" fill="#ffffff" />
+    <text x="32" y="19" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Title & Subtitles -->
+  <g transform="translate(80, 135)">
+    <!-- Category Subtitle -->
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#d946ef" letter-spacing="3" filter="url(#glow-soft)">AUDIO &amp; VOICE AI // FLAGSHIP INVESTIGATION</text>
+    
+    <!-- Title: VOICENOTES -->
+    <text x="0" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" fill="url(#hero-title-grad)" letter-spacing="-1">VOICENOTES</text>
+    
+    <!-- Blueprint / Article Focus Tagline -->
+    <text x="0" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="300" fill="#e2e8f0" letter-spacing="0.5">
+      The Genesis of the AI Voice Brain
+    </text>
+    <text x="0" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      Hands-on Blueprint for Enterprise Thought Velocity in 2026
+    </text>
+  </g>
+
+  <!-- Tech Spec Key-Value Badges (Left Column Base) -->
+  <g transform="translate(80, 310)">
+    <!-- Card 1: Latency -->
+    <g transform="translate(0, 0)">
+      <rect width="180" height="54" rx="8" fill="url(#glass-panel-bg)" stroke="url(#glass-panel-border)" stroke-width="1" />
+      <text x="16" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">THOUGHT LATENCY</text>
+      <text x="16" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#38bdf8">&lt; 120ms REALTIME</text>
+    </g>
+
+    <!-- Card 2: Neural Core -->
+    <g transform="translate(195, 0)">
+      <rect width="180" height="54" rx="8" fill="url(#glass-panel-bg)" stroke="url(#glass-panel-border)" stroke-width="1" />
+      <text x="16" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">VECTOR MATRIX</text>
+      <text x="16" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#d946ef">SYNAPSE v4.8</text>
+    </g>
+
+    <!-- Card 3: Context Window -->
+    <g transform="translate(0, 66)">
+      <rect width="180" height="54" rx="8" fill="url(#glass-panel-bg)" stroke="url(#glass-panel-border)" stroke-width="1" />
+      <text x="16" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">CONTEXT RECALL</text>
+      <text x="16" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#8b5cf6">INFINITE EPISODIC</text>
+    </g>
+
+    <!-- Card 4: Security -->
+    <g transform="translate(195, 66)">
+      <rect width="180" height="54" rx="8" fill="url(#glass-panel-bg)" stroke="url(#glass-panel-border)" stroke-width="1" />
+      <text x="16" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">ENTERPRISE GRADE</text>
+      <text x="16" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#06b6d4">ZERO-RETENTION</text>
+    </g>
+  </g>
+
+  <!-- Decorative Blueprint Micro-lines (Bottom Left) -->
+  <g transform="translate(80, 515)" opacity="0.7">
+    <line x1="0" y1="0" x2="375" y2="0" stroke="#334155" stroke-width="1" />
+    <text x="0" y="20" font-family="monospace" font-size="10" fill="#475569">SYS.REF: 994-VN-2026 // ARCHITECTURE VERIFIED</text>
+    <text x="0" y="35" font-family="monospace" font-size="10" fill="#475569">AUTH: HELIA TECH RESEARCH LABS</text>
+    <circle cx="370" cy="22" r="3" fill="#06b6d4" />
+  </g>
+
+
+  <!-- ==================== RIGHT COLUMN: 3D AI VOICE BRAIN & WAVEFORM HERO ==================== -->
+
+  <!-- Hero Container Center: (850, 315) -->
+  <g transform="translate(850, 315)">
+
+    <!-- Core Brain Glow Backdrop -->
+    <circle cx="0" cy="0" r="220" fill="url(#core-brain-glow)" />
+
+    <!-- 3D Orbiting Ring Systems (Isometric Rotated Outer Rings) -->
+    <g transform="rotate(-20)">
+      <!-- Ring 1 -->
+      <ellipse cx="0" cy="0" rx="240" ry="80" fill="none" stroke="url(#accent-cyan-sky)" stroke-width="1.5" stroke-dasharray="12 8 4 8" opacity="0.6" filter="url(#glow-soft)" />
+      <!-- Ring 2 -->
+      <ellipse cx="0" cy="0" rx="200" ry="65" fill="none" stroke="url(#accent-violet-fuchsia)" stroke-width="2" stroke-dasharray="40 10 90 15" opacity="0.8" />
+      <!-- Ring 3 (Inner Orbit) -->
+      <ellipse cx="0" cy="0" rx="150" ry="50" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 4" opacity="0.4" />
+    </g>
+
+    <!-- Equalizer Holographic Bar Envelope (Behind Wave) -->
+    <g transform="translate(-180, -90)" opacity="0.5">
+      <rect x="0" y="40" width="4" height="40" rx="2" fill="#06b6d4" />
+      <rect x="12" y="20" width="4" height="80" rx="2" fill="#06b6d4" />
+      <rect x="24" y="50" width="4" height="20" rx="2" fill="#38bdf8" />
+      <rect x="36" y="10" width="4" height="100" rx="2" fill="#8b5cf6" />
+      <rect x="48" y="30" width="4" height="60" rx="2" fill="#d946ef" />
+      <rect x="60" y="5" width="4" height="110" rx="2" fill="#d946ef" />
+      <rect x="72" y="35" width="4" height="50" rx="2" fill="#8b5cf6" />
+      <rect x="84" y="15" width="4" height="90" rx="2" fill="#38bdf8" />
+    </g>
+    <g transform="translate(100, -60)" opacity="0.5">
+      <rect x="0" y="15" width="4" height="90" rx="2" fill="#38bdf8" />
+      <rect x="12" y="35" width="4" height="50" rx="2" fill="#8b5cf6" />
+      <rect x="24" y="5" width="4" height="110" rx="2" fill="#d946ef" />
+      <rect x="36" y="30" width="4" height="60" rx="2" fill="#d946ef" />
+      <rect x="48" y="10" width="4" height="100" rx="2" fill="#8b5cf6" />
+      <rect x="60" y="50" width="4" height="20" rx="2" fill="#38bdf8" />
+      <rect x="72" y="20" width="4" height="80" rx="2" fill="#06b6d4" />
+    </g>
+
+    <!-- Holographic 3D Audio Energy Wave Ribbons -->
+    <!-- Ribbon 1 (Main Dynamic Wave Cyan-Violet) -->
+    <path d="M -320 20 C -220 -120 -120 140 -20 -30 C 80 -200 180 80 280 -40 C 330 -100 370 -20 400 10" fill="none" stroke="url(#wave-grad-1)" stroke-width="6" filter="url(#glow-heavy)" />
+    <path d="M -320 20 C -220 -120 -120 140 -20 -30 C 80 -200 180 80 280 -40 C 330 -100 370 -20 400 10" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.9" />
+
+    <!-- Ribbon 2 (Secondary Wave Violet-Fuchsia Offset) -->
+    <path d="M -300 -40 C -180 100 -80 -100 30 50 C 140 180 220 -100 340 30" fill="none" stroke="url(#wave-grad-2)" stroke-width="4" filter="url(#glow-soft)" />
+
+    <!-- Ribbon 3 (High Frequency Harmonic Fine Ribbon) -->
+    <path d="M -280 60 C -200 0 -150 70 -90 -20 C -30 -110 40 90 110 -10 C 180 -110 250 60 310 -10" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 3" opacity="0.7" />
+
+    <!-- Neural Voice Brain Lattice Core (Center Node Matrix) -->
+    <g transform="translate(0, 0)">
+      <!-- Central Iso Sphere Nodes -->
+      <!-- Node Connections (Synapses) -->
+      <path d="M 0 -80 L -60 -30 L -50 40 L 0 80 L 60 40 L 50 -30 Z" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.5" />
+      <path d="M 0 -80 L 0 80 M -60 -30 L 60 40 M -50 40 L 50 -30" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.4" />
+      
+      <path d="M -30 -40 L 30 -40 L 40 10 L 0 50 L -40 10 Z" fill="none" stroke="#d946ef" stroke-width="1.5" opacity="0.7" />
+
+      <!-- Glowing Synapse Junction Dots -->
+      <circle cx="0" cy="-80" r="5" fill="#38bdf8" filter="url(#glow-soft)" />
+      <circle cx="-60" cy="-30" r="4" fill="#06b6d4" />
+      <circle cx="60" cy="-30" r="6" fill="#d946ef" filter="url(#glow-soft)" />
+      <circle cx="-50" cy="40" r="5" fill="#8b5cf6" />
+      <circle cx="50" cy="40" r="4" fill="#38bdf8" />
+      <circle cx="0" cy="80" r="6" fill="#06b6d4" filter="url(#glow-soft)" />
+
+      <circle cx="0" cy="0" r="12" fill="#ffffff" filter="url(#glow-heavy)" />
+      <circle cx="0" cy="0" r="6" fill="#38bdf8" />
+
+      <!-- Inner Floating Sparkles / Synapse Pulses -->
+      <circle cx="-110" cy="-60" r="3" fill="#38bdf8" filter="url(#glow-soft)" />
+      <circle cx="130" cy="50" r="3.5" fill="#d946ef" filter="url(#glow-soft)" />
+      <circle cx="-90" cy="90" r="2.5" fill="#06b6d4" />
+      <circle cx="100" cy="-100" r="4" fill="#8b5cf6" filter="url(#glow-soft)" />
+    </g>
+
+    <!-- Floating Glass UI Overlay 1: Live Voice Ingestion & Transcript (Top Right) -->
+    <g transform="translate(80, -210)">
+      <!-- Panel Backdrop -->
+      <rect width="210" height="95" rx="10" fill="url(#glass-panel-bg)" stroke="url(#glass-panel-border)" stroke-width="1.5" filter="url(#glow-soft)" />
+      
+      <!-- Panel Header -->
+      <circle cx="16" cy="18" r="4" fill="#ef4444" />
+      <circle cx="28" cy="18" r="4" fill="#f59e0b" />
+      <circle cx="40" cy="18" r="4" fill="#10b981" />
+      <text x="56" y="22" font-family="monospace" font-size="9" fill="#94a3b8" letter-spacing="1">VOICE_INPUT // LIVE</text>
+      <line x1="12" y1="32" x2="198" y2="32" stroke="#334155" stroke-width="1" />
+
+      <!-- Live Mini Waveform inside UI -->
+      <path d="M 16 52 Q 26 35 36 52 T 56 52 T 76 52 T 96 52" fill="none" stroke="#38bdf8" stroke-width="2" />
+      <path d="M 96 52 Q 106 68 116 52 T 136 52 T 156 52 T 176 52" fill="none" stroke="#d946ef" stroke-width="2" />
+
+      <!-- Streaming Transcript Simulation -->
+      <text x="16" y="72" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#e2e8f0" font-weight="500">"Synthesize executive action...</text>
+      <text x="16" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#06b6d4" font-weight="700">➔ Structuring neural map [99.4%]"</text>
+    </g>
+
+    <!-- Floating Glass UI Overlay 2: Vector Embedding & Thought Graph (Bottom Left) -->
+    <g transform="translate(-270, 110)">
+      <!-- Panel Backdrop -->
+      <rect width="230" height="110" rx="10" fill="url(#glass-panel-bg)" stroke="url(#glass-panel-border)" stroke-width="1.5" />
+      
+      <!-- Panel Header -->
+      <text x="16" y="22" font-family="monospace" font-size="9" fill="#38bdf8" letter-spacing="1">NEURAL VECTOR EMBEDDING</text>
+      <line x1="12" y1="30" x2="218" y2="30" stroke="#334155" stroke-width="1" />
+
+      <!-- Vector Code / Nodes graphic -->
+      <text x="16" y="48" font-family="monospace" font-size="10" fill="#8b5cf6">[0.894, -0.124, 0.551, 0.992]</text>
+      <text x="16" y="63" font-family="monospace" font-size="10" fill="#64748b">CTX ➔ Enterprise_Strategy_2026</text>
+      
+      <!-- Progress Indicator -->
+      <rect x="16" y="78" width="140" height="6" rx="3" fill="#1e293b" />
+      <rect x="16" y="78" width="110" height="6" rx="3" fill="url(#accent-cyan-sky)" />
+      <text x="164" y="84" font-family="monospace" font-size="9" fill="#38bdf8">82% LATENT</text>
+
+      <!-- Status Tag -->
+      <rect x="16" y="92" width="70" height="12" rx="3" fill="#06b6d4" fill-opacity="0.2" />
+      <text x="21" y="101" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#06b6d4">AUTO-INDEXED</text>
+    </g>
+
+    <!-- Connection Laser Rays from Core to UI Panels -->
+    <line x1="0" y1="0" x2="140" y2="-120" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 3" opacity="0.6" />
+    <circle cx="140" cy="-120" r="3" fill="#38bdf8" />
+
+    <line x1="0" y1="0" x2="-140" y2="120" stroke="#d946ef" stroke-width="1" stroke-dasharray="3 3" opacity="0.6" />
+    <circle cx="-140" cy="120" r="3" fill="#d946ef" />
+
+  </g>
+
+  <!-- ==================== HUD ACCENTS & DESIGNER FINISHING TOUCHES ==================== -->
+  
+  <!-- Outer Frame Subtle Highlight Corner Borders -->
+  <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.6">
+    <!-- Top Left -->
+    <path d="M 30 50 L 30 30 L 50 30" />
+    <!-- Top Right -->
+    <path d="M 1150 30 L 1170 30 L 1170 50" />
+    <!-- Bottom Left -->
+    <path d="M 30 580 L 30 600 L 50 600" />
+    <!-- Bottom Right -->
+    <path d="M 1170 580 L 1170 600 L 1150 600" />
+  </g>
+
+  <!-- Top Right Brand Stamp -->
+  <g transform="translate(1020, 45)" opacity="0.8">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff" letter-spacing="2">HELIA TECH</text>
+    <text x="0" y="14" font-family="monospace" font-size="9" fill="#38bdf8" letter-spacing="1">heliatech.online</text>
+  </g>
+
+  <!-- Subtle Floating Data Stream Crosshairs -->
+  <g stroke="#64748b" stroke-width="0.5" opacity="0.4">
+    <line x1="600" y1="40" x2="600" y2="60" />
+    <line x1="590" y1="50" x2="610" y2="50" />
+    
+    <line x1="1100" y1="300" x2="1100" y2="320" />
+    <line x1="1090" y1="310" x2="1110" y2="310" />
+  </g>
+
+</svg>

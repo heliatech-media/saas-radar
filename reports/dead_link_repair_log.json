@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-18T00:04:47.420587",
+  "timestamp": "2026-12-18T09:16:05.983220",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 344,
-    "total_redirects_active": 178,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 346,
+    "total_redirects_active": 180,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 0,
+    "external_targets_repaired": 1,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -45,6 +45,11 @@
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
+    },
+    {
+      "slug": "voicenotes",
+      "target_url": "https://www.voicenotes.com",
+      "source_file": "voicenotes-evolution-guide-2026.md"
     },
     {
       "slug": "firebase",
@@ -168,5 +173,12 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": []
+  "healed_targets": [
+    {
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.sjv.io/heliatech",
+      "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    }
+  ]
 }
