@@ -1151,6 +1151,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "ScreenApp",
+    "slug": "screenapp",
+    "tagline": "AI-powered cloud screen recording, automated transcription, and video knowledge base.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$9/mo",
+    "best_for": "Product managers, remote sales reps, customer support teams, and agencies needing fast video documentation and automated transcript summaries.",
+    "affiliate_url": "https://screenapp.io"
+  },
+  {
     "name": "ScreenClip",
     "slug": "screenclip",
     "tagline": "The fastest way to capture, annotate, and share screen recordings and screenshots for professional teams.",

@@ -124,7 +124,7 @@ Bardeen is an AI-first browser extension designed to automate web scraping, data
 
 - **Magic AI Builder for natural language automation generation**
 - **Deep Web Scraping Engine with pagination and scroll handling**
-- **One-click sync to Notion, Airtable, Google Sheets, and CRM tools**
+- **One-click sync to Notion, [Airtable](/reviews/airtable), Google Sheets, and CRM tools**
 - **Right-click context menu triggers for quick background playbooks**
 - **Scheduled and web-event triggered automation workflows**
 

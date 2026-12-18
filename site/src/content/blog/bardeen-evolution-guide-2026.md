@@ -84,8 +84,8 @@ Evaluating automation engines requires normalizing execution costs across standa
 | Automation Platform | Small Workload (1KB / 100 Tok) | Medium Workload (32KB / 1k Tok) | Large Workload (128KB / 4k Tok) | Base Commitment / Fixed Monthly | Execution Boundary |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Bardeen (Pro / Enterprise)** | **$0.12** / 1k tasks | **$1.45** / 1k tasks | **$5.80** / 1k tasks | $10–$15 / user / mo (Flat Credit Bucket) | Local V8 / Chrome Extension |
-| **Zapier (Company Tier)** | $2.50 / 1k tasks | $12.80 / 1k tasks | $48.00 / 1k tasks | $299 / mo minimum | Server Cloud Microservice |
-| **Make.com (Pro Tier)** | $0.40 / 1k tasks | $3.20 / 1k tasks | $14.50 / 1k tasks | $9 / mo minimum | Server Cloud Microservice |
+| **[Zapier](/reviews/zapier) (Company Tier)** | $2.50 / 1k tasks | $12.80 / 1k tasks | $48.00 / 1k tasks | $299 / mo minimum | Server Cloud Microservice |
+| **[Make](/reviews/make).com (Pro Tier)** | $0.40 / 1k tasks | $3.20 / 1k tasks | $14.50 / 1k tasks | $9 / mo minimum | Server Cloud Microservice |
 | **Custom Playwright / AWS Lambda** | $0.08 / 1k tasks | $0.90 / 1k tasks | $3.80 / 1k tasks | Infrastructure maintenance overhead | Cloud Serverless Containers |
 
 <figcaption>Data source: HeliaTech Engineering Benchmark Lab. Normalized unit economics derived from standard API token rates and vendor pricing schedules mapped to canonical URIs at <a href="https://heliatech.online/reviews/bardeen">heliatech.online/reviews/bardeen</a>.</figcaption>
