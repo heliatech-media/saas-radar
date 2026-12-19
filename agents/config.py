@@ -241,7 +241,8 @@ AFFILIATE_MAP = {
     "relume": "https://www.relume.io/?via=heliatech",
     "plainly": "https://plainlyvideos.com/?via=heliatech",
     "bardeen": "https://www.bardeen.ai/?fpr=heliatech",
-    "screenapp": "https://screenapp.io?via=heliatech"
+    "screenapp": "https://screenapp.io?via=heliatech",
+    "relay-app": "https://relay.app/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

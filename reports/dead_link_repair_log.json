@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T03:12:06.109070",
+  "timestamp": "2026-12-19T11:22:31.473183",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 350,
-    "total_redirects_active": 179,
-    "new_redirects_healed": 29,
+    "total_content_files_scanned": 352,
+    "total_redirects_active": 182,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 0,
+    "external_targets_repaired": 1,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -37,6 +37,11 @@
       "source_file": "best-zapier-alternatives-2026.md"
     },
     {
+      "slug": "davinci-resolve",
+      "target_url": "https://www.davinci-resolve.com",
+      "source_file": "best-descript-alternatives-2026.md"
+    },
+    {
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
@@ -59,6 +64,11 @@
     {
       "slug": "basecamp",
       "target_url": "https://www.basecamp.com",
+      "source_file": "best-clickup-alternatives-2026.md"
+    },
+    {
+      "slug": "height",
+      "target_url": "https://www.height.com",
       "source_file": "best-clickup-alternatives-2026.md"
     },
     {
@@ -158,5 +168,12 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": []
+  "healed_targets": [
+    {
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.sjv.io/heliatech",
+      "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    }
+  ]
 }

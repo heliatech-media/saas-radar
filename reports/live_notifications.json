@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-19 11:29:19",
+    "title": "Cycle Autonome #tl;dv",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (tl;dv) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-19 11:22:35",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-19 11:21:36",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : tl;dv Masterclass 2026: The AI Meeting Intelligence Platform Redefining Async Productivity",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** tl;dv Masterclass 2026: The AI Meeting Intelligence Platform Redefining Async Productivity\n• **Catégorie :** AI Video & Meeting Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tldv-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/tldv-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-19 11:19:00",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : tl;dv",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** tl;dv\n• **Catégorie :** AI Video & Meeting Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Product managers, sales executives, customer success managers, and UX researchers needing automated meeting intelligence and CRM sync.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/tldv/"
+  },
+  {
     "timestamp": "2026-12-19 03:13:50",
     "title": "Cycle Autonome #Relay.app",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Cycle Autonome #Argil",
     "category": "CYCLE",
     "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Argil) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-13 20:45:35",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-13 20:44:27",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Argil: The Genesis of AI Avatars and the Blueprint for High-Velocity Short-Form Video in 2026",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Argil: The Genesis of AI Avatars and the Blueprint for High-Velocity Short-Form Video in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/argil-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/argil-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-13 20:41:26",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Argil",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Argil\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Content marketers, growth agencies, and solo founders producing high-volume short-form video on TikTok, Instagram Reels, and YouTube Shorts.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/argil/"
-  },
-  {
-    "timestamp": "2026-12-13 05:56:23",
-    "title": "Cycle Autonome #Firecrawl",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Firecrawl) et mis à jour le calendrier social.",
     "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

@@ -576,7 +576,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring (up to 1 year)"
+    "commission_rate": "30% recurring for up to 1 year"
   },
   {
     "name": "Hypefury",
@@ -1041,7 +1041,8 @@
     "rating": 4.6,
     "starting_price": "$50/mo",
     "best_for": "Operations managers, sales teams, and agencies managing complex, multi-step B2B workflows that require human oversight.",
-    "affiliate_url": "https://relay.app"
+    "affiliate_url": "https://relay.app/?via=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Relume",
@@ -1586,6 +1587,16 @@
     "best_for": "Growth-stage startups, modern remote agencies, and tech-forward teams looking to optimize operations.",
     "affiliate_url": "https://n8n.io/?via=heliatech",
     "commission_rate": "20% recurring for up to 12 months"
+  },
+  {
+    "name": "tl;dv",
+    "slug": "tldv",
+    "tagline": "AI-powered meeting recorder and intelligence platform for Zoom, Google Meet, and Microsoft Teams.",
+    "category": "AI Video & Meeting Automation",
+    "rating": 4.7,
+    "starting_price": "$18/user/mo",
+    "best_for": "Product managers, sales executives, customer success managers, and UX researchers needing automated meeting intelligence and CRM sync.",
+    "affiliate_url": "https://tldv.io"
   },
   {
     "name": "v0",

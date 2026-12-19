@@ -1,18 +1,10 @@
 {
-  "timestamp": "2026-12-19 03:12:10",
-  "total_links_audited": 179,
-  "healthy_links": 177,
-  "broken_links_count": 2,
-  "health_rate": "98.9%",
+  "timestamp": "2026-12-19 11:22:35",
+  "total_links_audited": 182,
+  "healthy_links": 181,
+  "broken_links_count": 1,
+  "health_rate": "99.5%",
   "broken_links": [
-    {
-      "slug": "kaspr",
-      "target_url": "https://www.kaspr.com",
-      "final_url": "FAILED",
-      "status_code": 0,
-      "healthy": false,
-      "error": "HTTPSConnectionPool(host='www.kaspr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
-    },
     {
       "slug": "toplyne",
       "target_url": "https://www.toplyne.io/",
@@ -296,6 +288,13 @@
       "healthy": true
     },
     {
+      "slug": "davinci-resolve",
+      "target_url": "https://www.davinci-resolve.com",
+      "final_url": "https://www.davinci-resolve.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "deepbrain-ai",
       "target_url": "https://www.deepbrain.io/?via=heliatech",
       "final_url": "https://www.aistudios.com:443/?via=heliatech",
@@ -333,7 +332,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=I164uICB9eFWGK&gsxid=I164uICB9eFWGK&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=OFIouy8gUJTveO&gsxid=OFIouy8gUJTveO&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -429,6 +428,13 @@
       "healthy": true
     },
     {
+      "slug": "height",
+      "target_url": "https://www.height.com",
+      "final_url": "https://www.height.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "heyflow",
       "target_url": "https://heyflow.com/?via=heliatech",
       "final_url": "https://heyflow.com/?via=heliatech",
@@ -508,10 +514,9 @@
     {
       "slug": "kaspr",
       "target_url": "https://www.kaspr.com",
-      "final_url": "FAILED",
-      "status_code": 0,
-      "healthy": false,
-      "error": "HTTPSConnectionPool(host='www.kaspr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "final_url": "https://www.kaspr.com/",
+      "status_code": 200,
+      "healthy": true
     },
     {
       "slug": "kit",
@@ -726,7 +731,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=2oE9LfME8D9DAz&gsxid=2oE9LfME8D9DAz&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=z1IztUCfKDLJ74&gsxid=z1IztUCfKDLJ74&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -775,7 +780,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Ayws84zI8vbB0H&gsxid=Ayws84zI8vbB0H&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=F3tTKWEJbGx8wJ&gsxid=F3tTKWEJbGx8wJ&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -832,6 +837,13 @@
       "slug": "relay",
       "target_url": "https://www.relay.app",
       "final_url": "https://relay.app/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "relay-app",
+      "target_url": "https://relay.app/?via=heliatech",
+      "final_url": "https://relay.app/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },

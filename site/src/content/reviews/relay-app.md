@@ -5,7 +5,7 @@ tagline: The human-in-the-loop automation platform for complex business workflow
 category: Automation
 rating: 4.6
 website_url: https://relay.app
-affiliate_url: https://relay.app
+affiliate_url: "https://relay.app/?via=heliatech"
 summary: Relay.app is a workflow automation platform that distinguishes itself by
   prioritizing human-in-the-loop interactions. Unlike traditional 'set-and-forget'
   automation tools, it allows users to pause workflows for manual approval, data entry,
@@ -126,7 +126,7 @@ Relay.app is a workflow automation platform that distinguishes itself by priorit
 - Built-in collaborative features for team-based workflow management
 
 ### Cons
-- Smaller ecosystem of pre-built integrations compared to Zapier or Make
+- Smaller ecosystem of pre-built integrations compared to [Zapier](/reviews/zapier) or [Make](/reviews/make)
 - Steeper learning curve for users unfamiliar with logic-based workflow design
 - Pricing can scale quickly for high-volume operations
 
