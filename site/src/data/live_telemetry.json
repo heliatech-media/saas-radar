@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-19 11:21:38 UTC",
+  "last_updated": "2026-12-19 16:28:51 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 151,
-    "total_published_investigations": 352,
-    "reviews_audited": 151,
-    "masterclasses_and_duels": 201,
+    "total_monetized_tools": 152,
+    "total_published_investigations": 354,
+    "reviews_audited": 152,
+    "masterclasses_and_duels": 202,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$52,850 USD",
+    "projected_monthly_mrr": "$53,200 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -723,6 +723,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "tldv",
+      "destination": "https://tldv.io",
+      "type": "Catalog Edge Hop"
+    },
+    {
       "slug": "tome",
       "destination": "https://gamma.app/?via=heliatech",
       "type": "Commission Partner"
@@ -830,39 +835,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-14 09:21:58",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Interface Revolution and the Future of AI-Driven Enterprise Velocity",
+      "timestamp": "2026-12-15 09:18:40",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Supademo: The Next-Gen Interactive Demo Engine Disrupting Enterprise Presales in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Interface Revolution and the Future of AI-Driven Enterprise Velocity\n• **Catégorie :** AI Productivity\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Supademo: The Next-Gen Interactive Demo Engine Disrupting Enterprise Presales in 2026\n• **Catégorie :** Interactive Demos & Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/supademo-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/supademo-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-14 09:20:33",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
+      "timestamp": "2026-12-15 09:15:27",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Supademo",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Productivity\n• **Note globale :** 4.7/10\n• **Cible idéale :** Power users, AI-driven agencies, and developers who need a centralized, privacy-focused hub for LLM interactions.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/typing-mind/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Supademo\n• **Catégorie :** Interactive Demos & Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Product marketers, SaaS founders, presales engineers, and customer success managers seeking lightweight interactive demo creation without enterprise overhead.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/supademo/"
     },
     {
-      "timestamp": "2026-12-13 20:48:32",
-      "title": "Cycle Autonome #Argil",
+      "timestamp": "2026-12-14 09:24:46",
+      "title": "Cycle Autonome #TypingMind",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Argil) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-13 20:45:35",
+      "timestamp": "2026-12-14 09:24:01",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-13 20:44:27",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Argil: The Genesis of AI Avatars and the Blueprint for High-Velocity Short-Form Video in 2026",
+      "timestamp": "2026-12-14 09:21:58",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Interface Revolution and the Future of AI-Driven Enterprise Velocity",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Argil: The Genesis of AI Avatars and the Blueprint for High-Velocity Short-Form Video in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/argil-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/argil-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Interface Revolution and the Future of AI-Driven Enterprise Velocity\n• **Catégorie :** AI Productivity\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
     }
   ]
 }

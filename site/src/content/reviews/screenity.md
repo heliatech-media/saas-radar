@@ -5,7 +5,7 @@ tagline: The most powerful screen recorder for Chrome with advanced annotation c
 category: Screen Recording & Annotation
 rating: 4.7
 website_url: https://screenity.io/
-affiliate_url: https://screenity.io/
+affiliate_url: "https://screenity.io/"
 summary: Screenity is an open-source Chrome extension that provides robust screen
   recording, webcam overlay, and real-time annotation tools. It is designed for asynchronous
   communication, bug reporting, and educational content creation without the bloat

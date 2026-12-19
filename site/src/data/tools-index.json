@@ -576,7 +576,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring for up to 1 year"
+    "commission_rate": "30% recurring (up to 1 year)"
   },
   {
     "name": "Hypefury",
@@ -1201,7 +1201,8 @@
     "rating": 4.7,
     "starting_price": "Free",
     "best_for": "Developers, designers, educators, and customer support teams needing quick, visual feedback loops.",
-    "affiliate_url": "https://screenity.io/"
+    "affiliate_url": "https://screenity.io/",
+    "commission_rate": "None (Free & Open Source Software)"
   },
   {
     "name": "Semrush",
@@ -1532,6 +1533,16 @@
     "best_for": "E-commerce brands, growing SMBs, and remote customer support teams scaling their WhatsApp channels.",
     "affiliate_url": "https://www.wati.io/?fp_ref=heliatech",
     "commission_rate": "20% recurring commission for 1 year"
+  },
+  {
+    "name": "Waalaxy",
+    "slug": "waalaxy",
+    "tagline": "Automate LinkedIn prospecting and multichannel cold email outreach without technical friction.",
+    "category": "Automation",
+    "rating": 4.3,
+    "starting_price": "$62/mo",
+    "best_for": "B2B sales reps, solo agencies, founders, and recruiters looking for an accessible, low-code LinkedIn and cold email prospecting platform.",
+    "affiliate_url": "https://www.waalaxy.com"
   },
   {
     "name": "Webflow",

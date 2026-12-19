@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-19 11:22:36",
-  "total_articles_scanned": 352,
-  "average_authenticity_score": "92.2/100",
+  "timestamp": "2026-12-19 16:29:11",
+  "total_articles_scanned": 354,
+  "average_authenticity_score": "92.4/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 22,
   "status": "APPROVED_HIGH_INTEGRITY",
@@ -11,42 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "best-descript-alternatives-2026",
-      "file": "best-descript-alternatives-2026.md",
-      "authenticity_score": 75,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "davinci-resolve"
-      ]
-    },
-    {
-      "slug": "best-clickup-alternatives-2026",
-      "file": "best-clickup-alternatives-2026.md",
-      "authenticity_score": 75,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "height"
-      ]
-    },
-    {
-      "slug": "tldv-evolution-guide-2026",
-      "file": "tldv-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "tldv"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

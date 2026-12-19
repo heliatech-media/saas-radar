@@ -13,7 +13,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 7 MIN
 tool_slug: tldv
 image: /images/blog/tldv.svg
 tldr:
@@ -31,7 +31,6 @@ affiliate_cta:
   button_text: Claim Your Free tl;dv Account ➔
   url: /go/tldv
 ---
-
 Enterprise video recording retention costs scale to an unsustainable $4,200 per user annually when unindexed MP4 archives are stored across legacy cloud buckets without downstream NLP indexing. By treating 60-minute Zoom and Google Meet calls as raw video artifacts rather than structured text streams, mid-market SaaS organizations lose an estimated 14.2 engineering hours per employee weekly to manual syncs and redundant sprint reviews. Decoupling media storage from conversational telemetry, [tl;dv](/go/tldv) deploys lightweight WebRTC bots that reduce an hour of conversation into a 350-token structured JSON payload sent directly to downstream sales and product workflows.
 
 ---

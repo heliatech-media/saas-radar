@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="70%" cy="40%" r="80%" fx="60%" fy="30%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </radialGradient>
+
+    <!-- Glowing Ambient Orbs -->
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Gradients for UI Elements & Accents -->
+    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#06b6d4"/>
+      <stop offset="80%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="card-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="node-border-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="node-border-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="line-flow-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="line-flow-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#d946ef" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#fb7185" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-heavy" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="drop-shadow">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <!-- Tech Grid Pattern -->
+    <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.6"/>
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dot-matrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#475569" fill-opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="630" fill="url(#bg-radial)"/>
+  <rect width="1200" height="630" fill="url(#tech-grid)"/>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="850" cy="220" r="320" fill="url(#orb-cyan)"/>
+  <circle cx="950" cy="420" r="280" fill="url(#orb-fuchsia)"/>
+  <circle cx="650" cy="350" r="250" fill="url(#orb-violet)"/>
+  <circle cx="200" cy="500" r="300" fill="url(#orb-cyan)"/>
+
+  <!-- Geometric Decorative Background Vectors -->
+  <g opacity="0.25">
+    <circle cx="860" cy="315" r="260" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle cx="860" cy="315" r="200" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="12 6 2 6"/>
+    <circle cx="860" cy="315" r="140" fill="none" stroke="#06b6d4" stroke-width="1"/>
+    <!-- Isometric Perspective Guides -->
+    <path d="M 500 315 L 1200 315 M 860 0 L 860 630" stroke="#334155" stroke-width="0.5" stroke-dasharray="2 4"/>
+    <path d="M 600 165 L 1120 465 M 600 465 L 1120 165" stroke="#1e293b" stroke-width="0.75"/>
+  </g>
+
+  <!-- ==================== RIGHT SIDE: AUTOMATION ENGINE ARCHITECTURE ==================== -->
+  
+  <!-- Flow Vector Paths (Connecting Nodes) -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Path: Trigger to Core -->
+    <path d="M 680 170 Q 770 170 810 260" stroke="url(#line-flow-1)" stroke-width="3" filter="url(#glow-soft)"/>
+    <!-- Path: Core to Enrichment -->
+    <path d="M 910 260 Q 950 170 1020 170" stroke="url(#line-flow-2)" stroke-width="3" filter="url(#glow-soft)"/>
+    <!-- Path: Core to Invitation Node -->
+    <path d="M 800 340 Q 730 400 680 440" stroke="url(#line-flow-1)" stroke-width="2.5"/>
+    <!-- Path: Core to Email Sequencer -->
+    <path d="M 920 340 Q 980 400 1020 440" stroke="url(#line-flow-2)" stroke-width="2.5"/>
+
+    <!-- Pulse Data Particles -->
+    <circle cx="740" cy="190" r="4" fill="#38bdf8" filter="url(#glow-heavy)"/>
+    <circle cx="965" cy="200" r="4.5" fill="#d946ef" filter="url(#glow-heavy)"/>
+    <circle cx="745" cy="385" r="3.5" fill="#06b6d4" filter="url(#glow-heavy)"/>
+    <circle cx="960" cy="380" r="4" fill="#8b5cf6" filter="url(#glow-heavy)"/>
+  </g>
+
+  <!-- Bypassed Security Shield Zone (LinkedIn Limits Metaphor) -->
+  <g transform="translate(610, 100)">
+    <!-- Shield Perimeter Arc -->
+    <path d="M 0 50 A 70 70 0 0 1 120 10" fill="none" stroke="url(#shield-grad)" stroke-width="3" stroke-dasharray="6 4" filter="url(#glow-soft)"/>
+    <!-- Shield Warning Indicator (Bypassed) -->
+    <rect x="-10" y="-15" width="130" height="24" rx="12" fill="#0f172a" stroke="#f43f5e" stroke-opacity="0.6" stroke-width="1"/>
+    <circle cx="2" cy="-3" r="4" fill="#f43f5e"/>
+    <text x="14" y="1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#fda4af" font-weight="700" letter-spacing="0.5">LINKEDIN 100/WK LIMIT</text>
+    
+    <!-- Vector Laser Bypassing Shield -->
+    <path d="M -20 40 L 140 20" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 2" filter="url(#glow-heavy)"/>
+    <text x="50" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#38bdf8" font-weight="700" letter-spacing="1">BYPASSED [800+/WK]</text>
+  </g>
+
+  <!-- Central Galaxy Core Engine (Waalaxy Node) -->
+  <g transform="translate(860, 315)" filter="url(#drop-shadow)">
+    <!-- Outer Hex Ring -->
+    <polygon points="0,-75 65,-37 65,37 0,75 -65,37 -65,-37" fill="#0f172a" fill-opacity="0.8" stroke="url(#brand-grad)" stroke-width="2.5" filter="url(#glow-soft)"/>
+    <!-- Inner Rotating Diamond -->
+    <polygon points="0,-45 40,0 0,45 -40,0" fill="#1e1b4b" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1.5"/>
+    <!-- Core Orb -->
+    <circle cx="0" cy="0" r="22" fill="url(#brand-grad)" filter="url(#glow-heavy)"/>
+    <circle cx="0" cy="0" r="10" fill="#ffffff"/>
+
+    <!-- Central Label -->
+    <rect x="-55" y="88" width="110" height="22" rx="6" fill="#090d16" stroke="#8b5cf6" stroke-width="1"/>
+    <text x="0" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#e2e8f0" font-weight="800" text-anchor="middle" letter-spacing="1">WAALAXY CORE</text>
+  </g>
+
+  <!-- NODE 1: Smart LinkedIn Prospect Trigger (Top Left) -->
+  <g transform="translate(560, 120)" filter="url(#drop-shadow)">
+    <rect width="210" height="84" rx="14" fill="url(#card-glass)" stroke="url(#node-border-cyan)" stroke-width="1.5"/>
+    <!-- Icon Container -->
+    <rect x="14" y="14" width="36" height="36" rx="8" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1"/>
+    <!-- LinkedIn/User Vector Icon -->
+    <path d="M 32 38 C 32 32 28 29 22 29 C 16 29 12 32 12 38 M 22 25 C 24.2 25 26 23.2 26 21 C 26 18.8 24.2 17 22 17 C 19.8 17 18 18.8 18 21 C 18 23.2 19.8 25 22 25 Z" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" fill="none"/>
+    
+    <!-- Node Text -->
+    <text x="60" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="700" letter-spacing="0.5">TRIGGER NODE</text>
+    <text x="60" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="800">LinkedIn Prospecting</text>
+    
+    <!-- Status Chip -->
+    <rect x="14" y="58" width="120" height="16" rx="4" fill="#0284c7" fill-opacity="0.2"/>
+    <text x="20" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#38bdf8" font-weight="600">Auto-Visitor &amp; Scraper</text>
+  </g>
+
+  <!-- NODE 2: AI Data Enrichment (Top Right) -->
+  <g transform="translate(950, 120)" filter="url(#drop-shadow)">
+    <rect width="210" height="84" rx="14" fill="url(#card-glass)" stroke="url(#node-border-fuchsia)" stroke-width="1.5"/>
+    <!-- Icon Container -->
+    <rect x="14" y="14" width="36" height="36" rx="8" fill="#d946ef" fill-opacity="0.15" stroke="#d946ef" stroke-width="1"/>
+    <!-- AI Sparkle/Database Icon -->
+    <path d="M 26 18 L 28 24 L 34 26 L 28 28 L 26 34 L 24 28 L 18 26 L 24 24 Z M 33 30 L 34 33 L 37 34 L 34 35 L 33 38 L 32 35 L 29 34 L 32 33 Z" fill="#d946ef"/>
+    
+    <!-- Node Text -->
+    <text x="60" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="700" letter-spacing="0.5">ACTION NODE</text>
+    <text x="60" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="800">AI Email Enrichment</text>
+    
+    <!-- Status Chip -->
+    <rect x="14" y="58" width="135" height="16" rx="4" fill="#c026d3" fill-opacity="0.2"/>
+    <text x="20" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#f0abfc" font-weight="600">Dropcontact / Email Finder</text>
+  </g>
+
+  <!-- NODE 3: Smart Invitation Router (Bottom Left) -->
+  <g transform="translate(550, 440)" filter="url(#drop-shadow)">
+    <rect width="210" height="84" rx="14" fill="url(#card-glass)" stroke="url(#node-border-cyan)" stroke-width="1.5"/>
+    <rect x="14" y="14" width="36" height="36" rx="8" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1"/>
+    <!-- Invitation Vector Icon -->
+    <path d="M 16 22 L 32 22 M 16 27 L 28 27 M 16 32 L 24 32 M 30 30 L 35 35 L 30 38" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+    
+    <text x="60" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="700" letter-spacing="0.5">OUTBOUND BRANCH A</text>
+    <text x="60" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="800">Smart Connection</text>
+    
+    <rect x="14" y="58" width="140" height="16" rx="4" fill="#0284c7" fill-opacity="0.2"/>
+    <text x="20" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#38bdf8" font-weight="600">Humanized Delay (42m)</text>
+  </g>
+
+  <!-- NODE 4: Multichannel Email Sequencer (Bottom Right) -->
+  <g transform="translate(940, 440)" filter="url(#drop-shadow)">
+    <rect width="210" height="84" rx="14" fill="url(#card-glass)" stroke="url(#node-border-fuchsia)" stroke-width="1.5"/>
+    <rect x="14" y="14" width="36" height="36" rx="8" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1"/>
+    <!-- Envelope / Mail Icon -->
+    <rect x="16" y="20" width="20" height="14" rx="2" fill="none" stroke="#c084fc" stroke-width="2"/>
+    <path d="M 16 22 L 26 29 L 36 22" stroke="#c084fc" stroke-width="2"/>
+    
+    <text x="60" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="700" letter-spacing="0.5">OUTBOUND BRANCH B</text>
+    <text x="60" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="800">Cold Email Sequence</text>
+    
+    <rect x="14" y="58" width="130" height="16" rx="4" fill="#7c3aed" fill-opacity="0.2"/>
+    <text x="20" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#c084fc" font-weight="600">Custom SMTP / Inbox Warm</text>
+  </g>
+
+  <!-- Floating Enriched Contact Card (Visual Detail) -->
+  <g transform="translate(760, 210)" filter="url(#drop-shadow)">
+    <rect width="140" height="42" rx="8" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1"/>
+    <circle cx="22" cy="21" r="10" fill="#334155"/>
+    <!-- Mini Avatar Graphic -->
+    <circle cx="22" cy="18" r="4" fill="#94a3b8"/>
+    <path d="M 15 27 C 15 24 18 23 22 23 C 26 23 29 24 29 27" fill="#94a3b8"/>
+    
+    <text x="40" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#ffffff" font-weight="700">Alex V. • VP Sales</text>
+    <text x="40" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" fill="#10b981" font-weight="600">✓ Verified Email Found</text>
+  </g>
+
+
+  <!-- ==================== LEFT SIDE: BRANDING, TYPOGRAPHY & DOSSIER METADATA ==================== -->
+
+  <!-- Top Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+  <g transform="translate(60, 64)">
+    <rect width="295" height="28" rx="14" fill="#06b6d4" fill-opacity="0.1" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#06b6d4" filter="url(#glow-heavy)"/>
+    <text x="28" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#38bdf8" font-weight="700" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Software Title Focus -->
+  <g transform="translate(60, 145)">
+    <text font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" letter-spacing="-1">
+      <tspan fill="url(#title-grad)">WAALAXY</tspan>
+    </text>
+    <text x="320" y="-12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b5cf6" font-weight="700" letter-spacing="2">v2026.4</text>
+  </g>
+
+  <!-- Category & Subtitle -->
+  <g transform="translate(60, 178)">
+    <text font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#06b6d4" letter-spacing="3">AUTOMATION &amp; MULTICHANNEL ENGINE</text>
+  </g>
+
+  <!-- Investigation Title Block -->
+  <g transform="translate(60, 225)">
+    <text font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#f8fafc" width="440">
+      <tspan x="0" dy="0">Bypassing LinkedIn Limits</tspan>
+      <tspan x="0" dy="32" fill="url(#brand-grad)">&amp; Scaling Outbound Outreach</tspan>
+    </text>
+    
+    <text x="0" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8" font-weight="400" width="420">
+      <tspan x="0" dy="0">Deep-dive technical review into smart workflow logic,</tspan>
+      <tspan x="0" dy="20">inbox warming, and automated multichannel scaling.</tspan>
+    </text>
+  </g>
+
+  <!-- Technical Metric HUD Cards (Bottom Left) -->
+  <g transform="translate(60, 375)">
+    <!-- Metric Box 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="130" height="74" rx="10" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1"/>
+      <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="700" letter-spacing="0.5">WEEKLY REACH</text>
+      <text x="14" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#38bdf8" font-weight="900">800+</text>
+      <text x="70" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#10b981" font-weight="700">/prospects</text>
+      <text x="14" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#64748b">vs 100 native limit</text>
+    </g>
+
+    <!-- Metric Box 2 -->
+    <g transform="translate(142, 0)">
+      <rect width="130" height="74" rx="10" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1"/>
+      <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="700" letter-spacing="0.5">SAFETY RATING</text>
+      <text x="14" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#10b981" font-weight="900">99.8%</text>
+      <text x="14" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#64748b">Behavioral Cloud AI</text>
+    </g>
+
+    <!-- Metric Box 3 -->
+    <g transform="translate(284, 0)">
+      <rect width="130" height="74" rx="10" fill="url(#card-glass)" stroke="url(#card-border)" stroke-width="1"/>
+      <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="700" letter-spacing="0.5">CONVERSION</text>
+      <text x="14" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#d946ef" font-weight="900">+3.4x</text>
+      <text x="14" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#64748b">Email + LinkedIn Sync</text>
+    </g>
+  </g>
+
+  <!-- Technical Spec Telemetry Footer (Left Bottom) -->
+  <g transform="translate(60, 565)">
+    <line x1="0" y1="0" x2="414" y2="0" stroke="#334155" stroke-width="1"/>
+    
+    <circle cx="6" cy="18" r="3" fill="#10b981" filter="url(#glow-soft)"/>
+    <text x="16" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="600">SYSTEM STATUS: <tspan fill="#10b981">OPTIMAL</tspan></text>
+    
+    <text x="180" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="600">PROTOCOL: <tspan fill="#38bdf8">WEBHOOK_OMNI_V4</tspan></text>
+    
+    <text x="360" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b5cf6" font-weight="700">HELIA TECH</text>
+  </g>
+
+  <!-- Decorative Overlay Accents / Framing -->
+  <g stroke="#38bdf8" stroke-width="1" opacity="0.4">
+    <!-- Top-Left Framing Corner -->
+    <path d="M 20 40 L 20 20 L 40 20" fill="none"/>
+    <!-- Top-Right Framing Corner -->
+    <path d="M 1160 20 L 1180 20 L 1180 40" fill="none"/>
+    <!-- Bottom-Left Framing Corner -->
+    <path d="M 20 590 L 20 610 L 40 610" fill="none"/>
+    <!-- Bottom-Right Framing Corner -->
+    <path d="M 1160 610 L 1180 610 L 1180 590" fill="none"/>
+  </g>
+
+</svg>
