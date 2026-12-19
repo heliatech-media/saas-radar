@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18 16:09:15",
-  "total_articles_scanned": 348,
+  "timestamp": "2026-12-19 03:12:11",
+  "total_articles_scanned": 350,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 22,
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "screenity-evolution-guide-2026",
-      "file": "screenity-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "screenity"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

@@ -1034,6 +1034,16 @@
     "commission_rate": "20% recurring for up to 12 months"
   },
   {
+    "name": "Relay.app",
+    "slug": "relay-app",
+    "tagline": "The human-in-the-loop automation platform for complex business workflows.",
+    "category": "Automation",
+    "rating": 4.6,
+    "starting_price": "$50/mo",
+    "best_for": "Operations managers, sales teams, and agencies managing complex, multi-step B2B workflows that require human oversight.",
+    "affiliate_url": "https://relay.app"
+  },
+  {
     "name": "Relume",
     "slug": "relume",
     "tagline": "The AI-powered site builder for rapid sitemap and wireframe development.",

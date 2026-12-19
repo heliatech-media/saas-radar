@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-18T16:09:09.282525",
+  "timestamp": "2026-12-19T03:12:06.109070",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 348,
-    "total_redirects_active": 181,
-    "new_redirects_healed": 32,
+    "total_content_files_scanned": 350,
+    "total_redirects_active": 179,
+    "new_redirects_healed": 29,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -37,11 +37,6 @@
       "source_file": "best-zapier-alternatives-2026.md"
     },
     {
-      "slug": "davinci-resolve",
-      "target_url": "https://www.davinci-resolve.com",
-      "source_file": "best-descript-alternatives-2026.md"
-    },
-    {
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
@@ -64,11 +59,6 @@
     {
       "slug": "basecamp",
       "target_url": "https://www.basecamp.com",
-      "source_file": "best-clickup-alternatives-2026.md"
-    },
-    {
-      "slug": "height",
-      "target_url": "https://www.height.com",
       "source_file": "best-clickup-alternatives-2026.md"
     },
     {
@@ -165,20 +155,8 @@
       "slug": "replit-agent",
       "target_url": "https://replit.com/agent",
       "source_file": "replit-agent-vs-cursor-composer-2026.md"
-    },
-    {
-      "slug": "screenity",
-      "target_url": "https://www.screenity.com",
-      "source_file": "screenity-evolution-guide-2026.md"
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "hubspot",
-      "dead_target": "https://hubspot.sjv.io/heliatech",
-      "healed_target": "https://www.hubspot.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

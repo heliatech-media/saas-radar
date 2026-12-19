@@ -11,7 +11,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: screenity
 image: /images/blog/screenity.svg
 tldr:
@@ -29,7 +29,6 @@ affiliate_cta:
   button_text: Claim Your Free Screenity Account ➔
   url: /go/screenity
 ---
-
 ## S the friction of modern digital collaboration is real. Before the current wave of lightweight, browser-native tooling, teams were forced into a binary choice: either pay exorbitant monthly subscriptions for bloated desktop software or settle for limited, watermarked, and laggy extensions that crashed during critical presentations. Enter Screenity.
 
 ### 1. The Genesis & Evolution

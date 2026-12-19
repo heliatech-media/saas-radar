@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-18 16:08:57",
-  "total_pages_audited": 199,
-  "monetized_pages": 194,
-  "total_ctas_tracked": 843,
-  "average_cro_score": "88.9/100",
+  "timestamp": "2026-12-19 03:11:54",
+  "total_pages_audited": 200,
+  "monetized_pages": 195,
+  "total_ctas_tracked": 845,
+  "average_cro_score": "89.0/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",
     "Floating Sticky Affiliate Bar (StickyAffiliateBar.astro)",
@@ -53,6 +53,15 @@
       "type": "blog",
       "word_count": 2051,
       "cta_count": 4,
+      "has_monetized_hop": true,
+      "cro_score": 90,
+      "status": "OPTIMIZED"
+    },
+    {
+      "slug": "relay-app-evolution-guide-2026",
+      "type": "blog",
+      "word_count": 748,
+      "cta_count": 2,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
@@ -134,15 +143,6 @@
       "type": "blog",
       "word_count": 2109,
       "cta_count": 12,
-      "has_monetized_hop": true,
-      "cro_score": 90,
-      "status": "OPTIMIZED"
-    },
-    {
-      "slug": "hypefury-evolution-guide-2026",
-      "type": "blog",
-      "word_count": 1191,
-      "cta_count": 3,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
