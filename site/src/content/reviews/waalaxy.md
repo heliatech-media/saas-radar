@@ -147,7 +147,7 @@ Waalaxy is a sales automation platform engineered to streamline LinkedIn connect
 
 ### Cons
 - Chrome extension dependency can create session disconnects and unexpected execution delays.
-- Lacks advanced native CRM functionality, requiring third-party webhooks or Zapier for multi-stage pipeline management.
+- Lacks advanced native CRM functionality, requiring third-party webhooks or [Zapier](/reviews/zapier) for multi-stage pipeline management.
 - Pricing tiers scale sharply based on seat counts and quotas, making it costly for enterprise SDR fleets.
 
 ## Detailed Verdict & Technical Analysis

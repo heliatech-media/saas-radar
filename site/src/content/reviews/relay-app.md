@@ -142,7 +142,7 @@ However, do not buy this tool if you need thousands of obscure long-tail integra
 
 ### How does Relay.app differ from Zapier?
 
-Relay.app is designed for complex, multi-step workflows that require human intervention, whereas Zapier is optimized for high-volume, automated 'set-and-forget' tasks.
+Relay.app is designed for complex, multi-step workflows that require human intervention, whereas [Zapier](/reviews/zapier) is optimized for high-volume, automated 'set-and-forget' tasks.
 
 ### Does Relay.app require coding skills?
 

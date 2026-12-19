@@ -1430,12 +1430,12 @@
   {
     "name": "TypingMind",
     "slug": "typing-mind",
-    "tagline": "The ultimate UI wrapper for LLMs with advanced prompt management and team collaboration.",
-    "category": "AI Productivity",
-    "rating": 4.7,
+    "tagline": "The ultimate UI wrapper for LLMs with local-first data management.",
+    "category": "AI Automation",
+    "rating": 4.8,
     "starting_price": "$39",
-    "best_for": "Power users, AI-driven agencies, and developers who need a centralized, privacy-focused hub for LLM interactions.",
-    "affiliate_url": "https://www.typingmind.com"
+    "best_for": "Power users, developers, and small agencies who want a centralized, privacy-conscious hub for multiple AI models.",
+    "affiliate_url": "https://www.typingmind.com/"
   },
   {
     "name": "VEED",
