@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20 15:11:47",
-  "total_articles_scanned": 360,
+  "timestamp": "2026-12-20 19:06:34",
+  "total_articles_scanned": 362,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 23,
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "circle-evolution-guide-2026",
-      "file": "circle-evolution-guide-2026.md",
-      "authenticity_score": 75,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "circle"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

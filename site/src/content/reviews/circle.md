@@ -145,7 +145,7 @@ Circle is a premium white-label community platform designed to integrate discuss
 
 ### Pros
 - Unified ecosystem combining forums, live streams, chat spaces, and structured video courses
-- Extensive integration capabilities including custom Single Sign-On (SSO), Zapier, and full REST API
+- Extensive integration capabilities including custom Single Sign-On (SSO), [Zapier](/reviews/zapier), and full REST API
 - Sleek, white-labeled user interface that mimics modern SaaS applications
 - Powerful internal workflow engine for member tagging, automated onboarding, and re-engagement messaging
 

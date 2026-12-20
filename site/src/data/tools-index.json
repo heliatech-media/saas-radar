@@ -149,7 +149,7 @@
     "rating": 4.5,
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
-    "affiliate_url": "https://www.brevo.com/?via=heliatech",
+    "affiliate_url": "https://www.brevo.com",
     "commission_rate": "€5 per free signup + €100 per paid subscription"
   },
   {
@@ -782,6 +782,16 @@
     "best_for": "Outbound sales development reps, account executives, and tech recruiters looking for high-accuracy contact data.",
     "affiliate_url": "https://lusha.partnerstack.com/heliatech",
     "commission_rate": "25% recurring"
+  },
+  {
+    "name": "MailerLite",
+    "slug": "mailerlite",
+    "tagline": "A streamlined, user-friendly email marketing platform that prioritizes simplicity and high deliverability.",
+    "category": "Newsletters & Email Marketing",
+    "rating": 4.6,
+    "starting_price": "$10/mo",
+    "best_for": "Small to medium-sized businesses, content creators, and e-commerce stores looking for high deliverability and ease of use.",
+    "affiliate_url": "https://www.mailerlite.com"
   },
   {
     "name": "Make",

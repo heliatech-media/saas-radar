@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T15:11:40.950661",
+  "timestamp": "2026-12-20T19:06:29.395041",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 360,
-    "total_redirects_active": 187,
+    "total_content_files_scanned": 362,
+    "total_redirects_active": 188,
     "new_redirects_healed": 32,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 2,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -42,14 +42,14 @@
       "source_file": "best-descript-alternatives-2026.md"
     },
     {
+      "slug": "mailerlite",
+      "target_url": "https://www.mailerlite.com",
+      "source_file": "mailerlite-evolution-guide-2026.md"
+    },
+    {
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
-    },
-    {
-      "slug": "circle",
-      "target_url": "https://www.circle.com",
-      "source_file": "circle-evolution-guide-2026.md"
     },
     {
       "slug": "firebase",
@@ -174,6 +174,12 @@
   ],
   "healed_internal_links": [],
   "healed_targets": [
+    {
+      "slug": "brevo",
+      "dead_target": "https://www.brevo.com/?via=heliatech",
+      "healed_target": "https://www.brevo.com",
+      "status_code": 0
+    },
     {
       "slug": "hubspot",
       "dead_target": "https://hubspot.sjv.io/heliatech",
