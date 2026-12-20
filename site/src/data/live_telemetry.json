@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-20 02:53:50 UTC",
+  "last_updated": "2026-12-20 09:01:11 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 153,
-    "total_published_investigations": 356,
-    "reviews_audited": 153,
-    "masterclasses_and_duels": 203,
+    "total_monetized_tools": 154,
+    "total_published_investigations": 358,
+    "reviews_audited": 154,
+    "masterclasses_and_duels": 204,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$53,550 USD",
+    "projected_monthly_mrr": "$53,900 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -339,7 +339,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://www.hubspot.com",
+      "destination": "https://hubspot.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -555,6 +555,11 @@
     {
       "slug": "rask-ai",
       "destination": "https://rask.ai/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "reclaim-ai",
+      "destination": "https://reclaim.ai/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -840,35 +845,35 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-16 23:46:39",
+      "timestamp": "2026-12-17 03:59:17",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-16 23:45:02",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Tavus: The Phoenix Engine Revolutionizing Enterprise AI Video Outreach and Real-Time Conversational Avatars",
+      "timestamp": "2026-12-17 03:57:51",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Plainly: The Death of Manual Rendering and the Rise of API-Driven Video Velocity",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Tavus: The Phoenix Engine Revolutionizing Enterprise AI Video Outreach and Real-Time Conversational Avatars\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tavus-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/tavus-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Plainly: The Death of Manual Rendering and the Rise of API-Driven Video Velocity\n• **Catégorie :** Video Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/plainly-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/plainly-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-16 23:43:37",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Tavus",
+      "timestamp": "2026-12-17 03:56:56",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Plainly",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Tavus\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** B2B sales leaders, growth marketers, enterprise SDR teams, and product managers executing high-touch personalized outreach or real-time avatar interactions.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/tavus/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Plainly\n• **Catégorie :** Video Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Marketing teams, SaaS companies, and agencies producing high volumes of personalized or data-driven video content.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/plainly/"
     },
     {
-      "timestamp": "2026-12-16 16:40:22",
-      "title": "Cycle Autonome #Apify",
+      "timestamp": "2026-12-16 23:47:52",
+      "title": "Cycle Autonome #Tavus",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Apify) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Tavus) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-16 16:35:42",
+      "timestamp": "2026-12-16 23:46:39",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

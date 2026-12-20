@@ -11,7 +11,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: reclaim-ai
 image: /images/blog/reclaim-ai.svg
 tldr:
@@ -29,7 +29,6 @@ affiliate_cta:
   button_text: Claim Your Free Reclaim.ai Account ➔
   url: /go/reclaim-ai
 ---
-
 ## The Calendar Bottleneck
 
 **W**e live in an era where the average knowledge worker spends nearly 60% of their week managing the logistics of work rather than doing it. The modern calendar has become a battlefield—a fragmented, reactive landscape where 'back-to-back' meetings are treated as a badge of honor, and deep work is relegated to the fringes of the day. For years, we relied on manual drag-and-drop scheduling, a process that is not only inefficient but fundamentally broken. Reclaim.ai enters this arena not just as another calendar app, but as an autonomous time-orchestrator.

@@ -5,7 +5,7 @@ tagline: The AI-powered calendar assistant that automatically defends your time.
 category: Productivity
 rating: 4.7
 website_url: https://reclaim.ai
-affiliate_url: https://reclaim.ai
+affiliate_url: "https://reclaim.ai/?fpr=heliatech"
 summary: Reclaim.ai is an intelligent calendar management tool that uses AI to automatically
   schedule tasks, habits, and meetings around your existing commitments. It effectively
   turns your to-do list into a dynamic, flexible calendar schedule.

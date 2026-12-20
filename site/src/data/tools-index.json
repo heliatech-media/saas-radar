@@ -317,6 +317,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Crayo AI",
+    "slug": "crayo-ai",
+    "tagline": "Automate short-form video creation for TikTok, Shorts, and Reels with AI scripts, voiceovers, and dynamic captions.",
+    "category": "AI Video",
+    "rating": 4.2,
+    "starting_price": "$19/mo",
+    "best_for": "Faceless content creators, affiliate marketers, and short-form video growth managers targeting TikTok, YouTube Shorts, and Instagram Reels.",
+    "affiliate_url": "https://crayo.ai"
+  },
+  {
     "name": "Creatify AI",
     "slug": "creatify-ai",
     "tagline": "Turn e-commerce product URLs into high-converting UGC video ads in minutes with AI avatars.",
@@ -1041,7 +1051,8 @@
     "rating": 4.7,
     "starting_price": "$0/mo",
     "best_for": "Busy managers, software engineers, and knowledge workers struggling with meeting overload and task fragmentation.",
-    "affiliate_url": "https://reclaim.ai"
+    "affiliate_url": "https://reclaim.ai/?fpr=heliatech",
+    "commission_rate": "20% recurring for 12 months"
   },
   {
     "name": "Relay.app",
