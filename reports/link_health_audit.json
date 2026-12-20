@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-20 09:01:38",
-  "total_links_audited": 185,
-  "healthy_links": 184,
+  "timestamp": "2026-12-20 15:11:46",
+  "total_links_audited": 187,
+  "healthy_links": 186,
   "broken_links_count": 1,
   "health_rate": "99.5%",
   "broken_links": [
@@ -197,6 +197,13 @@
       "healthy": true
     },
     {
+      "slug": "circle",
+      "target_url": "https://www.circle.com",
+      "final_url": "https://www.circle.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "clay",
       "target_url": "https://clay.com/?via=heliatech",
       "final_url": "https://www.clay.com/?via=heliatech",
@@ -267,6 +274,13 @@
       "healthy": true
     },
     {
+      "slug": "crayo-ai",
+      "target_url": "https://crayo.ai?via=heliatech",
+      "final_url": "https://crayo.ai/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "creatify-ai",
       "target_url": "https://creatify.ai/?via=heliatech",
       "final_url": "https://creatify.ai/?via=heliatech",
@@ -332,7 +346,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=mMgrMlGysCIGNR&gsxid=mMgrMlGysCIGNR&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=h8ehUNf640rtNe&gsxid=h8ehUNf640rtNe&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -731,7 +745,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Zk4MYuNnoX1oxt&gsxid=Zk4MYuNnoX1oxt&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=hU7kxhXNrFlEET&gsxid=hU7kxhXNrFlEET&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -780,7 +794,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=RAlaZ69RdQeCbw&gsxid=RAlaZ69RdQeCbw&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=cs5PYewiMfVSAm&gsxid=cs5PYewiMfVSAm&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },

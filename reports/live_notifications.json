@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-20 15:11:55",
+    "title": "Cycle Autonome #Circle",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Circle) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-20 15:11:46",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-20 15:10:03",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Circle Masterclass: The Genesis of Modern Community Platforms and the 2026 Enterprise Playbook",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Circle Masterclass: The Genesis of Modern Community Platforms and the 2026 Enterprise Playbook\n• **Catégorie :** Creator Platforms & Community\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/circle-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/circle-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-20 15:06:49",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Circle",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Circle\n• **Catégorie :** Creator Platforms & Community\n• **Note globale :** 4.6/10\n• **Cible idéale :** Mid-to-large creators, digital educators, SaaS community managers, and membership businesses needing an all-in-one platform.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/circle/"
+  },
+  {
     "timestamp": "2026-12-20 09:04:01",
     "title": "Cycle Autonome #Crayo AI",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "REVIEW",
     "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Bardeen\n• **Catégorie :** Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Recruiters, sales ops teams, growth marketers, and researchers who spend hours manually copy-pasting data across browser tabs.\n\n👉 Lire la fiche d'audit complète :",
     "link": "https://heliatech.online/reviews/bardeen/"
-  },
-  {
-    "timestamp": "2026-12-17 03:59:27",
-    "title": "Cycle Autonome #Plainly",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Plainly) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-17 03:59:17",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-17 03:57:51",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Plainly: The Death of Manual Rendering and the Rise of API-Driven Video Velocity",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Plainly: The Death of Manual Rendering and the Rise of API-Driven Video Velocity\n• **Catégorie :** Video Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/plainly-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/plainly-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-17 03:56:56",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Plainly",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Plainly\n• **Catégorie :** Video Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Marketing teams, SaaS companies, and agencies producing high volumes of personalized or data-driven video content.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/plainly/"
   }
 ]

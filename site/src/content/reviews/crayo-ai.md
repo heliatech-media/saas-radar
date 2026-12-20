@@ -6,7 +6,7 @@ tagline: Automate short-form video creation for TikTok, Shorts, and Reels with A
 category: AI Video
 rating: 4.2
 website_url: https://crayo.ai
-affiliate_url: https://crayo.ai
+affiliate_url: "https://crayo.ai?via=heliatech"
 summary: Crayo AI is an automated short-form video generator designed specifically
   for social media creators, affiliate marketers, and viral clip managers. It streamlines
   script generation, AI voice synthesis, dynamic captions, and background footage

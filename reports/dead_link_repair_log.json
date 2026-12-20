@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-20T09:01:32.778546",
+  "timestamp": "2026-12-20T15:11:40.950661",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 358,
-    "total_redirects_active": 185,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 360,
+    "total_redirects_active": 187,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
     "external_targets_repaired": 1,
     "content_files_modified": 0
@@ -45,6 +45,11 @@
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
+    },
+    {
+      "slug": "circle",
+      "target_url": "https://www.circle.com",
+      "source_file": "circle-evolution-guide-2026.md"
     },
     {
       "slug": "firebase",

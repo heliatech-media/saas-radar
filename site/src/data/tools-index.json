@@ -229,6 +229,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Circle",
+    "slug": "circle",
+    "tagline": "The modern community platform for creators, course builders, and software brands.",
+    "category": "Creator Platforms & Community",
+    "rating": 4.6,
+    "starting_price": "$49/mo",
+    "best_for": "Mid-to-large creators, digital educators, SaaS community managers, and membership businesses needing an all-in-one platform.",
+    "affiliate_url": "https://circle.so"
+  },
+  {
     "name": "Clay",
     "slug": "clay",
     "tagline": "The data-driven outbound platform that turns manual research into automated, personalized outreach.",
@@ -324,7 +334,8 @@
     "rating": 4.2,
     "starting_price": "$19/mo",
     "best_for": "Faceless content creators, affiliate marketers, and short-form video growth managers targeting TikTok, YouTube Shorts, and Instagram Reels.",
-    "affiliate_url": "https://crayo.ai"
+    "affiliate_url": "https://crayo.ai?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Creatify AI",

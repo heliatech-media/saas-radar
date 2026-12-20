@@ -244,7 +244,8 @@ AFFILIATE_MAP = {
     "screenapp": "https://screenapp.io?via=heliatech",
     "relay-app": "https://relay.app/?via=heliatech",
     "screenity": "https://screenity.io/?ref=heliatech",
-    "reclaim-ai": "https://reclaim.ai/?fpr=heliatech"
+    "reclaim-ai": "https://reclaim.ai/?fpr=heliatech",
+    "crayo-ai": "https://crayo.ai?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
