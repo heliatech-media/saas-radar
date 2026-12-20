@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-19 23:59:34",
+    "title": "Cycle Autonome #TypingMind",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-19 23:56:31",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-19 23:56:04",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Genesis of the Decentralized AI Workspace and the Blueprint for Enterprise LLM Governance in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Genesis of the Decentralized AI Workspace and the Blueprint for Enterprise LLM Governance in 2026\n• **Catégorie :** AI Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-19 23:54:07",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Automation\n• **Note globale :** 4.8/10\n• **Cible idéale :** Power users, developers, and small business owners who want to leverage multiple LLMs (GPT-4, Claude 3.5, Gemini) in one unified, data-secure interface.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/typing-mind/"
+  },
+  {
     "timestamp": "2026-12-19 20:48:06",
     "title": "Cycle Autonome #TypingMind",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "REVIEW",
     "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Apify\n• **Catégorie :** DevTools & Web Scraping Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Data engineers, software developers, AI startups, and growth teams requiring scalable programmatic data extraction and browser automation.\n\n👉 Lire la fiche d'audit complète :",
     "link": "https://heliatech.online/reviews/apify/"
-  },
-  {
-    "timestamp": "2026-12-16 05:32:16",
-    "title": "Cycle Autonome #Creatomate",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Creatomate) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-16 05:32:06",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-16 05:31:21",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Creatomate",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Creatomate\n• **Catégorie :** AI Video\n• **Note globale :** 4.6/10\n• **Cible idéale :** SaaS developers, growth marketers, and video automation engineers scaling personalized or programmatic media workflows.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/creatomate/"
-  },
-  {
-    "timestamp": "2026-12-15 09:22:59",
-    "title": "Cycle Autonome #Supademo",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Supademo) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

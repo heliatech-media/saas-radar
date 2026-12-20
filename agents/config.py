@@ -243,7 +243,7 @@ AFFILIATE_MAP = {
     "bardeen": "https://www.bardeen.ai/?fpr=heliatech",
     "screenapp": "https://screenapp.io?via=heliatech",
     "relay-app": "https://relay.app/?via=heliatech",
-    "screenity": "https://screenity.io/"
+    "screenity": "https://screenity.io/?ref=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

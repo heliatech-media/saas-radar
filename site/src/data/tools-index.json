@@ -1201,8 +1201,8 @@
     "rating": 4.7,
     "starting_price": "Free",
     "best_for": "Developers, designers, educators, and customer support teams needing quick, visual feedback loops.",
-    "affiliate_url": "https://screenity.io/",
-    "commission_rate": "None (Free & Open Source Software)"
+    "affiliate_url": "https://screenity.io/?ref=heliatech",
+    "commission_rate": "0% (Free & Open Source)"
   },
   {
     "name": "Semrush",
@@ -1430,12 +1430,12 @@
   {
     "name": "TypingMind",
     "slug": "typing-mind",
-    "tagline": "The ultimate UI wrapper for LLMs with local-first data management.",
+    "tagline": "A powerful, private-first UI wrapper for LLMs that gives you control over your AI workflow.",
     "category": "AI Automation",
     "rating": 4.8,
     "starting_price": "$39",
-    "best_for": "Power users, developers, and small agencies who want a centralized, privacy-conscious hub for multiple AI models.",
-    "affiliate_url": "https://www.typingmind.com/"
+    "best_for": "Power users, developers, and small business owners who want to leverage multiple LLMs (GPT-4, Claude 3.5, Gemini) in one unified, data-secure interface.",
+    "affiliate_url": "https://www.typingmind.com"
   },
   {
     "name": "VEED",

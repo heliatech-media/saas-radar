@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19 20:47:03",
+  "timestamp": "2026-12-19 23:56:31",
   "total_links_audited": 184,
   "healthy_links": 183,
   "broken_links_count": 1,
@@ -332,7 +332,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=XfrPFb48jz6wru&gsxid=XfrPFb48jz6wru&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=YngohMSFrHIiw7&gsxid=YngohMSFrHIiw7&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -731,7 +731,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Ii5j3FG5haClA5&gsxid=Ii5j3FG5haClA5&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=gPK1yiQ2cXTKoL&gsxid=gPK1yiQ2cXTKoL&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -780,7 +780,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=cEk70kDTyZ5SZv&gsxid=cEk70kDTyZ5SZv&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=6Plg4rf8WC4X8s&gsxid=6Plg4rf8WC4X8s&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -968,8 +968,8 @@
     },
     {
       "slug": "screenity",
-      "target_url": "https://screenity.io/",
-      "final_url": "https://screenity.io/",
+      "target_url": "https://screenity.io/?ref=heliatech",
+      "final_url": "https://screenity.io/?ref=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -1164,7 +1164,7 @@
     },
     {
       "slug": "typing-mind",
-      "target_url": "https://www.typingmind.com",
+      "target_url": "https://www.typingmind.com/",
       "final_url": "https://www.typingmind.com/",
       "status_code": 200,
       "healthy": true
