@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T23:56:25.316880",
+  "timestamp": "2026-12-20T02:54:03.555843",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 354,
+    "total_content_files_scanned": 356,
     "total_redirects_active": 184,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -168,12 +168,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "hubspot",
-      "dead_target": "https://hubspot.sjv.io/heliatech",
-      "healed_target": "https://www.hubspot.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

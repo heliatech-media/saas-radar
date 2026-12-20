@@ -1034,6 +1034,16 @@
     "commission_rate": "20% recurring for up to 12 months"
   },
   {
+    "name": "Reclaim.ai",
+    "slug": "reclaim-ai",
+    "tagline": "The AI-powered calendar assistant that automatically defends your time.",
+    "category": "Productivity",
+    "rating": 4.7,
+    "starting_price": "$0/mo",
+    "best_for": "Busy managers, software engineers, and knowledge workers struggling with meeting overload and task fragmentation.",
+    "affiliate_url": "https://reclaim.ai"
+  },
+  {
     "name": "Relay.app",
     "slug": "relay-app",
     "tagline": "The human-in-the-loop automation platform for complex business workflows.",

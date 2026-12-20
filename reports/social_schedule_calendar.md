@@ -1,5 +1,5 @@
 # 🛰️ HELIATECH MONETIZED SOCIAL BROADCAST CALENDAR
-*Generated on 2026-12-19 23:56 • Strategy: 100% Monetized Assets Only*
+*Generated on 2026-12-20 02:53 • Strategy: 100% Monetized Assets Only*
 
 > [!NOTE]
 > Social distribution bandwidth is strictly reserved for high-converting partner tools with verified affiliate tracking URLs.
@@ -5058,7 +5058,7 @@ https://heliatech.online/blog/relay-app-evolution-guide-2026
 ## 💎 Focus Campaign: SCREENITY
 - **Article URL:** https://heliatech.online/blog/screenity-evolution-guide-2026
 - **Hero Visual:** `https://heliatech.online/images/blog/screenity.png`
-- **Direct Affiliate Hop:** `https://screenity.io/`
+- **Direct Affiliate Hop:** `https://screenity.io/?ref=heliatech`
 
 ### 🐦 X (Twitter) 4-Tweet Viral Thread:
 - **Tweet 1** (231 chars):

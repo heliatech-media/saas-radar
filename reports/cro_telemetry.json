@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-19 23:56:13",
-  "total_pages_audited": 202,
-  "monetized_pages": 197,
-  "total_ctas_tracked": 855,
+  "timestamp": "2026-12-20 02:53:50",
+  "total_pages_audited": 203,
+  "monetized_pages": 198,
+  "total_ctas_tracked": 857,
   "average_cro_score": "89.0/100",
   "active_cro_boosters": [
     "Interactive ROI Sliders (RoiCalculator.astro)",
@@ -139,10 +139,10 @@
       "status": "OPTIMIZED"
     },
     {
-      "slug": "voiceflow-vs-make",
+      "slug": "reclaim-ai-evolution-guide-2026",
       "type": "blog",
-      "word_count": 2109,
-      "cta_count": 12,
+      "word_count": 792,
+      "cta_count": 2,
       "has_monetized_hop": true,
       "cro_score": 90,
       "status": "OPTIMIZED"
