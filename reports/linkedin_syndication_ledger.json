@@ -1063,7 +1063,14 @@
       "title": "Sanity CMS Review (2026): Developer Speed & Cost",
       "tool_slug": "sanity",
       "canonical_url": "https://heliatech.online/blog/sanity-evolution-guide-2026"
+    },
+    "circle-evolution-guide-2026": {
+      "published_at": "2026-12-21T10:00:53.130623",
+      "share_urn": "urn:li:share:7540717923712167937",
+      "title": "Circle Masterclass: The Genesis of Modern Community Platforms and the 2026 Enterprise Playbook",
+      "tool_slug": "circle",
+      "canonical_url": "https://heliatech.online/blog/circle-evolution-guide-2026"
     }
   },
-  "last_publish": "2026-12-21T00:09:59.273232"
+  "last_publish": "2026-12-21T10:00:53.130637"
 }

@@ -741,6 +741,16 @@
     "commission_rate": "25% recurring for up to 12 months"
   },
   {
+    "name": "Lemon Squeezy",
+    "slug": "lemon-squeezy",
+    "tagline": "The all-in-one platform for selling digital products and SaaS globally as a Merchant of Record.",
+    "category": "Payments & SaaS E-commerce",
+    "rating": 4.7,
+    "starting_price": "Free",
+    "best_for": "SaaS founders, digital product creators, and developers who want to avoid the legal and tax complexities of global e-commerce.",
+    "affiliate_url": "https://www.lemonsqueezy.com"
+  },
+  {
     "name": "Linear",
     "slug": "linear",
     "tagline": "The issue tracking tool designed for high-performance software engineering teams.",

@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-21T00:08:33.662102",
+  "timestamp": "2026-12-21T09:59:10.302218",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 362,
-    "total_redirects_active": 186,
-    "new_redirects_healed": 29,
+    "total_content_files_scanned": 364,
+    "total_redirects_active": 189,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -59,6 +59,11 @@
     {
       "slug": "basecamp",
       "target_url": "https://www.basecamp.com",
+      "source_file": "best-clickup-alternatives-2026.md"
+    },
+    {
+      "slug": "height",
+      "target_url": "https://www.height.com",
       "source_file": "best-clickup-alternatives-2026.md"
     },
     {
@@ -122,6 +127,11 @@
       "source_file": "best-elevenlabs-alternatives-2026.md"
     },
     {
+      "slug": "davinci-resolve",
+      "target_url": "https://www.davinci-resolve.com",
+      "source_file": "best-descript-alternatives-2026.md"
+    },
+    {
       "slug": "zoominfo",
       "target_url": "https://www.zoominfo.com",
       "source_file": "best-apollo-alternatives-2026.md"
@@ -158,12 +168,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "brevo",
-      "dead_target": "https://brevo.partnerlinks.io/heliatech",
-      "healed_target": "https://www.brevo.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

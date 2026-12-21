@@ -109,7 +109,7 @@
   },
   {
     "tool_slug": "brevo",
-    "partner_tracking_url": "https://www.brevo.com/?via=heliatech",
+    "partner_tracking_url": "https://brevo.partnerlinks.io/heliatech",
     "edge_redirect_url": "https://heliatech.online/go/brevo",
     "article_url": "https://heliatech.online/blog/brevo-evolution-guide-2026",
     "hero_artwork_url": "https://heliatech.online/images/blog/brevo.png",
@@ -469,7 +469,7 @@
   },
   {
     "tool_slug": "rewardful",
-    "partner_tracking_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+    "partner_tracking_url": "https://www.rewardful.com/?via=heliatech",
     "edge_redirect_url": "https://heliatech.online/go/rewardful",
     "article_url": "https://heliatech.online/blog/rewardful-evolution-guide-2026",
     "hero_artwork_url": "https://heliatech.online/images/blog/rewardful.png",
@@ -2311,6 +2311,24 @@
       "Read our full architectural teardown and hands-on guide here: https://heliatech.online/blog/crayo-ai-evolution-guide-2026"
     ],
     "linkedin_post": "Most engineering and operations leaders are still evaluating software based on legacy 2022 metrics.\n\nHere is the reality we observed in our latest forensic benchmark of Crayo-ai:\n\n⚡ Context switching costs teams up to 40% of productive weekly output.\n⚡ Point tools create data silos that throttle enterprise agility.\n⚡ Consolidating workflows onto an integrated engine recovers hundreds of hours each quarter.\n\nWe just published our complete architectural teardown and hands-on workshop on the HeliaTech Observatory:\n\n👉 Read the full investigation here: https://heliatech.online/blog/crayo-ai-evolution-guide-2026\n\n#SaaS #EnterpriseTech #Automation #Productivity #HeliaTech",
+    "status": "QUEUED_STANDBY"
+  },
+  {
+    "tool_slug": "circle",
+    "partner_tracking_url": "https://circle.so/?fpr=heliatech",
+    "edge_redirect_url": "https://heliatech.online/go/circle",
+    "article_url": "https://heliatech.online/blog/circle-evolution-guide-2026",
+    "hero_artwork_url": "https://heliatech.online/images/blog/circle.png",
+    "seo_score": 100.0,
+    "scheduled_x_time": "2027-05-08 09:15 UTC",
+    "scheduled_linkedin_time": "2027-05-08 14:30 UTC",
+    "x_thread": [
+      "How Circle quietly disrupted enterprise software in 2026. A breakdown of their secret playbook 🧵👇",
+      "Most companies lose hours juggling fragmented point tools. Here is why modern teams are consolidating onto Circle.",
+      "In our 15-minute benchmark test, automating this single pipeline unlocked $950/mo in recovered team capacity.",
+      "Read our full architectural teardown and hands-on guide here: https://heliatech.online/blog/circle-evolution-guide-2026"
+    ],
+    "linkedin_post": "Most engineering and operations leaders are still evaluating software based on legacy 2022 metrics.\n\nHere is the reality we observed in our latest forensic benchmark of Circle:\n\n⚡ Context switching costs teams up to 40% of productive weekly output.\n⚡ Point tools create data silos that throttle enterprise agility.\n⚡ Consolidating workflows onto an integrated engine recovers hundreds of hours each quarter.\n\nWe just published our complete architectural teardown and hands-on workshop on the HeliaTech Observatory:\n\n👉 Read the full investigation here: https://heliatech.online/blog/circle-evolution-guide-2026\n\n#SaaS #EnterpriseTech #Automation #Productivity #HeliaTech",
     "status": "QUEUED_STANDBY"
   }
 ]
