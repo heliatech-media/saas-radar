@@ -1,10 +1,34 @@
 {
-  "timestamp": "2026-12-20 19:06:33",
-  "total_links_audited": 188,
-  "healthy_links": 187,
-  "broken_links_count": 1,
-  "health_rate": "99.5%",
+  "timestamp": "2026-12-21 00:08:40",
+  "total_links_audited": 186,
+  "healthy_links": 182,
+  "broken_links_count": 4,
+  "health_rate": "97.8%",
   "broken_links": [
+    {
+      "slug": "dumpling-ai",
+      "target_url": "https://www.dumpling.ai/?via=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.dumpling.ai', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "slug": "kaspr",
+      "target_url": "https://www.kaspr.com",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.kaspr.com', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "slug": "papaya-global",
+      "target_url": "https://www.papayaglobal.com/?ref=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.papayaglobal.com', port=443): Read timed out. (read timeout=5)"
+    },
     {
       "slug": "toplyne",
       "target_url": "https://www.toplyne.io/",
@@ -198,8 +222,8 @@
     },
     {
       "slug": "circle",
-      "target_url": "https://circle.so",
-      "final_url": "https://circle.so/",
+      "target_url": "https://circle.so/?fpr=heliatech",
+      "final_url": "https://circle.so/?fpr=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -302,13 +326,6 @@
       "healthy": true
     },
     {
-      "slug": "davinci-resolve",
-      "target_url": "https://www.davinci-resolve.com",
-      "final_url": "https://www.davinci-resolve.com/",
-      "status_code": 200,
-      "healthy": true
-    },
-    {
       "slug": "deepbrain-ai",
       "target_url": "https://www.deepbrain.io/?via=heliatech",
       "final_url": "https://www.aistudios.com:443/?via=heliatech",
@@ -332,9 +349,10 @@
     {
       "slug": "dumpling-ai",
       "target_url": "https://www.dumpling.ai/?via=heliatech",
-      "final_url": "https://www.dumpling.ai/?via=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.dumpling.ai', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "elai-io",
@@ -346,7 +364,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=kNXqJkj4IDSsTK&gsxid=kNXqJkj4IDSsTK&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=euTFd0JW901Pw0&gsxid=euTFd0JW901Pw0&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -442,13 +460,6 @@
       "healthy": true
     },
     {
-      "slug": "height",
-      "target_url": "https://www.height.com",
-      "final_url": "https://www.height.com/",
-      "status_code": 200,
-      "healthy": true
-    },
-    {
       "slug": "heyflow",
       "target_url": "https://heyflow.com/?via=heliatech",
       "final_url": "https://heyflow.com/?via=heliatech",
@@ -528,15 +539,16 @@
     {
       "slug": "kaspr",
       "target_url": "https://www.kaspr.com",
-      "final_url": "https://www.kaspr.com/",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.kaspr.com', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -738,9 +750,10 @@
     {
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 403,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.papayaglobal.com', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "partnerstack",
@@ -752,7 +765,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=ihXjCMPTlp1E6Z&gsxid=ihXjCMPTlp1E6Z&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=yZPp3PkHeWlXtA&gsxid=yZPp3PkHeWlXtA&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -801,7 +814,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=h5xMHZVaTiW8SR&gsxid=h5xMHZVaTiW8SR&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=SMeHabcC20c6t3&gsxid=SMeHabcC20c6t3&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -837,7 +850,7 @@
       "slug": "power-automate",
       "target_url": "https://powerautomate.microsoft.com",
       "final_url": "https://www.microsoft.com/en-us/power-platform/products/power-automate/",
-      "status_code": 200,
+      "status_code": 403,
       "healthy": true
     },
     {
@@ -926,8 +939,8 @@
     },
     {
       "slug": "rewardful",
-      "target_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
-      "final_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+      "target_url": "https://www.rewardful.com/?via=heliatech",
+      "final_url": "https://www.rewardful.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -1053,8 +1066,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://www.substack.com/",
-      "status_code": 403,
+      "final_url": "https://substack.com/",
+      "status_code": 200,
       "healthy": true
     },
     {

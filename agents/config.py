@@ -108,7 +108,7 @@ AFFILIATE_MAP = {
     "airtable": "https://airtable.com/?ref=heliatech",
     "apollo-io": "https://www.apollo.io/?ref=heliatech",
     "beehiiv": "https://www.beehiiv.com/?via=heliatech",
-    "brevo": "https://www.brevo.com/?via=heliatech",
+    "brevo": "https://brevo.partnerlinks.io/heliatech",
     "castmagic": "https://castmagic.io/?via=heliatech",
     "clickup": "https://clickup.com/?fpr=heliatech",
     "cursor": "https://www.cursor.com/?via=heliatech",
@@ -128,7 +128,7 @@ AFFILIATE_MAP = {
     "podia": "https://www.podia.com/?via=heliatech",
     "printify": "https://printify.com/?ref=heliatech",
     "retool": "https://retool.com/?fpr=heliatech",
-    "rewardful": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+    "rewardful": "https://www.rewardful.com/?via=heliatech",
     "tweethunter": "https://tweethunter.io/?via=helia",
     "riverside-fm": "https://riverside.fm/?via=heliatech",
     "transistor-fm": "https://transistor.fm/?via=heliatech",
@@ -245,7 +245,8 @@ AFFILIATE_MAP = {
     "relay-app": "https://relay.app/?via=heliatech",
     "screenity": "https://screenity.io/?ref=heliatech",
     "reclaim-ai": "https://reclaim.ai/?fpr=heliatech",
-    "crayo-ai": "https://crayo.ai?via=heliatech"
+    "crayo-ai": "https://crayo.ai?via=heliatech",
+    "circle": "https://circle.so/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

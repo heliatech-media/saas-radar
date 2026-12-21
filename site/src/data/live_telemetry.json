@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-20 19:06:16 UTC",
+  "last_updated": "2026-12-21 00:07:57 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 156,
+    "total_monetized_tools": 157,
     "total_published_investigations": 362,
     "reviews_audited": 156,
     "masterclasses_and_duels": 206,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$54,600 USD",
+    "projected_monthly_mrr": "$54,950 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -139,7 +139,7 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://www.brevo.com/?via=heliatech",
+      "destination": "https://brevo.partnerlinks.io/heliatech",
       "type": "Commission Partner"
     },
     {
@@ -184,8 +184,8 @@
     },
     {
       "slug": "circle",
-      "destination": "https://circle.so",
-      "type": "Catalog Edge Hop"
+      "destination": "https://circle.so/?fpr=heliatech",
+      "type": "Commission Partner"
     },
     {
       "slug": "clay-com",
@@ -349,7 +349,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://hubspot.sjv.io/heliatech",
+      "destination": "https://www.hubspot.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -435,6 +435,11 @@
     {
       "slug": "lusha",
       "destination": "https://lusha.partnerstack.com/heliatech",
+      "type": "Catalog Edge Hop"
+    },
+    {
+      "slug": "mailerlite",
+      "destination": "https://www.mailerlite.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -604,7 +609,7 @@
     },
     {
       "slug": "rewardful",
-      "destination": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+      "destination": "https://www.rewardful.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -855,39 +860,39 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-18 09:08:09",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Voicenotes",
+      "category": "REVIEW",
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Voicenotes\n• **Catégorie :** Audio & Voice AI\n• **Note globale :** 4.6/10\n• **Cible idéale :** Executives, content creators, researchers, founders, and professionals who express ideas faster by speaking than typing.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/voicenotes/"
+    },
+    {
+      "timestamp": "2026-12-18 00:05:19",
+      "title": "Cycle Autonome #ScreenApp",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (ScreenApp) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-12-18 00:04:54",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-12-18 00:04:07",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : ScreenApp: Turning Video Chaos into Corporate Intelligence in 2026",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** ScreenApp: Turning Video Chaos into Corporate Intelligence in 2026\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/screenapp-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/screenapp-evolution-guide-2026/"
+    },
+    {
       "timestamp": "2026-12-18 00:03:59",
       "title": "⭐ NOUVELLE REVUE LOGICIEL : ScreenApp",
       "category": "REVIEW",
       "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** ScreenApp\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Product managers, remote sales reps, customer support teams, and agencies needing fast video documentation and automated transcript summaries.\n\n👉 Lire la fiche d'audit complète :",
       "link": "https://heliatech.online/reviews/screenapp/"
-    },
-    {
-      "timestamp": "2026-12-17 19:41:17",
-      "title": "Cycle Autonome #Cloud Growth Refresh",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-17 19:35:13",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-17 12:35:25",
-      "title": "Cycle Autonome #Bardeen",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Bardeen) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-17 12:27:39",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
     }
   ]
 }

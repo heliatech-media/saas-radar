@@ -49,7 +49,7 @@ Circle's technical architecture allows organizations to replace up to five disti
 
 *   **Unified Content & Community Ecosystem:** Eliminate login friction by hosting structured video courses, asynchronous space discussions, chat channels, and interactive live streams inside one unified interface. Members complete a lesson and immediately join a discussion thread in the adjacent space without jumping between tabs.
 *   **Advanced Workflow Automation Engine:** Build automated member journeys with native trigger-and-action rules. Tag members based on course completion, automatically send re-engagement direct messages to inactive users, and assign access roles dynamically as subscription tiers change.
-*   **Enterprise-Grade SSO & Integration Suite:** Connect seamlessly to existing web applications using Custom Single Sign-On (OAuth/SAML), full REST APIs, and native Zapier/[Make](/reviews/make) connectors. Customers can transition from your proprietary SaaS platform into your Circle hub with zero authentication friction.
+*   **Enterprise-Grade SSO & Integration Suite:** Connect seamlessly to existing web applications using Custom Single Sign-On (OAuth/SAML), full REST APIs, and native [Zapier](/reviews/zapier)/[Make](/reviews/make) connectors. Customers can transition from your proprietary SaaS platform into your Circle hub with zero authentication friction.
 *   **White-Label Brand Control & Paywall Monetization:** Maintain total brand sovereignty. Customize color palettes, custom domains, typography, and paywalls with zero platform branding. Sell one-time access, recurring monthly subscriptions, or tiered course bundles through built-in Stripe infrastructure.
 
 ```mermaid

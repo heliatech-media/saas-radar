@@ -236,7 +236,8 @@
     "rating": 4.6,
     "starting_price": "$49/mo",
     "best_for": "Mid-to-large creators, digital educators, SaaS community managers, and membership businesses needing an all-in-one platform.",
-    "affiliate_url": "https://circle.so"
+    "affiliate_url": "https://circle.so/?fpr=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Clay",
@@ -1335,13 +1336,12 @@
   {
     "name": "Synthesia",
     "slug": "synthesia",
-    "tagline": "Turn text into professional AI videos with human-like avatars and multilingual voiceovers in minutes.",
+    "tagline": "The industry-standard platform for creating professional AI-generated video avatars.",
     "category": "AI Video",
     "rating": 4.6,
     "starting_price": "$22/mo",
-    "best_for": "Enterprise Learning & Development teams, global enablement managers, and corporate communications specialists requiring scalable video content across multiple languages.",
-    "affiliate_url": "https://www.synthesia.io",
-    "commission_rate": "20% recurring"
+    "best_for": "Corporate L&D teams, marketing departments, and internal communications managers.",
+    "affiliate_url": "https://www.synthesia.io/?fpr=heliatech"
   },
   {
     "name": "Tally",

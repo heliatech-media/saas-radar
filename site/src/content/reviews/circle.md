@@ -6,7 +6,7 @@ tagline: The modern community platform for creators, course builders, and softwa
 category: Creator Platforms & Community
 rating: 4.6
 website_url: https://circle.so
-affiliate_url: https://circle.so
+affiliate_url: "https://circle.so/?fpr=heliatech"
 summary: Circle is a premium white-label community platform designed to integrate
   discussions, video courses, live streams, and memberships into a unified brand hub.
   It consolidates disparate tools like Discord, Teachable, and Zoom into a single
