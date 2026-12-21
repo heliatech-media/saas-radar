@@ -12,7 +12,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: lemon-squeezy
 image: /images/blog/lemon-squeezy.svg
 tldr:
@@ -30,7 +30,6 @@ affiliate_cta:
   button_text: Claim Your Free Lemon Squeezy Account ➔
   url: /go/lemon-squeezy
 ---
-
 ## The Taxman Cometh: Unmasking the SaaS Bottleneck
 
 **T**he dream of the global SaaS founder is universal: build once, sell everywhere. But the reality is a regulatory minefield. For years, the 'international expansion' phase of any startup was synonymous with a terrifying realization: you are now legally responsible for filing VAT in the EU, sales tax in dozens of US states, and GST in Australia. This fragmentation forced developers to spend more time integrating tax compliance engines and payment gateways than writing actual code.

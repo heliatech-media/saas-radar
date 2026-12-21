@@ -150,7 +150,7 @@
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
     "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "€5 per free signup + €100 per paid subscription"
+    "commission_rate": "€5 per free trial signup + €100 per paid subscription"
   },
   {
     "name": "Browse AI",
@@ -370,6 +370,16 @@
     "best_for": "Software engineers, indie hackers, and technical teams looking to drastically accelerate development and prototyping.",
     "affiliate_url": "https://www.cursor.com/?via=heliatech",
     "commission_rate": "15% recurring"
+  },
+  {
+    "name": "D-ID",
+    "slug": "d-id",
+    "tagline": "Transform photos into talking avatars with high-fidelity generative AI.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$5.90/mo",
+    "best_for": "Corporate L&D teams, digital marketing agencies, and developers building interactive AI agents.",
+    "affiliate_url": "https://www.d-id.com/"
   },
   {
     "name": "DeepBrain AI",

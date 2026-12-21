@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21 09:58:54 UTC",
+  "last_updated": "2026-12-21 20:39:13 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
     "total_monetized_tools": 158,
-    "total_published_investigations": 364,
-    "reviews_audited": 157,
-    "masterclasses_and_duels": 207,
+    "total_published_investigations": 366,
+    "reviews_audited": 158,
+    "masterclasses_and_duels": 208,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
     "projected_monthly_mrr": "$55,300 USD",
@@ -139,7 +139,7 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://www.brevo.com",
+      "destination": "https://brevo.pxf.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -153,12 +153,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "capcut",
+      "slug": "capcut-pro",
       "destination": "https://www.capcut.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "capcut-pro",
+      "slug": "capcut",
       "destination": "https://www.capcut.com/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -188,22 +188,22 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "clay",
-      "destination": "https://clay.com/?via=heliatech",
-      "type": "Commission Partner"
-    },
-    {
       "slug": "clay-com",
       "destination": "https://clay.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "cleanvoice",
-      "destination": "https://cleanvoice.ai?via=heliatech",
+      "slug": "clay",
+      "destination": "https://clay.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
       "slug": "cleanvoice-ai",
+      "destination": "https://cleanvoice.ai?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "cleanvoice",
       "destination": "https://cleanvoice.ai?via=heliatech",
       "type": "Commission Partner"
     },
@@ -313,13 +313,13 @@
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "gamma",
-      "destination": "https://gamma.app/?via=heliatech",
+      "slug": "gamma-app",
+      "destination": "https://gamma.app/signup?r=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "gamma-app",
-      "destination": "https://gamma.app/signup?r=heliatech",
+      "slug": "gamma",
+      "destination": "https://gamma.app/?via=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -335,11 +335,6 @@
     {
       "slug": "guidde",
       "destination": "https://www.guidde.com/?via=heliatech",
-      "type": "Commission Partner"
-    },
-    {
-      "slug": "headshotpro",
-      "destination": "https://www.headshotpro.com/?via=heliatech",
       "type": "Commission Partner"
     },
     {
@@ -368,22 +363,22 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "invideo",
-      "destination": "https://invideo.io/?fpr=heliatech",
-      "type": "Commission Partner"
-    },
-    {
       "slug": "invideo-ai",
       "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "jasper",
-      "destination": "https://jasper.ai/?fpr=heliatech",
+      "slug": "invideo",
+      "destination": "https://invideo.io/?fpr=heliatech",
       "type": "Commission Partner"
     },
     {
       "slug": "jasper-ai",
+      "destination": "https://jasper.ai/?fpr=heliatech",
+      "type": "Commission Partner"
+    },
+    {
+      "slug": "jasper",
       "destination": "https://jasper.ai/?fpr=heliatech",
       "type": "Commission Partner"
     },
@@ -421,6 +416,11 @@
       "slug": "lemlist",
       "destination": "https://lemlist.com/?via=heliatech",
       "type": "Commission Partner"
+    },
+    {
+      "slug": "lemon-squeezy",
+      "destination": "https://www.lemonsqueezy.com",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "linear",
@@ -618,12 +618,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "riverside",
+      "slug": "riverside-fm",
       "destination": "https://riverside.fm/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "riverside-fm",
+      "slug": "riverside",
       "destination": "https://riverside.fm/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -718,12 +718,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "tally",
+      "slug": "tally-so",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "tally-so",
+      "slug": "tally",
       "destination": "https://tally.so/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -763,12 +763,12 @@
       "type": "Catalog Edge Hop"
     },
     {
-      "slug": "transistor",
+      "slug": "transistor-fm",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "transistor-fm",
+      "slug": "transistor",
       "destination": "https://transistor.fm/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -793,12 +793,12 @@
       "type": "Commission Partner"
     },
     {
-      "slug": "veed",
+      "slug": "veed-io",
       "destination": "https://www.veed.io/?via=heliatech",
       "type": "Commission Partner"
     },
     {
-      "slug": "veed-io",
+      "slug": "veed",
       "destination": "https://www.veed.io/?via=heliatech",
       "type": "Commission Partner"
     },
@@ -865,39 +865,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-18 15:58:18",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Screenity",
+      "timestamp": "2026-12-19 03:11:37",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Relay.app",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Screenity\n• **Catégorie :** Screen Recording & Annotation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Developers, designers, educators, and customer support teams needing quick, visual feedback loops.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/screenity/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Relay.app\n• **Catégorie :** Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Operations managers, sales teams, and agencies managing complex, multi-step B2B workflows that require human oversight.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/relay-app/"
     },
     {
-      "timestamp": "2026-12-18 09:22:55",
-      "title": "Cycle Autonome #Voicenotes",
+      "timestamp": "2026-12-18 16:09:20",
+      "title": "Cycle Autonome #Screenity",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Voicenotes) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Screenity) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-18 09:16:11",
+      "timestamp": "2026-12-18 16:09:14",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-18 09:15:21",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Voicenotes: The Genesis of the AI Voice Brain and the Hands-on Blueprint for Enterprise Thought Velocity in 2026",
+      "timestamp": "2026-12-18 16:01:26",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Screenity: The Open-Source Disruptor Killing Enterprise Bloatware in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Voicenotes: The Genesis of the AI Voice Brain and the Hands-on Blueprint for Enterprise Thought Velocity in 2026\n• **Catégorie :** Audio & Voice AI\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/voicenotes-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/voicenotes-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Screenity: The Open-Source Disruptor Killing Enterprise Bloatware in 2026\n• **Catégorie :** Screen Recording & Annotation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/screenity-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/screenity-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-18 09:08:09",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Voicenotes",
+      "timestamp": "2026-12-18 15:58:18",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Screenity",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Voicenotes\n• **Catégorie :** Audio & Voice AI\n• **Note globale :** 4.6/10\n• **Cible idéale :** Executives, content creators, researchers, founders, and professionals who express ideas faster by speaking than typing.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/voicenotes/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Screenity\n• **Catégorie :** Screen Recording & Annotation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Developers, designers, educators, and customer support teams needing quick, visual feedback loops.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/screenity/"
     }
   ]
 }
