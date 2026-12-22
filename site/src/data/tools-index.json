@@ -150,7 +150,7 @@
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
     "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "€5 per free trial signup + €100 per paid subscription"
+    "commission_rate": "€5 per free signup + €100 per paid subscription"
   },
   {
     "name": "Browse AI",
@@ -379,7 +379,8 @@
     "rating": 4.4,
     "starting_price": "$5.90/mo",
     "best_for": "Corporate L&D teams, digital marketing agencies, and developers building interactive AI agents.",
-    "affiliate_url": "https://www.d-id.com/"
+    "affiliate_url": "https://www.d-id.com/?fpr=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "DeepBrain AI",
@@ -587,6 +588,16 @@
     "best_for": "Sales teams, content creators, global enterprises, and educators scaling localized video output.",
     "affiliate_url": "https://www.heygen.com/?via=heliatech",
     "commission_rate": "20% recurring"
+  },
+  {
+    "name": "HeyReach",
+    "slug": "heyreach",
+    "tagline": "Scale multi-account LinkedIn outreach safely with unified inbox management and smart sender rotation.",
+    "category": "Automation & Sales Outreach",
+    "rating": 4.6,
+    "starting_price": "$79/mo",
+    "best_for": "Lead generation agencies, B2B sales teams, and SDR operations scaling multi-profile LinkedIn outreach.",
+    "affiliate_url": "https://heyreach.io"
   },
   {
     "name": "Heyflow",

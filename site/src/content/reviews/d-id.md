@@ -5,7 +5,7 @@ tagline: Transform photos into talking avatars with high-fidelity generative AI.
 category: AI Video
 rating: 4.4
 website_url: https://www.d-id.com/
-affiliate_url: https://www.d-id.com/
+affiliate_url: "https://www.d-id.com/?fpr=heliatech"
 summary: D-ID is a leading generative AI platform that specializes in creating realistic
   talking head avatars from static images and text. It is widely used for corporate
   training, personalized marketing, and interactive customer support experiences.

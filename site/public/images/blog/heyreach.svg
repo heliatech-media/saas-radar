@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+
+    <radialGradient id="ambient-cyan" cx="80%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambient-violet" cx="40%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambient-fuchsia" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="30%" stop-color="#06b6d4" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Metallic & Neon Gradients -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#e0f2fe"/>
+      <stop offset="70%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="accent-cyan-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="glass-card-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="glass-card-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="line-cyan-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- UI Component Gradients -->
+    <linearGradient id="node-active" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="node-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-heavy" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur1"/>
+      <feGaussianBlur stdDeviation="25" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Patterns -->
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.6"/>
+      <circle cx="40" cy="0" r="1" fill="#38bdf8" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dots-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#06b6d4" fill-opacity="0.15"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="630" fill="url(#bg-base)"/>
+
+  <!-- Ambient Light Orbs -->
+  <rect width="1200" height="630" fill="url(#ambient-cyan)"/>
+  <rect width="1200" height="630" fill="url(#ambient-violet)"/>
+  <rect width="1200" height="630" fill="url(#ambient-fuchsia)"/>
+
+  <!-- Geometric Grid & Cyber Texture Layer -->
+  <rect width="1200" height="630" fill="url(#grid-pattern)" opacity="0.8"/>
+  
+  <!-- Perspective Isometric Grid Lines in Background -->
+  <g opacity="0.15" stroke="#38bdf8" stroke-width="1">
+    <path d="M-100 500 L1300 -200" stroke-dasharray="8 8"/>
+    <path d="M-100 600 L1300 -100" stroke-dasharray="8 8"/>
+    <path d="M-100 700 L1300 0" stroke-dasharray="8 8"/>
+    <path d="M-100 -100 L1300 600" stroke-dasharray="8 8"/>
+    <path d="M-100 0 L1300 700" stroke-dasharray="8 8"/>
+  </g>
+
+  <!-- ==================== LEFT COLUMN: BRAND & DOSSIER HEADER ==================== -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 60)">
+    <rect x="0" y="0" width="310" height="32" rx="16" fill="#0f172a" fill-opacity="0.8" stroke="url(#accent-cyan-fuchsia)" stroke-width="1.5" filter="url(#glow-light)"/>
+    <circle cx="16" cy="16" r="5" fill="#06b6d4" filter="url(#glow-light)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="20.5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#e0f2fe" letter-spacing="1.8">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Title: HEYREACH -->
+  <g transform="translate(80, 145)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="900" fill="url(#title-grad)" letter-spacing="1.5" filter="url(#glow-light)">HEYREACH</text>
+    <text x="0" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" letter-spacing="3.5">MULTI-ACCOUNT LINKEDIN VELOCITY ENGINE</text>
+  </g>
+
+  <!-- Executive Summary Panel / Metadata Glass Box -->
+  <g transform="translate(80, 220)">
+    <!-- Glass Panel Base -->
+    <rect x="0" y="0" width="410" height="340" rx="16" fill="url(#glass-card-1)" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+    <rect x="0" y="0" width="410" height="340" rx="16" fill="url(#dots-pattern)" opacity="0.4"/>
+    <path d="M 0 30 L 0 0 L 30 0" fill="none" stroke="#06b6d4" stroke-width="3" rx="16"/>
+    <path d="M 380 340 L 410 340 L 410 310" fill="none" stroke="#d946ef" stroke-width="3"/>
+
+    <!-- Dossier Meta Rows -->
+    <!-- Metric 1 -->
+    <g transform="translate(24, 32)">
+      <text x="0" y="12" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1.5">INVESTIGATION TARGET</text>
+      <text x="0" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Enterprise Scale Outreach Automation</text>
+    </g>
+    <line x1="24" y1="80" x2="386" y2="80" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Metric 2 -->
+    <g transform="translate(24, 96)">
+      <text x="0" y="12" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1.5">CAPABILITY SPECTRUM</text>
+      <text x="0" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#38bdf8">Safe Rotation • Unlimited Senders • Unified Inbox</text>
+    </g>
+    <line x1="24" y1="144" x2="386" y2="144" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Mini Performance Telemetry Chart -->
+    <g transform="translate(24, 160)">
+      <text x="0" y="12" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1.5">OUTREACH VELOCITY INDEX</text>
+      
+      <!-- Chart Graphic -->
+      <g transform="translate(0, 25)">
+        <!-- Grid Lines -->
+        <line x1="0" y1="0" x2="362" y2="0" stroke="#1e293b" stroke-dasharray="4 4"/>
+        <line x1="0" y1="30" x2="362" y2="30" stroke="#1e293b" stroke-dasharray="4 4"/>
+        <line x1="0" y1="60" x2="362" y2="60" stroke="#1e293b"/>
+        
+        <!-- Area fill under line -->
+        <path d="M 0 55 Q 60 48, 110 32 T 220 25 T 300 8 T 362 2 L 362 60 L 0 60 Z" fill="url(#accent-cyan-fuchsia)" opacity="0.15"/>
+        
+        <!-- Main Velocity Line -->
+        <path d="M 0 55 Q 60 48, 110 32 T 220 25 T 300 8 T 362 2" fill="none" stroke="url(#line-cyan-glow)" stroke-width="3" filter="url(#glow-light)"/>
+        
+        <!-- Live Data Pulse Dots -->
+        <circle cx="110" cy="32" r="4" fill="#06b6d4" filter="url(#glow-light)"/>
+        <circle cx="220" cy="25" r="4" fill="#8b5cf6" filter="url(#glow-light)"/>
+        <circle cx="362" cy="2" r="5" fill="#d946ef" filter="url(#glow-heavy)"/>
+      </g>
+    </g>
+
+    <!-- Bottom Status Pills -->
+    <g transform="translate(24, 280)">
+      <!-- Pill A -->
+      <rect x="0" y="0" width="110" height="26" rx="6" fill="#030712" stroke="#06b6d4" stroke-opacity="0.4"/>
+      <text x="10" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#06b6d4">NODE SYNC: 100%</text>
+      
+      <!-- Pill B -->
+      <rect x="120" y="0" width="125" height="26" rx="6" fill="#030712" stroke="#8b5cf6" stroke-opacity="0.4"/>
+      <text x="130" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#8b5cf6">API V2 CONNECTED</text>
+
+      <!-- Pill C -->
+      <rect x="255" y="0" width="107" height="26" rx="6" fill="#030712" stroke="#d946ef" stroke-opacity="0.4"/>
+      <text x="265" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#d946ef">AUTO-SCALE ON</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: ARCHITECTURAL DIAGRAM ==================== -->
+
+  <!-- Background Ambient Radial Glow for Diagram Core -->
+  <circle cx="850" cy="325" r="240" fill="url(#core-glow)" opacity="0.8"/>
+
+  <!-- Orbital Ring Systems (Multi-Account Scaling Envelope) -->
+  <g transform="translate(850, 325)">
+    <!-- Outer Orbit Circle -->
+    <circle cx="0" cy="0" r="220" fill="none" stroke="#38bdf8" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="6 10"/>
+    <circle cx="0" cy="0" r="170" fill="none" stroke="#8b5cf6" stroke-opacity="0.25" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#06b6d4" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="12 6"/>
+    
+    <!-- Rotating Accent Arcs -->
+    <path d="M -220 0 A 220 220 0 0 1 0 -220" fill="none" stroke="url(#accent-cyan-fuchsia)" stroke-width="3" stroke-linecap="round" filter="url(#glow-light)"/>
+    <path d="M 0 170 A 170 170 0 0 1 170 0" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" filter="url(#glow-light)"/>
+  </g>
+
+  <!-- CONNECTING NETWORK HIGHWAYS (Vector Curves) -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hub to Account 1 -->
+    <path d="M 850 325 C 750 250, 690 200, 660 140" fill="none" stroke="url(#line-cyan-glow)" stroke-width="2.5" filter="url(#glow-light)"/>
+    <!-- Hub to Account 2 -->
+    <path d="M 850 325 C 950 220, 1000 180, 1040 130" fill="none" stroke="url(#line-cyan-glow)" stroke-width="2.5" filter="url(#glow-light)"/>
+    <!-- Hub to Account 3 -->
+    <path d="M 850 325 C 960 330, 1020 310, 1070 300" fill="none" stroke="url(#line-cyan-glow)" stroke-width="2" opacity="0.6"/>
+    <!-- Hub to Account 4 -->
+    <path d="M 850 325 C 940 410, 990 440, 1030 500" fill="none" stroke="url(#line-cyan-glow)" stroke-width="2.5" filter="url(#glow-light)"/>
+    <!-- Hub to Account 5 -->
+    <path d="M 850 325 C 740 400, 680 430, 650 490" fill="none" stroke="url(#line-cyan-glow)" stroke-width="2.5" filter="url(#glow-light)"/>
+
+    <!-- Inter-node Logic Trigger Webhooks -->
+    <path d="M 660 140 Q 850 60, 1040 130" fill="none" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <path d="M 650 490 Q 850 560, 1030 500" fill="none" stroke="#d946ef" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Animated-style Glowing Data Packets / Pulses -->
+  <g fill="#ffffff" filter="url(#glow-heavy)">
+    <circle cx="755" cy="246" r="4"/>
+    <circle cx="945" cy="225" r="4"/>
+    <circle cx="950" cy="425" r="3.5"/>
+    <circle cx="738" cy="410" r="3.5"/>
+  </g>
+
+  <!-- CENTRAL ENGINE HUB NODE (HeyReach Core) -->
+  <g transform="translate(850, 325)">
+    <!-- Base Core Geometry -->
+    <circle cx="0" cy="0" r="55" fill="#090d16" stroke="url(#accent-cyan-fuchsia)" stroke-width="3" filter="url(#glow-heavy)"/>
+    <circle cx="0" cy="0" r="42" fill="url(#glass-card-2)" stroke="#38bdf8" stroke-width="1"/>
+    <circle cx="0" cy="0" r="28" fill="#030712" stroke="#8b5cf6" stroke-width="1.5"/>
+
+    <!-- Inner Core Symbol: Linked Velocity Network -->
+    <path d="M -10 -10 L 10 -10 L 14 0 L 10 10 L -10 10 L -14 0 Z" fill="none" stroke="#06b6d4" stroke-width="2"/>
+    <circle cx="0" cy="0" r="5" fill="#d946ef" filter="url(#glow-light)"/>
+    
+    <!-- Pulse Rings -->
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 8"/>
+
+    <!-- Core Label Badge -->
+    <rect x="-55" y="72" width="110" height="22" rx="11" fill="#090d16" fill-opacity="0.9" stroke="#06b6d4" stroke-width="1"/>
+    <text x="0" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800" fill="#e0f2fe" text-anchor="middle" letter-spacing="1.2">HEYREACH CORE</text>
+  </g>
+
+  <!-- SATELLITE NODES (Multi-Account & Workflow Automation Cards) -->
+
+  <!-- NODE 1: Top-Left Profile Sender Node -->
+  <g transform="translate(660, 140)" filter="url(#glow-light)">
+    <rect x="-90" y="-35" width="180" height="70" rx="12" fill="url(#glass-card-1)" stroke="#06b6d4" stroke-width="1.5"/>
+    <!-- Profile Avatar Vector -->
+    <circle cx="-60" cy="0" r="18" fill="#030712" stroke="#06b6d4" stroke-width="1.5"/>
+    <path d="M-60 -7 A 6 6 0 0 1 -54 -1 A 6 6 0 0 1 -60 5 A 6 6 0 0 1 -66 -1 A 6 6 0 0 1 -60 -7 Z M-69 11 C-69 7, -63 7, -60 7 C-57 7, -51 7, -51 11 Z" fill="#38bdf8"/>
+    <!-- Node Text -->
+    <text x="-32" y="-8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#ffffff">ACCOUNT_01</text>
+    <text x="-32" y="8" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#38bdf8">Sender Pool • Active</text>
+    <text x="-32" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="500" fill="#94a3b8">45 Invites / Day</text>
+    <!-- Status Dot -->
+    <circle cx="72" cy="-20" r="4" fill="#10b981"/>
+  </g>
+
+  <!-- NODE 2: Top-Right Workflow Trigger Node -->
+  <g transform="translate(1040, 130)" filter="url(#glow-light)">
+    <rect x="-85" y="-35" width="170" height="70" rx="12" fill="url(#glass-card-1)" stroke="#8b5cf6" stroke-width="1.5"/>
+    <!-- Trigger Icon -->
+    <rect x="-68" y="-18" width="32" height="36" rx="6" fill="#030712" stroke="#8b5cf6" stroke-width="1"/>
+    <path d="M-56 -6 L-48 -6 L-54 2 L-46 2 L-52 10" fill="none" stroke="#d946ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Text -->
+    <text x="-24" y="-8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#ffffff">AUTO SEQUENCE</text>
+    <text x="-24" y="8" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#8b5cf6">Smart Intent Trigger</text>
+    <text x="-24" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="500" fill="#94a3b8">Profile View + Connect</text>
+    <circle cx="67" cy="-20" r="4" fill="#38bdf8"/>
+  </g>
+
+  <!-- NODE 3: Mid-Right Unified Inbox Aggregator Node -->
+  <g transform="translate(1070, 300)">
+    <rect x="-75" y="-30" width="150" height="60" rx="10" fill="url(#glass-card-1)" stroke="#d946ef" stroke-width="1.5" filter="url(#glow-light)"/>
+    <rect x="-60" y="-15" width="28" height="30" rx="4" fill="#030712" stroke="#d946ef" stroke-width="1"/>
+    <!-- Envelope / Inbox Icon -->
+    <path d="M-54 -6 L-38 -6 L-38 6 L-54 6 Z M-54 -4 L-46 1 L-38 -4" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+    <text x="-20" y="-5" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#ffffff">UNIFIED INBOX</text>
+    <text x="-20" y="10" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#d946ef">Real-time Lead Sync</text>
+  </g>
+
+  <!-- NODE 4: Bottom-Right Profile Sender Node -->
+  <g transform="translate(1030, 500)" filter="url(#glow-light)">
+    <rect x="-85" y="-35" width="170" height="70" rx="12" fill="url(#glass-card-1)" stroke="#06b6d4" stroke-width="1.5"/>
+    <circle cx="-58" cy="0" r="18" fill="#030712" stroke="#06b6d4" stroke-width="1.5"/>
+    <path d="M-58 -7 A 6 6 0 0 1 -52 -1 A 6 6 0 0 1 -58 5 A 6 6 0 0 1 -64 -1 A 6 6 0 0 1 -58 -7 Z M-67 11 C-67 7, -61 7, -58 7 C-55 7, -49 7, -49 11 Z" fill="#d946ef"/>
+    <text x="-28" y="-8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#ffffff">ACCOUNT_02</text>
+    <text x="-28" y="8" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#06b6d4">Sender Pool • Active</text>
+    <text x="-28" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="500" fill="#94a3b8">48 Invites / Day</text>
+    <circle cx="67" cy="-20" r="4" fill="#10b981"/>
+  </g>
+
+  <!-- NODE 5: Bottom-Left Rotating IP Proxy Node -->
+  <g transform="translate(650, 490)" filter="url(#glow-light)">
+    <rect x="-85" y="-35" width="170" height="70" rx="12" fill="url(#glass-card-1)" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="-68" y="-18" width="32" height="36" rx="6" fill="#030712" stroke="#38bdf8" stroke-width="1"/>
+    <!-- Shield / Safe Proxy Icon -->
+    <path d="M-52 -10 L-42 -10 L-42 -2 C-42 4, -47 8, -52 10 C-57 8, -62 4, -62 -2 L-62 -10 Z" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="-24" y="-8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#ffffff">SAFE ROTATION</text>
+    <text x="-24" y="8" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#38bdf8">Dedicated Geo Proxies</text>
+    <text x="-24" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="500" fill="#94a3b8">Zero Flag Architecture</text>
+    <circle cx="67" cy="-20" r="4" fill="#38bdf8"/>
+  </g>
+
+  <!-- FLOATING ISOMETRIC DATA NODES / HUD ACCENTS -->
+  <!-- Top Floating HUD Tag -->
+  <g transform="translate(800, 70)">
+    <rect x="0" y="0" width="180" height="20" rx="4" fill="#0f172a" opacity="0.9" stroke="#1e293b"/>
+    <text x="10" y="13" font-family="monospace" font-size="9" fill="#38bdf8">PARALLEL_ACCOUNTS: 100+</text>
+  </g>
+
+  <!-- Bottom Floating HUD Tag -->
+  <g transform="translate(800, 565)">
+    <rect x="0" y="0" width="220" height="22" rx="4" fill="#0f172a" opacity="0.9" stroke="#1e293b"/>
+    <text x="10" y="15" font-family="monospace" font-size="9" fill="#d946ef">ORCHESTRATION_SPEED: MAXIMUM</text>
+  </g>
+
+  <!-- Small Vector Geometric Connectors & Floating Micro Dots -->
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="580" cy="280" r="2"/>
+    <circle cx="600" cy="290" r="1.5"/>
+    <circle cx="590" cy="310" r="2"/>
+    <circle cx="1140" cy="220" r="2"/>
+    <circle cx="1120" cy="420" r="1.5"/>
+    <circle cx="780" cy="460" r="2"/>
+  </g>
+
+  <!-- Subtle Corner Watermark / Frame Accent -->
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="30" y1="30" x2="30" y2="80"/>
+    <line x1="30" y1="30" x2="80" y2="30"/>
+    <line x1="1170" y1="30" x2="1170" y2="80"/>
+    <line x1="1170" y1="30" x2="1120" y2="30"/>
+    <line x1="30" y1="600" x2="30" y2="550"/>
+    <line x1="30" y1="600" x2="80" y2="600"/>
+    <line x1="1170" y1="600" x2="1170" y2="550"/>
+    <line x1="1170" y1="600" x2="1120" y2="600"/>
+  </g>
+
+  <!-- Bottom Technical Branding Footer Bar -->
+  <g transform="translate(80, 580)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748b" letter-spacing="2">HELIA TECH SOFTWARE INVESTIGATION SERIES</text>
+    <text x="1040" y="0" font-family="monospace" font-size="10" fill="#64748b" text-anchor="end">SYS_REF: HEYREACH-OUTREACH-v4</text>
+  </g>
+
+</svg>

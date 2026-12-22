@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-22 18:48:59",
+    "title": "Cycle Autonome #HeyReach",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (HeyReach) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-22 18:46:12",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-22 18:44:55",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : HeyReach: The Architect of Multi-Account LinkedIn Velocity and the Future of Automated Prospecting",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** HeyReach: The Architect of Multi-Account LinkedIn Velocity and the Future of Automated Prospecting\n• **Catégorie :** Automation & Sales Outreach\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/heyreach-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/heyreach-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-22 18:42:15",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : HeyReach",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** HeyReach\n• **Catégorie :** Automation & Sales Outreach\n• **Note globale :** 4.6/10\n• **Cible idéale :** Lead generation agencies, B2B sales teams, and SDR operations scaling multi-profile LinkedIn outreach.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/heyreach/"
+  },
+  {
     "timestamp": "2026-12-22 09:46:49",
     "title": "Cycle Autonome #TypingMind",
     "category": "CYCLE",
@@ -316,34 +344,6 @@
   },
   {
     "timestamp": "2026-12-19 16:29:10",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-19 16:26:36",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Waalaxy Masterclass: Bypassing LinkedIn Limits and Scaling Multichannel Outbound in 2026",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Waalaxy Masterclass: Bypassing LinkedIn Limits and Scaling Multichannel Outbound in 2026\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/waalaxy-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/waalaxy-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-19 16:23:58",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Waalaxy",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Waalaxy\n• **Catégorie :** Automation\n• **Note globale :** 4.3/10\n• **Cible idéale :** B2B sales reps, solo agencies, founders, and recruiters looking for an accessible, low-code LinkedIn and cold email prospecting platform.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/waalaxy/"
-  },
-  {
-    "timestamp": "2026-12-19 11:29:19",
-    "title": "Cycle Autonome #tl;dv",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (tl;dv) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-19 11:22:35",
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

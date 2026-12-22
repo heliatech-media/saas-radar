@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-20T15:10:03.019420",
+  "last_cycle_timestamp": "2026-12-22T18:44:03.356146",
   "total_heuristics_stored": 95,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,13 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-29T11:23:12.689994",
-      "agent": "SocialGrowthAgent",
-      "domain": "social",
-      "score": 82,
-      "critique_summary": "Violates HEUR-SOC-04, HEUR-SOC-05, and HEUR-SOC-06 by omitting the required inline raw ASCII dependency tree and structural telemetry data matrix, con"
-    },
     {
       "timestamp": "2026-11-29T19:48:29.446714",
       "agent": "SocialGrowthAgent",
@@ -363,6 +356,13 @@
       "domain": "content",
       "score": 68,
       "critique_summary": "Failed HEUR-CONT-02 with a generic opening paragraph; truncated benchmark table in Section 4; missing HEUR-CON-07 JSON-LD Dataset schema; omitted HEUR"
+    },
+    {
+      "timestamp": "2026-12-22T18:44:03.356138",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 64,
+      "critique_summary": "Fails HEUR-CONT-02 with a generic intro ('The modern B2B sales landscape is defined by a paradox'); violates HEUR-CON-08 by omitting normalized $/1,00"
     }
   ]
 }
