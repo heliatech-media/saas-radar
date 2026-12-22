@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-22 09:46:49",
+    "title": "Cycle Autonome #TypingMind",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-22 09:46:44",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-22 09:46:19",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Workflow Control and the End of Vendor Lock-in",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Workflow Control and the End of Vendor Lock-in\n• **Catégorie :** AI LLM Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-22 09:46:09",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI LLM Interface\n• **Note globale :** 4.8/10\n• **Cible idéale :** Power users, developers, and AI-driven teams who need a unified, high-performance interface for multiple LLMs.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/typing-mind/"
+  },
+  {
     "timestamp": "2026-12-22 02:30:57",
     "title": "Cycle Autonome #SavvyCal",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-19 11:21:36",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : tl;dv Masterclass 2026: The AI Meeting Intelligence Platform Redefining Async Productivity",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** tl;dv Masterclass 2026: The AI Meeting Intelligence Platform Redefining Async Productivity\n• **Catégorie :** AI Video & Meeting Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/tldv-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/tldv-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-19 11:19:00",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : tl;dv",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** tl;dv\n• **Catégorie :** AI Video & Meeting Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Product managers, sales executives, customer success managers, and UX researchers needing automated meeting intelligence and CRM sync.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/tldv/"
-  },
-  {
-    "timestamp": "2026-12-19 03:13:50",
-    "title": "Cycle Autonome #Relay.app",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Relay.app) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-19 03:12:10",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `kaspr, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
   }
 ]

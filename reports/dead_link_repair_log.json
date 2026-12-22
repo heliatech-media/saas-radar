@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-22T02:30:42.575415",
+  "timestamp": "2026-12-22T09:46:38.231967",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 368,
     "total_redirects_active": 192,
-    "new_redirects_healed": 32,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
     "external_targets_repaired": 0,
     "content_files_modified": 0
@@ -40,11 +40,6 @@
       "slug": "davinci-resolve",
       "target_url": "https://www.davinci-resolve.com",
       "source_file": "best-descript-alternatives-2026.md"
-    },
-    {
-      "slug": "savvycal",
-      "target_url": "https://www.savvycal.com",
-      "source_file": "savvycal-evolution-guide-2026.md"
     },
     {
       "slug": "bolt-new",
