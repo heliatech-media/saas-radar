@@ -135,7 +135,7 @@ D-ID is a leading generative AI platform that specializes in creating realistic 
 ### Cons
 - High-quality avatars can still exhibit subtle 'uncanny valley' effects in complex lighting.
 - Pricing tiers can become prohibitively expensive for high-volume enterprise usage.
-- Limited built-in video editing capabilities compared to full-suite tools like HeyGen.
+- Limited built-in video editing capabilities compared to full-suite tools like [HeyGen](/reviews/heygen).
 
 ## Detailed Verdict & Technical Analysis
 

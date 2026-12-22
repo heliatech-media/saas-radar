@@ -1204,6 +1204,16 @@
     "affiliate_url": "https://www.sanity.io/?ref=heliatech"
   },
   {
+    "name": "SavvyCal",
+    "slug": "savvycal",
+    "tagline": "The scheduling tool that respects both the host and the attendee's time.",
+    "category": "Automation",
+    "rating": 4.7,
+    "starting_price": "$12/mo",
+    "best_for": "Sales teams, consultants, and founders who need to balance high-volume meeting requests with deep work.",
+    "affiliate_url": "https://savvycal.com"
+  },
+  {
     "name": "Screen Studio",
     "slug": "screen-studio",
     "tagline": "Professional screen recordings with automatic zooms and cursor smoothing.",
