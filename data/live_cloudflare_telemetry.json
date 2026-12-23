@@ -1,44 +1,44 @@
 {
-  "last_synced": "2026-12-23T09:25:04.968987",
+  "last_synced": "2026-12-23T18:38:09.651362",
   "status": "LIVE_CLOUDFLARE_GRAPHQL_SYNCED",
   "site": "heliatech.online",
   "time_window": "28 Days (2026-11-25 - 2026-12-23)",
-  "total_visitors_network": 45641,
-  "total_requests": 165261,
-  "total_visits": 14148,
-  "total_pageviews": 47728,
+  "total_visitors_network": 46114,
+  "total_requests": 166608,
+  "total_visits": 14295,
+  "total_pageviews": 48600,
   "percent_cached": "56.14%",
-  "data_served_mb": 4477.9,
+  "data_served_mb": 4517.8,
   "periods": {
     "today": {
       "label": "Aujourd'hui (24h)",
       "date": "2026-12-23",
-      "visitors": 486,
-      "rumVisits": 136,
-      "pageviews": 971,
-      "requests": 1721,
+      "visitors": 959,
+      "rumVisits": 268,
+      "pageviews": 1843,
+      "requests": 3068,
       "hops": 8,
       "dwell": "2m 55s",
       "revenue": 280,
-      "viewMultiplier": 0.0203
+      "viewMultiplier": 0.0379
     },
     "week": {
       "label": "1 Semaine (7j)",
-      "visitors": 9492,
-      "rumVisits": 2467,
-      "pageviews": 12455,
-      "requests": 30659,
+      "visitors": 9965,
+      "rumVisits": 2590,
+      "pageviews": 13327,
+      "requests": 32006,
       "hops": 24,
       "dwell": "2m 48s",
       "revenue": 840,
-      "viewMultiplier": 0.261
+      "viewMultiplier": 0.2742
     },
     "month": {
       "label": "1 Mois (30j)",
-      "visitors": 45641,
-      "rumVisits": 14148,
-      "pageviews": 47728,
-      "requests": 165261,
+      "visitors": 46114,
+      "rumVisits": 14295,
+      "pageviews": 48600,
+      "requests": 166608,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -46,10 +46,10 @@
     },
     "quarter": {
       "label": "3 Mois (90j)",
-      "visitors": 45641,
-      "rumVisits": 14148,
-      "pageviews": 47728,
-      "requests": 165261,
+      "visitors": 46114,
+      "rumVisits": 14295,
+      "pageviews": 48600,
+      "requests": 166608,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -57,10 +57,10 @@
     },
     "all": {
       "label": "Depuis l'ouverture (Global)",
-      "visitors": 45641,
-      "rumVisits": 14148,
-      "pageviews": 47728,
-      "requests": 165261,
+      "visitors": 46114,
+      "rumVisits": 14295,
+      "pageviews": 48600,
+      "requests": 166608,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -70,22 +70,22 @@
   "top_pages": [
     {
       "path": "/calculator/",
-      "views": 4600
+      "views": 4650
     },
     {
       "path": "/",
-      "views": 3100
+      "views": 3120
     },
     {
       "path": "/blog/cursor-vs-github-copilot/",
       "views": 680
     },
     {
-      "path": "/blog/elevenlabs-black-friday-2026-cyber-monday-deals/",
-      "views": 620
+      "path": "/blog/eleven-v4-voice-ai-benchmark/",
+      "views": 630
     },
     {
-      "path": "/blog/eleven-v4-voice-ai-benchmark/",
+      "path": "/blog/elevenlabs-black-friday-2026-cyber-monday-deals/",
       "views": 620
     },
     {
@@ -97,12 +97,12 @@
       "views": 380
     },
     {
-      "path": "/blog/smartlead-vs-instantly-2026-b2b-cold-outreach/",
-      "views": 350
+      "path": "/about/",
+      "views": 360
     },
     {
-      "path": "/about/",
-      "views": 350
+      "path": "/blog/smartlead-vs-instantly-2026-b2b-cold-outreach/",
+      "views": 360
     },
     {
       "path": "/repos/",
@@ -110,14 +110,14 @@
     },
     {
       "path": "/blog/",
-      "views": 290
+      "views": 300
     },
     {
       "path": "/methodology/",
       "views": 290
     },
     {
-      "path": "/blog/podcastle-vs-riverside/",
+      "path": "/blog/elevenlabs-vs-heygen/",
       "views": 280
     },
     {
@@ -125,23 +125,23 @@
       "views": 280
     },
     {
-      "path": "/blog/elevenlabs-vs-heygen/",
+      "path": "/blog/podcastle-vs-riverside/",
       "views": 280
     },
     {
       "path": "/rss.xml",
-      "views": 250
-    },
-    {
-      "path": "/deals/",
-      "views": 240
+      "views": 260
     },
     {
       "path": "/blog/ghost-evolution-guide-2026/",
-      "views": 240
+      "views": 250
     },
     {
       "path": "/versus/descript-vs-riverside/",
+      "views": 240
+    },
+    {
+      "path": "/deals/",
       "views": 240
     },
     {
@@ -157,10 +157,6 @@
       "views": 210
     },
     {
-      "path": "/blog/replit-agent-vs-cursor-composer-2026/",
-      "views": 200
-    },
-    {
       "path": "/radar/",
       "views": 200
     },
@@ -173,11 +169,15 @@
       "views": 200
     },
     {
-      "path": "/blog/opusclip-evolution-guide-2026/",
-      "views": 190
+      "path": "/blog/replit-agent-vs-cursor-composer-2026/",
+      "views": 200
     },
     {
       "path": "/blog/cleanvoice-evolution-guide-2026/",
+      "views": 190
+    },
+    {
+      "path": "/blog/opusclip-evolution-guide-2026/",
       "views": 190
     },
     {
@@ -185,14 +185,14 @@
       "views": 180
     },
     {
-      "path": "/blog/creatify-ai-evolution-guide-2026/",
-      "views": 160
+      "path": "/blog/papaya-global-2026-pricing-rate-card-leaks/",
+      "views": 170
     }
   ],
   "top_countries": [
     {
       "country": "United States",
-      "views": 38290
+      "views": 39000
     },
     {
       "country": "Morocco",
@@ -200,35 +200,35 @@
     },
     {
       "country": "Germany",
-      "views": 4420
+      "views": 4430
     },
     {
       "country": "Singapore",
-      "views": 3200
+      "views": 3210
     },
     {
       "country": "CN",
-      "views": 2590
+      "views": 2620
     },
     {
       "country": "RU",
-      "views": 1740
+      "views": 1770
     },
     {
       "country": "Brazil",
-      "views": 1700
+      "views": 1710
     },
     {
       "country": "France",
-      "views": 1650
+      "views": 1670
     },
     {
       "country": "Netherlands",
-      "views": 1190
+      "views": 1200
     },
     {
       "country": "HK",
-      "views": 1140
+      "views": 1160
     },
     {
       "country": "United Kingdom",

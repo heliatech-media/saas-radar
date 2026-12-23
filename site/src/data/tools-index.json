@@ -164,6 +164,16 @@
     "commission_rate": "20% recurring"
   },
   {
+    "name": "Buzzsprout",
+    "slug": "buzzsprout",
+    "tagline": "Streamlined podcast hosting, distribution, and analytics platform built for creator efficiency.",
+    "category": "Audio/Podcasting",
+    "rating": 4.7,
+    "starting_price": "$12/mo",
+    "best_for": "Independent podcasters, corporate marketing teams, and content creators seeking an intuitive, low-friction publishing platform.",
+    "affiliate_url": "https://www.buzzsprout.com"
+  },
+  {
     "name": "Cal.com",
     "slug": "cal-com",
     "tagline": "The open-source infrastructure for scheduling meetings at scale",
@@ -335,7 +345,8 @@
     "rating": 4.4,
     "starting_price": "$36/mo",
     "best_for": "Marketing teams, content agencies, and solo entrepreneurs needing high-volume, short-to-medium form copy.",
-    "affiliate_url": "https://www.copy.ai"
+    "affiliate_url": "https://www.copy.ai/?fpr=heliatech",
+    "commission_rate": "45% recurring for 12 months"
   },
   {
     "name": "Crayo AI",
@@ -607,7 +618,8 @@
     "rating": 4.6,
     "starting_price": "$79/mo",
     "best_for": "Lead generation agencies, B2B sales teams, and SDR operations scaling multi-profile LinkedIn outreach.",
-    "affiliate_url": "https://heyreach.io"
+    "affiliate_url": "https://heyreach.io/?fpr=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Heyflow",

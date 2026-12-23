@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-23 18:39:32",
+    "title": "Cycle Autonome #buzzsprout",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (buzzsprout) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-23 18:38:30",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-23 18:31:06",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Buzzsprout: The Architecture of Modern Podcasting and the 15-Minute Roadmap to Broadcast Velocity",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Buzzsprout: The Architecture of Modern Podcasting and the 15-Minute Roadmap to Broadcast Velocity\n• **Catégorie :** Audio/Podcasting\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/buzzsprout-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/buzzsprout-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-23 18:30:51",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Buzzsprout",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Buzzsprout\n• **Catégorie :** Audio/Podcasting\n• **Note globale :** 4.7/10\n• **Cible idéale :** Independent podcasters, corporate marketing teams, and content creators seeking an intuitive, low-friction publishing platform.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/buzzsprout/"
+  },
+  {
     "timestamp": "2026-12-23 09:25:35",
     "title": "Cycle Autonome #Copy.ai",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Reclaim.ai: The Death of Calendar Chaos and the Rise of AI-Driven Time Orchestration\n• **Catégorie :** Productivity\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/reclaim-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/reclaim-ai-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-20 02:53:33",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Reclaim.ai",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Reclaim.ai\n• **Catégorie :** Productivity\n• **Note globale :** 4.7/10\n• **Cible idéale :** Busy managers, software engineers, and knowledge workers struggling with meeting overload and task fragmentation.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/reclaim-ai/"
-  },
-  {
-    "timestamp": "2026-12-19 23:59:34",
-    "title": "Cycle Autonome #TypingMind",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-19 23:56:31",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-19 23:56:04",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Genesis of the Decentralized AI Workspace and the Blueprint for Enterprise LLM Governance in 2026",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Genesis of the Decentralized AI Workspace and the Blueprint for Enterprise LLM Governance in 2026\n• **Catégorie :** AI Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
   }
 ]

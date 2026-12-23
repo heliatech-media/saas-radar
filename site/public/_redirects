@@ -20,6 +20,7 @@
 /go/bolt-new https://www.bolt-new.com 302
 /go/brevo https://www.brevo.com 302
 /go/browse-ai https://www.browse.ai/?fpr=heliatech 302
+/go/buzzsprout https://www.buzzsprout.com 302
 /go/cal-com https://cal.com/?via=heliatech 302
 /go/capcut https://www.capcut.com/?via=heliatech 302
 /go/capcut-pro https://www.capcut.com/?via=heliatech 302
@@ -37,7 +38,7 @@
 /go/coderabbit https://coderabbit.ai/?via=heliatech 302
 /go/cognism https://www.cognism.com 302
 /go/colossyan https://www.colossyan.com/?via=heliatech 302
-/go/copy-ai https://www.copy-ai.com 302
+/go/copy-ai https://www.copy.ai/?fpr=heliatech 302
 /go/coqui https://github.com/coqui-ai/TTS 302
 /go/crayo-ai https://crayo.ai?via=heliatech 302
 /go/creatify-ai https://creatify.ai/?via=heliatech 302
@@ -64,11 +65,10 @@
 /go/getimg-ai https://getimg.ai/?via=heliatech 302
 /go/ghost https://ghost.org/?via=heliatech 302
 /go/guidde https://www.guidde.com/?via=heliatech 302
-/go/headshotpro https://www.headshotpro.com/?via=heliatech 302
 /go/height https://www.height.com 302
 /go/heyflow https://heyflow.com/?via=heliatech 302
 /go/heygen https://www.heygen.com/?via=heliatech 302
-/go/heyreach https://heyreach.io 302
+/go/heyreach https://heyreach.io/?fpr=heliatech 302
 /go/hubspot https://www.hubspot.com 302
 /go/hypefury https://hypefury.com/?via=heliatech 302
 /go/instantly-ai https://instantly.ai/?via=heliatech 302

@@ -6,7 +6,7 @@ tagline: Scale multi-account LinkedIn outreach safely with unified inbox managem
 category: Automation & Sales Outreach
 rating: 4.6
 website_url: https://heyreach.io
-affiliate_url: https://heyreach.io
+affiliate_url: "https://heyreach.io/?fpr=heliatech"
 summary: HeyReach is an agency-first LinkedIn automation platform engineered to scale
   outbound sales across multiple sender accounts without triggering platform bans.
   By rotating prospect lists across multiple connected profiles and providing a unified

@@ -108,7 +108,7 @@ AFFILIATE_MAP = {
     "airtable": "https://airtable.com/?ref=heliatech",
     "apollo-io": "https://www.apollo.io/?ref=heliatech",
     "beehiiv": "https://www.beehiiv.com/?via=heliatech",
-    "brevo": "https://brevo.sjv.io/heliatech",
+    "brevo": "https://brevo.pxf.io/heliatech",
     "castmagic": "https://castmagic.io/?via=heliatech",
     "clickup": "https://clickup.com/?fpr=heliatech",
     "cursor": "https://www.cursor.com/?via=heliatech",
@@ -247,7 +247,9 @@ AFFILIATE_MAP = {
     "reclaim-ai": "https://reclaim.ai/?fpr=heliatech",
     "crayo-ai": "https://crayo.ai?via=heliatech",
     "circle": "https://circle.so/?fpr=heliatech",
-    "d-id": "https://www.d-id.com/?fpr=heliatech"
+    "d-id": "https://www.d-id.com/?fpr=heliatech",
+    "copy-ai": "https://www.copy.ai/?fpr=heliatech",
+    "heyreach": "https://heyreach.io/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

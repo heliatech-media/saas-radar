@@ -6,7 +6,7 @@ tagline: AI-powered marketing copy and content generation platform for high-velo
 category: AI Writing
 rating: 4.4
 website_url: https://www.copy.ai
-affiliate_url: https://www.copy.ai
+affiliate_url: "https://www.copy.ai/?fpr=heliatech"
 summary: Copy.ai is a specialized generative AI platform designed to accelerate the
   creation of marketing assets, blog posts, and social media content. It leverages
   advanced LLMs to help teams overcome writer's block and scale content production
