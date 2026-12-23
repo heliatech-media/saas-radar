@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-23 00:55:12 UTC",
+  "last_updated": "2026-12-23 09:25:02 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 162,
-    "total_published_investigations": 371,
-    "reviews_audited": 161,
-    "masterclasses_and_duels": 210,
+    "total_monetized_tools": 163,
+    "total_published_investigations": 373,
+    "reviews_audited": 162,
+    "masterclasses_and_duels": 211,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$56,700 USD",
+    "projected_monthly_mrr": "$57,050 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -723,6 +723,11 @@
       "type": "Catalog Edge Hop"
     },
     {
+      "slug": "superhuman",
+      "destination": "https://superhuman.com",
+      "type": "Catalog Edge Hop"
+    },
+    {
       "slug": "surfer-seo",
       "destination": "https://surferseo.com/?via=heliatech",
       "type": "Commission Partner"
@@ -885,38 +890,38 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-19 20:48:06",
+      "timestamp": "2026-12-19 23:59:34",
       "title": "Cycle Autonome #TypingMind",
       "category": "CYCLE",
       "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-19 20:47:03",
+      "timestamp": "2026-12-19 23:56:31",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-19 20:45:19",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of Enterprise AI Velocity and the End of SaaS Bloat",
+      "timestamp": "2026-12-19 23:56:04",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Genesis of the Decentralized AI Workspace and the Blueprint for Enterprise LLM Governance in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of Enterprise AI Velocity and the End of SaaS Bloat\n• **Catégorie :** AI Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Genesis of the Decentralized AI Workspace and the Blueprint for Enterprise LLM Governance in 2026\n• **Catégorie :** AI Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
       "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-19 20:45:10",
+      "timestamp": "2026-12-19 23:54:07",
       "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Automation\n• **Note globale :** 4.8/10\n• **Cible idéale :** Power users, developers, and small agencies who want a centralized, privacy-conscious hub for multiple AI models.\n\n👉 Lire la fiche d'audit complète :",
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Automation\n• **Note globale :** 4.8/10\n• **Cible idéale :** Power users, developers, and small business owners who want to leverage multiple LLMs (GPT-4, Claude 3.5, Gemini) in one unified, data-secure interface.\n\n👉 Lire la fiche d'audit complète :",
       "link": "https://heliatech.online/reviews/typing-mind/"
     },
     {
-      "timestamp": "2026-12-19 16:33:15",
-      "title": "Cycle Autonome #Waalaxy",
+      "timestamp": "2026-12-19 20:48:06",
+      "title": "Cycle Autonome #TypingMind",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Waalaxy) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]

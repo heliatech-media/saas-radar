@@ -328,6 +328,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Copy.ai",
+    "slug": "copy-ai",
+    "tagline": "AI-powered marketing copy and content generation platform for high-velocity teams.",
+    "category": "AI Writing",
+    "rating": 4.4,
+    "starting_price": "$36/mo",
+    "best_for": "Marketing teams, content agencies, and solo entrepreneurs needing high-volume, short-to-medium form copy.",
+    "affiliate_url": "https://www.copy.ai"
+  },
+  {
     "name": "Crayo AI",
     "slug": "crayo-ai",
     "tagline": "Automate short-form video creation for TikTok, Shorts, and Reels with AI scripts, voiceovers, and dynamic captions.",

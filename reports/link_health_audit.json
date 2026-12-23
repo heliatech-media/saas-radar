@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-23 00:55:32",
-  "total_links_audited": 193,
-  "healthy_links": 192,
+  "timestamp": "2026-12-23 09:25:22",
+  "total_links_audited": 195,
+  "healthy_links": 194,
   "broken_links_count": 1,
   "health_rate": "99.5%",
   "broken_links": [
@@ -267,6 +267,13 @@
       "healthy": true
     },
     {
+      "slug": "copy-ai",
+      "target_url": "https://www.copy-ai.com",
+      "final_url": "https://www.copy-ai.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "coqui",
       "target_url": "https://github.com/coqui-ai/TTS",
       "final_url": "https://github.com/coqui-ai/TTS",
@@ -353,7 +360,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=dhiygxv8DzyWfc&gsxid=dhiygxv8DzyWfc&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=kQkjEHEF143LxR&gsxid=kQkjEHEF143LxR&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -780,7 +787,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=UpyhVDrghZC9Dh&gsxid=UpyhVDrghZC9Dh&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=kMjPc347nleAiW&gsxid=kMjPc347nleAiW&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -829,7 +836,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=CeXiDXvT7C79Zt&gsxid=CeXiDXvT7C79Zt&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=5sCQe4FI5fK8i4&gsxid=5sCQe4FI5fK8i4&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1103,6 +1110,13 @@
       "slug": "supademo",
       "target_url": "https://supademo.com",
       "final_url": "https://supademo.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "superhuman",
+      "target_url": "https://superhuman.com",
+      "final_url": "https://superhuman.com/",
       "status_code": 200,
       "healthy": true
     },

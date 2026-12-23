@@ -173,7 +173,7 @@ You upload a target lead list to a campaign, connect multiple LinkedIn accounts,
 
 ### Can I integrate HeyReach with my existing CRM?
 
-Yes. HeyReach offers direct native integrations with HubSpot and Pipedrive, alongside webhooks, Zapier, and Make.com integrations for custom workflows.
+Yes. HeyReach offers direct native integrations with HubSpot and Pipedrive, alongside webhooks, [Zapier](/reviews/zapier), and [Make](/reviews/make).com integrations for custom workflows.
 
 ### How does HeyReach differ from tools like Waalaxy or Dripify?
 

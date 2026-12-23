@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-23T00:55:27.098919",
+  "timestamp": "2026-12-23T09:25:18.667007",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 371,
-    "total_redirects_active": 193,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 373,
+    "total_redirects_active": 195,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
     "external_targets_repaired": 0,
     "content_files_modified": 0
@@ -160,6 +160,11 @@
       "slug": "uplead",
       "target_url": "https://www.uplead.com",
       "source_file": "best-apollo-alternatives-2026.md"
+    },
+    {
+      "slug": "copy-ai",
+      "target_url": "https://www.copy-ai.com",
+      "source_file": "copy-ai-evolution-guide-2026.md"
     },
     {
       "slug": "replit-agent",

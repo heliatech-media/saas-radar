@@ -1,44 +1,44 @@
 {
-  "last_synced": "2026-12-23T00:55:17.864299",
+  "last_synced": "2026-12-23T09:25:04.968987",
   "status": "LIVE_CLOUDFLARE_GRAPHQL_SYNCED",
   "site": "heliatech.online",
   "time_window": "28 Days (2026-11-25 - 2026-12-23)",
-  "total_visitors_network": 45217,
-  "total_requests": 163632,
-  "total_visits": 14017,
-  "total_pageviews": 46802,
+  "total_visitors_network": 45641,
+  "total_requests": 165261,
+  "total_visits": 14148,
+  "total_pageviews": 47728,
   "percent_cached": "56.14%",
-  "data_served_mb": 4434.3,
+  "data_served_mb": 4477.9,
   "periods": {
     "today": {
       "label": "Aujourd'hui (24h)",
       "date": "2026-12-23",
-      "visitors": 62,
-      "rumVisits": 120,
-      "pageviews": 45,
-      "requests": 92,
+      "visitors": 486,
+      "rumVisits": 136,
+      "pageviews": 971,
+      "requests": 1721,
       "hops": 8,
       "dwell": "2m 55s",
       "revenue": 280,
-      "viewMultiplier": 0.001
+      "viewMultiplier": 0.0203
     },
     "week": {
       "label": "1 Semaine (7j)",
-      "visitors": 9068,
-      "rumVisits": 2357,
-      "pageviews": 11529,
-      "requests": 29030,
+      "visitors": 9492,
+      "rumVisits": 2467,
+      "pageviews": 12455,
+      "requests": 30659,
       "hops": 24,
       "dwell": "2m 48s",
       "revenue": 840,
-      "viewMultiplier": 0.2463
+      "viewMultiplier": 0.261
     },
     "month": {
       "label": "1 Mois (30j)",
-      "visitors": 45217,
-      "rumVisits": 14017,
-      "pageviews": 46802,
-      "requests": 163632,
+      "visitors": 45641,
+      "rumVisits": 14148,
+      "pageviews": 47728,
+      "requests": 165261,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -46,10 +46,10 @@
     },
     "quarter": {
       "label": "3 Mois (90j)",
-      "visitors": 45217,
-      "rumVisits": 14017,
-      "pageviews": 46802,
-      "requests": 163632,
+      "visitors": 45641,
+      "rumVisits": 14148,
+      "pageviews": 47728,
+      "requests": 165261,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -57,10 +57,10 @@
     },
     "all": {
       "label": "Depuis l'ouverture (Global)",
-      "visitors": 45217,
-      "rumVisits": 14017,
-      "pageviews": 46802,
-      "requests": 163632,
+      "visitors": 45641,
+      "rumVisits": 14148,
+      "pageviews": 47728,
+      "requests": 165261,
       "hops": 38,
       "dwell": "2m 50s",
       "revenue": 1330,
@@ -70,11 +70,11 @@
   "top_pages": [
     {
       "path": "/calculator/",
-      "views": 4460
+      "views": 4600
     },
     {
       "path": "/",
-      "views": 3050
+      "views": 3100
     },
     {
       "path": "/blog/cursor-vs-github-copilot/",
@@ -94,26 +94,26 @@
     },
     {
       "path": "/blog/autoshorts-ai-evolution-guide-2026/",
-      "views": 370
+      "views": 380
+    },
+    {
+      "path": "/blog/smartlead-vs-instantly-2026-b2b-cold-outreach/",
+      "views": 350
     },
     {
       "path": "/about/",
       "views": 350
     },
     {
-      "path": "/blog/smartlead-vs-instantly-2026-b2b-cold-outreach/",
+      "path": "/repos/",
       "views": 340
     },
     {
-      "path": "/repos/",
-      "views": 330
-    },
-    {
-      "path": "/methodology/",
+      "path": "/blog/",
       "views": 290
     },
     {
-      "path": "/blog/",
+      "path": "/methodology/",
       "views": 290
     },
     {
@@ -121,12 +121,20 @@
       "views": 280
     },
     {
+      "path": "/blog/linear-evolution-guide-2026/",
+      "views": 280
+    },
+    {
       "path": "/blog/elevenlabs-vs-heygen/",
       "views": 280
     },
     {
-      "path": "/blog/linear-evolution-guide-2026/",
-      "views": 270
+      "path": "/rss.xml",
+      "views": 250
+    },
+    {
+      "path": "/deals/",
+      "views": 240
     },
     {
       "path": "/blog/ghost-evolution-guide-2026/",
@@ -137,51 +145,43 @@
       "views": 240
     },
     {
-      "path": "/deals/",
-      "views": 230
-    },
-    {
       "path": "/blog/make-vs-zapier/",
       "views": 230
     },
     {
-      "path": "/rss.xml",
-      "views": 220
+      "path": "/versus/elevenlabs-vs-heygen/",
+      "views": 210
     },
     {
       "path": "/blog/make-vs-n8n/",
       "views": 210
     },
     {
-      "path": "/contact/",
-      "views": 200
-    },
-    {
       "path": "/blog/replit-agent-vs-cursor-composer-2026/",
       "views": 200
     },
     {
-      "path": "/versus/elevenlabs-vs-heygen/",
+      "path": "/radar/",
       "views": 200
     },
     {
-      "path": "/radar/",
-      "views": 190
+      "path": "/contact/",
+      "views": 200
     },
     {
       "path": "/versus/",
+      "views": 200
+    },
+    {
+      "path": "/blog/opusclip-evolution-guide-2026/",
       "views": 190
     },
     {
       "path": "/blog/cleanvoice-evolution-guide-2026/",
-      "views": 180
+      "views": 190
     },
     {
       "path": "/reviews/hubspot/",
-      "views": 180
-    },
-    {
-      "path": "/blog/opusclip-evolution-guide-2026/",
       "views": 180
     },
     {
@@ -192,7 +192,7 @@
   "top_countries": [
     {
       "country": "United States",
-      "views": 37490
+      "views": 38290
     },
     {
       "country": "Morocco",
@@ -200,35 +200,35 @@
     },
     {
       "country": "Germany",
-      "views": 4390
+      "views": 4420
     },
     {
       "country": "Singapore",
-      "views": 3190
+      "views": 3200
     },
     {
       "country": "CN",
-      "views": 2580
+      "views": 2590
     },
     {
       "country": "RU",
-      "views": 1710
+      "views": 1740
     },
     {
       "country": "Brazil",
-      "views": 1640
+      "views": 1700
     },
     {
       "country": "France",
-      "views": 1630
+      "views": 1650
     },
     {
       "country": "Netherlands",
-      "views": 1170
+      "views": 1190
     },
     {
       "country": "HK",
-      "views": 1130
+      "views": 1140
     },
     {
       "country": "United Kingdom",
@@ -244,7 +244,7 @@
     },
     {
       "country": "India",
-      "views": 440
+      "views": 450
     },
     {
       "country": "FI",
