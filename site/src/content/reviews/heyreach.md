@@ -144,7 +144,7 @@ HeyReach is an agency-first LinkedIn automation platform engineered to scale out
 ### Pros
 - Safe profile rotation across multiple accounts under a single sequence to bypass LinkedIn's weekly connection limits.
 - Centralized agency dashboard and unified inbox for managing messages across all connected profiles simultaneously.
-- Direct native integrations with major CRMs like HubSpot, Pipedrive, and robust webhook support via Make/Zapier.
+- Direct native integrations with major CRMs like HubSpot, Pipedrive, and robust webhook support via [Make](/reviews/make)/[Zapier](/reviews/zapier).
 - Advanced IP rotation using dedicated proxies for each connected account to prevent trigger flags.
 - Built-in Sales Navigator lead scraper and custom webhooks for automated lead enrichment pipelines.
 

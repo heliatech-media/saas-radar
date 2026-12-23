@@ -1353,6 +1353,16 @@
     "affiliate_url": "https://supademo.com"
   },
   {
+    "name": "Superhuman",
+    "slug": "superhuman",
+    "tagline": "The fastest email experience ever made for high-performance professionals.",
+    "category": "Email Productivity",
+    "rating": 4.6,
+    "starting_price": "$30/mo",
+    "best_for": "Executives, high-volume sales professionals, and power users who spend 2+ hours daily in their inbox.",
+    "affiliate_url": "https://superhuman.com"
+  },
+  {
     "name": "Surfer SEO",
     "slug": "surfer-seo",
     "tagline": "Data-driven content optimization and SERP analysis platform powered by NLP metrics.",
