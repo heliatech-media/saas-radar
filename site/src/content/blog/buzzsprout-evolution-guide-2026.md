@@ -12,7 +12,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 5 MIN
 tool_slug: buzzsprout
 image: /images/blog/buzzsprout.svg
 tldr:
@@ -30,7 +30,6 @@ affiliate_cta:
   button_text: Claim Your Free Buzzsprout Account ➔
   url: /go/buzzsprout
 ---
-
 ## The Friction of Reach
 
 **P**odcasting was, for the better part of a decade, a technical gauntlet. For the enterprise brand or the independent creator, getting an audio file from a hard drive to the ears of a listener meant wrestling with XML code, navigating labyrinthine RSS configurations, and praying that the major directories would accept your feed without a cryptic error message. The market was fragmented, dominated by legacy hosting services that felt like they were built in the era of dial-up internet. Then came Buzzsprout, a platform that didn't just host audio—it commoditized the technical complexity of digital broadcasting.

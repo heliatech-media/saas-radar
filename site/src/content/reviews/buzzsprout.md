@@ -6,7 +6,7 @@ tagline: Streamlined podcast hosting, distribution, and analytics platform built
 category: Audio/Podcasting
 rating: 4.7
 website_url: https://www.buzzsprout.com
-affiliate_url: https://www.buzzsprout.com
+affiliate_url: "https://www.buzzsprout.com/?referrer_id=heliatech"
 summary: Buzzsprout is an industry-standard podcast hosting platform designed to simplify
   audio distribution, feed management, and audience growth analytics. It combines
   automatic directory syndication with audio enhancement tools like Magic Mastering

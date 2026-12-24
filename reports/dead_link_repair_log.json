@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-23T18:38:24.338014",
+  "timestamp": "2026-12-24T01:03:11.121616",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 375,
     "total_redirects_active": 195,
-    "new_redirects_healed": 32,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
     "external_targets_repaired": 1,
     "content_files_modified": 0
@@ -40,11 +40,6 @@
       "slug": "davinci-resolve",
       "target_url": "https://www.davinci-resolve.com",
       "source_file": "best-descript-alternatives-2026.md"
-    },
-    {
-      "slug": "buzzsprout",
-      "target_url": "https://www.buzzsprout.com",
-      "source_file": "buzzsprout-evolution-guide-2026.md"
     },
     {
       "slug": "bolt-new",
@@ -175,9 +170,9 @@
   "healed_internal_links": [],
   "healed_targets": [
     {
-      "slug": "brevo",
-      "dead_target": "https://brevo.pxf.io/heliatech",
-      "healed_target": "https://www.brevo.com",
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.sjv.io/heliatech",
+      "healed_target": "https://www.hubspot.com",
       "status_code": 404
     }
   ]

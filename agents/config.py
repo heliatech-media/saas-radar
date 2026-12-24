@@ -249,7 +249,8 @@ AFFILIATE_MAP = {
     "circle": "https://circle.so/?fpr=heliatech",
     "d-id": "https://www.d-id.com/?fpr=heliatech",
     "copy-ai": "https://www.copy.ai/?fpr=heliatech",
-    "heyreach": "https://heyreach.io/?fpr=heliatech"
+    "heyreach": "https://heyreach.io/?fpr=heliatech",
+    "buzzsprout": "https://www.buzzsprout.com/?referrer_id=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
