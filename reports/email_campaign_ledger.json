@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-01T02:09:31.611795",
-  "total_sent": 191,
+  "total_sent": 201,
   "dispatches": [
     {
       "type": "sponsor_outreach_followup_media_kit",
@@ -377,6 +377,96 @@
       "subject": "Supabase vs Firebase benchmark + Technical Blueprint on HeliaTech",
       "dispatched_at": "2026-12-14T23:44:39.936884+00:00",
       "resend_id": "01a276f1-a9f5-7c04-874e-fc14dbd3155e"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "CodeRabbit",
+      "recipient": "pr@coderabbit.ai",
+      "from": "partnership@heliatech.online",
+      "subject": "CodeRabbit review + HeliaTech Q1 developer sponsorship",
+      "dispatched_at": "2026-12-24T19:36:58.773632+00:00",
+      "resend_id": "01a2a98e-7f64-741b-aadd-2c902d67754a"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Firecrawl",
+      "recipient": "programs@firecrawl.dev",
+      "from": "partnership@heliatech.online",
+      "subject": "Firecrawl review + HeliaTech Thursday Radar sponsorship",
+      "dispatched_at": "2026-12-24T19:36:59.409056+00:00",
+      "resend_id": "01a2a98e-81ce-777c-8f88-bdbb5f7279e3"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Klaviyo",
+      "recipient": "partners@klaviyo.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Klaviyo review + HeliaTech B2B Lifecycle & SaaS spotlight",
+      "dispatched_at": "2026-12-24T19:36:59.983298+00:00",
+      "resend_id": "01a2a98e-840d-7026-b491-d153d49c57b4"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Miro",
+      "recipient": "affiliates@miro.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Miro review + HeliaTech Product & Engineering spotlight",
+      "dispatched_at": "2026-12-24T19:37:00.608956+00:00",
+      "resend_id": "01a2a98e-8675-7c64-8087-734b66021bf0"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Airtable",
+      "recipient": "press@airtable.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Airtable vs Retool benchmark + HeliaTech Ops spotlight",
+      "dispatched_at": "2026-12-24T19:37:01.203895+00:00",
+      "resend_id": "01a2a98e-88dc-74a9-ad5a-486ca9cd5bb5"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Zapier",
+      "recipient": "press@zapier.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Make vs Zapier comparison traffic + HeliaTech Q1 spotlight",
+      "dispatched_at": "2026-12-24T19:37:01.769652+00:00",
+      "resend_id": "01a2a98e-8b0d-748c-9ed1-179e6ddc63e8"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Ahrefs",
+      "recipient": "timsoulo@ahrefs.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Ahrefs review + HeliaTech Growth & SEO Category Partner",
+      "dispatched_at": "2026-12-24T19:37:02.338524+00:00",
+      "resend_id": "01a2a98e-8d48-79a1-bbbf-39fad9aab998"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Brevo",
+      "recipient": "press@brevo.com",
+      "from": "partnership@heliatech.online",
+      "subject": "Resend vs Brevo benchmark + HeliaTech Thursday Radar spotlight",
+      "dispatched_at": "2026-12-24T19:37:02.906780+00:00",
+      "resend_id": "01a2a98e-8f7e-7d35-914d-b0abdf195641"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "Synthesia",
+      "recipient": "press@synthesia.io",
+      "from": "partnership@heliatech.online",
+      "subject": "HeyGen vs Synthesia benchmark + HeliaTech AI Video Partner",
+      "dispatched_at": "2026-12-24T19:37:03.455293+00:00",
+      "resend_id": "01a2a98e-91b1-7ae5-8cba-282376ad30eb"
+    },
+    {
+      "type": "sponsor_outreach_initial",
+      "brand": "VEED.IO",
+      "recipient": "hello@veed.io",
+      "from": "partnership@heliatech.online",
+      "subject": "Veed vs Descript benchmark + HeliaTech Thursday Radar spotlight",
+      "dispatched_at": "2026-12-24T19:37:03.994043+00:00",
+      "resend_id": "01a2a98e-93ca-7679-a999-2c1d3ab23015"
     }
   ],
   "active_campaigns": {
