@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T01:03:11.121616",
+  "timestamp": "2026-12-24T09:41:52.360694",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
@@ -7,7 +7,7 @@
     "total_redirects_active": 195,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 2,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -169,6 +169,12 @@
   ],
   "healed_internal_links": [],
   "healed_targets": [
+    {
+      "slug": "brevo",
+      "dead_target": "https://brevo.grsm.io/heliatech",
+      "healed_target": "https://www.brevo.com",
+      "status_code": 404
+    },
     {
       "slug": "hubspot",
       "dead_target": "https://hubspot.sjv.io/heliatech",

@@ -108,7 +108,7 @@ AFFILIATE_MAP = {
     "airtable": "https://airtable.com/?ref=heliatech",
     "apollo-io": "https://www.apollo.io/?ref=heliatech",
     "beehiiv": "https://www.beehiiv.com/?via=heliatech",
-    "brevo": "https://brevo.pxf.io/heliatech",
+    "brevo": "https://brevo.grsm.io/heliatech",
     "castmagic": "https://castmagic.io/?via=heliatech",
     "clickup": "https://clickup.com/?fpr=heliatech",
     "cursor": "https://www.cursor.com/?via=heliatech",

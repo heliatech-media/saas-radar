@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-24 09:43:28",
+    "title": "Cycle Autonome #Cloud Growth Refresh",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-24 09:41:56",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
     "timestamp": "2026-12-24 01:03:56",
     "title": "Cycle Autonome #Cloud Growth Refresh",
     "category": "CYCLE",
@@ -334,19 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Crayo AI: The Genesis of Short-Form Video Automation and the 15-Minute Blueprint for Infinite Content Scale\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/crayo-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/crayo-ai-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-20 08:59:32",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Crayo AI",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Crayo AI\n• **Catégorie :** AI Video\n• **Note globale :** 4.2/10\n• **Cible idéale :** Faceless content creators, affiliate marketers, and short-form video growth managers targeting TikTok, YouTube Shorts, and Instagram Reels.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/crayo-ai/"
-  },
-  {
-    "timestamp": "2026-12-20 02:54:17",
-    "title": "Cycle Autonome #Reclaim.ai",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Reclaim.ai) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

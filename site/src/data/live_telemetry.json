@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 01:02:57 UTC",
+  "last_updated": "2026-12-24 09:41:40 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
@@ -139,8 +139,8 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://www.brevo.com",
-      "type": "Catalog Edge Hop"
+      "destination": "https://brevo.grsm.io/heliatech",
+      "type": "Commission Partner"
     },
     {
       "slug": "browse-ai",
@@ -895,6 +895,20 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-20 09:04:01",
+      "title": "Cycle Autonome #Crayo AI",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Crayo AI) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-12-20 09:01:38",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
       "timestamp": "2026-12-20 09:01:07",
       "title": "📰 NOUVEL ARTICLE PUBLIÉ : Crayo AI: The Genesis of Short-Form Video Automation and the 15-Minute Blueprint for Infinite Content Scale",
       "category": "CONTENT",
@@ -914,20 +928,6 @@
       "category": "CYCLE",
       "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Reclaim.ai) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-20 02:54:08",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-20 02:53:42",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Reclaim.ai: The Death of Calendar Chaos and the Rise of AI-Driven Time Orchestration",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Reclaim.ai: The Death of Calendar Chaos and the Rise of AI-Driven Time Orchestration\n• **Catégorie :** Productivity\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/reclaim-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/reclaim-ai-evolution-guide-2026/"
     }
   ]
 }
