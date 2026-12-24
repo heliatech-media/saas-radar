@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24 09:41:40 UTC",
+  "last_updated": "2026-12-24 18:10:46 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
     "total_monetized_tools": 164,
-    "total_published_investigations": 375,
-    "reviews_audited": 163,
-    "masterclasses_and_duels": 212,
+    "total_published_investigations": 377,
+    "reviews_audited": 164,
+    "masterclasses_and_duels": 213,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
     "projected_monthly_mrr": "$57,400 USD",
@@ -139,8 +139,8 @@
     },
     {
       "slug": "brevo",
-      "destination": "https://brevo.grsm.io/heliatech",
-      "type": "Commission Partner"
+      "destination": "https://brevo.partnerstack.com/heliatech",
+      "type": "Catalog Edge Hop"
     },
     {
       "slug": "browse-ai",
@@ -439,8 +439,8 @@
     },
     {
       "slug": "lemon-squeezy",
-      "destination": "https://www.lemonsqueezy.com",
-      "type": "Catalog Edge Hop"
+      "destination": "https://www.lemonsqueezy.com/?via=heliatech",
+      "type": "Commission Partner"
     },
     {
       "slug": "linear",
@@ -895,38 +895,38 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-20 09:04:01",
-      "title": "Cycle Autonome #Crayo AI",
+      "timestamp": "2026-12-20 15:11:55",
+      "title": "Cycle Autonome #Circle",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Crayo AI) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Circle) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-20 09:01:38",
+      "timestamp": "2026-12-20 15:11:46",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-20 09:01:07",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Crayo AI: The Genesis of Short-Form Video Automation and the 15-Minute Blueprint for Infinite Content Scale",
+      "timestamp": "2026-12-20 15:10:03",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Circle Masterclass: The Genesis of Modern Community Platforms and the 2026 Enterprise Playbook",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Crayo AI: The Genesis of Short-Form Video Automation and the 15-Minute Blueprint for Infinite Content Scale\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/crayo-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/crayo-ai-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Circle Masterclass: The Genesis of Modern Community Platforms and the 2026 Enterprise Playbook\n• **Catégorie :** Creator Platforms & Community\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/circle-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/circle-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-20 08:59:32",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Crayo AI",
+      "timestamp": "2026-12-20 15:06:49",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Circle",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Crayo AI\n• **Catégorie :** AI Video\n• **Note globale :** 4.2/10\n• **Cible idéale :** Faceless content creators, affiliate marketers, and short-form video growth managers targeting TikTok, YouTube Shorts, and Instagram Reels.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/crayo-ai/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Circle\n• **Catégorie :** Creator Platforms & Community\n• **Note globale :** 4.6/10\n• **Cible idéale :** Mid-to-large creators, digital educators, SaaS community managers, and membership businesses needing an all-in-one platform.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/circle/"
     },
     {
-      "timestamp": "2026-12-20 02:54:17",
-      "title": "Cycle Autonome #Reclaim.ai",
+      "timestamp": "2026-12-20 09:04:01",
+      "title": "Cycle Autonome #Crayo AI",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Reclaim.ai) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Crayo AI) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     }
   ]

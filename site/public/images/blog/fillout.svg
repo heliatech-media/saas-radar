@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Color Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#070d1d" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    
+    <linearGradient id="cyan-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="violet-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="fuchsia-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="glass-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-hover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6" />
+    </linearGradient>
+
+    <linearGradient id="border-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.8" />
+    </linearGradient>
+
+    <!-- Radial Lighting -->
+    <radialGradient id="glow-cyan-rad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-violet-rad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-fuchsia-rad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glow-heavy" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="drop-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+
+    <!-- Background Grid Pattern -->
+    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5" />
+      <circle cx="40" cy="40" r="1" fill="#06b6d4" fill-opacity="0.3" />
+    </pattern>
+    
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="630" fill="url(#bg-base)" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="850" cy="220" r="350" fill="url(#glow-cyan-rad)" />
+  <circle cx="1000" cy="450" r="300" fill="url(#glow-fuchsia-rad)" />
+  <circle cx="250" cy="400" r="350" fill="url(#glow-violet-rad)" />
+
+  <!-- Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#cyber-grid)" />
+  
+  <!-- Perspective Light Beams / Vector Wave Lines -->
+  <g opacity="0.25">
+    <path d="M-100 500 C 300 400, 600 600, 1300 200" stroke="url(#cyan-blue)" stroke-width="1.5" fill="none" />
+    <path d="M-100 530 C 300 430, 600 630, 1300 230" stroke="url(#violet-fuchsia)" stroke-width="1" fill="none" />
+    <path d="M-100 470 C 300 370, 600 570, 1300 170" stroke="url(#cyan-blue)" stroke-width="0.5" fill="none" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- ==================== LEFT COLUMN: TYPOGRAPHY & DOSSIER HEADER ==================== -->
+  
+  <!-- Dossier Pill Badge -->
+  <g transform="translate(80, 75)" filter="url(#drop-shadow)">
+    <rect x="0" y="0" width="310" height="32" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+    <rect x="2" y="2" width="306" height="28" rx="14" fill="none" stroke="url(#cyan-blue)" stroke-width="1" stroke-opacity="0.3" />
+    <circle cx="16" cy="16" r="4" fill="#06b6d4" filter="url(#glow-light)" />
+    <text x="30" y="20" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Title Section -->
+  <g transform="translate(80, 145)">
+    <!-- Main Tool Title -->
+    <text x="0" y="55" font-family="'Inter', 'Space Grotesk', system-ui, sans-serif" font-size="68" font-weight="900" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.3" letter-spacing="-1">FILLOUT</text>
+    <text x="0" y="52" font-family="'Inter', 'Space Grotesk', system-ui, sans-serif" font-size="68" font-weight="900" fill="#ffffff" letter-spacing="-1">FILLOUT</text>
+    <text x="270" y="22" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#06b6d4" letter-spacing="2">[v2026.4]</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="95" font-family="'Inter', system-ui, sans-serif" font-size="20" font-weight="700" fill="url(#violet-fuchsia)" letter-spacing="0.5">
+      THE RELATIONAL FORM REVOLUTION
+    </text>
+
+    <!-- Description Paragraph -->
+    <text x="0" y="130" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="400" fill="#94a3b8" width="400">
+      <tspan x="0" dy="0">Next-generation blueprint for no-code data orchestrations,</tspan>
+      <tspan x="0" dy="22">multi-page relational schemas, and real-time enterprise</tspan>
+      <tspan x="0" dy="22">database bi-directional sync engine workflows.</tspan>
+    </text>
+  </g>
+
+  <!-- Metric Badges Row (Bottom Left) -->
+  <g transform="translate(80, 440)">
+    <!-- Badge 1: Category -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="130" height="64" rx="10" fill="#0f172a" fill-opacity="0.8" stroke="#1e293b" stroke-width="1.5" />
+      <text x="14" y="24" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">CATEGORY</text>
+      <text x="14" y="45" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#38bdf8">Automation</text>
+    </g>
+
+    <!-- Badge 2: Architecture -->
+    <g transform="translate(142, 0)">
+      <rect x="0" y="0" width="145" height="64" rx="10" fill="#0f172a" fill-opacity="0.8" stroke="#1e293b" stroke-width="1.5" />
+      <text x="14" y="24" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">SYNC ENGINE</text>
+      <text x="14" y="45" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#d946ef">2-Way Relational</text>
+    </g>
+
+    <!-- Badge 3: Rating / Status -->
+    <g transform="translate(299, 0)">
+      <rect x="0" y="0" width="125" height="64" rx="10" fill="#0f172a" fill-opacity="0.8" stroke="#1e293b" stroke-width="1.5" />
+      <text x="14" y="24" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="1">DEPLOYMENT</text>
+      <text x="14" y="45" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#10b981">Ready / 2026</text>
+    </g>
+  </g>
+
+  <!-- Technical Spec Footnote -->
+  <g transform="translate(80, 545)">
+    <line x1="0" y1="0" x2="424" y2="0" stroke="#1e293b" stroke-width="1" />
+    <text x="0" y="20" font-family="'JetBrains Mono', monospace" font-size="10" fill="#475569">
+      SYS.REF: FL-2026-NOCODE-WORKFLOW // HELIATECH EVALUATION MATRIX
+    </text>
+  </g>
+
+
+  <!-- ==================== RIGHT COLUMN: 3D GRAPHICAL ARCHITECTURE ==================== -->
+
+  <!-- Background Connecting Flow Splines (Behind Cards) -->
+  <g opacity="0.6">
+    <!-- Spline 1: Database to Form -->
+    <path d="M 540 180 C 620 180, 610 240, 670 240" fill="none" stroke="url(#cyan-blue)" stroke-width="2" stroke-dasharray="4 4" />
+    <!-- Spline 2: Form to Branch Node -->
+    <path d="M 920 280 C 970 280, 970 200, 1020 200" fill="none" stroke="url(#violet-fuchsia)" stroke-width="2.5" />
+    <!-- Spline 3: Form to Logic Engine -->
+    <path d="M 920 380 C 980 380, 960 470, 1010 470" fill="none" stroke="url(#fuchsia-cyan)" stroke-width="2" />
+    <!-- Spline 4: Form to Webhook Output -->
+    <path d="M 795 490 C 795 540, 620 520, 560 520" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 3" />
+  </g>
+
+  <!-- Moving Data Pulses / Orbs on Paths -->
+  <circle cx="600" cy="210" r="4" fill="#06b6d4" filter="url(#glow-light)" />
+  <circle cx="965" cy="240" r="5" fill="#d946ef" filter="url(#glow-light)" />
+  <circle cx="975" cy="425" r="4" fill="#8b5cf6" filter="url(#glow-light)" />
+
+  <!-- NODE 1: TOP LEFT - RELATIONAL DATABASE SOURCE (e.g. Postgres / Airtable) -->
+  <g transform="translate(460, 120)" filter="url(#drop-shadow)">
+    <rect x="0" y="0" width="160" height="90" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="url(#cyan-blue)" stroke-width="1.5" />
+    <!-- Header -->
+    <rect x="0" y="0" width="160" height="28" rx="12" fill="#1e293b" fill-opacity="0.6" />
+    <circle cx="15" cy="14" r="4" fill="#06b6d4" />
+    <text x="26" y="18" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#e2e8f0">DATA_SOURCE</text>
+    
+    <!-- Database Graphic Icon -->
+    <g transform="translate(15, 38)" stroke="#38bdf8" stroke-width="1.2" fill="none">
+      <ellipse cx="12" cy="6" rx="10" ry="4" fill="#1e293b" />
+      <path d="M 2 6 v 8 c 0 2.2 4.5 4 10 4 s 10 -1.8 10 -4 v -8" />
+      <path d="M 2 14 v 8 c 0 2.2 4.5 4 10 4 s 10 -1.8 10 -4 v -8" />
+    </g>
+    
+    <text x="45" y="48" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#ffffff">Airtable / SQL</text>
+    <text x="45" y="62" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">Bi-Dir Sync Live</text>
+  </g>
+
+  <!-- MAIN CENTRAL COMPONENT: THE FILLOUT RELATIONAL FORM ENGINE -->
+  <g transform="translate(670, 130)" filter="url(#drop-shadow)">
+    <!-- Card Frame Glassmorphism -->
+    <rect x="0" y="0" width="260" height="360" rx="16" fill="url(#glass-card)" stroke="url(#border-glow)" stroke-width="2" />
+    <rect x="1" y="1" width="258" height="358" rx="15" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.1" />
+
+    <!-- Form Window Header -->
+    <path d="M 0 16 A 16 16 0 0 1 16 0 L 244 0 A 16 16 0 0 1 260 16 L 260 42 L 0 42 Z" fill="#090d16" fill-opacity="0.8" />
+    <line x1="0" y1="42" x2="260" y2="42" stroke="#1e293b" stroke-width="1" />
+    
+    <!-- Window Controls -->
+    <circle cx="16" cy="21" r="4" fill="#ef4444" opacity="0.8" />
+    <circle cx="28" cy="21" r="4" fill="#f59e0b" opacity="0.8" />
+    <circle cx="40" cy="21" r="4" fill="#10b981" opacity="0.8" />
+    <text x="56" y="25" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#94a3b8">dynamic_form.fillout</text>
+    
+    <!-- Badge inside header -->
+    <rect x="185" y="12" width="60" height="18" rx="9" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1" />
+    <text x="215" y="24" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="700" fill="#38bdf8" text-anchor="middle">ACTIVE</text>
+
+    <!-- FORM FIELD 1: Relational Record Picker -->
+    <g transform="translate(16, 58)">
+      <text x="0" y="10" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#94a3b8">LINKED ORGANIZATIONAL RECORD</text>
+      <rect x="0" y="16" width="228" height="36" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+      <!-- Selected Tag Pill -->
+      <rect x="8" y="22" width="115" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1" />
+      <circle cx="16" cy="34" r="3" fill="#a78bfa" />
+      <text x="24" y="37" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#e9d5ff">Acme Corp (#891)</text>
+      <!-- Dropdown Arrow -->
+      <path d="M 210 30 L 215 35 L 220 30" fill="none" stroke="#64748b" stroke-width="1.5" />
+    </g>
+
+    <!-- FORM FIELD 2: Multi-Page Conditional Logic -->
+    <g transform="translate(16, 126)">
+      <text x="0" y="10" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#94a3b8">DYNAMIC WORKFLOW STEP (PAGE 2/4)</text>
+      <rect x="0" y="16" width="228" height="68" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+      
+      <!-- Logic Branch Card inside -->
+      <rect x="8" y="24" width="212" height="50" rx="4" fill="#1e293b" fill-opacity="0.5" stroke="#06b6d4" stroke-width="1" stroke-dasharray="3 3" />
+      <text x="16" y="40" font-family="'JetBrains Mono', monospace" font-size="9" fill="#06b6d4">IF Enterprise Tier == True</text>
+      <text x="16" y="58" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#f1f5f9">➔ Inject SSO &amp; Custom Contract</text>
+    </g>
+
+    <!-- FORM FIELD 3: Embedded Payment / Interactive Component -->
+    <g transform="translate(16, 222)">
+      <text x="0" y="10" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#94a3b8">INTEGRATED PAYMENT &amp; CALCULATION</text>
+      <rect x="0" y="16" width="228" height="40" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+      <text x="12" y="40" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#ffffff">$4,500 / yr</text>
+      <rect x="150" y="24" width="70" height="24" rx="4" fill="#6366f1" />
+      <text x="185" y="40" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">Stripe Pay</text>
+    </g>
+
+    <!-- Submit Button Floating Visual -->
+    <g transform="translate(16, 292)">
+      <rect x="0" y="0" width="228" height="44" rx="8" fill="url(#cyan-blue)" filter="url(#glow-light)" />
+      <text x="114" y="26" font-family="'Inter', sans-serif" font-size="12" font-weight="800" fill="#030712" text-anchor="middle" letter-spacing="0.5">SUBMIT &amp; EXECUTE FLOW ➔</text>
+    </g>
+  </g>
+
+  <!-- NODE 2: TOP RIGHT - AUTOMATION PIPELINE (Make / Zapier / Webhook) -->
+  <g transform="translate(980, 150)" filter="url(#drop-shadow)">
+    <rect x="0" y="0" width="170" height="85" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="url(#violet-fuchsia)" stroke-width="1.5" />
+    <rect x="0" y="0" width="170" height="26" rx="12" fill="#1e293b" fill-opacity="0.6" />
+    <circle cx="14" cy="13" r="4" fill="#d946ef" />
+    <text x="25" y="17" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#e2e8f0">ACTION_WEBHOOK</text>
+    
+    <!-- Code Snippet Mini Graphic -->
+    <text x="14" y="46" font-family="'JetBrains Mono', monospace" font-size="9" fill="#a78bfa">POST /v1/onboard</text>
+    <text x="14" y="62" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">{ status: 200_OK }</text>
+    <circle cx="148" cy="54" r="8" fill="#10b981" fill-opacity="0.2" />
+    <path d="M 144 54 L 147 57 L 153 51" fill="none" stroke="#10b981" stroke-width="1.5" />
+  </g>
+
+  <!-- NODE 3: BOTTOM RIGHT - PDF GENERATOR / DOCU-SIGN AUTOMATION -->
+  <g transform="translate(970, 420)" filter="url(#drop-shadow)">
+    <rect x="0" y="0" width="180" height="90" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="0" y="0" width="180" height="26" rx="12" fill="#1e293b" fill-opacity="0.6" />
+    <circle cx="14" cy="13" r="4" fill="#38bdf8" />
+    <text x="25" y="17" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#e2e8f0">DOC_GENERATOR</text>
+
+    <!-- Document Graphic -->
+    <rect x="14" y="38" width="22" height="28" rx="2" fill="none" stroke="#38bdf8" stroke-width="1.2" />
+    <line x1="18" y1="44" x2="30" y2="44" stroke="#38bdf8" stroke-width="1" />
+    <line x1="18" y1="48" x2="28" y2="48" stroke="#38bdf8" stroke-width="1" />
+    <line x1="18" y1="52" x2="24" y2="52" stroke="#38bdf8" stroke-width="1" />
+
+    <text x="44" y="48" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#ffffff">PDF Contract.pdf</text>
+    <text x="44" y="62" font-family="'JetBrains Mono', monospace" font-size="9" fill="#10b981">Auto-Signed &amp; Sent</text>
+  </g>
+
+  <!-- NODE 4: BOTTOM LEFT FLOATING INTERCHANGE - CRM SYNC -->
+  <g transform="translate(440, 460)" filter="url(#drop-shadow)">
+    <rect x="0" y="0" width="165" height="75" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="#8b5cf6" stroke-width="1.5" />
+    <circle cx="20" cy="24" r="6" fill="#8b5cf6" fill-opacity="0.3" stroke="#8b5cf6" stroke-width="1.5" />
+    <circle cx="20" cy="24" r="2" fill="#ffffff" />
+    <text x="34" y="27" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#ffffff">Salesforce / HubSpot</text>
+    <text x="14" y="52" font-family="'JetBrains Mono', monospace" font-size="9" fill="#94a3b8">UPSERT Record ID #9901</text>
+  </g>
+
+  <!-- ==================== HUD / FLOATING DATA ACCENTS ==================== -->
+  
+  <!-- Decorative Floating Relational Schema Keys -->
+  <g transform="translate(620, 70)" filter="url(#glow-light)">
+    <rect x="0" y="0" width="110" height="22" rx="11" fill="#06b6d4" fill-opacity="0.1" stroke="#06b6d4" stroke-width="1" />
+    <text x="55" y="14" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#06b6d4" text-anchor="middle">FK_TENANT_ID</text>
+  </g>
+
+  <g transform="translate(930, 320)" filter="url(#glow-light)">
+    <rect x="0" y="0" width="125" height="22" rx="11" fill="#d946ef" fill-opacity="0.1" stroke="#d946ef" stroke-width="1" />
+    <text x="62" y="14" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#d946ef" text-anchor="middle">RELATIONAL_MAP</text>
+  </g>
+
+  <!-- Crosshairs & Tech Elements -->
+  <g stroke="#334155" stroke-width="1" opacity="0.6">
+    <!-- Top Right Crosshair -->
+    <path d="M 1130 40 L 1150 40 M 1140 30 L 1140 50" />
+    <circle cx="1140" cy="40" r="15" fill="none" stroke="#334155" stroke-width="0.7" />
+    <!-- Bottom Right Grid Code -->
+    <text x="1110" y="580" font-family="'JetBrains Mono', monospace" font-size="8" fill="#475569" stroke="none">GRID: 1200x630</text>
+    <text x="1110" y="592" font-family="'JetBrains Mono', monospace" font-size="8" fill="#475569" stroke="none">SCALE: 1.000</text>
+  </g>
+
+  <!-- Top Glass Bar Indicator Line -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#fuchsia-cyan)" />
+
+</svg>

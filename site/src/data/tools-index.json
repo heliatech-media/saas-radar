@@ -149,8 +149,8 @@
     "rating": 4.5,
     "starting_price": "$25/mo",
     "best_for": "E-commerce brands, SMBs, and digital agencies looking for cost-effective multi-channel marketing and built-in sales pipelines.",
-    "affiliate_url": "https://www.brevo.com",
-    "commission_rate": "€5 per valid free signup + €100 per paid subscription"
+    "affiliate_url": "https://brevo.partnerstack.com/heliatech",
+    "commission_rate": "€5 per free account creation + €100 per paid subscription"
   },
   {
     "name": "Browse AI",
@@ -492,6 +492,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Fillout",
+    "slug": "fillout",
+    "tagline": "Advanced no-code form builder for seamless relational database sync, record updates, and portals.",
+    "category": "Automation",
+    "rating": 4.8,
+    "starting_price": "$19/mo",
+    "best_for": "Operations teams, product managers, and no-code builders needing deep database integration with Airtable, Notion, or SQL tools.",
+    "affiliate_url": "https://www.fillout.com"
+  },
+  {
     "name": "Firecrawl",
     "slug": "firecrawl",
     "tagline": "Turn any website into clean, LLM-ready Markdown or structured data with a single API call.",
@@ -792,7 +802,8 @@
     "rating": 4.7,
     "starting_price": "Free",
     "best_for": "SaaS founders, digital product creators, and developers who want to avoid the legal and tax complexities of global e-commerce.",
-    "affiliate_url": "https://www.lemonsqueezy.com"
+    "affiliate_url": "https://www.lemonsqueezy.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Linear",

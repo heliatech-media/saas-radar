@@ -109,7 +109,7 @@
   },
   {
     "tool_slug": "brevo",
-    "partner_tracking_url": "https://brevo.pxf.io/heliatech",
+    "partner_tracking_url": "https://brevo.grsm.io/heliatech",
     "edge_redirect_url": "https://heliatech.online/go/brevo",
     "article_url": "https://heliatech.online/blog/brevo-evolution-guide-2026",
     "hero_artwork_url": "https://heliatech.online/images/blog/brevo.png",

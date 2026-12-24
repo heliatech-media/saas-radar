@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-24 09:41:56",
-  "total_links_audited": 195,
+  "timestamp": "2026-12-24 18:11:06",
+  "total_links_audited": 196,
   "healthy_links": 194,
-  "broken_links_count": 1,
-  "health_rate": "99.5%",
+  "broken_links_count": 2,
+  "health_rate": "99.0%",
   "broken_links": [
+    {
+      "slug": "papaya-global",
+      "target_url": "https://www.papayaglobal.com/?ref=heliatech",
+      "final_url": "https://www.papayaglobal.com/?ref=heliatech",
+      "status_code": 404,
+      "healthy": false
+    },
     {
       "slug": "toplyne",
       "target_url": "https://www.toplyne.io/",
@@ -135,8 +142,8 @@
     },
     {
       "slug": "brevo",
-      "target_url": "https://www.brevo.com",
-      "final_url": "https://www.brevo.com/",
+      "target_url": "https://brevo.partnerstack.com/heliatech",
+      "final_url": "https://brevo.partnerstack.com/heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -367,7 +374,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=s0ZBgidQVnRMMC&gsxid=s0ZBgidQVnRMMC&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=vrodo8G2IXH5wz&gsxid=vrodo8G2IXH5wz&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -382,6 +389,13 @@
       "slug": "feedhive",
       "target_url": "https://feedhive.com?via=heliatech",
       "final_url": "https://www.feedhive.com/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "fillout",
+      "target_url": "https://www.fillout.com",
+      "final_url": "https://www.fillout.com/",
       "status_code": 200,
       "healthy": true
     },
@@ -611,8 +625,8 @@
     },
     {
       "slug": "lemon-squeezy",
-      "target_url": "https://www.lemonsqueezy.com",
-      "final_url": "https://www.lemonsqueezy.com/",
+      "target_url": "https://www.lemonsqueezy.com/?via=heliatech",
+      "final_url": "https://www.lemonsqueezy.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -774,8 +788,8 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 403,
-      "healthy": true
+      "status_code": 404,
+      "healthy": false
     },
     {
       "slug": "partnerstack",
@@ -787,7 +801,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=JP64isdJSw6wR6&gsxid=JP64isdJSw6wR6&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=dnf4iibI1Br5Nt&gsxid=dnf4iibI1Br5Nt&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -836,7 +850,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=pqpJ1bfhmxtyv6&gsxid=pqpJ1bfhmxtyv6&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=zleqz7pRxx0ypX&gsxid=zleqz7pRxx0ypX&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },

@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T09:41:52.360694",
+  "timestamp": "2026-12-24T18:11:01.642918",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 375,
-    "total_redirects_active": 195,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 377,
+    "total_redirects_active": 196,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 2,
+    "external_targets_repaired": 1,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -40,6 +40,11 @@
       "slug": "davinci-resolve",
       "target_url": "https://www.davinci-resolve.com",
       "source_file": "best-descript-alternatives-2026.md"
+    },
+    {
+      "slug": "fillout",
+      "target_url": "https://www.fillout.com",
+      "source_file": "fillout-evolution-guide-2026.md"
     },
     {
       "slug": "bolt-new",
@@ -169,12 +174,6 @@
   ],
   "healed_internal_links": [],
   "healed_targets": [
-    {
-      "slug": "brevo",
-      "dead_target": "https://brevo.grsm.io/heliatech",
-      "healed_target": "https://www.brevo.com",
-      "status_code": 404
-    },
     {
       "slug": "hubspot",
       "dead_target": "https://hubspot.sjv.io/heliatech",

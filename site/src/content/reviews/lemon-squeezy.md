@@ -6,7 +6,7 @@ tagline: The all-in-one platform for selling digital products and SaaS globally 
 category: Payments & SaaS E-commerce
 rating: 4.7
 website_url: https://www.lemonsqueezy.com
-affiliate_url: https://www.lemonsqueezy.com
+affiliate_url: "https://www.lemonsqueezy.com/?via=heliatech"
 summary: Lemon Squeezy acts as a Merchant of Record (MoR) to handle global tax compliance,
   payment processing, and subscription management for software companies. It removes
   the administrative burden of international VAT/sales tax by becoming the legal entity

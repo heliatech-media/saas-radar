@@ -1,5 +1,5 @@
 # 🛰️ HELIATECH MONETIZED SOCIAL BROADCAST CALENDAR
-*Generated on 2026-12-24 09:41 • Strategy: 100% Monetized Assets Only*
+*Generated on 2026-12-24 18:10 • Strategy: 100% Monetized Assets Only*
 
 > [!NOTE]
 > Social distribution bandwidth is strictly reserved for high-converting partner tools with verified affiliate tracking URLs.
@@ -392,7 +392,7 @@
 ## 💎 Focus Campaign: BREVO
 - **Article URL:** https://heliatech.online/blog/brevo-evolution-guide-2026
 - **Hero Visual:** `https://heliatech.online/images/blog/brevo.png`
-- **Direct Affiliate Hop:** `https://brevo.pxf.io/heliatech`
+- **Direct Affiliate Hop:** `https://brevo.grsm.io/heliatech`
 
 ### 🐦 X (Twitter) 4-Tweet Viral Thread:
 - **Tweet 1** (96 chars):
