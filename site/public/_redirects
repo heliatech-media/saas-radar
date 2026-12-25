@@ -137,13 +137,13 @@
 /go/resemble-ai https://www.resemble.ai/?via=heliatech 302
 /go/resend https://resend.com/?via=heliatech 302
 /go/retool https://retool.com/?fpr=heliatech 302
-/go/rewardful https://www.rewardful.com/?via=heliatech 302
+/go/rewardful https://www.rewardful.com/?via=heliatech/?via=heliatech 302
 /go/rippling https://www.rippling.com 302
 /go/riverside https://riverside.fm/?via=heliatech 302
 /go/riverside-fm https://riverside.fm/?via=heliatech 302
 /go/runway https://runwayml.com/?via=heliatech 302
 /go/sanity https://www.sanity.io/?ref=heliatech 302
-/go/savvycal https://savvycal.com 302
+/go/savvycal https://savvycal.com/?via=heliatech 302
 /go/screen-so https://screen.so/?via=heliatech 302
 /go/screen-studio https://screen.studio/?via=heliatech 302
 /go/screenapp https://screenapp.io?via=heliatech 302
@@ -154,6 +154,7 @@
 /go/senja https://senja.io/?via=heliatech 302
 /go/smartlead https://www.smartlead.ai/?via=heliatech 302
 /go/softr https://www.softr.io/?via=heliatech 302
+/go/soundraw https://www.soundraw.com 302
 /go/speechify https://speechify.com 302
 /go/stack-ai https://www.stack-ai.com 302
 /go/submagic https://submagic.co/?via=heliatech 302

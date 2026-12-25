@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-25 09:50:09",
-  "total_articles_scanned": 379,
+  "timestamp": "2026-12-25 18:13:24",
+  "total_articles_scanned": 381,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
-  "total_cliches_detected": 25,
+  "total_cliches_detected": 26,
   "status": "APPROVED_HIGH_INTEGRITY",
   "enforced_standards": [
     "Strict blacklisting of generic AI filler vocabulary",
@@ -11,20 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "stack-ai-evolution-guide-2026",
-      "file": "stack-ai-evolution-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 1,
-      "cliches_found": [
-        "unprecedented"
-      ],
-      "invalid_go_links": [
-        "stack-ai"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

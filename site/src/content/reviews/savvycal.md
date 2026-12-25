@@ -5,7 +5,7 @@ tagline: The scheduling tool that respects both the host and the attendee's time
 category: Automation
 rating: 4.7
 website_url: https://savvycal.com
-affiliate_url: https://savvycal.com
+affiliate_url: "https://savvycal.com/?via=heliatech"
 summary: SavvyCal is a scheduling platform that prioritizes user experience through
   'time-blocking' and 'rank-based' availability. It solves the common friction of
   calendar back-and-forth by allowing recipients to suggest times and hosts to prioritize

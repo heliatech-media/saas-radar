@@ -1258,7 +1258,8 @@
     "rating": 4.7,
     "starting_price": "$12/mo",
     "best_for": "Sales teams, consultants, and founders who need to balance high-volume meeting requests with deep work.",
-    "affiliate_url": "https://savvycal.com"
+    "affiliate_url": "https://savvycal.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Screen Studio",
@@ -1356,6 +1357,16 @@
     "best_for": "Operations managers, agencies building client portals, and solo founders building database-driven MVP web apps.",
     "affiliate_url": "https://www.softr.io/?via=heliatech",
     "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Soundraw",
+    "slug": "soundraw",
+    "tagline": "AI-powered music composition engine designed to generate royalty-free, fully customizable background audio for video and podcast creators.",
+    "category": "AI Audio & Podcasting",
+    "rating": 4.5,
+    "starting_price": "$16.99/mo",
+    "best_for": "Video producers, podcasters, agency editors, and content creation teams looking for customizable, royalty-free audio without copyright claim risks.",
+    "affiliate_url": "https://soundraw.io"
   },
   {
     "name": "Stack AI",

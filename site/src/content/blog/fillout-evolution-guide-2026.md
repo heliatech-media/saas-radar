@@ -52,7 +52,7 @@ Fillout was built from the ground up to solve this exact bottleneck. By building
 For enterprise operations and growth teams, Fillout eliminates the friction that traditionally required dedicated engineering sprints or complex micro-frontend frameworks.
 
 ### Superpower 1: Native 2-Way Relational Synchronization & Record Updating
-Unlike standard builders that append new rows to a spreadsheet, Fillout connects natively to engines like Airtable, Notion, and PostgreSQL. It allows teams to create forms that search existing records, pre-fill fields dynamically, and **update living database entries safely**. Whether updating a client onboarding status or allowing vendors to refresh compliance records, Fillout handles complex relational lookups effortlessly.
+Unlike standard builders that append new rows to a spreadsheet, Fillout connects natively to engines like [Airtable](/reviews/airtable), Notion, and PostgreSQL. It allows teams to create forms that search existing records, pre-fill fields dynamically, and **update living database entries safely**. Whether updating a client onboarding status or allowing vendors to refresh compliance records, Fillout handles complex relational lookups effortlessly.
 
 ### Superpower 2: Built-in Authentication & Client Portals
 Building a secure customer or client portal historically required platforms like Softr, Stacker, or custom React code paired with Firebase auth. Fillout includes built-in user authentication out of the box. You can send secure, magic-link-authenticated forms to users that display *only* their linked records, allowing clients to review project deliverables, upload documents, and modify profiles within a branded environment.

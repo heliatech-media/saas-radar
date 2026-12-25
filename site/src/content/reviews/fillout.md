@@ -129,7 +129,7 @@ Fillout is a next-generation form engine designed to turn databases like [Airtab
 
 ## Key Features & Capabilities
 
-- **Dynamic record update and creation across Airtable, Notion, and SmartSuite databases**
+- **Dynamic record update and creation across [Airtable](/reviews/airtable), Notion, and SmartSuite databases**
 - **Client portal creation with magic link user authentication and gated fields**
 - **Advanced conditional logic, pre-filled fields, and page skipping triggers**
 - **Stripe integration supporting dynamic line-item pricing and automated invoices**
