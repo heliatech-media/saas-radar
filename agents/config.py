@@ -251,7 +251,9 @@ AFFILIATE_MAP = {
     "copy-ai": "https://www.copy.ai/?fpr=heliatech",
     "heyreach": "https://heyreach.io/?fpr=heliatech",
     "buzzsprout": "https://www.buzzsprout.com/?referrer_id=heliatech",
-    "lemon-squeezy": "https://www.lemonsqueezy.com/?via=heliatech"
+    "lemon-squeezy": "https://www.lemonsqueezy.com/?via=heliatech",
+    "fillout": "https://www.fillout.com/?via=heliatech",
+    "mailerlite": "https://www.mailerlite.com/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

@@ -1,0 +1,421 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Color Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#05050d"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#e0f2fe"/>
+      <stop offset="70%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+
+    <linearGradient id="cyan-glow-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="node-active" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+
+    <linearGradient id="node-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <linearGradient id="node-pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <radialGradient id="ambient-cyan" cx="80%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambient-violet" cx="30%" cy="70%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambient-fuchsia" cx="65%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wireframe-line" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="glow-heavy" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur1"/>
+      <feGaussianBlur stdDeviation="25" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="drop-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="15" stdDeviation="20" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <!-- Background Grid Pattern -->
+    <pattern id="cyber-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4"/>
+      <circle cx="0" cy="0" r="1" fill="#38bdf8" fill-opacity="0.3"/>
+    </pattern>
+
+    <pattern id="dots-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="630" fill="url(#bg-grad)"/>
+
+  <!-- Ambient Light Orbs -->
+  <rect width="1200" height="630" fill="url(#ambient-cyan)"/>
+  <rect width="1200" height="630" fill="url(#ambient-violet)"/>
+  <rect width="1200" height="630" fill="url(#ambient-fuchsia)"/>
+
+  <!-- Geometric Cyber Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#cyber-grid)"/>
+
+  <!-- Background Decorative Perspective Lines / Vector Fields -->
+  <g opacity="0.25">
+    <path d="M-100 500 L400 630 M-100 400 L600 630 M-100 300 L800 630 M-100 200 L1000 630 M-100 100 L1200 630" stroke="url(#accent-grad)" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <path d="M1300 100 L700 630 M1300 200 L900 630 M1300 300 L1100 630" stroke="url(#accent-grad)" stroke-width="1" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Node Connection Web (Background Layer for Orchestration Visual) -->
+  <g filter="url(#glow-light)" opacity="0.7">
+    <!-- Connecting Curved Pipelines -->
+    <path d="M 680 230 C 750 230, 750 160, 820 160" fill="none" stroke="#06b6d4" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M 680 230 C 760 230, 760 320, 830 320" fill="none" stroke="#38bdf8" stroke-width="3"/>
+    <path d="M 680 230 C 720 230, 720 440, 810 440" fill="none" stroke="#8b5cf6" stroke-width="2.5"/>
+
+    <path d="M 970 160 C 1030 160, 1020 250, 1070 250" fill="none" stroke="#06b6d4" stroke-width="2.5"/>
+    <path d="M 980 320 C 1030 320, 1020 250, 1070 250" fill="none" stroke="#d946ef" stroke-width="3"/>
+    <path d="M 960 440 C 1030 440, 1030 380, 1070 380" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+
+    <path d="M 1070 250 C 1120 250, 1110 320, 1140 320" fill="none" stroke="#38bdf8" stroke-width="3"/>
+    <path d="M 1070 380 C 1110 380, 1110 320, 1140 320" fill="none" stroke="#d946ef" stroke-width="2"/>
+
+    <!-- Pulse Data Packets floating on paths -->
+    <circle cx="740" cy="230" r="4" fill="#67e8f9" filter="url(#glow-heavy)"/>
+    <circle cx="780" cy="285" r="5" fill="#38bdf8" filter="url(#glow-heavy)"/>
+    <circle cx="890" cy="320" r="4.5" fill="#d946ef" filter="url(#glow-heavy)"/>
+    <circle cx="1025" cy="285" r="5" fill="#f0abfc" filter="url(#glow-heavy)"/>
+  </g>
+
+  <!-- 3D ISOMETRIC / ORCHESTRATION NODE GRAPH (RIGHT SIDE) -->
+  <g transform="translate(40, -10)">
+
+    <!-- Vector Database / Input Node (Top Right Stack) -->
+    <g transform="translate(820, 120)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="150" height="75" rx="12" fill="url(#card-grad)" stroke="#06b6d4" stroke-width="1.5"/>
+      <rect x="0" y="0" width="150" height="75" rx="12" fill="none" stroke="url(#card-border)" stroke-width="1.5"/>
+      <!-- Header Bar -->
+      <path d="M 0 12 C 0 5, 5 0, 12 0 L 138 0 C 145 0, 150 5, 150 12 L 150 24 L 0 24 Z" fill="#06b6d4" fill-opacity="0.15"/>
+      <circle cx="15" cy="12" r="4" fill="#06b6d4"/>
+      <text x="26" y="15" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#67e8f9" letter-spacing="1">VECTOR DB / EMBEDDINGS</text>
+      <!-- Content Visual -->
+      <rect x="15" y="34" width="30" height="6" rx="3" fill="#38bdf8" opacity="0.8"/>
+      <rect x="15" y="45" width="55" height="5" rx="2.5" fill="#94a3b8" opacity="0.5"/>
+      <rect x="15" y="55" width="40" height="5" rx="2.5" fill="#94a3b8" opacity="0.3"/>
+      <!-- Matrix grid representation -->
+      <circle cx="105" cy="40" r="3" fill="#06b6d4"/>
+      <circle cx="120" cy="40" r="3" fill="#38bdf8"/>
+      <circle cx="135" cy="40" r="3" fill="#8b5cf6"/>
+      <circle cx="105" cy="55" r="3" fill="#8b5cf6"/>
+      <circle cx="120" cy="55" r="3" fill="#06b6d4"/>
+      <circle cx="135" cy="55" r="3" fill="#d946ef"/>
+    </g>
+
+    <!-- Trigger Input Node (Left Mid Stack) -->
+    <g transform="translate(530, 190)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="150" height="80" rx="12" fill="url(#card-grad)" stroke="#38bdf8" stroke-width="1.5"/>
+      <path d="M 0 12 C 0 5, 5 0, 12 0 L 138 0 C 145 0, 150 5, 150 12 L 150 24 L 0 24 Z" fill="#38bdf8" fill-opacity="0.15"/>
+      <circle cx="15" cy="12" r="4" fill="#38bdf8"/>
+      <text x="26" y="15" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#7dd3fc" letter-spacing="1">API TRIGGER / WEBHOOK</text>
+      <!-- Icon JSON -->
+      <text x="15" y="48" font-family="monospace" font-size="11" fill="#38bdf8" font-weight="bold">{ "event": "prompt" }</text>
+      <rect x="15" y="56" width="80" height="12" rx="4" fill="#0369a1" opacity="0.4"/>
+      <text x="20" y="65" font-family="monospace" font-size="8" fill="#bae6fd">POST /v2/orchestrate</text>
+      <!-- Status pill -->
+      <rect x="102" y="56" width="36" height="12" rx="6" fill="#10b981" opacity="0.2"/>
+      <text x="107" y="65" font-family="system-ui, sans-serif" font-size="7" font-weight="700" fill="#34d399">200 OK</text>
+    </g>
+
+    <!-- Central Orchestrator Core (STACK AI HUB) -->
+    <g transform="translate(820, 275)" filter="url(#glow-heavy)">
+      <rect x="-10" y="-10" width="180" height="110" rx="18" fill="url(#card-grad)" stroke="url(#accent-grad)" stroke-width="2.5"/>
+      <rect x="-10" y="-10" width="180" height="110" rx="18" fill="none" stroke="#ffffff" stroke-width="0.5" opacity="0.5"/>
+      
+      <!-- Inner Glow Header -->
+      <path d="M -10 8 C -10 -2, -2 -10, 8 -10 L 152 -10 C 162 -10, 170 -2, 170 8 L 170 20 L -10 20 Z" fill="url(#accent-grad)" fill-opacity="0.25"/>
+      <circle cx="8" cy="5" r="5" fill="#d946ef" filter="url(#glow-light)"/>
+      <text x="20" y="9" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="#ffffff" letter-spacing="1.5">STACK AI CORE ENGINE</text>
+
+      <!-- Processing Engine Schematic -->
+      <g transform="translate(10, 30)">
+        <!-- Micro Nodes inside Core -->
+        <rect x="0" y="0" width="40" height="25" rx="5" fill="#0f172a" stroke="#06b6d4" stroke-width="1"/>
+        <text x="6" y="16" font-family="monospace" font-size="8" fill="#67e8f9">LLM.chain</text>
+
+        <path d="M 40 12 L 55 12" stroke="#38bdf8" stroke-width="1.5"/>
+
+        <rect x="55" y="0" width="40" height="25" rx="5" fill="#0f172a" stroke="#8b5cf6" stroke-width="1"/>
+        <text x="62" y="16" font-family="monospace" font-size="8" fill="#c084fc">Prompt</text>
+
+        <path d="M 95 12 L 110 12" stroke="#d946ef" stroke-width="1.5"/>
+
+        <rect x="110" y="0" width="40" height="25" rx="5" fill="#0f172a" stroke="#d946ef" stroke-width="1"/>
+        <text x="115" y="16" font-family="monospace" font-size="8" fill="#f472b6">Eval()</text>
+
+        <!-- Logic Routing Indicator -->
+        <rect x="0" y="34" width="150" height="18" rx="4" fill="#1e1b4b" stroke="#6366f1" stroke-width="1"/>
+        <text x="8" y="46" font-family="monospace" font-size="8.5" fill="#a5b4fc">► Dynamic Router: Model Fallback Active</text>
+      </g>
+    </g>
+
+    <!-- Multi-LLM Model Cluster Node (Middle Right) -->
+    <g transform="translate(1060, 210)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="135" height="165" rx="12" fill="url(#card-grad)" stroke="#8b5cf6" stroke-width="1.5"/>
+      <path d="M 0 12 C 0 5, 5 0, 12 0 L 123 0 C 130 0, 135 5, 135 12 L 135 24 L 0 24 Z" fill="#8b5cf6" fill-opacity="0.15"/>
+      <circle cx="12" cy="12" r="4" fill="#a855f7"/>
+      <text x="22" y="15" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#c084fc" letter-spacing="1">MULTI-LLM POOL</text>
+      
+      <!-- Sub-models -->
+      <g transform="translate(10, 32)">
+        <!-- Model 1 -->
+        <rect x="0" y="0" width="115" height="34" rx="6" fill="#0f172a" stroke="#06b6d4" stroke-width="1"/>
+        <circle cx="12" cy="17" r="5" fill="#06b6d4"/>
+        <text x="24" y="16" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f8fafc">Claude 3.5 Sonnet</text>
+        <text x="24" y="26" font-family="monospace" font-size="7" fill="#64748b">Latency: 240ms</text>
+
+        <!-- Model 2 -->
+        <rect x="0" y="40" width="115" height="34" rx="6" fill="#0f172a" stroke="#8b5cf6" stroke-width="1"/>
+        <circle cx="12" cy="57" r="5" fill="#8b5cf6"/>
+        <text x="24" y="56" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f8fafc">GPT-4o Enterprise</text>
+        <text x="24" y="66" font-family="monospace" font-size="7" fill="#64748b">Latency: 310ms</text>
+
+        <!-- Model 3 -->
+        <rect x="0" y="80" width="115" height="34" rx="6" fill="#0f172a" stroke="#d946ef" stroke-width="1"/>
+        <circle cx="12" cy="97" r="5" fill="#d946ef"/>
+        <text x="24" y="96" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f8fafc">Custom Fine-Tuned</text>
+        <text x="24" y="106" font-family="monospace" font-size="7" fill="#64748b">Llama-3 70B Quant</text>
+      </g>
+    </g>
+
+    <!-- Data Output Logic Node (Bottom Center-Right) -->
+    <g transform="translate(790, 425)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="160" height="75" rx="12" fill="url(#card-grad)" stroke="#d946ef" stroke-width="1.5"/>
+      <path d="M 0 12 C 0 5, 5 0, 12 0 L 148 0 C 155 0, 160 5, 160 12 L 160 24 L 0 24 Z" fill="#d946ef" fill-opacity="0.15"/>
+      <circle cx="15" cy="12" r="4" fill="#d946ef"/>
+      <text x="26" y="15" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f472b6" letter-spacing="1">ACTION / RESPONSE OUTPUT</text>
+      
+      <rect x="12" y="32" width="136" height="32" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="20" y="46" font-family="monospace" font-size="8" fill="#38bdf8">✓ Structured JSON Output</text>
+      <text x="20" y="57" font-family="monospace" font-size="7.5" fill="#475569">Payload size: 1.2KB | Token: 482</text>
+    </g>
+  </g>
+
+  <!-- FLOATING ISOMETRIC CODE IDE WINDOW (OVERLAPPING MID-LEFT) -->
+  <g transform="translate(460, 360) rotate(-4) skewX(6)" filter="url(#drop-shadow)">
+    <!-- Window Frame -->
+    <rect x="0" y="0" width="310" height="210" rx="10" fill="#090d16" fill-opacity="0.95" stroke="url(#card-border)" stroke-width="1.5"/>
+    
+    <!-- Title Bar -->
+    <path d="M 0 10 C 0 4.5, 4.5 0, 10 0 L 300 0 C 305.5 0, 310 4.5, 310 10 L 310 28 L 0 28 Z" fill="#1e293b"/>
+    <circle cx="15" cy="14" r="4" fill="#ef4444"/>
+    <circle cx="28" cy="14" r="4" fill="#f59e0b"/>
+    <circle cx="41" cy="14" r="4" fill="#10b981"/>
+    <text x="60" y="17" font-family="monospace" font-size="9" fill="#94a3b8">workflow_orchestration.ts — Stack AI</text>
+
+    <!-- Code Content -->
+    <g font-family="monospace" font-size="9.5" xml:space="preserve" y="20">
+      <text x="15" y="48" fill="#d946ef">import</text> <text x="60" y="48" fill="#f8fafc">{ StackAI, Pipeline } </text><text x="200" y="48" fill="#d946ef">from</text> <text x="235" y="48" fill="#38bdf8">'@stackai/core'</text>;
+
+      <text x="15" y="68" fill="#d946ef">const</text> <text x="55" y="68" fill="#67e8f9">agent</text> <text x="95" y="68" fill="#f8fafc">= new StackAI.Orchestrator({</text>
+      <text x="25" y="84" fill="#94a3b8">apiKey:</text> <text x="75" y="84" fill="#38bdf8">process.env.STACK_AI_KEY</text>,
+      <text x="25" y="100" fill="#94a3b8">enterpriseMode:</text> <text x="135" y="100" fill="#f59e0b">true</text>
+      <text x="15" y="116" fill="#f8fafc">});</text>
+
+      <text x="15" y="138" fill="#d946ef">await</text> <text x="55" y="138" fill="#67e8f9">agent</text><text x="90" y="138" fill="#f8fafc">.</text><text x="98" y="138" fill="#8b5cf6">connectVectorStore</text><text x="225" y="138" fill="#f8fafc">(EmbeddingDB);</text>
+      <text x="15" y="154" fill="#d946ef">const</text> <text x="55" y="154" fill="#f8fafc">res = </text><text x="95" y="154" fill="#d946ef">await</text> <text x="135" y="154" fill="#67e8f9">agent</text><text x="170" y="154" fill="#f8fafc">.</text><text x="178" y="154" fill="#8b5cf6">runPipeline</text><text x="255" y="154" fill="#f8fafc">();</text>
+
+      <!-- Active Cursor Line -->
+      <rect x="15" y="168" width="180" height="14" fill="#38bdf8" fill-opacity="0.15"/>
+      <text x="20" y="179" fill="#34d399">console</text><text x="62" y="179" fill="#f8fafc">.</text><text x="70" y="179" fill="#8b5cf6">log</text><text x="90" y="179" fill="#f8fafc">(res.</text><text x="120" y="179" fill="#38bdf8">executionGraph</text><text x="215" y="179" fill="#f8fafc">);</text>
+      <rect x="223" y="169" width="7" height="12" fill="#06b6d4" filter="url(#glow-light)"/>
+    </g>
+
+    <!-- IDE Footer status -->
+    <path d="M 0 195 L 310 195 L 310 210 L 0 210 Z" fill="#0f172a"/>
+    <circle cx="12" cy="202" r="3" fill="#10b981"/>
+    <text x="22" y="205" font-family="system-ui, sans-serif" font-size="7.5" fill="#64748b">CONNECTED TO HELIA TECH ENTERPRISE MESH</text>
+    <text x="250" y="205" font-family="monospace" font-size="7.5" fill="#38bdf8">UTF-8</text>
+  </g>
+
+  <!-- 3D FLOATING VECTOR EMBEDDING / DATA CUBES (GRAPHIC ELEMENTS) -->
+  <g transform="translate(1020, 60)" filter="url(#glow-light)" opacity="0.85">
+    <!-- Outer Wireframe Cube -->
+    <path d="M 40 0 L 80 20 L 80 60 L 40 40 Z" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1"/>
+    <path d="M 40 0 L 0 20 L 0 60 L 40 40 Z" fill="#06b6d4" fill-opacity="0.3" stroke="#06b6d4" stroke-width="1"/>
+    <path d="M 40 0 L 80 20 L 40 40 L 0 20 Z" fill="#06b6d4" fill-opacity="0.4" stroke="#67e8f9" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(730, 40)" filter="url(#glow-light)" opacity="0.6">
+    <path d="M 25 0 L 50 12 L 50 37 L 25 25 Z" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1"/>
+    <path d="M 25 0 L 0 12 L 0 37 L 25 25 Z" fill="#8b5cf6" fill-opacity="0.3" stroke="#8b5cf6" stroke-width="1"/>
+    <path d="M 25 0 L 50 12 L 25 25 L 0 12 Z" fill="#8b5cf6" fill-opacity="0.4" stroke="#c084fc" stroke-width="1"/>
+  </g>
+
+  <!-- LEFT EDITORIAL / HEADER CONTENT BLOCK -->
+  <g transform="translate(80, 0)">
+
+    <!-- Top Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+    <g transform="translate(0, 75)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="310" height="32" rx="16" fill="#0f172a" fill-opacity="0.8" stroke="url(#card-border)" stroke-width="1.5"/>
+      <!-- Glowing Live Indicator Dot -->
+      <circle cx="18" cy="16" r="4" fill="#06b6d4" filter="url(#glow-heavy)"/>
+      <circle cx="18" cy="16" r="2" fill="#ffffff"/>
+      
+      <text x="32" y="20" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800" fill="#38bdf8" letter-spacing="2">HELIATECH ARCHITECTURAL DOSSIER</text>
+    </g>
+
+    <!-- Main Title: STACK AI -->
+    <g transform="translate(0, 180)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="url(#title-grad)" letter-spacing="-1" filter="url(#drop-shadow)">STACK AI</text>
+      
+      <!-- Tech Brackets / Sub-headline Accent -->
+      <g transform="translate(340, -48)">
+        <rect x="0" y="0" width="110" height="24" rx="4" fill="#1e1b4b" stroke="#6366f1" stroke-width="1"/>
+        <text x="8" y="16" font-family="monospace" font-size="10" font-weight="700" fill="#a5b4fc">&lt;ORCHESTRATOR&gt;</text>
+      </g>
+    </g>
+
+    <!-- Category Subtitle -->
+    <g transform="translate(0, 215)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#06b6d4" letter-spacing="3">AI &amp; DEVTOOLS — INVESTIGATION DOSSIER 2026</text>
+    </g>
+
+    <!-- Article Core Focus Description Paragraph -->
+    <g transform="translate(0, 245)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" opacity="0.95" width="460">
+        <tspan x="0" dy="0" font-weight="700" fill="#ffffff">The Low-Code Orchestrator</tspan> Revolutionizing
+      </text>
+      <text x="0" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" opacity="0.95">
+        Enterprise Generative AI Workflows &amp; Multi-LLM
+      </text>
+      <text x="0" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" opacity="0.95">
+        Pipelines at Scale.
+      </text>
+    </g>
+
+    <!-- Spec Badges & Key Metrics -->
+    <g transform="translate(0, 365)">
+      <!-- Metric Chip 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="130" height="56" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+        <rect x="0" y="0" width="130" height="56" rx="10" fill="none" stroke="url(#cyan-glow-grad)" stroke-width="1" opacity="0.6"/>
+        <text x="14" y="22" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">DEPLOYMENT</text>
+        <text x="14" y="42" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#38bdf8">LOW-CODE</text>
+      </g>
+
+      <!-- Metric Chip 2 -->
+      <g transform="translate(142, 0)">
+        <rect x="0" y="0" width="130" height="56" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+        <rect x="0" y="0" width="130" height="56" rx="10" fill="none" stroke="url(#card-border)" stroke-width="1" opacity="0.6"/>
+        <text x="14" y="22" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">ROUTING ACCURACY</text>
+        <text x="14" y="42" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#c084fc">99.9%</text>
+      </g>
+
+      <!-- Metric Chip 3 -->
+      <g transform="translate(284, 0)">
+        <rect x="0" y="0" width="140" height="56" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+        <rect x="0" y="0" width="140" height="56" rx="10" fill="none" stroke="url(#card-border)" stroke-width="1" opacity="0.6"/>
+        <text x="14" y="22" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b" letter-spacing="1">ENTERPRISE MESH</text>
+        <text x="14" y="42" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#f472b6">MULTI-MODEL</text>
+      </g>
+    </g>
+
+    <!-- Bottom Metadata Details Footer -->
+    <g transform="translate(0, 465)">
+      <!-- Line separator -->
+      <line x1="0" y1="0" x2="424" y2="0" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="0" x2="120" y2="0" stroke="#06b6d4" stroke-width="2"/>
+
+      <g transform="translate(0, 22)">
+        <!-- Author / Source Branding -->
+        <text x="0" y="12" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="0.5">HELIA TECH RESEARCH</text>
+        <text x="0" y="26" font-family="monospace" font-size="9.5" fill="#64748b">heliatech.online/investigations/stack-ai</text>
+
+        <!-- Technical Coordinates / Decorative Info Right Aligned -->
+        <text x="424" y="12" text-anchor="end" font-family="monospace" font-size="9.5" fill="#06b6d4">ARCH-REV :: 2026.4</text>
+        <text x="424" y="26" text-anchor="end" font-family="monospace" font-size="9.5" fill="#64748b">STATUS: VERIFIED</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- HOLOGRAPHIC FLOATING PARTICLES & LIGHT RAYS -->
+  <g filter="url(#glow-heavy)" opacity="0.7">
+    <!-- Star Light Crosses -->
+    <g transform="translate(700, 100)">
+      <path d="M -8 0 L 8 0 M 0 -8 L 0 8" stroke="#67e8f9" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="2" fill="#ffffff"/>
+    </g>
+    <g transform="translate(1120, 120)">
+      <path d="M -6 0 L 6 0 M 0 -6 L 0 6" stroke="#f0abfc" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="1.5" fill="#ffffff"/>
+    </g>
+    <g transform="translate(520, 520)">
+      <path d="M -5 0 L 5 0 M 0 -5 L 0 5" stroke="#38bdf8" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#ffffff"/>
+    </g>
+
+    <!-- Additional Ambient Floating Sparkles -->
+    <circle cx="650" cy="400" r="2" fill="#06b6d4"/>
+    <circle cx="780" cy="500" r="1.5" fill="#d946ef"/>
+    <circle cx="1040" cy="480" r="2" fill="#38bdf8"/>
+    <circle cx="950" cy="90" r="2.5" fill="#a855f7"/>
+  </g>
+
+  <!-- Outer Frame Subtle Border Accent -->
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.2"/>
+</svg>

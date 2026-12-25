@@ -6,7 +6,7 @@ tagline: Advanced no-code form builder for seamless relational database sync, re
 category: Automation
 rating: 4.8
 website_url: https://www.fillout.com
-affiliate_url: https://www.fillout.com
+affiliate_url: "https://www.fillout.com/?via=heliatech"
 summary: Fillout is a next-generation form engine designed to turn databases like
   Airtable, Notion, and PostgreSQL into interactive data workflows. Unlike standard
   form builders that only collect static responses, Fillout provides dynamic field
@@ -125,7 +125,7 @@ competitor_matches:
 Fillout is a next-generation form engine designed to turn databases like [Airtable](/reviews/airtable), Notion, and PostgreSQL into interactive data workflows. Unlike standard form builders that only collect static responses, Fillout provides dynamic field lookups, multi-page flows, customer portals, and direct record updates out of the box.
 
 ### Who is Fillout Best For?
-**Target Audience:** Operations teams, product managers, and no-code builders needing deep database integration with Airtable, Notion, or SQL tools.
+**Target Audience:** Operations teams, product managers, and no-code builders needing deep database integration with [Airtable](/reviews/airtable), Notion, or SQL tools.
 
 ## Key Features & Capabilities
 

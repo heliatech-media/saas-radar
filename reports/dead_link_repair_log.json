@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-25T01:01:18.576262",
+  "timestamp": "2026-12-25T09:50:04.710173",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 377,
-    "total_redirects_active": 196,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 379,
+    "total_redirects_active": 197,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
     "external_targets_repaired": 1,
     "content_files_modified": 0
@@ -140,6 +140,11 @@
       "slug": "zoominfo",
       "target_url": "https://www.zoominfo.com",
       "source_file": "apollo-io-vs-zoominfo.md"
+    },
+    {
+      "slug": "stack-ai",
+      "target_url": "https://www.stack-ai.com",
+      "source_file": "stack-ai-evolution-guide-2026.md"
     },
     {
       "slug": "cognism",

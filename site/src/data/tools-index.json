@@ -499,7 +499,8 @@
     "rating": 4.8,
     "starting_price": "$19/mo",
     "best_for": "Operations teams, product managers, and no-code builders needing deep database integration with Airtable, Notion, or SQL tools.",
-    "affiliate_url": "https://www.fillout.com"
+    "affiliate_url": "https://www.fillout.com/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Firecrawl",
@@ -652,7 +653,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring"
+    "commission_rate": "30% recurring (up to 1 year)"
   },
   {
     "name": "Hypefury",
@@ -857,7 +858,8 @@
     "rating": 4.6,
     "starting_price": "$10/mo",
     "best_for": "Small to medium-sized businesses, content creators, and e-commerce stores looking for high deliverability and ease of use.",
-    "affiliate_url": "https://www.mailerlite.com"
+    "affiliate_url": "https://www.mailerlite.com/?fpr=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Make",
@@ -1354,6 +1356,16 @@
     "best_for": "Operations managers, agencies building client portals, and solo founders building database-driven MVP web apps.",
     "affiliate_url": "https://www.softr.io/?via=heliatech",
     "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Stack AI",
+    "slug": "stack-ai",
+    "tagline": "Build and deploy LLM-powered applications using a visual, low-code interface.",
+    "category": "AI & DevTools",
+    "rating": 4.6,
+    "starting_price": "$499/mo",
+    "best_for": "Product teams, developers, and non-technical operators looking to prototype and scale AI agents without writing custom backend infrastructure.",
+    "affiliate_url": "https://www.stack-ai.com"
   },
   {
     "name": "Submagic",

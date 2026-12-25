@@ -6,7 +6,7 @@ tagline: A streamlined, user-friendly email marketing platform that prioritizes 
 category: Newsletters & Email Marketing
 rating: 4.6
 website_url: https://www.mailerlite.com
-affiliate_url: https://www.mailerlite.com
+affiliate_url: "https://www.mailerlite.com/?fpr=heliatech"
 summary: MailerLite is a robust email marketing solution that balances advanced automation
   features with a highly intuitive drag-and-drop interface. It is specifically engineered
   for creators, small businesses, and mid-market teams that need professional-grade

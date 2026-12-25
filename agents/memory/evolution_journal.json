@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-24T09:41:40.167581",
+  "last_cycle_timestamp": "2026-12-25T09:52:37.176610",
   "total_heuristics_stored": 95,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-11-30T02:20:43.597333",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "social",
-      "heuristic_name": "Unified Diff State-Change Framing",
-      "curriculum_module": "The Anti-Bait High-Prestige Formula: Crafting declassified data teardowns that achieve viral executive reach on LinkedIn without asking for comments"
-    },
-    {
-      "timestamp": "2026-11-30T12:43:14.561885",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "content",
-      "heuristic_name": "Normalized Unit-Economics Task Costing",
-      "curriculum_module": "The Information Gain Imperative: Replacing generic SaaS comparison consensus with declassified unit economics ($ per 1,000 tasks)"
-    },
     {
       "timestamp": "2026-11-30T12:46:58.346354",
       "agent": "BlogAgent",
@@ -363,6 +349,20 @@
       "domain": "social",
       "score": 68,
       "critique_summary": "Violates HEUR-SOC-01, HEUR-SOC-04, HEUR-SOC-05, HEUR-SOC-06, HEUR-SOC-07, and HEUR-SOC-08: contains marketing fluff and explicit Call-to-Action engage"
+    },
+    {
+      "timestamp": "2026-12-25T09:48:43.675561",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 68,
+      "critique_summary": "Violates HEUR-CONT-02 with a fluff-heavy cold opening ('FOR YEARS, BUILDING...'); violates HEUR-CONT-03 by lacking an empirical multi-column benchmark"
+    },
+    {
+      "timestamp": "2026-12-25T09:52:37.176600",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 72,
+      "critique_summary": "Violates HELIA domain heuristics HEUR-SOC-04 through HEUR-SOC-08 by lacking an unpunctuated six-word hook, a valid YAML configuration block, a non-lin"
     }
   ]
 }
