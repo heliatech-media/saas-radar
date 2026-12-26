@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-26 09:30:12",
+    "title": "Cycle Autonome #gohighlevel",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (gohighlevel) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-26 09:21:42",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-26 09:21:02",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : GoHighLevel: The Death of the MarTech Stack and the Blueprint for Agency Scalability",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** GoHighLevel: The Death of the MarTech Stack and the Blueprint for Agency Scalability\n• **Catégorie :** Automation & CRM\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/gohighlevel-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/gohighlevel-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-26 09:18:57",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : GoHighLevel",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** GoHighLevel\n• **Catégorie :** Automation & CRM\n• **Note globale :** 4.4/10\n• **Cible idéale :** Digital marketing agencies, local service businesses, software resellers, and lead generation specialists looking to consolidate tech stacks and monetize software.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/gohighlevel/"
+  },
+  {
     "timestamp": "2026-12-26 00:52:38",
     "title": "Cycle Autonome #Cloud Growth Refresh",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** D-ID: The Resurrection of Static Media and the Blueprint for AI-Driven Corporate Communication\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/d-id-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/d-id-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-21 20:37:56",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : D-ID",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** D-ID\n• **Catégorie :** AI Video\n• **Note globale :** 4.4/10\n• **Cible idéale :** Corporate L&D teams, digital marketing agencies, and developers building interactive AI agents.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/d-id/"
-  },
-  {
-    "timestamp": "2026-12-21 10:00:53",
-    "title": "Cycle Autonome #Lemon Squeezy",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Lemon Squeezy) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-21 09:59:16",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-21 09:58:50",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Lemon Squeezy: The Merchant of Record Revolution and the End of Global SaaS Tax Complexity",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Lemon Squeezy: The Merchant of Record Revolution and the End of Global SaaS Tax Complexity\n• **Catégorie :** Payments & SaaS E-commerce\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/lemon-squeezy-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/lemon-squeezy-evolution-guide-2026/"
   }
 ]

@@ -190,7 +190,7 @@ AFFILIATE_MAP = {
     "clay-com": "https://clay.com/?via=heliatech",
     "surfer-seo": "https://surferseo.com/?via=heliatech",
     "resemble-ai": "https://www.resemble.ai/?via=heliatech",
-    "semrush": "https://www.semrush.com",
+    "semrush": "https://semrush.sjv.io/heliatech",
     "jasper": "https://jasper.ai/?fpr=heliatech",
     "writesonic": "https://writesonic.com",
     "ahrefs": "https://ahrefs.com/?via=heliatech",

@@ -601,6 +601,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "GoHighLevel",
+    "slug": "gohighlevel",
+    "tagline": "An all-in-one white-label CRM and marketing automation platform built for marketing agencies and local businesses.",
+    "category": "Automation & CRM",
+    "rating": 4.4,
+    "starting_price": "$97/mo",
+    "best_for": "Digital marketing agencies, local service businesses, software resellers, and lead generation specialists looking to consolidate tech stacks and monetize software.",
+    "affiliate_url": "https://www.gohighlevel.com"
+  },
+  {
     "name": "Guidde",
     "slug": "guidde",
     "tagline": "Create professional video documentation and how-to guides in seconds using AI.",
@@ -1334,7 +1344,7 @@
     "starting_price": "$129.95/mo",
     "best_for": "In-house marketing teams, SEO agencies, and enterprise content creators requiring granular keyword data and competitor analysis.",
     "affiliate_url": "https://www.semrush.com",
-    "commission_rate": "$200 per sale (Pro), $10 per sale (Guru), $0.01 per registration"
+    "commission_rate": "$200 per sale, $10 per trial, $0.01 per sign-up"
   },
   {
     "name": "Smartlead",

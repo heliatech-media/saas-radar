@@ -95,7 +95,7 @@ In this practical blueprint, we will construct a **Dynamic Client Onboarding & R
 ### Step 1: Account Setup & Schema Mapping
 1. Log into your account (you can start on the [Fillout Free Tier](/go/fillout)).
 2. Select **Create Form** and choose **Connect to Database**.
-3. Authorize your target storage layer (e.g., Airtable Base: `Client Accounts`).
+3. Authorize your target storage layer (e.g., [Airtable](/reviews/airtable) Base: `Client Accounts`).
 4. Map the core primary key: Set `Client ID` or `Email` as the lookup identifier.
 
 ### Step 2: Constructing the Dynamic Lookup Page

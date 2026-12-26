@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-26 00:52:29",
-  "total_links_audited": 198,
-  "healthy_links": 196,
+  "timestamp": "2026-12-26 09:21:42",
+  "total_links_audited": 199,
+  "healthy_links": 197,
   "broken_links_count": 2,
   "health_rate": "99.0%",
   "broken_links": [
@@ -374,7 +374,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=n08olbG9OZ5FB5&gsxid=n08olbG9OZ5FB5&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=eSO2JVbZ5s1c4x&gsxid=eSO2JVbZ5s1c4x&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -466,6 +466,13 @@
       "slug": "ghost",
       "target_url": "https://ghost.org/?via=heliatech",
       "final_url": "https://ghost.org/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "gohighlevel",
+      "target_url": "https://www.gohighlevel.com",
+      "final_url": "https://www.gohighlevel.com/5254a9",
       "status_code": 200,
       "healthy": true
     },
@@ -801,7 +808,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=2Eqr6mdYPm6aG6&gsxid=2Eqr6mdYPm6aG6&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=vnbep81qhcoI67&gsxid=vnbep81qhcoI67&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -850,7 +857,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=dJ7tRS8bFmlQO5&gsxid=dJ7tRS8bFmlQO5&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=nRvXn8oUdYnvDE&gsxid=nRvXn8oUdYnvDE&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },

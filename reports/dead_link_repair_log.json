@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-26T00:52:23.862240",
+  "timestamp": "2026-12-26T09:21:39.239428",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 381,
-    "total_redirects_active": 198,
-    "new_redirects_healed": 31,
+    "total_content_files_scanned": 383,
+    "total_redirects_active": 199,
+    "new_redirects_healed": 32,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 0,
+    "external_targets_repaired": 2,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -142,6 +142,11 @@
       "source_file": "apollo-io-vs-zoominfo.md"
     },
     {
+      "slug": "gohighlevel",
+      "target_url": "https://www.gohighlevel.com",
+      "source_file": "gohighlevel-evolution-guide-2026.md"
+    },
+    {
       "slug": "cognism",
       "target_url": "https://www.cognism.com",
       "source_file": "best-apollo-alternatives-2026.md"
@@ -168,5 +173,18 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": []
+  "healed_targets": [
+    {
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.sjv.io/heliatech",
+      "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    },
+    {
+      "slug": "semrush",
+      "dead_target": "https://semrush.sjv.io/heliatech",
+      "healed_target": "https://www.semrush.com",
+      "status_code": 404
+    }
+  ]
 }
