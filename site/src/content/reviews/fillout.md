@@ -154,7 +154,7 @@ Fillout is a next-generation form engine designed to turn databases like [Airtab
 - Native support for e-signatures, file uploads up to 1GB, and embedded PDF generation.
 
 ### Cons
-- Form loading speed can experience minor latency during complex multi-table Airtable live query fetches.
+- Form loading speed can experience minor latency during complex multi-table [Airtable](/reviews/airtable) live query fetches.
 - UI styling controls are structured; lacks deep visual layout manipulation compared to [Webflow](/reviews/webflow) or headless form tools.
 - Enterprise capabilities like custom SSO and advanced security logs are locked behind high-tier plans.
 

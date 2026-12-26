@@ -79,7 +79,7 @@ flowchart LR
 
 ## 3. Hands-on Workshop (15-Minute Blueprint)
 
-In this practical blueprint, we will construct a **Dynamic Client Onboarding & Record Update Portal** that syncs natively with an Airtable or Postgres CRM, allowing clients to verify their account details and submit signed service agreements.
+In this practical blueprint, we will construct a **Dynamic Client Onboarding & Record Update Portal** that syncs natively with an [Airtable](/reviews/airtable) or Postgres CRM, allowing clients to verify their account details and submit signed service agreements.
 
 ```
 +-------------------------------------------------------------------------+

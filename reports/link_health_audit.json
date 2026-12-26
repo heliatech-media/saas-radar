@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25 18:13:23",
+  "timestamp": "2026-12-26 00:52:29",
   "total_links_audited": 198,
   "healthy_links": 196,
   "broken_links_count": 2,
@@ -374,7 +374,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=ta3Z0jF85UMCKs&gsxid=ta3Z0jF85UMCKs&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=n08olbG9OZ5FB5&gsxid=n08olbG9OZ5FB5&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -801,7 +801,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=mqt36ALW9I1lYE&gsxid=mqt36ALW9I1lYE&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=2Eqr6mdYPm6aG6&gsxid=2Eqr6mdYPm6aG6&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -850,7 +850,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=VwQnducw9o94fk&gsxid=VwQnducw9o94fk&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=dJ7tRS8bFmlQO5&gsxid=dJ7tRS8bFmlQO5&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1094,9 +1094,9 @@
     },
     {
       "slug": "soundraw",
-      "target_url": "https://www.soundraw.com",
-      "final_url": "https://x.com/rundns",
-      "status_code": 403,
+      "target_url": "https://soundraw.io",
+      "final_url": "https://soundraw.io/",
+      "status_code": 200,
       "healthy": true
     },
     {

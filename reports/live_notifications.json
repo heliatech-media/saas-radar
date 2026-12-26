@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-26 00:52:38",
+    "title": "Cycle Autonome #Cloud Growth Refresh",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-26 00:52:29",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
     "timestamp": "2026-12-25 18:13:57",
     "title": "Cycle Autonome #Soundraw",
     "category": "CYCLE",
@@ -334,19 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Lemon Squeezy: The Merchant of Record Revolution and the End of Global SaaS Tax Complexity\n• **Catégorie :** Payments & SaaS E-commerce\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/lemon-squeezy-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/lemon-squeezy-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-21 09:58:32",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Lemon Squeezy",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Lemon Squeezy\n• **Catégorie :** Payments & SaaS E-commerce\n• **Note globale :** 4.7/10\n• **Cible idéale :** SaaS founders, digital product creators, and developers who want to avoid the legal and tax complexities of global e-commerce.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/lemon-squeezy/"
-  },
-  {
-    "timestamp": "2026-12-21 00:09:59",
-    "title": "Cycle Autonome #Synthetix",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Synthetix) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]
