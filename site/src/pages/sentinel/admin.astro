@@ -114,6 +114,10 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       <button onclick="showSection('view-approvals')" class="px-2.5 py-1.5 rounded-lg bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/35 text-indigo-300 text-xs font-semibold transition-all flex items-center gap-1.5">
         <span>File</span> <strong id="header-pending-count" class="text-white font-mono bg-indigo-500/40 px-1.5 rounded">0</strong>
       </button>
+
+      <button onclick="logoutSentinel()" title="Déconnexion MFA sécurisée" class="px-2.5 py-1.5 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/30 text-rose-300 text-xs font-semibold transition-all">
+        Déconnexion
+      </button>
     </div>
   </header>
 
@@ -1671,6 +1675,29 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
             </div>
           </div>
         </div>
+
+        <!-- GESTION MFA TOTP, MOT DE PASSE & SESSIONS D1 -->
+        <div id="security-mfa-card" class="p-5 rounded-2xl bg-[#080d16] border border-cyan-500/30 font-mono text-xs space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-2">
+            <div>
+              <h3 class="text-xs font-bold text-cyan-300 uppercase">Authentification MFA (TOTP), Mot de Passe &amp; Sessions D1</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5">Sessions signées HMAC-SHA256 en cookie HttpOnly + double facteur TOTP RFC 6238.</p>
+            </div>
+            <span id="mfa-status-pill" class="px-2.5 py-1 rounded bg-slate-900 text-slate-300 border border-slate-700 text-[10px] font-bold">Vérification...</span>
+          </div>
+          <div id="mfa-details-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[11px]"></div>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <button onclick="document.getElementById('modal-change-password').classList.remove('hidden')" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold border border-slate-700">
+              🔑 Changer le Mot de Passe
+            </button>
+            <button onclick="openReenrollMfaModal()" class="px-3.5 py-2 rounded-lg bg-indigo-600/25 hover:bg-indigo-600/40 text-indigo-200 border border-indigo-500/40 font-bold">
+              📱 Configurer / Reconfigurer MFA (QR)
+            </button>
+            <button onclick="revokeAllSentinelSessions()" class="px-3.5 py-2 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/40 font-bold">
+              🚫 Révoquer toutes les Sessions
+            </button>
+          </div>
+        </div>
       </section>
 
       <!-- =================================================================== -->
@@ -2687,16 +2714,78 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     </div>
   </div>
 
+  <!-- MODALE CHANGEMENT DE MOT DE PASSE PATRON -->
+  <div id="modal-change-password" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[74] hidden flex items-center justify-center p-4">
+    <div class="bg-[#0a0f18] border border-cyan-500/40 rounded-2xl max-w-md w-full p-5 space-y-3 shadow-2xl text-xs font-mono">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-2">
+        <h3 class="text-sm font-bold text-white">Changer le Mot de Passe Patron (D1)</h3>
+        <button onclick="document.getElementById('modal-change-password').classList.add('hidden')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 uppercase mb-1">Mot de passe actuel</label>
+        <input id="cp-current" type="password" autocomplete="current-password" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 uppercase mb-1">Nouveau mot de passe (min 12 car.)</label>
+        <input id="cp-new" type="password" autocomplete="new-password" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 uppercase mb-1">Code Authenticator 6 chiffres (si MFA actif)</label>
+        <input id="cp-totp" type="text" inputmode="numeric" placeholder="123456" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+      </div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-slate-800">
+        <button onclick="document.getElementById('modal-change-password').classList.add('hidden')" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300">Annuler</button>
+        <button onclick="submitPasswordChange()" class="px-4 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-bold">Mettre à jour D1</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE ENRÔLEMENT / ROTATION MFA TOTP (QR CODE LOCAL) -->
+  <div id="modal-mfa-enroll" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[74] hidden flex items-center justify-center p-4">
+    <div class="bg-[#0a0f18] border border-indigo-500/40 rounded-2xl max-w-md w-full p-5 space-y-3 shadow-2xl text-xs font-mono max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-2">
+        <h3 class="text-sm font-bold text-white">Configurer / Rotation MFA (TOTP)</h3>
+        <button onclick="document.getElementById('modal-mfa-enroll').classList.add('hidden')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <p class="text-[11px] text-slate-300">Scannez ce QR Code avec Google Authenticator, Authy ou Apple Passwords, puis validez avec le code à 6 chiffres.</p>
+      <div class="flex justify-center">
+        <div id="mfa-enroll-qr-box" class="bg-white p-2.5 rounded-xl"></div>
+      </div>
+      <div>
+        <div class="text-[10px] text-slate-400 uppercase mb-1">Clé Base32</div>
+        <div id="mfa-enroll-secret-box" class="p-2 rounded bg-slate-950 border border-slate-800 text-cyan-300 break-all"></div>
+      </div>
+      <div>
+        <div class="text-[10px] text-slate-400 uppercase mb-1">8 Codes de Secours (à conserver !)</div>
+        <div id="mfa-enroll-backups-box" class="grid grid-cols-2 gap-1.5 text-[11px]"></div>
+      </div>
+      <div>
+        <label class="block text-[10px] text-slate-400 uppercase mb-1">Code à 6 chiffres de confirmation *</label>
+        <input id="mfa-enroll-confirm-code" type="text" inputmode="numeric" placeholder="123456" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-white" />
+      </div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-slate-800">
+        <button onclick="document.getElementById('modal-mfa-enroll').classList.add('hidden')" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300">Annuler</button>
+        <button onclick="confirmMfaEnrollmentInAdmin()" class="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold">Activer MFA</button>
+      </div>
+    </div>
+  </div>
+
   <!-- SYSTÈME DE NOTIFICATIONS TOAST NON-BLOQUANT -->
   <div id="global-toast-dock" class="fixed bottom-4 right-4 z-[80] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
 
-  <!-- SCRIPTS DYNAMIQUES DU DASHBOARD (PHASE 1 + PHASE 2) -->
+  <!-- SCRIPTS DYNAMIQUES DU DASHBOARD (AUTH MFA HTTPONLY D1) -->
   <script is:inline>
-    const SENTINEL_AUTH_KEY = "1b761a519101a5896b97077561b9140f6c31c7b3d864478a563d131cc46e2b1e";
-    try {
-      document.cookie = "_helia_sentinel_auth=1; Path=/; SameSite=Lax; Max-Age=31536000";
-      document.cookie = "_helia_sentinel_auth_token=" + SENTINEL_AUTH_KEY + "; Path=/; SameSite=Lax; Max-Age=31536000";
-    } catch (_) {}
+    async function logoutSentinel() {
+      try {
+        await fetch('/api/sentinel/auth', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'same-origin',
+          body: JSON.stringify({ action: 'LOGOUT' })
+        });
+      } catch (_) {}
+      window.location.reload();
+    }
 
     let isFleetPaused = false;
     let isNewsletterStopped = false;
@@ -2881,11 +2970,15 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         }
       }
       const fetchHeaders = {
-        'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
         'X-Requested-With': 'Sentinel-Admin'
       };
       try {
-        let res = await fetch(url, { headers: fetchHeaders, credentials: 'include' });
+        let res = await fetch(url, { headers: fetchHeaders, credentials: 'same-origin' });
+        if (res.status === 401 && url.startsWith('/api/sentinel/')) {
+          notifyToast('Session MFA requise ou expirée. Rechargement...', 'warning');
+          setTimeout(() => window.location.reload(), 900);
+          return null;
+        }
         if (res.ok) {
           const d = await tryParse(res);
           if (d) return d;
@@ -2893,7 +2986,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         const jsonUrl = url.includes('?') 
           ? url.replace('?', '.json?') 
           : url + '.json';
-        let resFallback = await fetch(jsonUrl, { headers: fetchHeaders, credentials: 'include' });
+        let resFallback = await fetch(jsonUrl, { headers: fetchHeaders, credentials: 'same-origin' });
         if (resFallback.ok) {
           const d = await tryParse(resFallback);
           if (d) return d;
@@ -2902,7 +2995,7 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       } catch (e) {
         try {
           const jsonUrl = url.includes('?') ? url.replace('?', '.json?') : url + '.json';
-          let resFallback = await fetch(jsonUrl, { headers: fetchHeaders, credentials: 'include' });
+          let resFallback = await fetch(jsonUrl, { headers: fetchHeaders, credentials: 'same-origin' });
           if (resFallback.ok) {
             const d = await tryParse(resFallback);
             if (d) return d;
@@ -2917,10 +3010,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
           'X-Requested-With': 'Sentinel-Admin'
         },
-        credentials: 'include',
+        credentials: 'same-origin',
         body: JSON.stringify(payload)
       });
 
@@ -4603,6 +4695,95 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         console.warn('Erreur security:', e);
         notifyToast('Erreur sécurité : ' + e.message, 'error');
       }
+      await loadMfaStatusInSecurity();
+    }
+
+    let adminMfaStaged = { secret: '', backups: [] };
+
+    async function loadMfaStatusInSecurity() {
+      try {
+        const res = await fetch('/api/sentinel/auth', { credentials: 'same-origin' });
+        const a = await res.json();
+        const pill = document.getElementById('mfa-status-pill');
+        const grid = document.getElementById('mfa-details-grid');
+        if (pill) {
+          pill.textContent = a.mfa_enabled ? 'TOTP MFA ACTIF' : 'MFA NON CONFIGURÉ';
+          pill.className = a.mfa_enabled
+            ? 'px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[10px] font-bold'
+            : 'px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold';
+        }
+        if (grid) {
+          grid.innerHTML = `
+            <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800">Utilisateur : <strong class="text-white">${escapeAppHtml(a.user || 'owner@heliatech.online')}</strong></div>
+            <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800">Sessions actives D1 : <strong class="text-cyan-300">${Number(a.active_sessions_count || 0)}</strong></div>
+            <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800">Codes secours restants : <strong class="text-amber-300">${Number(a.backup_codes_remaining || 0)} / 8</strong></div>
+          `;
+        }
+      } catch (_) {}
+    }
+
+    async function openReenrollMfaModal() {
+      try {
+        const data = await safePostJson('/api/sentinel/auth', { action: 'ENROLL_MFA_START' });
+        adminMfaStaged.secret = data.secret_base32;
+        adminMfaStaged.backups = data.backup_codes || [];
+        document.getElementById('mfa-enroll-qr-box').innerHTML = data.qr_svg || '';
+        document.getElementById('mfa-enroll-secret-box').textContent = data.secret_base32;
+        document.getElementById('mfa-enroll-backups-box').innerHTML = adminMfaStaged.backups
+          .map(c => `<span class="p-1.5 rounded bg-slate-950 border border-slate-800 text-amber-300 text-center">${escapeAppHtml(c)}</span>`).join('');
+        document.getElementById('mfa-enroll-confirm-code').value = '';
+        document.getElementById('modal-mfa-enroll').classList.remove('hidden');
+      } catch (e) {
+        notifyToast('Erreur initialisation MFA : ' + e.message, 'error');
+      }
+    }
+
+    async function confirmMfaEnrollmentInAdmin() {
+      try {
+        const code = document.getElementById('mfa-enroll-confirm-code').value.trim();
+        const res = await safePostJson('/api/sentinel/auth', {
+          action: 'ENROLL_MFA_CONFIRM',
+          secret_base32: adminMfaStaged.secret,
+          backup_codes: adminMfaStaged.backups,
+          code
+        });
+        document.getElementById('modal-mfa-enroll').classList.add('hidden');
+        notifyToast(res.message || 'MFA activé avec succès !', 'success');
+        await loadMfaStatusInSecurity();
+      } catch (e) {
+        notifyToast('Erreur confirmation MFA : ' + e.message, 'error');
+      }
+    }
+
+    async function submitPasswordChange() {
+      try {
+        const res = await safePostJson('/api/sentinel/auth', {
+          action: 'CHANGE_PASSWORD',
+          current_password: document.getElementById('cp-current').value,
+          new_password: document.getElementById('cp-new').value,
+          totp_code: document.getElementById('cp-totp').value.trim()
+        });
+        document.getElementById('modal-change-password').classList.add('hidden');
+        notifyToast(res.message || 'Mot de passe mis à jour.', 'success');
+      } catch (e) {
+        notifyToast('Erreur mot de passe : ' + e.message, 'error');
+      }
+    }
+
+    async function revokeAllSentinelSessions() {
+      const ok = await openActionDialog({
+        title: 'Révoquer toutes les sessions actives',
+        message: 'Toutes les sessions MFA (y compris la vôtre) seront immédiatement invalidées en base D1. Continuer ?',
+        confirmLabel: 'Tout Révoquer',
+        danger: true
+      });
+      if (!ok) return;
+      try {
+        await safePostJson('/api/sentinel/auth', { action: 'REVOKE_ALL_SESSIONS' });
+        window.location.reload();
+      } catch (e) {
+        notifyToast('Erreur révocation : ' + e.message, 'error');
+      }
     }
 
     async function probeLiveSecurityHeaders(btn) {
@@ -5336,10 +5517,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
           'X-Requested-With': 'Sentinel-Admin'
         },
-        credentials: 'include',
+        credentials: 'same-origin',
         body: JSON.stringify(payload)
       });
       const data = await res.json().catch(() => ({}));
@@ -5368,10 +5548,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
       try {
         const res = await fetch('/api/sentinel/sponsorships', {
           headers: {
-            'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
             'X-Requested-With': 'Sentinel-Admin'
           },
-          credentials: 'include'
+          credentials: 'same-origin'
         });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
@@ -5960,8 +6139,8 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
     async function fetchSettings() {
       try {
         const res = await fetch('/api/sentinel/settings', {
-          headers: { 'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY, 'X-Requested-With': 'Sentinel-Admin' },
-          credentials: 'include'
+          headers: { 'X-Requested-With': 'Sentinel-Admin' },
+          credentials: 'same-origin'
         });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
@@ -6055,10 +6234,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
-            'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
             'X-Requested-With': 'Sentinel-Admin'
           },
-          credentials: 'include',
+          credentials: 'same-origin',
           body: JSON.stringify({ settings })
         });
         const data = await res.json();
@@ -6079,10 +6257,9 @@ const metaRobots = "noindex, nofollow, noarchive, nosnippet";
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': 'Bearer ' + SENTINEL_AUTH_KEY,
           'X-Requested-With': 'Sentinel-Admin'
         },
-        credentials: 'include',
+        credentials: 'same-origin',
         body: JSON.stringify(payload)
       });
       const data = await res.json().catch(() => ({}));

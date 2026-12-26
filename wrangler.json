@@ -8,7 +8,14 @@
   ],
   "assets": {
     "directory": "./dist",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/sentinel/admin",
+      "/sentinel/admin/*",
+      "/sentinel/suivicontrol",
+      "/sentinel/suivicontrol/*",
+      "/api/*"
+    ]
   },
   "d1_databases": [
     {

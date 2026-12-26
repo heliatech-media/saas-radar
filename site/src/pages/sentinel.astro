@@ -231,15 +231,35 @@ const catalogData = {
             <input 
               type="password" 
               id="clearance-key" 
-              placeholder="Enter Cryptographic Access Key" 
+              placeholder="Mot de passe Patron" 
               required
               autocomplete="current-password"
               class="w-full px-4 py-3.5 bg-slate-950/80 border border-slate-700/80 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 rounded-xl text-sm font-mono text-cyan-200 placeholder-slate-600 outline-none transition-all"
             />
           </div>
 
+          <div id="auth-mfa-box" class="hidden space-y-3 text-left">
+            <div id="auth-enroll-box" class="hidden p-3.5 rounded-xl bg-slate-950/90 border border-indigo-500/40 space-y-2.5 text-center">
+              <div class="text-xs font-bold text-indigo-300">Configuration MFA requise (1ère connexion)</div>
+              <div id="auth-enroll-qr" class="inline-block bg-white p-2 rounded-lg"></div>
+              <div id="auth-enroll-secret" class="p-2 rounded bg-slate-900 text-[10px] font-mono text-cyan-300 break-all"></div>
+              <div id="auth-enroll-backups" class="grid grid-cols-2 gap-1 text-[10px] font-mono text-amber-300"></div>
+            </div>
+            <div>
+              <label for="clearance-mfa-code" class="block text-[10px] font-mono text-slate-400 uppercase mb-1">Code Authenticator (6 chiffres) ou secours</label>
+              <input 
+                type="text" 
+                id="clearance-mfa-code" 
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                placeholder="123456" 
+                class="w-full px-4 py-3 bg-slate-950/80 border border-slate-700/80 focus:border-cyan-400 rounded-xl text-sm font-mono text-cyan-200 outline-none"
+              />
+            </div>
+          </div>
+
           <div id="auth-error" class="hidden p-3 rounded-xl bg-red-950/40 border border-red-500/40 text-red-400 text-xs font-mono text-left animate-shake">
-            ⚠️ ACCESS DENIED: Invalid Cryptographic Clearance. Security alert logged.
+            ⚠️ ACCESS DENIED: Identifiant ou code MFA invalide.
           </div>
 
           <button 
@@ -247,7 +267,7 @@ const catalogData = {
             id="auth-submit-btn"
             class="w-full py-3.5 px-6 rounded-xl font-black font-mono text-xs tracking-wider uppercase text-slate-950 bg-gradient-to-r from-cyan-400 via-sky-400 to-fuchsia-400 hover:from-cyan-300 hover:to-fuchsia-300 shadow-lg shadow-cyan-500/20 transition-all duration-300 active:scale-95"
           >
-            Authenticate & Decrypt
+            Continuer → Vérification MFA
           </button>
         </form>
 
@@ -1261,10 +1281,7 @@ const catalogData = {
     <!-- ======================================================== -->
     <script is:inline>
       (function() {
-        // ONE-WAY CRYPTOGRAPHIC SHA-256 HASH OF AUTHORIZED CLEARANCE KEY
-        // The plaintext password is NEVER stored or referenced anywhere in source code.
-        const AUTHORIZED_DIGEST = "1b761a519101a5896b97077561b9140f6c31c7b3d864478a563d131cc46e2b1e";
-        const SESSION_KEY = "_helia_sentinel_auth_token";
+        // SERVER-ENFORCED MFA AUTHENTICATION (NO HARDCODED PASSWORD DIGEST IN CLIENT JS)
         const ADMIN_FLAG = "_ht_admin_device";
         const STORE_KEY = "_ht_telemetry_v1";
 
@@ -1272,13 +1289,21 @@ const catalogData = {
         const dashboard = document.getElementById('dashboard-content');
         const authForm = document.getElementById('auth-form');
         const keyInput = document.getElementById('clearance-key');
+        const mfaBox = document.getElementById('auth-mfa-box');
+        const mfaCodeInput = document.getElementById('clearance-mfa-code');
+        const enrollBox = document.getElementById('auth-enroll-box');
         const authError = document.getElementById('auth-error');
+        const authSubmitBtn = document.getElementById('auth-submit-btn');
         const logoutBtn = document.getElementById('logout-btn');
         const refreshBtn = document.getElementById('refresh-btn');
         const exportBtn = document.getElementById('export-btn');
         const resetBtn = document.getElementById('reset-telemetry-btn');
 
-        // Fast SHA-256 computation via standard browser Web Crypto API
+        let mfaStage = 'password'; // 'password' | 'verify' | 'enroll'
+        let pendingToken = '';
+        let stagedSecret = '';
+        let stagedBackups = [];
+
         async function sha256(str) {
           const buffer = new TextEncoder().encode(str);
           const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
@@ -1286,7 +1311,6 @@ const catalogData = {
           return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
         }
 
-        // Format milliseconds to clean minutes and seconds
         function formatDuration(ms) {
           if (!ms || ms <= 0) return '0m 0s';
           const seconds = Math.floor(ms / 1000);
@@ -1295,52 +1319,96 @@ const catalogData = {
           return `${m}m ${s}s`;
         }
 
-        // Check if session is already unlocked
-        function checkAuth() {
-          const token = sessionStorage.getItem(SESSION_KEY);
-          if (token === AUTHORIZED_DIGEST) {
-            // Mark current device as admin to completely prevent self-tracking
-            localStorage.setItem(ADMIN_FLAG, 'true');
-            authGate.classList.add('hidden');
-            dashboard.classList.remove('hidden');
-            renderRealDashboard();
-            fetchLatestCloudflareTelemetry();
-          } else {
-            authGate.classList.remove('hidden');
-            dashboard.classList.add('hidden');
-          }
+        async function checkAuth() {
+          try {
+            const res = await fetch('/api/sentinel/auth', { credentials: 'same-origin' });
+            const st = await res.json();
+            if (st && st.authenticated && st.mfa_verified) {
+              localStorage.setItem(ADMIN_FLAG, 'true');
+              authGate.classList.add('hidden');
+              dashboard.classList.remove('hidden');
+              renderRealDashboard();
+              fetchLatestCloudflareTelemetry();
+              return;
+            }
+          } catch (_) {}
+          authGate.classList.remove('hidden');
+          dashboard.classList.add('hidden');
         }
 
         authForm.addEventListener('submit', async function(e) {
           e.preventDefault();
-          const val = keyInput.value.trim();
-          if (!val) return;
-
-          const computedHash = await sha256(val);
-          if (computedHash === AUTHORIZED_DIGEST) {
-            sessionStorage.setItem(SESSION_KEY, computedHash);
-            localStorage.setItem(ADMIN_FLAG, 'true'); // Filter out owner
-            try {
-              document.cookie = "_helia_sentinel_auth=1; Path=/; SameSite=Lax; Secure; Max-Age=86400";
-              document.cookie = "_helia_sentinel_auth_token=" + computedHash + "; Path=/; SameSite=Lax; Secure; Max-Age=86400";
-            } catch (_) {}
-            keyInput.value = '';
-            authError.classList.add('hidden');
-            checkAuth();
-          } else {
+          authError.classList.add('hidden');
+          authSubmitBtn.disabled = true;
+          try {
+            if (mfaStage === 'password') {
+              const val = keyInput.value.trim();
+              if (!val) return;
+              const digest = await sha256(val);
+              const res = await fetch('/api/sentinel/auth', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                credentials: 'same-origin',
+                body: JSON.stringify({ action: 'LOGIN_PASSWORD', password_digest: digest })
+              });
+              const data = await res.json();
+              if (!res.ok) throw new Error(data.error || 'Mot de passe incorrect');
+              pendingToken = data.pending_token;
+              keyInput.value = '';
+              keyInput.classList.add('hidden');
+              keyInput.required = false;
+              mfaBox.classList.remove('hidden');
+              mfaCodeInput.required = true;
+              if (data.step === 'MFA_ENROLL_REQUIRED') {
+                mfaStage = 'enroll';
+                stagedSecret = data.secret_base32;
+                stagedBackups = data.backup_codes || [];
+                document.getElementById('auth-enroll-qr').innerHTML = data.qr_svg || '';
+                document.getElementById('auth-enroll-secret').textContent = stagedSecret;
+                document.getElementById('auth-enroll-backups').innerHTML = stagedBackups
+                  .map(c => `<span class="p-1 bg-slate-900 rounded">${c}</span>`).join('');
+                enrollBox.classList.remove('hidden');
+                authSubmitBtn.textContent = 'Activer MFA & Déverrouiller';
+              } else {
+                mfaStage = 'verify';
+                enrollBox.classList.add('hidden');
+                authSubmitBtn.textContent = 'Valider Code MFA & Entrer';
+              }
+              mfaCodeInput.focus();
+            } else {
+              const code = mfaCodeInput.value.trim();
+              const payload = mfaStage === 'enroll'
+                ? { action: 'ENROLL_MFA_CONFIRM', pending_token: pendingToken, secret_base32: stagedSecret, backup_codes: stagedBackups, code }
+                : { action: 'VERIFY_MFA', pending_token: pendingToken, code };
+              const res = await fetch('/api/sentinel/auth', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                credentials: 'same-origin',
+                body: JSON.stringify(payload)
+              });
+              const data = await res.json();
+              if (!res.ok) throw new Error(data.error || 'Code MFA invalide');
+              mfaCodeInput.value = '';
+              await checkAuth();
+            }
+          } catch (err) {
+            authError.textContent = '⚠️ ' + (err.message || 'Accès refusé');
             authError.classList.remove('hidden');
-            keyInput.value = '';
-            keyInput.focus();
+          } finally {
+            authSubmitBtn.disabled = false;
           }
         });
 
-        logoutBtn.onclick = function() {
-          sessionStorage.removeItem(SESSION_KEY);
+        logoutBtn.onclick = async function() {
           try {
-            document.cookie = "_helia_sentinel_auth=; Path=/; Max-Age=0";
-            document.cookie = "_helia_sentinel_auth_token=; Path=/; Max-Age=0";
+            await fetch('/api/sentinel/auth', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              credentials: 'same-origin',
+              body: JSON.stringify({ action: 'LOGOUT' })
+            });
           } catch (_) {}
-          checkAuth();
+          window.location.reload();
         };
 
         // ========================================================

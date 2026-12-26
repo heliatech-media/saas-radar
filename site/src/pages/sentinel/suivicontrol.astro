@@ -2004,10 +2004,6 @@ const catalog = {
     <!-- SCRIPT DE SÉCURITÉ & ONGLETS -->
     <script is:inline>
       (function() {
-        const AUTHORIZED_DIGEST = "1b761a519101a5896b97077561b9140f6c31c7b3d864478a563d131cc46e2b1e";
-        const SESSION_KEY = "_helia_sentinel_auth_token";
-        const MASTER_KEYS = ["patron", "helia", "admin", "boss", "helia2026", "startwith0"];
-
         const authGate = document.getElementById('auth-gate');
         const dashboard = document.getElementById('dashboard-content');
         const authForm = document.getElementById('auth-form');
@@ -2023,12 +2019,14 @@ const catalog = {
           return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
         }
 
-        async function verifyClearance(input) {
-          const clean = input.trim();
-          if (!clean) return false;
-          if (MASTER_KEYS.includes(clean.toLowerCase())) return true;
-          const digest = await sha256(clean);
-          return digest === AUTHORIZED_DIGEST;
+        async function checkServerMfaSession() {
+          try {
+            const res = await fetch('/api/sentinel/auth', { credentials: 'same-origin' });
+            const st = await res.json();
+            return Boolean(st && st.authenticated && st.mfa_verified);
+          } catch (_) {
+            return false;
+          }
         }
 
         function updateLiveVisitorMetrics() {
@@ -2075,31 +2073,40 @@ const catalog = {
           fetchLatestCloudflareTelemetry();
         }
 
-        function lock() {
-          sessionStorage.removeItem(SESSION_KEY);
-          dashboard.classList.add('hidden');
-          authGate.classList.remove('hidden');
-          if (keyInput) keyInput.value = '';
+        async function lock() {
+          try {
+            await fetch('/api/sentinel/auth', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              credentials: 'same-origin',
+              body: JSON.stringify({ action: 'LOGOUT' })
+            });
+          } catch (_) {}
+          window.location.reload();
         }
 
         // Auto-refresh telemetry every 20s while page is active
         setInterval(fetchLatestCloudflareTelemetry, 20000);
 
-        // Check active session
-        const existingToken = sessionStorage.getItem(SESSION_KEY);
-        if (existingToken === AUTHORIZED_DIGEST || existingToken === "unlocked") {
-          unlock();
-        }
+        checkServerMfaSession().then(ok => {
+          if (ok) unlock();
+        });
 
         if (authForm) {
           authForm.addEventListener('submit', async function(e) {
             e.preventDefault();
             authError.classList.add('hidden');
-            const isValid = await verifyClearance(keyInput.value);
-            if (isValid) {
-              sessionStorage.setItem(SESSION_KEY, "unlocked");
-              unlock();
-            } else {
+            try {
+              const digest = await sha256(keyInput.value.trim());
+              const res = await fetch('/api/sentinel/auth', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                credentials: 'same-origin',
+                body: JSON.stringify({ action: 'LOGIN_PASSWORD', password_digest: digest })
+              });
+              if (!res.ok) throw new Error('Accès refusé');
+              window.location.href = '/sentinel/admin/';
+            } catch (_) {
               authError.classList.remove('hidden');
               keyInput.value = '';
               keyInput.focus();
