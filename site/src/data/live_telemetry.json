@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 17:11:45 UTC",
+  "last_updated": "2026-12-26 21:14:49 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
@@ -379,7 +379,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://hubspot.sjv.io/heliatech",
+      "destination": "https://www.hubspot.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -915,6 +915,20 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-22 02:30:57",
+      "title": "Cycle Autonome #SavvyCal",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (SavvyCal) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-12-22 02:30:47",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
       "timestamp": "2026-12-22 02:30:19",
       "title": "📰 NOUVEL ARTICLE PUBLIÉ : SavvyCal: The Scheduling Renaissance and the End of Meeting Fatigue",
       "category": "CONTENT",
@@ -934,20 +948,6 @@
       "category": "CYCLE",
       "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (D-ID) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-21 20:39:34",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-21 20:39:00",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : D-ID: The Resurrection of Static Media and the Blueprint for AI-Driven Corporate Communication",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** D-ID: The Resurrection of Static Media and the Blueprint for AI-Driven Corporate Communication\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/d-id-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/d-id-evolution-guide-2026/"
     }
   ]
 }

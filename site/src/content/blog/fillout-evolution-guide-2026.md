@@ -130,7 +130,7 @@ While Fillout provides exceptional performance for operational teams, executive 
 | **Visual Customization** | Structured theme system (Design System) | Template-based styling | Pixel-perfect control via CSS |
 
 ### Limitations to Consider
-* **Query Latency:** When executing multi-nested database lookups across large tables, users may experience minor loading delays while Fillout fetches live data from external APIs like Airtable.
+* **Query Latency:** When executing multi-nested database lookups across large tables, users may experience minor loading delays while Fillout fetches live data from external APIs like [Airtable](/reviews/airtable).
 * **Layout Constraints:** Fillout utilizes a structured grid layout system. Teams requiring pixel-perfect, custom canvas positioning (similar to [Webflow](/reviews/webflow)) may find the interface engine opinionated.
 * **Enterprise Features:** High-tier capabilities like dedicated SAML/SSO integration and granular enterprise audit logging are restricted to top-tier enterprise plans.
 
