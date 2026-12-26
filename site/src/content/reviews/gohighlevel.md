@@ -6,7 +6,7 @@ tagline: An all-in-one white-label CRM and marketing automation platform built f
 category: Automation & CRM
 rating: 4.4
 website_url: https://www.gohighlevel.com
-affiliate_url: https://www.gohighlevel.com
+affiliate_url: "https://www.gohighlevel.com/?fpr=heliatech"
 summary: GoHighLevel consolidates marketing funnels, sales pipelines, SMS/email automation,
   call tracking, and appointment scheduling into a single multi-tenant system. Built
   specifically for marketing agencies and SaaS resellers, it allows operators to launch

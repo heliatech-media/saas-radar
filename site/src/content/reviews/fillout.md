@@ -166,7 +166,7 @@ Fillout bridges a critical gap in operations automation by transforming database
 
 ### How does Fillout differ from Typeform?
 
-While Typeform focuses on linear consumer surveys, Fillout natively syncs with database backends like Airtable and Notion to update existing records, display dynamic relational lookups, and host gated client portals.
+While Typeform focuses on linear consumer surveys, Fillout natively syncs with database backends like [Airtable](/reviews/airtable) and Notion to update existing records, display dynamic relational lookups, and host gated client portals.
 
 ### Can Fillout update existing records in Airtable?
 

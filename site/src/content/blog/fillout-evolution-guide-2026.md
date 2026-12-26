@@ -122,7 +122,7 @@ While Fillout provides exceptional performance for operational teams, executive 
 
 | Feature / Metric | Fillout Capabilities | Legacy Form Builders | Custom Software / Code |
 | :--- | :--- | :--- | :--- |
-| **Database Synchronization** | Direct 2-Way Sync (Airtable, Postgres, Notion) | Static Write-Only / Append Only | Requires Custom REST/GraphQL APIs |
+| **Database Synchronization** | Direct 2-Way Sync ([Airtable](/reviews/airtable), Postgres, Notion) | Static Write-Only / Append Only | Requires Custom REST/GraphQL APIs |
 | **Record Updating** | Native dynamic matching & updating | Requires third-party automation tools | Hand-coded state management |
 | **User Authentication** | Built-in email / Magic link portals | Not supported | Complex OAuth / Auth0 implementation |
 | **File Storage Limits** | Up to 1GB native direct file ingestion | Restricted (10MB - 100MB) | Dependent on S3/Cloud storage code |

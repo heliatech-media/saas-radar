@@ -254,7 +254,8 @@ AFFILIATE_MAP = {
     "lemon-squeezy": "https://www.lemonsqueezy.com/?via=heliatech",
     "fillout": "https://www.fillout.com/?via=heliatech",
     "mailerlite": "https://www.mailerlite.com/?fpr=heliatech",
-    "savvycal": "https://savvycal.com/?via=heliatech"
+    "savvycal": "https://savvycal.com/?via=heliatech",
+    "gohighlevel": "https://www.gohighlevel.com/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
