@@ -557,6 +557,16 @@
     "commission_rate": "20% recurring"
   },
   {
+    "name": "Folk",
+    "slug": "folk",
+    "tagline": "The light, customizable CRM that unifies contacts across Gmail, LinkedIn, and Web into collaborative pipelines.",
+    "category": "CRM & Sales Automation",
+    "rating": 4.5,
+    "starting_price": "$18/mo",
+    "best_for": "Founders, agency owners, venture capital teams, and lean sales teams operating across G Suite and LinkedIn.",
+    "affiliate_url": "https://www.folk.app"
+  },
+  {
     "name": "Framer",
     "slug": "framer",
     "tagline": "Design and publish stunning, production-ready responsive websites with the power of a canvas and React under the hood.",

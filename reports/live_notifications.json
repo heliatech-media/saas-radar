@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-27 12:35:43",
+    "title": "Cycle Autonome #Folk",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Folk) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-27 12:32:05",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-27 12:31:21",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture\n• **Catégorie :** CRM & Sales Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/folk-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/folk-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-27 12:24:20",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Folk",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Folk\n• **Catégorie :** CRM & Sales Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** Founders, agency owners, venture capital teams, and lean sales teams operating across G Suite and LinkedIn.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/folk/"
+  },
+  {
     "timestamp": "2026-12-27 03:34:41",
     "title": "Cycle Autonome #Activepieces",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "CONTENT",
     "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** HeyReach: The Architect of Multi-Account LinkedIn Velocity and the Future of Automated Prospecting\n• **Catégorie :** Automation & Sales Outreach\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/heyreach-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
     "link": "https://heliatech.online/blog/heyreach-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-22 18:42:15",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : HeyReach",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** HeyReach\n• **Catégorie :** Automation & Sales Outreach\n• **Note globale :** 4.6/10\n• **Cible idéale :** Lead generation agencies, B2B sales teams, and SDR operations scaling multi-profile LinkedIn outreach.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/heyreach/"
-  },
-  {
-    "timestamp": "2026-12-22 09:46:49",
-    "title": "Cycle Autonome #TypingMind",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-22 09:46:44",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-22 09:46:19",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Workflow Control and the End of Vendor Lock-in",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Workflow Control and the End of Vendor Lock-in\n• **Catégorie :** AI LLM Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typing-mind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/typing-mind-evolution-guide-2026/"
   }
 ]

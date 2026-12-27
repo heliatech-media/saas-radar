@@ -117,7 +117,7 @@ Activepieces is a workflow automation tool designed for developers and non-techn
 - Excellent balance between ease-of-use and technical extensibility
 
 ### Cons
-- Smaller library of pre-built connectors compared to Zapier
+- Smaller library of pre-built connectors compared to [Zapier](/reviews/zapier)
 - Self-hosting requires basic DevOps knowledge for maintenance and security
 - Limited advanced data transformation features compared to n8n
 
