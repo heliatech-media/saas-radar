@@ -1,0 +1,334 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="50%" cy="40%" r="60%" fx="50%" fy="30%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="60%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#020408"/>
+    </radialGradient>
+
+    <!-- Ambient Lighting Glows -->
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core-reactor" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="30%" stop-color="#d946ef" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Gradients for UI & Vectors -->
+    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#d946ef" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Path Flow Gradients -->
+    <linearGradient id="flow-cyan-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="flow-fuchsia-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="flow-violet-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <!-- 3D Cube Gradients -->
+    <linearGradient id="cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="cube-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#a21caf"/>
+    </linearGradient>
+    <linearGradient id="cube-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+
+    <!-- Pattern: Tech Grid -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.6"/>
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.3"/>
+    </pattern>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.25"/>
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="glow-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glow-heavy" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- ================= BACKGROUND LAYER ================= -->
+  <rect width="1200" height="630" fill="url(#bg-radial)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="850" cy="220" r="280" fill="url(#glow-cyan)"/>
+  <circle cx="980" cy="420" r="300" fill="url(#glow-fuchsia)"/>
+  <circle cx="450" cy="380" r="250" fill="url(#glow-violet)"/>
+
+  <!-- Geometric Decorative Lines (Background perspective/grid) -->
+  <path d="M 0 500 L 1200 500" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 8"/>
+  <path d="M 0 130 L 1200 130" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 8"/>
+  <path d="M 460 0 L 460 630" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 8"/>
+
+  <!-- Decorative Vector Crosshairs -->
+  <g stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1">
+    <path d="M 450 130 L 470 130 M 460 120 L 460 140"/>
+    <path d="M 1130 500 L 1150 500 M 1140 490 L 1140 510"/>
+    <path d="M 70 580 L 90 580 M 80 570 L 80 590"/>
+  </g>
+
+  <!-- ================= WORKFLOW FLOWWAYS & PIPELINES (BEHIND NODES) ================= -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Stream 1: Simple Trigger to Central Core -->
+    <path d="M 640 165 C 710 165, 710 265, 760 265" stroke="url(#flow-cyan-fuchsia)" stroke-width="3" filter="url(#glow-light)"/>
+    <path d="M 640 165 C 710 165, 710 265, 760 265" stroke="#ffffff" stroke-width="1" stroke-dasharray="6 6"/>
+
+    <!-- Stream 2: Central Core to JS Code Complexity Node -->
+    <path d="M 940 265 C 990 265, 1000 165, 1030 165" stroke="url(#flow-fuchsia-violet)" stroke-width="3" filter="url(#glow-light)"/>
+
+    <!-- Stream 3: Central Core to AI Router -->
+    <path d="M 940 315 C 990 315, 980 435, 1010 435" stroke="url(#flow-fuchsia-violet)" stroke-width="3" filter="url(#glow-light)"/>
+
+    <!-- Stream 4: Central Core down to Enterprise Bus -->
+    <path d="M 850 365 C 850 440, 760 455, 710 455" stroke="url(#flow-violet-sky)" stroke-width="3" filter="url(#glow-light)"/>
+
+    <!-- Stream 5: Enterprise Bus back to Core (Feedback Loop) -->
+    <path d="M 550 455 C 500 455, 480 310, 520 220" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6"/>
+
+    <!-- Floating Data Packets / Pulses -->
+    <circle cx="690" cy="200" r="4" fill="#38bdf8" filter="url(#glow-light)"/>
+    <circle cx="730" cy="265" r="5" fill="#d946ef" filter="url(#glow-light)"/>
+    <circle cx="985" cy="215" r="4" fill="#8b5cf6" filter="url(#glow-light)"/>
+    <circle cx="975" cy="380" r="5" fill="#f472b6" filter="url(#glow-light)"/>
+    <circle cx="780" cy="455" r="4" fill="#06b6d4" filter="url(#glow-light)"/>
+  </g>
+
+  <!-- ================= ISOMETRIC ACTIVEPIECES 3D ENGINE CORE (CENTER) ================= -->
+  <g transform="translate(850, 290)">
+    <!-- Ambient Core Glow -->
+    <circle cx="0" cy="0" r="140" fill="url(#core-reactor)" filter="url(#glow-heavy)"/>
+
+    <!-- Outer Rotating Tech Rings -->
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="12 8 4 8" opacity="0.6"/>
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#d946ef" stroke-width="1" stroke-dasharray="40 10 90 15" opacity="0.5"/>
+    <circle cx="0" cy="0" r="75" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"/>
+
+    <!-- Interlocking 3D Modular Blocks (The Activepieces Metaphor) -->
+    <!-- Block 1: Top (Cyan) -->
+    <g transform="translate(0, -35)">
+      <path d="M 0 -24 L 28 -10 L 0 4 L -28 -10 Z" fill="url(#cube-top)"/>
+      <path d="M -28 -10 L 0 4 L 0 32 L -28 18 Z" fill="#0284c7" opacity="0.8"/>
+      <path d="M 0 4 L 28 -10 L 28 18 L 0 32 Z" fill="#06b6d4" opacity="0.9"/>
+    </g>
+
+    <!-- Block 2: Bottom Left (Fuchsia - Puzzle Interlock) -->
+    <g transform="translate(-32, 18)">
+      <path d="M 0 -24 L 28 -10 L 0 4 L -28 -10 Z" fill="#e879f9"/>
+      <path d="M -28 -10 L 0 4 L 0 32 L -28 18 Z" fill="url(#cube-left)"/>
+      <path d="M 0 4 L 28 -10 L 28 18 L 0 32 Z" fill="#c084fc" opacity="0.7"/>
+    </g>
+
+    <!-- Block 3: Bottom Right (Violet) -->
+    <g transform="translate(32, 18)">
+      <path d="M 0 -24 L 28 -10 L 0 4 L -28 -10 Z" fill="#a78bfa"/>
+      <path d="M -28 -10 L 0 4 L 0 32 L -28 18 Z" fill="#6d28d9" opacity="0.8"/>
+      <path d="M 0 4 L 28 -10 L 28 18 L 0 32 Z" fill="url(#cube-right)"/>
+    </g>
+
+    <!-- Center Floating Core Node -->
+    <circle cx="0" cy="0" r="12" fill="#ffffff" filter="url(#glow-heavy)"/>
+    <circle cx="0" cy="0" r="6" fill="#06b6d4"/>
+  </g>
+
+  <!-- ================= UI NODES & WORKFLOW BOARDS ================= -->
+
+  <!-- NODE 1: Zapier-Style Simple Trigger (Left Visual Area) -->
+  <g transform="translate(480, 120)">
+    <rect width="160" height="90" rx="12" fill="url(#card-bg)" stroke="#06b6d4" stroke-width="1.5" filter="url(#glow-light)"/>
+    <rect width="160" height="90" rx="12" fill="url(#dots)"/>
+    <!-- Header Pill -->
+    <rect x="12" y="12" width="65" height="18" rx="9" fill="#06b6d4" fill-opacity="0.2"/>
+    <text x="21" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#67e8f9" letter-spacing="0.5">TRIGGER</text>
+    <!-- Node Icon & Text -->
+    <circle cx="26" cy="48" r="10" fill="#06b6d4" fill-opacity="0.3"/>
+    <path d="M 26 43 L 23 49 L 26 49 L 25 53 L 29 47 L 26 47 Z" fill="#38bdf8"/>
+    <text x="44" y="47" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Catch Webhook</text>
+    <text x="44" y="60" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Instant Response</text>
+    <circle cx="148" cy="45" r="4" fill="#38bdf8" filter="url(#glow-light)"/>
+  </g>
+
+  <!-- NODE 2: Activepieces Core Engine Card (Center Visual Area) -->
+  <g transform="translate(710, 220)">
+    <rect width="230" height="130" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="url(#card-border)" stroke-width="2" filter="url(#glow-heavy)"/>
+    <!-- Top Bar -->
+    <path d="M 0 14 Q 0 0 14 0 L 216 0 Q 230 0 230 14 L 230 32 L 0 32 Z" fill="#1e293b" fill-opacity="0.9"/>
+    <circle cx="16" cy="16" r="4" fill="#f43f5e"/>
+    <circle cx="28" cy="16" r="4" fill="#fbbf24"/>
+    <circle cx="40" cy="16" r="4" fill="#10b981"/>
+    <text x="56" y="20" font-family="monospace" font-size="10" fill="#94a3b8">activepieces_engine.ts</text>
+    <rect x="175" y="8" width="45" height="16" rx="4" fill="#d946ef" fill-opacity="0.2"/>
+    <text x="181" y="19" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f472b6">CORE</text>
+
+    <!-- Content -->
+    <text x="16" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Activepieces Flow</text>
+    <text x="16" y="70" font-family="system-ui, sans-serif" font-size="11" fill="#38bdf8">Type-Safe • Open Ecosystem</text>
+    
+    <!-- Status Badges inside Core -->
+    <rect x="16" y="86" width="90" height="22" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="24" y="101" font-family="monospace" font-size="10" fill="#a7f3d0">✓ Async Sandbox</text>
+    <rect x="114" y="86" width="100" height="22" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="122" y="101" font-family="monospace" font-size="10" fill="#e9d5ff">⚙ Custom Pieces</text>
+  </g>
+
+  <!-- NODE 3: n8n-Style Code / AST Complexity Node (Top Right Visual Area) -->
+  <g transform="translate(1000, 110)">
+    <rect width="170" height="100" rx="12" fill="url(#card-bg)" stroke="#8b5cf6" stroke-width="1.5" filter="url(#glow-light)"/>
+    <rect width="170" height="100" rx="12" fill="url(#dots)"/>
+    <rect x="12" y="12" width="75" height="18" rx="9" fill="#8b5cf6" fill-opacity="0.2"/>
+    <text x="18" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#c084fc" letter-spacing="0.5">JS / AST CODE</text>
+    <text x="14" y="48" font-family="monospace" font-size="10" fill="#e2e8f0">items.map(item => ({</text>
+    <text x="22" y="62" font-family="monospace" font-size="10" fill="#38bdf8">  json: { ...item.json }</text>
+    <text x="14" y="76" font-family="monospace" font-size="10" fill="#e2e8f0">}))</text>
+    <circle cx="-1" cy="55" r="4" fill="#8b5cf6" filter="url(#glow-light)"/>
+  </g>
+
+  <!-- NODE 4: AI Vector & LLM Branch Node (Bottom Right) -->
+  <g transform="translate(980, 390)">
+    <rect width="180" height="95" rx="12" fill="url(#card-bg)" stroke="#d946ef" stroke-width="1.5" filter="url(#glow-light)"/>
+    <rect width="180" height="95" rx="12" fill="url(#dots)"/>
+    <rect x="12" y="12" width="65" height="18" rx="9" fill="#d946ef" fill-opacity="0.2"/>
+    <text x="20" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#f472b6" letter-spacing="0.5">AI ROUTER</text>
+    <text x="14" y="48" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Vector Embeddings</text>
+    <text x="14" y="63" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">LLM Context Stream</text>
+    <!-- Waveform mini graphic -->
+    <path d="M 14 78 Q 24 68 34 78 T 54 78 T 74 78" fill="none" stroke="#d946ef" stroke-width="1.5"/>
+    <circle cx="-1" cy="45" r="4" fill="#d946ef" filter="url(#glow-light)"/>
+  </g>
+
+  <!-- NODE 5: Enterprise Data Bus Node (Bottom Center) -->
+  <g transform="translate(550, 410)">
+    <rect width="170" height="90" rx="12" fill="url(#card-bg)" stroke="#38bdf8" stroke-width="1.5" filter="url(#glow-light)"/>
+    <rect x="12" y="12" width="85" height="18" rx="9" fill="#38bdf8" fill-opacity="0.2"/>
+    <text x="18" y="24" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#7dd3fc" letter-spacing="0.5">ENTERPRISE BUS</text>
+    <text x="14" y="48" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Postgres &amp; Queue</text>
+    <text x="14" y="64" font-family="monospace" font-size="10" fill="#34d399">⚡ 10k events / sec</text>
+    <circle cx="171" cy="45" r="4" fill="#38bdf8" filter="url(#glow-light)"/>
+  </g>
+
+  <!-- ================= LEFT PANEL: TITLE & ARCHITECTURAL DOSSIER ================= -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(60, 48)">
+    <rect width="285" height="30" rx="15" fill="#0f172a" fill-opacity="0.8" stroke="#06b6d4" stroke-width="1.2" filter="url(#glow-light)"/>
+    <circle cx="16" cy="15" r="5" fill="#06b6d4" filter="url(#glow-light)"/>
+    <circle cx="16" cy="15" r="2" fill="#ffffff"/>
+    <text x="30" y="19" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#e2e8f0" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Title & Subtitle Stack -->
+  <g transform="translate(60, 125)">
+    <!-- Main Tool Title -->
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="46" font-weight="900" fill="#ffffff" letter-spacing="1">ACTIVEPIECES</text>
+    
+    <!-- Vibrant Underline Accent Bar -->
+    <rect x="0" y="12" width="380" height="4" rx="2" fill="url(#brand-grad)" filter="url(#glow-light)"/>
+
+    <!-- Investigation Headline -->
+    <text x="0" y="44" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#38bdf8">Bridging the Automation Divide</text>
+    <text x="0" y="68" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#94a3b8">Zapier Simplicity  ✦  n8n Complexity</text>
+  </g>
+
+  <!-- Architectural Dossier Info Card -->
+  <g transform="translate(60, 230)">
+    <!-- Glassmorphic Card Container -->
+    <rect width="380" height="330" rx="16" fill="url(#card-bg)" stroke="url(#card-border)" stroke-width="1.5" filter="url(#glow-light)"/>
+    <rect width="380" height="330" rx="16" fill="url(#dots)"/>
+
+    <!-- Card Inner Header -->
+    <text x="24" y="36" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#64748b" letter-spacing="1.5">SYSTEM ARCHITECTURE EVALUATION</text>
+
+    <!-- Spec Row 1: Paradigm -->
+    <g transform="translate(24, 60)">
+      <text x="0" y="14" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">Design Paradigm</text>
+      <text x="0" y="32" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">No-Code Visual Canvas + TS Pieces</text>
+      <line x1="0" y1="42" x2="332" y2="42" stroke="#1e293b" stroke-width="1"/>
+    </g>
+
+    <!-- Spec Row 2: Runtime Engine -->
+    <g transform="translate(24, 120)">
+      <text x="0" y="14" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">Execution Runtime</text>
+      <text x="0" y="32" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">Isolated Node.js / V8 Sandbox Engine</text>
+      <line x1="0" y1="42" x2="332" y2="42" stroke="#1e293b" stroke-width="1"/>
+    </g>
+
+    <!-- Interactive Code / Logic Snippet Preview -->
+    <g transform="translate(24, 180)">
+      <rect width="332" height="85" rx="8" fill="#070a14" stroke="#1e293b" stroke-width="1"/>
+      <!-- Syntax Highlighted Pseudo JSON/TS -->
+      <text x="14" y="24" font-family="monospace" font-size="11" fill="#d946ef">createPiece<span fill="#f8fafc">({</span></text>
+      <text x="26" y="42" font-family="monospace" font-size="11" fill="#38bdf8">displayName: <span fill="#a7f3d0">'Enterprise Flow'</span>,</text>
+      <text x="26" y="60" font-family="monospace" font-size="11" fill="#38bdf8">auth: <span fill="#f472b6">PieceAuth.SecretText()</span></text>
+      <text x="14" y="74" font-family="monospace" font-size="11" fill="#d946ef">});</text>
+    </g>
+
+    <!-- Footer System Specs / Status -->
+    <g transform="translate(24, 285)">
+      <!-- Metric Pill 1 -->
+      <rect x="0" y="0" width="100" height="24" rx="12" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4"/>
+      <text x="12" y="16" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#67e8f9">MIT OPEN</text>
+
+      <!-- Metric Pill 2 -->
+      <rect x="110" y="0" width="105" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-opacity="0.4"/>
+      <text x="120" y="16" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#c084fc">SELF-HOSTED</text>
+
+      <!-- Status Indicator -->
+      <circle cx="300" cy="12" r="4" fill="#10b981" filter="url(#glow-light)"/>
+      <text x="310" y="16" font-family="monospace" font-size="10" font-weight="700" fill="#a7f3d0">v0.29+</text>
+    </g>
+  </g>
+
+  <!-- ================= FLOATING GRAPHICAL ACCENTS & DETAILS ================= -->
+  <!-- Corner Hex Details -->
+  <g transform="translate(1120, 40)" opacity="0.5">
+    <polygon points="30,0 60,17 60,52 30,70 0,52 0,17" fill="none" stroke="#38bdf8" stroke-width="1"/>
+    <circle cx="30" cy="35" r="4" fill="#d946ef"/>
+  </g>
+
+  <!-- Subtitle Tag Top Right -->
+  <text x="1140" y="600" font-family="monospace" font-size="11" fill="#64748b" text-anchor="end">SYS_REF: AP-DIVIDE-2025 // VECTOR_ILLUSTRATION</text>
+</svg>

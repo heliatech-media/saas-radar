@@ -1,5 +1,15 @@
 [
   {
+    "name": "Activepieces",
+    "slug": "activepieces",
+    "tagline": "An open-source, self-hostable automation platform that bridges the gap between Zapier's simplicity and n8n's power.",
+    "category": "Automation",
+    "rating": 4.6,
+    "starting_price": "$39/mo",
+    "best_for": "Developers, agencies, and SMBs who want to own their automation infrastructure without the steep learning curve of complex self-hosted alternatives.",
+    "affiliate_url": "https://www.activepieces.com"
+  },
+  {
     "name": "AdCreative.ai",
     "slug": "adcreative-ai",
     "tagline": "Data-driven AI creative generation platform that scales ad spend performance instantly",
@@ -1345,7 +1355,7 @@
     "starting_price": "$129.95/mo",
     "best_for": "In-house marketing teams, SEO agencies, and enterprise content creators requiring granular keyword data and competitor analysis.",
     "affiliate_url": "https://www.semrush.com",
-    "commission_rate": "$200 per sale, $10 per trial, $0.01 per sign-up"
+    "commission_rate": "$200 per new subscription, $10 per trial, $0.01 per registration"
   },
   {
     "name": "Smartlead",
