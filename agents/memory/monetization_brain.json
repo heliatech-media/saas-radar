@@ -1,8 +1,8 @@
 {
   "domain": "Affiliate Revenue Engineering & Partner Arbitrage",
   "version": "6.2",
-  "last_evolution": "2026-12-12T13:00:32.217446",
-  "total_heuristics_learned": 7,
+  "last_evolution": "2026-12-27T19:20:34.651406",
+  "total_heuristics_learned": 8,
   "heuristics": [
     {
       "id": "HEUR-MON-01",
@@ -52,6 +52,13 @@
       "rule": "When publishing technical teardowns or post-mortems detailing a vendor's API deprecation, schema breaking change, or severe rate-limit enforcement, insert a 'Hot-Swap Failover Protocol' architectural block immediately following the problem statement. This block must supply production-ready migration patterns routing developer traffic to a resilient Tier-1 sovereign partner alternative via standard /go/[slug] endpoints.",
       "confidence_score": 0.96,
       "impact": "Captures high-intent engineering lead and developer traffic during vendor operational crises, driving immediate high-conversion SaaS migrations directly to sovereign partners."
+    },
+    {
+      "id": "HEUR-MON-08",
+      "name": "Surprise Price Hike Offboarding Blueprint",
+      "rule": "When producing content detailing unannounced vendor price increases, unexpected usage surcharges, or forced seat-tier reclassifications, insert a 'Surprise Surcharge Offboarding Blueprint' directly within the executive summary. This blueprint must provide an immediate, phased migration protocol that maps the vendor's price-inflated infrastructure modules directly to verified Tier-1 sovereign partners via standard /go/[slug] endpoints, framing the cutover as an urgent, zero-downtime budget-freezing maneuver for engineering leads.",
+      "confidence_score": 0.96,
+      "impact": "Captures high-intent conversions from cost-conscious engineering managers seeking immediate relief from surprise vendor cost spikes, maximizing Tier-1 affiliate conversion rates while leveraging loss aversion."
     }
   ]
 }

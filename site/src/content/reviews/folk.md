@@ -6,7 +6,7 @@ tagline: The light, customizable CRM that unifies contacts across Gmail, LinkedI
 category: CRM & Sales Automation
 rating: 4.5
 website_url: https://www.folk.app
-affiliate_url: https://www.folk.app
+affiliate_url: "https://www.folk.app/?via=heliatech"
 summary: Folk is a modern, Notion-like CRM designed to replace clunky legacy databases
   with fluid contact management and lightweight pipeline automation. It aggregates
   contacts automatically from G Suite, Outlook, and Chrome browsing sessions, allowing

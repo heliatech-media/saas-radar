@@ -7,7 +7,8 @@
     "rating": 4.6,
     "starting_price": "$39/mo",
     "best_for": "Developers, agencies, and SMBs who want to own their automation infrastructure without the steep learning curve of complex self-hosted alternatives.",
-    "affiliate_url": "https://www.activepieces.com"
+    "affiliate_url": "https://www.activepieces.com/?via=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "AdCreative.ai",
@@ -564,7 +565,8 @@
     "rating": 4.5,
     "starting_price": "$18/mo",
     "best_for": "Founders, agency owners, venture capital teams, and lean sales teams operating across G Suite and LinkedIn.",
-    "affiliate_url": "https://www.folk.app"
+    "affiliate_url": "https://www.folk.app/?via=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Framer",
@@ -1616,6 +1618,16 @@
     "rating": 4.8,
     "starting_price": "$39",
     "best_for": "Power users, developers, and AI-driven teams who need a unified, high-performance interface for multiple LLMs.",
+    "affiliate_url": "https://www.typingmind.com"
+  },
+  {
+    "name": "TypingMind",
+    "slug": "typingmind",
+    "tagline": "Advanced multi-model AI workspace interface for Bring-Your-Own-Key power users.",
+    "category": "AI Chat Interface",
+    "rating": 4.7,
+    "starting_price": "$39",
+    "best_for": "Developers, power users, content teams, and privacy-conscious professionals looking to consolidate access to multiple LLMs while drastically reducing monthly AI software overhead.",
     "affiliate_url": "https://www.typingmind.com"
   },
   {

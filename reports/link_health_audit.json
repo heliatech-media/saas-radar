@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-27 12:32:05",
-  "total_links_audited": 200,
-  "healthy_links": 198,
+  "timestamp": "2026-12-27 19:25:04",
+  "total_links_audited": 201,
+  "healthy_links": 199,
   "broken_links_count": 2,
   "health_rate": "99.0%",
   "broken_links": [
@@ -23,8 +23,8 @@
   "audit_details": [
     {
       "slug": "activepieces",
-      "target_url": "https://www.activepieces.com",
-      "final_url": "https://www.activepieces.com/",
+      "target_url": "https://www.activepieces.com/?via=heliatech",
+      "final_url": "https://www.activepieces.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -374,7 +374,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Dc5V6kjHMfiWgv&gsxid=Dc5V6kjHMfiWgv&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=x400SSky4Qze81&gsxid=x400SSky4Qze81&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -436,8 +436,8 @@
     },
     {
       "slug": "folk",
-      "target_url": "https://www.folk.com",
-      "final_url": "https://www.folk.com/",
+      "target_url": "https://www.folk.app/?via=heliatech",
+      "final_url": "https://www.folk.app/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -479,7 +479,7 @@
     {
       "slug": "gohighlevel",
       "target_url": "https://www.gohighlevel.com/?fpr=heliatech",
-      "final_url": "https://www.gohighlevel.com/5254b9?fpr=heliatech",
+      "final_url": "https://www.gohighlevel.com/5254a9?fpr=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -815,7 +815,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=33tKIHPfMoFOzo&gsxid=33tKIHPfMoFOzo&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Mbj9HOLKfXVtzZ&gsxid=Mbj9HOLKfXVtzZ&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -864,7 +864,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=6s5pVwpXn4TjFW&gsxid=6s5pVwpXn4TjFW&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=o0R5oggPernFU6&gsxid=o0R5oggPernFU6&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -989,8 +989,8 @@
     },
     {
       "slug": "rewardful",
-      "target_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
-      "final_url": "https://www.rewardful.com/?via=heliatech/?via=heliatech",
+      "target_url": "https://www.rewardful.com/?via=heliatech",
+      "final_url": "https://www.rewardful.com/?via=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -1283,6 +1283,13 @@
     },
     {
       "slug": "typing-mind",
+      "target_url": "https://www.typingmind.com",
+      "final_url": "https://www.typingmind.com/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "typingmind",
       "target_url": "https://www.typingmind.com",
       "final_url": "https://www.typingmind.com/",
       "status_code": 200,

@@ -6,7 +6,7 @@ tagline: An open-source, self-hostable automation platform that bridges the gap 
 category: Automation
 rating: 4.6
 website_url: https://www.activepieces.com
-affiliate_url: https://www.activepieces.com
+affiliate_url: "https://www.activepieces.com/?via=heliatech"
 summary: Activepieces is a workflow automation tool designed for developers and non-technical
   users alike, offering a visual builder with an open-source core. It excels at bridging
   internal business logic with third-party APIs through a clean, intuitive interface.
@@ -123,7 +123,7 @@ Activepieces is a workflow automation tool designed for developers and non-techn
 
 ## Detailed Verdict & Technical Analysis
 
-Activepieces occupies a unique middle ground in the automation market. For teams that find Zapier too expensive as they scale but find n8n too intimidating to manage or build in, Activepieces is the optimal solution. Its UI is arguably the most approachable in the open-source space, allowing non-technical team members to build complex logic without feeling overwhelmed by node-based complexity.
+Activepieces occupies a unique middle ground in the automation market. For teams that find [Zapier](/reviews/zapier) too expensive as they scale but find n8n too intimidating to manage or build in, Activepieces is the optimal solution. Its UI is arguably the most approachable in the open-source space, allowing non-technical team members to build complex logic without feeling overwhelmed by node-based complexity.
 
 Technically, the platform is robust. Because it is open-source, you avoid the 'vendor lock-in' trap common with proprietary SaaS platforms. However, the trade-off is the maintenance burden. If you choose to self-host, you are responsible for your own uptime, backups, and security patches. If you opt for their cloud version, you get the convenience of a managed service at a price point that significantly undercuts Zapier.
 

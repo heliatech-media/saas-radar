@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-27T12:32:00.132596",
+  "timestamp": "2026-12-27T19:24:58.266737",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 387,
-    "total_redirects_active": 200,
+    "total_content_files_scanned": 389,
+    "total_redirects_active": 201,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 0,
+    "external_targets_repaired": 1,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -40,6 +40,11 @@
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
+    },
+    {
+      "slug": "typingmind",
+      "target_url": "https://www.typingmind.com",
+      "source_file": "typingmind-evolution-guide-2026.md"
     },
     {
       "slug": "firebase",
@@ -90,11 +95,6 @@
       "slug": "coqui",
       "target_url": "https://github.com/coqui-ai/TTS",
       "source_file": "best-elevenlabs-alternatives-2026.md"
-    },
-    {
-      "slug": "folk",
-      "target_url": "https://www.folk.com",
-      "source_file": "folk-evolution-guide-2026.md"
     },
     {
       "slug": "papaya-global",
@@ -168,5 +168,12 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": []
+  "healed_targets": [
+    {
+      "slug": "hubspot",
+      "dead_target": "https://hubspot.sjv.io/heliatech",
+      "healed_target": "https://www.hubspot.com",
+      "status_code": 404
+    }
+  ]
 }

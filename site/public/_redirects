@@ -1,7 +1,7 @@
 # HeliaTech Autonomous Affiliate & Deep-Link Redirect Mesh
 # Format: /go/:tool <destination> 302
 
-/go/activepieces https://www.activepieces.com 302
+/go/activepieces https://www.activepieces.com/?via=heliatech 302
 /go/adcreative-ai https://www.adcreative.ai/?fp_ref=heliatech 302
 /go/ahrefs https://ahrefs.com/?via=heliatech 302
 /go/airtable https://airtable.com/?ref=heliatech 302
@@ -60,7 +60,7 @@
 /go/fireflies-ai https://fireflies.ai/?fpr=heliatech 302
 /go/fliki-ai https://fliki.ai/?via=heliatech 302
 /go/flutterflow https://flutterflow.io?fpr=heliatech 302
-/go/folk https://www.folk.com 302
+/go/folk https://www.folk.app/?via=heliatech 302
 /go/framer https://framer.partnerstack.com/heliatech 302
 /go/gamma https://gamma.app/?via=heliatech 302
 /go/gamma-app https://gamma.app/signup?r=heliatech 302
@@ -139,7 +139,7 @@
 /go/resemble-ai https://www.resemble.ai/?via=heliatech 302
 /go/resend https://resend.com/?via=heliatech 302
 /go/retool https://retool.com/?fpr=heliatech 302
-/go/rewardful https://www.rewardful.com/?via=heliatech/?via=heliatech 302
+/go/rewardful https://www.rewardful.com/?via=heliatech 302
 /go/rippling https://www.rippling.com 302
 /go/riverside https://riverside.fm/?via=heliatech 302
 /go/riverside-fm https://riverside.fm/?via=heliatech 302
@@ -182,6 +182,7 @@
 /go/tweethunter https://tweethunter.io/?via=helia 302
 /go/typeform https://www.typeform.com 302
 /go/typing-mind https://www.typingmind.com 302
+/go/typingmind https://www.typingmind.com 302
 /go/uplead https://www.uplead.com 302
 /go/v0 https://v0.dev/?via=heliatech 302
 /go/veed https://www.veed.io/?via=heliatech 302
