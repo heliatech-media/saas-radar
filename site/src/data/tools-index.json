@@ -652,7 +652,8 @@
     "rating": 4.5,
     "starting_price": "Free",
     "best_for": "Solopreneurs, digital artists, writers, and educators who want to monetize content without managing a full website stack.",
-    "affiliate_url": "https://gumroad.com"
+    "affiliate_url": "https://gumroad.com/a/heliatech",
+    "commission_rate": "10% - 50% per sale (set by creator)"
   },
   {
     "name": "HeyGen",
@@ -1367,6 +1368,16 @@
     "best_for": "Developers, designers, educators, and customer support teams needing quick, visual feedback loops.",
     "affiliate_url": "https://screenity.io/?ref=heliatech",
     "commission_rate": "0% (Free & Open Source)"
+  },
+  {
+    "name": "Scribe",
+    "slug": "scribe",
+    "tagline": "Automate standard operating procedure creation by capturing browser and desktop workflows into visual guides.",
+    "category": "Automation",
+    "rating": 4.7,
+    "starting_price": "$0/mo",
+    "best_for": "Operations leads, customer success teams, IT managers, and product managers seeking to automate SOP generation.",
+    "affiliate_url": "https://scribehow.com"
   },
   {
     "name": "Semrush",

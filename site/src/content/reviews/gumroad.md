@@ -6,7 +6,7 @@ tagline: The simplest way to sell digital products, courses, and memberships dir
 category: Creator Economy & Payments
 rating: 4.5
 website_url: https://gumroad.com
-affiliate_url: https://gumroad.com
+affiliate_url: "https://gumroad.com/a/heliatech"
 summary: Gumroad is a streamlined e-commerce platform designed for creators to sell
   digital downloads, subscriptions, and courses without the complexity of traditional
   storefronts. It handles payments, file delivery, and basic email marketing in a

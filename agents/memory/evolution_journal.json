@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-27T19:23:17.299943",
+  "last_cycle_timestamp": "2026-12-28T10:54:35.698831",
   "total_heuristics_stored": 96,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-12-02T00:51:06.480683",
-      "agent": "SocialGrowthAgent",
-      "domain": "social",
-      "score": 96,
-      "critique_summary": "Lacks required structural elements including raw ASCII data matrix, dependency parsing trees, and unified diff blocks; contains weak marketing buzzwor"
-    },
-    {
-      "timestamp": "2026-12-03T01:26:37.701713",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "monetization",
-      "heuristic_name": "Loss-Aversion Migration Framing for Vendor Price Hikes",
-      "curriculum_module": "Loss Aversion Micro-Conversion: Converting cost-conscious engineering managers facing unannounced vendor price hikes"
-    },
     {
       "timestamp": "2026-12-03T01:42:15.054307",
       "agent": "SocialGrowthAgent",
@@ -363,6 +349,20 @@
       "domain": "content",
       "score": 72,
       "critique_summary": "Violates HEUR-CONT-02 by starting with generic digital sprawl intro fluff. Fails HEUR-CON-08 (missing normalized unit-economics task costing for Small"
+    },
+    {
+      "timestamp": "2026-12-28T10:44:01.752499",
+      "agent": "BlogAgent",
+      "domain": "content",
+      "score": 58,
+      "critique_summary": "Violated HEUR-CONT-02 with generic intro narrative ('The corporate world has long suffered...'); failed HEUR-CONT-03 and HEUR-CON-07 by omitting bench"
+    },
+    {
+      "timestamp": "2026-12-28T10:54:35.698824",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 96,
+      "critique_summary": "Failed to implement HELIA's strict algorithmic dwell-syntax heuristics (HEUR-SOC-04 through HEUR-SOC-08), including the required 6-word unpunctuated h"
     }
   ]
 }

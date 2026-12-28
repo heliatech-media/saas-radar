@@ -137,7 +137,7 @@ Yes, Activepieces is open-source, and you can deploy it on your own infrastructu
 
 ### How does Activepieces compare to Zapier?
 
-Activepieces is more cost-effective and offers self-hosting, whereas Zapier has a larger library of integrations but becomes prohibitively expensive as your task volume increases.
+Activepieces is more cost-effective and offers self-hosting, whereas [Zapier](/reviews/zapier) has a larger library of integrations but becomes prohibitively expensive as your task volume increases.
 
 ### Can I build my own integrations in Activepieces?
 

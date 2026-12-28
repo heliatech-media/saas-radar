@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-28 10:54:35",
+    "title": "Cycle Autonome #Scribe",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Scribe) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-28 10:46:28",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `gumroad, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-28 10:45:29",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Scribe Masterclass: Automate SOP Creation and Scale Operational Velocity in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Scribe Masterclass: Automate SOP Creation and Scale Operational Velocity in 2026\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/scribe-sop-automation-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/scribe-sop-automation-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-28 10:42:42",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Scribe",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Scribe\n• **Catégorie :** Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Operations leads, customer success teams, IT managers, and product managers seeking to automate SOP generation.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/scribe/"
+  },
+  {
     "timestamp": "2026-12-28 00:36:11",
     "title": "Cycle Autonome #Gumroad",
     "category": "CYCLE",
@@ -316,34 +344,6 @@
   },
   {
     "timestamp": "2026-12-23 18:38:30",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-23 18:31:06",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Buzzsprout: The Architecture of Modern Podcasting and the 15-Minute Roadmap to Broadcast Velocity",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Buzzsprout: The Architecture of Modern Podcasting and the 15-Minute Roadmap to Broadcast Velocity\n• **Catégorie :** Audio/Podcasting\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/buzzsprout-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/buzzsprout-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-23 18:30:51",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Buzzsprout",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Buzzsprout\n• **Catégorie :** Audio/Podcasting\n• **Note globale :** 4.7/10\n• **Cible idéale :** Independent podcasters, corporate marketing teams, and content creators seeking an intuitive, low-friction publishing platform.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/buzzsprout/"
-  },
-  {
-    "timestamp": "2026-12-23 09:25:35",
-    "title": "Cycle Autonome #Copy.ai",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Copy.ai) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-23 09:25:22",
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

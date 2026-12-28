@@ -1,0 +1,362 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" style="background: #030712; font-family: 'Inter', system-ui, -apple-system, sans-serif;">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-glow-1" cx="85%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+    
+    <radialGradient id="bg-glow-2" cx="25%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Linear Accents -->
+    <linearGradient id="cyan-sky-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="violet-fuchsia-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <linearGradient id="card-glass-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.65" />
+    </linearGradient>
+
+    <linearGradient id="card-glass-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.8" />
+    </linearGradient>
+
+    <linearGradient id="border-glow-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="border-glow-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.5" />
+    </linearGradient>
+
+    <linearGradient id="wire-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="wire-fuchsia" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="glow-heavy" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="drop-shadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+
+    <!-- Pattern Grid -->
+    <pattern id="dot-grid" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.4" />
+    </pattern>
+    <pattern id="line-grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="630" fill="#030712" />
+  
+  <!-- Grid Overlays -->
+  <rect width="1200" height="630" fill="url(#dot-grid)" />
+  <rect width="1200" height="630" fill="url(#line-grid)" opacity="0.7" />
+  
+  <!-- Dynamic Ambient Lighting -->
+  <rect width="1200" height="630" fill="url(#bg-glow-1)" />
+  <rect width="1200" height="630" fill="url(#bg-glow-2)" />
+
+  <!-- Background Decorative Vector Curves / Circuit Lines -->
+  <g opacity="0.25">
+    <path d="M-100 150 C 300 50, 400 450, 800 200 C 1000 70, 1100 300, 1300 250" fill="none" stroke="url(#cyan-sky-grad)" stroke-width="1.5" stroke-dasharray="8 6" />
+    <path d="M-50 500 C 200 400, 500 600, 900 350 C 1050 250, 1150 450, 1250 400" fill="none" stroke="url(#violet-fuchsia-grad)" stroke-width="1.5" />
+    <circle cx="800" cy="200" r="4" fill="#38bdf8" filter="url(#glow-soft)" />
+    <circle cx="900" cy="350" r="5" fill="#d946ef" filter="url(#glow-soft)" />
+  </g>
+
+  <!-- ==================== LEFT COLUMN: EDITORIAL & BRANDING ==================== -->
+  
+  <!-- Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+  <g transform="translate(80, 80)">
+    <rect x="0" y="0" width="310" height="32" rx="16" fill="#0f172a" fill-opacity="0.8" stroke="url(#cyan-sky-grad)" stroke-width="1" />
+    <circle cx="16" cy="16" r="4" fill="#06b6d4" filter="url(#glow-soft)" />
+    <text x="30" y="20.5" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Tool Title: SCRIBE -->
+  <g transform="translate(80, 190)">
+    <text x="0" y="0" fill="url(#text-grad)" font-size="76" font-weight="900" letter-spacing="-1.5" filter="url(#drop-shadow)">SCRIBE</text>
+    <!-- Accent Line Under Title -->
+    <rect x="0" y="15" width="140" height="5" rx="2.5" fill="url(#cyan-sky-grad)" filter="url(#glow-soft)" />
+    <rect x="150" y="15" width="40" height="5" rx="2.5" fill="#8b5cf6" />
+  </g>
+
+  <!-- Category & Subtitle -->
+  <g transform="translate(80, 255)">
+    <!-- Category Tag -->
+    <rect x="0" y="0" width="138" height="24" rx="6" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="10" y="16" fill="#d946ef" font-size="11" font-weight="800" letter-spacing="1.2">AUTOMATION ENGINE</text>
+    
+    <rect x="146" y="0" width="70" height="24" rx="6" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1" />
+    <text x="156" y="16" fill="#38bdf8" font-size="11" font-weight="800" letter-spacing="1.2">2026 v4.2</text>
+  </g>
+
+  <!-- Investigation Title Paragraph -->
+  <g transform="translate(80, 325)">
+    <text x="0" y="0" fill="#f8fafc" font-size="24" font-weight="700" font-family="'Inter', sans-serif" letter-spacing="-0.3" fill-opacity="0.95">
+      <tspan x="0" dy="0">Automate SOP Creation &amp;</tspan>
+      <tspan x="0" dy="34">Scale Operational Velocity</tspan>
+    </text>
+    <text x="0" y="85" fill="#94a3b8" font-size="14" font-weight="400" width="400" font-family="'Inter', sans-serif">
+      <tspan x="0" dy="0">Deep-dive architectural review into Scribe's 2026</tspan>
+      <tspan x="0" dy="22">generative workflow capture engine and automated</tspan>
+      <tspan x="0" dy="22">process documentation matrix.</tspan>
+    </text>
+  </g>
+
+  <!-- Enterprise Feature Pills / Micro Specs -->
+  <g transform="translate(80, 495)">
+    <!-- Spec 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="135" height="42" rx="8" fill="#0f172a" fill-opacity="0.6" stroke="#1e293b" stroke-width="1" />
+      <path d="M14 15 L22 27 L18 27 L22 33 L18 33 L14 21 L18 21 Z" fill="#06b6d4" />
+      <text x="32" y="18" fill="#64748b" font-size="9" font-weight="700" letter-spacing="0.5">PROCESS CAPTURE</text>
+      <text x="32" y="31" fill="#e2e8f0" font-size="12" font-weight="700">Real-Time AI</text>
+    </g>
+
+    <!-- Spec 2 -->
+    <g transform="translate(145, 0)">
+      <rect x="0" y="0" width="135" height="42" rx="8" fill="#0f172a" fill-opacity="0.6" stroke="#1e293b" stroke-width="1" />
+      <circle cx="20" cy="21" r="5" fill="none" stroke="#d946ef" stroke-width="2" />
+      <circle cx="20" cy="21" r="2" fill="#d946ef" />
+      <text x="34" y="18" fill="#64748b" font-size="9" font-weight="700" letter-spacing="0.5">VELOCITY GAIN</text>
+      <text x="34" y="31" fill="#e2e8f0" font-size="12" font-weight="700">8.4x Scale</text>
+    </g>
+
+    <!-- Spec 3 -->
+    <g transform="translate(290, 0)">
+      <rect x="0" y="0" width="135" height="42" rx="8" fill="#0f172a" fill-opacity="0.6" stroke="#1e293b" stroke-width="1" />
+      <path d="M14 17 H26 M14 21 H24 M14 25 H20" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+      <text x="34" y="18" fill="#64748b" font-size="9" font-weight="700" letter-spacing="0.5">AUTO SYNTHESIS</text>
+      <text x="34" y="31" fill="#e2e8f0" font-size="12" font-weight="700">SOP Generation</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: 3D ISOMETRIC AUTOMATION ARTWORK ==================== -->
+  
+  <g transform="translate(560, 40)">
+    
+    <!-- Outer Glow Aura behind Isometric Visuals -->
+    <circle cx="300" cy="270" r="220" fill="url(#bg-glow-1)" />
+    <circle cx="240" cy="220" r="180" fill="url(#bg-glow-2)" />
+
+    <!-- ISO METRIC GRAPHICS CONTAINER -->
+    <!-- Perspective transformation simulated via skewed coordinates & layered isometric planes -->
+
+    <!-- Connecting Dynamic Data Streams / Neural Pathways (Behind Cards) -->
+    <g filter="url(#glow-soft)">
+      <!-- Curve 1: Trigger to Core -->
+      <path d="M 120 160 C 180 160, 200 240, 270 240" fill="none" stroke="url(#wire-cyan)" stroke-width="3" stroke-dasharray="6 4" />
+      <!-- Curve 2: Core to SOP 1 -->
+      <path d="M 330 240 C 400 240, 380 130, 450 130" fill="none" stroke="url(#wire-fuchsia)" stroke-width="3" />
+      <!-- Curve 3: Core to SOP 2 -->
+      <path d="M 330 270 C 420 270, 400 340, 460 340" fill="none" stroke="url(#wire-cyan)" stroke-width="2.5" />
+    </g>
+
+    <!-- NODE 1: CAPTURE ENGINE / TRIGGER (Top Left Floating Window) -->
+    <g transform="translate(20, 70)" filter="url(#drop-shadow)">
+      <!-- Main Frame -->
+      <rect x="0" y="0" width="210" height="130" rx="12" fill="url(#card-glass-1)" stroke="url(#border-glow-cyan)" stroke-width="1.5" />
+      <!-- Window Header Bar -->
+      <path d="M 0 12 C 0 5, 5 0, 12 0 L 198 0 C 205 0, 210 5, 210 12 L 210 28 L 0 28 Z" fill="#0f172a" fill-opacity="0.8" />
+      <!-- Window Controls -->
+      <circle cx="16" cy="14" r="3.5" fill="#ef4444" opacity="0.8" />
+      <circle cx="28" cy="14" r="3.5" fill="#f59e0b" opacity="0.8" />
+      <circle cx="40" cy="14" r="3.5" fill="#10b981" opacity="0.8" />
+      <text x="56" y="17" fill="#64748b" font-size="9" font-weight="600">ACTION_RECORDER // LIVE</text>
+      
+      <!-- Screen Content Mockup -->
+      <rect x="15" y="42" width="110" height="12" rx="3" fill="#1e293b" />
+      <rect x="15" y="60" width="180" height="8" rx="2" fill="#1e293b" opacity="0.6" />
+      <rect x="15" y="73" width="140" height="8" rx="2" fill="#1e293b" opacity="0.4" />
+      
+      <!-- Animated Click Sensor Node -->
+      <g transform="translate(145, 85)">
+        <circle cx="0" cy="0" r="18" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1" filter="url(#glow-soft)" />
+        <circle cx="0" cy="0" r="10" fill="#06b6d4" fill-opacity="0.3" />
+        <circle cx="0" cy="0" r="4" fill="#38bdf8" />
+        <!-- Cursor Icon -->
+        <path d="M 2 2 L 12 18 L 7 19 L 4 25 L 0 24 L 3 18 L -3 14 Z" fill="#ffffff" filter="url(#glow-soft)" transform="translate(2, 2)" />
+      </g>
+
+      <!-- Pulse Tag -->
+      <rect x="15" y="94" width="75" height="18" rx="9" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1" />
+      <text x="25" y="106" fill="#38bdf8" font-size="8" font-weight="700">CAPTURING...</text>
+    </g>
+
+    <!-- NODE 2: CENTRAL ISOMETRIC AI SYNTHESIS CORE -->
+    <g transform="translate(260, 180)">
+      <!-- Rhombus / Isometric Base Rings -->
+      <ellipse cx="60" cy="70" rx="75" ry="38" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.6" />
+      <ellipse cx="60" cy="70" rx="95" ry="48" fill="none" stroke="#d946ef" stroke-width="1" opacity="0.3" />
+      
+      <!-- Core Pillar Beam -->
+      <path d="M 60 -10 L 60 110" stroke="url(#wire-fuchsia)" stroke-width="3" filter="url(#glow-heavy)" />
+      
+      <!-- Floating Glass Prism Hexagon Core -->
+      <g filter="url(#drop-shadow)">
+        <!-- Top Face -->
+        <polygon points="60,20 105,42 60,64 15,42" fill="#a855f7" fill-opacity="0.4" stroke="#c084fc" stroke-width="1.5" />
+        <!-- Left Face -->
+        <polygon points="15,42 60,64 60,105 15,83" fill="#7e22ce" fill-opacity="0.6" stroke="#9333ea" stroke-width="1.5" />
+        <!-- Right Face -->
+        <polygon points="60,64 105,42 105,83 60,105" fill="#6b21a8" fill-opacity="0.8" stroke="#a855f7" stroke-width="1.5" />
+      </g>
+
+      <!-- Floating Holographic Data Particles -->
+      <circle cx="60" cy="42" r="6" fill="#ffffff" filter="url(#glow-heavy)" />
+      <circle cx="25" cy="30" r="3" fill="#38bdf8" filter="url(#glow-soft)" />
+      <circle cx="95" cy="55" r="4" fill="#d946ef" filter="url(#glow-soft)" />
+      <circle cx="80" cy="15" r="3" fill="#06b6d4" filter="url(#glow-soft)" />
+
+      <!-- Orbiting Tech Label -->
+      <g transform="translate(0, 115)">
+        <rect x="0" y="0" width="120" height="22" rx="11" fill="#090d16" stroke="#8b5cf6" stroke-width="1" />
+        <text x="14" y="14" fill="#c084fc" font-size="9" font-weight="800" letter-spacing="1">AI STEP-SYNTHESIS</text>
+      </g>
+    </g>
+
+    <!-- NODE 3: OUTPUT SOP CARDS STACK (Right Side 3D Visual) -->
+    
+    <!-- Generated Step Card 01 (Top Right) -->
+    <g transform="translate(420, 60)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="200" height="120" rx="10" fill="url(#card-glass-1)" stroke="url(#border-glow-fuchsia)" stroke-width="1.5" />
+      
+      <!-- Card Header -->
+      <rect x="12" y="12" width="50" height="16" rx="4" fill="#d946ef" fill-opacity="0.2" stroke="#d946ef" stroke-width="1" />
+      <text x="18" y="23" fill="#d946ef" font-size="8" font-weight="800">STEP 01</text>
+      
+      <circle cx="178" cy="20" r="6" fill="#10b981" fill-opacity="0.2" />
+      <circle cx="178" cy="20" r="2.5" fill="#10b981" />
+
+      <!-- Step Content Mockup -->
+      <text x="12" y="46" fill="#f1f5f9" font-size="11" font-weight="700">Navigate to Dashboard</text>
+      <text x="12" y="60" fill="#64748b" font-size="8" font-weight="500">Auto-detected click on [Analytics] menu</text>
+      
+      <!-- Mini Image Screenshot Container -->
+      <rect x="12" y="70" width="176" height="36" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+      <!-- Wireframe UI inside screenshot -->
+      <rect x="20" y="78" width="40" height="6" rx="2" fill="#38bdf8" opacity="0.8" />
+      <rect x="20" y="88" width="90" height="4" rx="1" fill="#334155" />
+      <rect x="140" y="78" width="38" height="20" rx="3" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="0.8" />
+    </g>
+
+    <!-- Generated Step Card 02 (Middle Right Accent Masterpiece) -->
+    <g transform="translate(440, 210)" filter="url(#drop-shadow)">
+      <rect x="0" y="0" width="210" height="130" rx="10" fill="url(#card-glass-2)" stroke="url(#border-glow-cyan)" stroke-width="1.5" />
+      
+      <!-- Card Header -->
+      <rect x="12" y="12" width="50" height="16" rx="4" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1" />
+      <text x="18" y="23" fill="#38bdf8" font-size="8" font-weight="800">STEP 02</text>
+
+      <circle cx="188" cy="20" r="6" fill="#38bdf8" fill-opacity="0.2" />
+      <circle cx="188" cy="20" r="2.5" fill="#38bdf8" />
+
+      <!-- Step Content -->
+      <text x="12" y="46" fill="#f1f5f9" font-size="11" font-weight="700">Execute Batch Export</text>
+      <text x="12" y="60" fill="#94a3b8" font-size="8" font-weight="500">Extract operational parameters &amp; log</text>
+      
+      <!-- Mini UI Screenshot with Cursor Trace -->
+      <rect x="12" y="70" width="186" height="46" rx="4" fill="#030712" stroke="#1e293b" stroke-width="1" />
+      <rect x="20" y="78" width="60" height="6" rx="2" fill="#8b5cf6" opacity="0.8" />
+      <rect x="20" y="88" width="110" height="4" rx="1" fill="#334155" />
+      <rect x="20" y="96" width="80" height="4" rx="1" fill="#334155" opacity="0.6" />
+      
+      <circle cx="155" cy="93" r="8" fill="#d946ef" fill-opacity="0.2" stroke="#d946ef" stroke-width="1" />
+      <circle cx="155" cy="93" r="3" fill="#d946ef" />
+    </g>
+
+    <!-- Generated Step Card 03 (Bottom Stack Preview) -->
+    <g transform="translate(410, 370)" filter="url(#drop-shadow)" opacity="0.85">
+      <rect x="0" y="0" width="190" height="90" rx="10" fill="url(#card-glass-1)" stroke="#334155" stroke-width="1" />
+      
+      <rect x="12" y="12" width="50" height="16" rx="4" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1" />
+      <text x="18" y="23" fill="#c084fc" font-size="8" font-weight="800">STEP 03</text>
+      
+      <text x="12" y="46" fill="#cbd5e1" font-size="10" font-weight="700">Distribute SOP Package</text>
+      <text x="12" y="60" fill="#64748b" font-size="8" font-weight="500">Sync with Enterprise Knowledge Base</text>
+    </g>
+
+    <!-- Floating Sparkles & Operational Accents -->
+    <g filter="url(#glow-soft)">
+      <!-- Sparkle 1 -->
+      <path d="M 430 40 L 433 47 L 440 50 L 433 53 L 430 60 L 427 53 L 420 50 L 427 47 Z" fill="#38bdf8" opacity="0.9" />
+      <!-- Sparkle 2 -->
+      <path d="M 230 330 L 232 335 L 237 337 L 232 339 L 230 344 L 228 339 L 223 337 L 228 335 Z" fill="#d946ef" opacity="0.8" />
+    </g>
+    
+    <!-- Code / Data Vector Overlay Floating Elements -->
+    <g transform="translate(80, 360)" fill="#475569" font-family="monospace" font-size="8" opacity="0.7">
+      <text x="0" y="0">RAW_CAPTURE_STREAM // 0x89F4</text>
+      <text x="0" y="12">LATENCY: 1.2ms | PARSE: OK</text>
+      <text x="0" y="24">DOM_TREE_HASH: e7a91b...4c</text>
+    </g>
+
+    <!-- Success Badge Float -->
+    <g transform="translate(250, 20)" filter="url(#glow-soft)">
+      <rect x="0" y="0" width="140" height="26" rx="13" fill="#030712" stroke="#10b981" stroke-width="1" />
+      <circle cx="14" cy="13" r="4" fill="#10b981" />
+      <text x="26" y="17" fill="#10b981" font-size="9" font-weight="800" letter-spacing="0.8">AUTO-GENERATED SOP</text>
+    </g>
+
+  </g>
+
+  <!-- Bottom Visual Anchor Line / Frame Border Accent -->
+  <rect x="0" y="626" width="1200" height="4" fill="url(#cyan-sky-grad)" />
+  <rect x="400" y="626" width="400" height="4" fill="url(#violet-fuchsia-grad)" filter="url(#glow-soft)" />
+
+</svg>
