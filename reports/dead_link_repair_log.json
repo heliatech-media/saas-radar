@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-27T19:24:58.266737",
+  "timestamp": "2026-12-28T00:35:24.680462",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 389,
-    "total_redirects_active": 201,
+    "total_content_files_scanned": 391,
+    "total_redirects_active": 202,
     "new_redirects_healed": 31,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -40,11 +40,6 @@
       "slug": "bolt-new",
       "target_url": "https://www.bolt-new.com",
       "source_file": "bolt-new-vs-lovable-2026-vibe-coding-showdown.md"
-    },
-    {
-      "slug": "typingmind",
-      "target_url": "https://www.typingmind.com",
-      "source_file": "typingmind-evolution-guide-2026.md"
     },
     {
       "slug": "firebase",
@@ -142,6 +137,11 @@
       "source_file": "apollo-io-vs-zoominfo.md"
     },
     {
+      "slug": "gumroad",
+      "target_url": "https://www.gumroad.com",
+      "source_file": "gumroad-evolution-guide-2026.md"
+    },
+    {
       "slug": "cognism",
       "target_url": "https://www.cognism.com",
       "source_file": "best-apollo-alternatives-2026.md"
@@ -168,12 +168,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "hubspot",
-      "dead_target": "https://hubspot.sjv.io/heliatech",
-      "healed_target": "https://www.hubspot.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

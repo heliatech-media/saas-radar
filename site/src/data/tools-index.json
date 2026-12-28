@@ -645,6 +645,16 @@
     "commission_rate": "20% recurring"
   },
   {
+    "name": "Gumroad",
+    "slug": "gumroad",
+    "tagline": "The simplest way to sell digital products, courses, and memberships directly to your audience.",
+    "category": "Creator Economy & Payments",
+    "rating": 4.5,
+    "starting_price": "Free",
+    "best_for": "Solopreneurs, digital artists, writers, and educators who want to monetize content without managing a full website stack.",
+    "affiliate_url": "https://gumroad.com"
+  },
+  {
     "name": "HeyGen",
     "slug": "heygen",
     "tagline": "AI-powered video generation platform for creating hyper-realistic talking avatar videos at scale.",

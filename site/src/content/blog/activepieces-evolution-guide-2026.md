@@ -68,7 +68,7 @@ To see the power of Activepieces in action, follow this protocol to automate you
 
 ## 4. Critical Assessment & Trade-offs
 
-| Feature | Activepieces | Zapier | n8n |
+| Feature | Activepieces | [Zapier](/reviews/zapier) | n8n |
 | :--- | :--- | :--- | :--- |
 | **Ease of Use** | High | Very High | Moderate |
 | **Self-Hosting** | Native | No | Native |

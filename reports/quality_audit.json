@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-27 19:25:06",
-  "total_articles_scanned": 389,
+  "timestamp": "2026-12-28 00:35:31",
+  "total_articles_scanned": 391,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 26,
@@ -13,15 +13,15 @@
   ],
   "flagged_files": [
     {
-      "slug": "typingmind-evolution-guide-2026",
-      "file": "typingmind-evolution-guide-2026.md",
+      "slug": "gumroad-evolution-guide-2026",
+      "file": "gumroad-evolution-guide-2026.md",
       "authenticity_score": 75,
       "has_honest_tradeoffs": true,
       "has_empirical_table": false,
       "cliche_matches_count": 0,
       "cliches_found": [],
       "invalid_go_links": [
-        "typingmind"
+        "gumroad"
       ]
     }
   ]
