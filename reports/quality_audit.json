@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28 10:46:29",
-  "total_articles_scanned": 393,
+  "timestamp": "2026-12-28 21:56:06",
+  "total_articles_scanned": 395,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.7%",
   "total_cliches_detected": 26,
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "scribe-sop-automation-guide-2026",
-      "file": "scribe-sop-automation-guide-2026.md",
-      "authenticity_score": 70,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "scribe"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

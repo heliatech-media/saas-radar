@@ -12,7 +12,7 @@ tags:
 - SaaS
 - Automation
 - B2B Software
-readingTime: 11 MIN
+readingTime: 7 MIN
 tool_slug: scribe
 image: /images/blog/scribe.svg
 tldr:
@@ -30,7 +30,6 @@ affiliate_cta:
   button_text: Claim Your Free Scribe Account ➔
   url: /go/scribe
 ---
-
 <span class="dropcap">T</span>he corporate world has long suffered under the weight of a silent productivity killer: standard operating procedure (SOP) rot. For decades, organizations relied on static PDF manuals, outdated Notion pages, or chaotic 20-minute Loom recordings to explain simple software tasks. When software interfaces update, these manual artifacts instantly break—leaving operations managers, customer success leads, and IT directors trapped in an endless cycle of repeating themselves. Enter **Scribe**, the process documentation tool designed to turn real-time browser and desktop clicks into annotated, pixel-perfect visual workflows within seconds.
 
 ## 1. The Genesis & Evolution: How Scribe Killed the Manual SOP

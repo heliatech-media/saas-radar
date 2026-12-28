@@ -547,6 +547,16 @@
     "commission_rate": "30% recurring"
   },
   {
+    "name": "Flodesk",
+    "slug": "flodesk",
+    "tagline": "Design-first email marketing platform that prioritizes aesthetics and simplicity over complex data analytics.",
+    "category": "Newsletter & Email Marketing",
+    "rating": 4.2,
+    "starting_price": "$38/mo",
+    "best_for": "Creators, solopreneurs, and small boutique brands who need beautiful emails without learning HTML or complex CRM logic.",
+    "affiliate_url": "https://flodesk.com"
+  },
+  {
     "name": "FlutterFlow",
     "slug": "flutterflow",
     "tagline": "Accelerate cross-platform mobile and web application development with a visual builder that exports production-ready Flutter code.",

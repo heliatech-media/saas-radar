@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-28 21:56:45",
+    "title": "Cycle Autonome #Flodesk",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Flodesk) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-28 21:56:05",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-28 21:54:00",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Flodesk: The Design-First Email Disruption and the Hands-on Guide to High-Converting Visual Marketing in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Flodesk: The Design-First Email Disruption and the Hands-on Guide to High-Converting Visual Marketing in 2026\n• **Catégorie :** Newsletter & Email Marketing\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/flodesk-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/flodesk-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-28 21:52:59",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Flodesk",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Flodesk\n• **Catégorie :** Newsletter & Email Marketing\n• **Note globale :** 4.2/10\n• **Cible idéale :** Creators, solopreneurs, and small boutique brands who need beautiful emails without learning HTML or complex CRM logic.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/flodesk/"
+  },
+  {
     "timestamp": "2026-12-28 10:54:35",
     "title": "Cycle Autonome #Scribe",
     "category": "CYCLE",
@@ -316,34 +344,6 @@
   },
   {
     "timestamp": "2026-12-24 09:41:56",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-24 01:03:56",
-    "title": "Cycle Autonome #Cloud Growth Refresh",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-24 01:03:16",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-23 18:39:32",
-    "title": "Cycle Autonome #buzzsprout",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (buzzsprout) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-23 18:38:30",
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

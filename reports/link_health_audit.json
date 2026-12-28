@@ -1,14 +1,21 @@
 {
-  "timestamp": "2026-12-28 10:46:28",
-  "total_links_audited": 203,
+  "timestamp": "2026-12-28 21:56:05",
+  "total_links_audited": 204,
   "healthy_links": 201,
-  "broken_links_count": 2,
-  "health_rate": "99.0%",
+  "broken_links_count": 3,
+  "health_rate": "98.5%",
   "broken_links": [
     {
       "slug": "gumroad",
       "target_url": "https://gumroad.com/a/heliatech",
       "final_url": "https://gumroad.com/a/heliatech",
+      "status_code": 404,
+      "healthy": false
+    },
+    {
+      "slug": "papaya-global",
+      "target_url": "https://www.papayaglobal.com/?ref=heliatech",
+      "final_url": "https://www.papayaglobal.com/?ref=heliatech",
       "status_code": 404,
       "healthy": false
     },
@@ -374,7 +381,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=aSqGrAciwlrHC1&gsxid=aSqGrAciwlrHC1&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=oYjo3kX87cwEXY&gsxid=oYjo3kX87cwEXY&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -424,6 +431,13 @@
       "slug": "fliki-ai",
       "target_url": "https://fliki.ai/?via=heliatech",
       "final_url": "https://fliki.ai/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "flodesk",
+      "target_url": "https://www.flodesk.com",
+      "final_url": "https://flodesk.com/",
       "status_code": 200,
       "healthy": true
     },
@@ -479,7 +493,7 @@
     {
       "slug": "gohighlevel",
       "target_url": "https://www.gohighlevel.com/?fpr=heliatech",
-      "final_url": "https://www.gohighlevel.com/5254a9?fpr=heliatech",
+      "final_url": "https://www.gohighlevel.com/5254b9?fpr=heliatech",
       "status_code": 200,
       "healthy": true
     },
@@ -599,7 +613,7 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 200,
+      "status_code": 403,
       "healthy": true
     },
     {
@@ -809,8 +823,8 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "status_code": 404,
+      "healthy": false
     },
     {
       "slug": "partnerstack",
@@ -822,7 +836,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=IHAnWlboIfureZ&gsxid=IHAnWlboIfureZ&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Mu5PKR73rVYvBB&gsxid=Mu5PKR73rVYvBB&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -871,7 +885,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=NKFoqRC2jBq4Za&gsxid=NKFoqRC2jBq4Za&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=AZbBlaYG08t88k&gsxid=AZbBlaYG08t88k&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1087,7 +1101,7 @@
     },
     {
       "slug": "scribe",
-      "target_url": "https://www.scribe.com",
+      "target_url": "https://scribehow.com",
       "final_url": "https://scribe.com/",
       "status_code": 200,
       "healthy": true
@@ -1151,8 +1165,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://substack.com/",
-      "status_code": 200,
+      "final_url": "https://www.substack.com/",
+      "status_code": 403,
       "healthy": true
     },
     {
