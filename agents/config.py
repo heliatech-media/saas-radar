@@ -260,7 +260,8 @@ AFFILIATE_MAP = {
     "folk": "https://www.folk.app/?via=heliatech",
     "gumroad": "https://gumroad.com/a/heliatech",
     "flodesk": "https://flodesk.com/c/heliatech",
-    "scribe": "https://scribehow.com?via=heliatech"
+    "scribe": "https://scribehow.com?via=heliatech",
+    "lovo-ai": "https://lovo.ai?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

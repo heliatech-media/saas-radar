@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Color Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="primary-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="accent-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+
+    <linearGradient id="cyan-to-fuchsia" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="75%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="text-glow-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <linearGradient id="card-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="wave-fill-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.0" />
+    </linearGradient>
+
+    <linearGradient id="wave-fill-fuchsia" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Ambient Glow Orbs -->
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-fuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- SVG Filters -->
+    <filter id="glow-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-intense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur1" />
+      <feGaussianBlur stdDeviation="6" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.5" />
+    </pattern>
+
+    <pattern id="dot-matrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#334155" opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="630" fill="url(#bg-base)" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="850" cy="280" r="320" fill="url(#orb-cyan)" filter="url(#glow-intense)" />
+  <circle cx="980" cy="400" r="280" fill="url(#orb-fuchsia)" filter="url(#glow-intense)" />
+  <circle cx="680" cy="200" r="240" fill="url(#orb-violet)" filter="url(#glow-intense)" />
+
+  <!-- Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#cyber-grid)" opacity="0.8" />
+  <rect width="1200" height="630" fill="url(#dot-matrix)" opacity="0.6" />
+
+  <!-- Tech Geometric Background Lines / Perspective Grid -->
+  <g opacity="0.25">
+    <line x1="0" y1="120" x2="1200" y2="120" stroke="#06b6d4" stroke-width="1" stroke-dasharray="4 8" />
+    <line x1="0" y1="510" x2="1200" y2="510" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="4 8" />
+    <line x1="520" y1="0" x2="520" y2="630" stroke="#38bdf8" stroke-width="1" stroke-dasharray="2 10" />
+  </g>
+
+  <!-- ==================== LEFT COLUMN: TYPOGRAPHY & BRANDING ==================== -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 68)">
+    <rect x="0" y="0" width="320" height="30" rx="15" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+    <circle cx="16" cy="15" r="4" fill="#06b6d4" filter="url(#glow-light)" />
+    <circle cx="16" cy="15" r="2" fill="#ffffff" />
+    <text x="32" y="19" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11" fill="#38bdf8" letter-spacing="2">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Category Subtitle -->
+  <g transform="translate(80, 135)">
+    <text font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="13" fill="#06b6d4" letter-spacing="4">
+      AUDIO &amp; PODCAST ENTERPRISE ARCHITECTURE
+    </text>
+  </g>
+
+  <!-- Main Title: CAPTIVATE -->
+  <g transform="translate(76, 215)">
+    <!-- Title Background Glow Text -->
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="76" fill="url(#primary-cyan)" opacity="0.3" filter="url(#glow-intense)" letter-spacing="-1">CAPTIVATE</text>
+    <!-- Foreground Text -->
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="76" fill="url(#text-glow-grad)" letter-spacing="-1">CAPTIVATE</text>
+  </g>
+
+  <!-- Article Headline / Summary -->
+  <g transform="translate(80, 262)">
+    <text font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="24" fill="#f8fafc" y="0">
+      The Genesis of Enterprise Podcast Hosting
+    </text>
+    <text font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="24" fill="url(#primary-cyan)" y="32">
+      &amp; Network Scale Infrastructure in 2026
+    </text>
+
+    <text font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="15" fill="#94a3b8" y="76" width="440">
+      <tspan x="0" dy="0">A deep-dive investigation into high-availability distribution,</tspan>
+      <tspan x="0" dy="22">dynamic ad insertion engines, neural audio telemetry,</tspan>
+      <tspan x="0" dy="22">and multi-feed enterprise network management.</tspan>
+    </text>
+  </g>
+
+  <!-- Tech Spec Chips / Feature Badges -->
+  <g transform="translate(80, 440)">
+    <!-- Badge 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="145" height="32" rx="6" fill="#06b6d4" fill-opacity="0.1" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1" />
+      <text x="12" y="20" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#38bdf8" letter-spacing="1">NETWORK SCALE</text>
+    </g>
+
+    <!-- Badge 2 -->
+    <g transform="translate(155, 0)">
+      <rect x="0" y="0" width="155" height="32" rx="6" fill="#8b5cf6" fill-opacity="0.1" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1" />
+      <text x="12" y="20" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#a78bfa" letter-spacing="1">DYNAMIC AD ENGINE</text>
+    </g>
+
+    <!-- Badge 3 -->
+    <g transform="translate(320, 0)">
+      <rect x="0" y="0" width="135" height="32" rx="6" fill="#d946ef" fill-opacity="0.1" stroke="#d946ef" stroke-opacity="0.4" stroke-width="1" />
+      <text x="12" y="20" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#f0abfc" letter-spacing="1">MULTI-FEED SYNC</text>
+    </g>
+  </g>
+
+  <!-- Metadata Footer Box -->
+  <g transform="translate(80, 525)">
+    <line x1="0" y1="0" x2="440" y2="0" stroke="#334155" stroke-width="1" opacity="0.6" />
+    <g transform="translate(0, 20)">
+      <text font-family="monospace" font-size="11" fill="#64748b" x="0" y="0">DOSSIER NO: <tspan fill="#cbd5e1">HT-2026-CPT</tspan></text>
+      <text font-family="monospace" font-size="11" fill="#64748b" x="160" y="0">LATENCY: <tspan fill="#06b6d4">&lt;12ms GLOBAL</tspan></text>
+      <text font-family="monospace" font-size="11" fill="#64748b" x="320" y="0">STATUS: <tspan fill="#10b981">VERIFIED</tspan></text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: HOLOGRAPHIC AUDIO NETWORK GRAPHIC ==================== -->
+
+  <!-- Main Graphics Group -->
+  <g transform="translate(560, 40)">
+
+    <!-- Background Concentric Target Rings -->
+    <g transform="translate(320, 270)">
+      <circle r="230" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.8" />
+      <circle r="180" fill="none" stroke="url(#primary-cyan)" stroke-width="1.5" stroke-dasharray="4 8 12 8" opacity="0.4" />
+      <circle r="130" fill="none" stroke="url(#accent-fuchsia)" stroke-width="1" stroke-dasharray="16 6" opacity="0.5" filter="url(#glow-light)" />
+      <circle r="80" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="2 4" opacity="0.6" />
+    </g>
+
+    <!-- Glowing Dynamic Audio Waveform Envelopes (Filled Bezier Layers) -->
+    <g transform="translate(0, 20)">
+      <!-- Wave Layer 1 (Fuchsia Background Wave) -->
+      <path d="M 0 320 Q 90 180 180 290 T 360 250 T 540 330 L 540 420 Q 450 420 360 420 T 180 420 T 0 420 Z" fill="url(#wave-fill-fuchsia)" />
+      <path d="M 0 320 Q 90 180 180 290 T 360 250 T 540 330" fill="none" stroke="url(#accent-fuchsia)" stroke-width="3" filter="url(#glow-light)" opacity="0.8" />
+
+      <!-- Wave Layer 2 (Cyan Main Wave Ribbon) -->
+      <path d="M 0 270 Q 110 380 210 230 T 420 280 T 580 190 L 580 420 Q 420 420 210 420 Z" fill="url(#wave-fill-cyan)" />
+      <path d="M 0 270 Q 110 380 210 230 T 420 280 T 580 190" fill="none" stroke="url(#cyan-to-fuchsia)" stroke-width="4" filter="url(#glow-intense)" />
+
+      <!-- Top Overlay High-Frequency Wave Spectrum -->
+      <path d="M 20 280 C 60 240, 80 340, 120 270 C 160 200, 180 310, 220 250 C 260 190, 290 360, 330 230 C 370 100, 410 320, 450 220 C 490 120, 520 280, 560 210" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9" filter="url(#glow-light)" />
+    </g>
+
+    <!-- Floating Glass HUD Card 1: Audio Signal Telemetry (Top Right) -->
+    <g transform="translate(260, 50)" filter="url(#card-shadow)">
+      <rect width="260" height="135" rx="12" fill="url(#card-glass)" stroke="#06b6d4" stroke-opacity="0.5" stroke-width="1.5" />
+      <!-- Card Header -->
+      <path d="M 12 35 L 248 35" stroke="#1e293b" stroke-width="1" />
+      <circle cx="24" cy="20" r="4" fill="#06b6d4" />
+      <text x="36" y="24" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#cbd5e1" letter-spacing="1.5">AUDIO TELEMETRY ENGINE</text>
+
+      <!-- Equalizer Bars inside Card 1 -->
+      <g transform="translate(24, 50)">
+        <!-- EQ Bars (Loop) -->
+        <rect x="0" y="20" width="6" height="30" rx="3" fill="#06b6d4" />
+        <rect x="10" y="10" width="6" height="40" rx="3" fill="#38bdf8" />
+        <rect x="20" y="5" width="6" height="45" rx="3" fill="#8b5cf6" />
+        <rect x="30" y="25" width="6" height="25" rx="3" fill="#d946ef" />
+        <rect x="40" y="15" width="6" height="35" rx="3" fill="#06b6d4" />
+        <rect x="50" y="2" width="6" height="48" rx="3" fill="#38bdf8" filter="url(#glow-light)" />
+        <rect x="60" y="18" width="6" height="32" rx="3" fill="#8b5cf6" />
+        <rect x="70" y="28" width="6" height="22" rx="3" fill="#d946ef" />
+        <rect x="80" y="12" width="6" height="38" rx="3" fill="#06b6d4" />
+        <rect x="90" y="22" width="6" height="28" rx="3" fill="#38bdf8" />
+      </g>
+
+      <!-- Metric Indicators -->
+      <g transform="translate(140, 52)">
+        <text font-family="monospace" font-size="10" fill="#64748b" x="0" y="10">BITRATE</text>
+        <text font-family="system-ui, sans-serif" font-weight="800" font-size="14" fill="#f8fafc" x="0" y="26">320 Kbps</text>
+
+        <text font-family="monospace" font-size="10" fill="#64748b" x="0" y="44">DYNAMIC ADS</text>
+        <text font-family="system-ui, sans-serif" font-weight="800" font-size="14" fill="#10b981" x="0" y="60">ACTIVE</text>
+      </g>
+    </g>
+
+    <!-- Floating Glass HUD Card 2: Enterprise Network Graph (Bottom Left) -->
+    <g transform="translate(20, 340)" filter="url(#card-shadow)">
+      <rect width="270" height="150" rx="12" fill="url(#card-glass)" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5" />
+      <!-- Card Header -->
+      <path d="M 12 35 L 258 35" stroke="#1e293b" stroke-width="1" />
+      <circle cx="24" cy="20" r="4" fill="#d946ef" />
+      <text x="36" y="24" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#cbd5e1" letter-spacing="1.5">NETWORK SYNDICATION</text>
+
+      <!-- Mini Nodes Diagram -->
+      <g transform="translate(20, 48)">
+        <!-- Connecting lines -->
+        <line x1="30" y1="40" x2="90" y2="20" stroke="#06b6d4" stroke-width="1.5" />
+        <line x1="30" y1="40" x2="90" y2="60" stroke="#8b5cf6" stroke-width="1.5" />
+        <line x1="90" y1="20" x2="160" y2="35" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3" />
+        <line x1="90" y1="60" x2="160" y2="35" stroke="#d946ef" stroke-width="1.5" />
+
+        <!-- Nodes -->
+        <circle cx="30" cy="40" r="10" fill="#0f172a" stroke="#06b6d4" stroke-width="2" />
+        <circle cx="30" cy="40" r="4" fill="#06b6d4" />
+
+        <circle cx="90" cy="20" r="7" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+        <circle cx="90" cy="60" r="7" fill="#0f172a" stroke="#8b5cf6" stroke-width="2" />
+
+        <circle cx="160" cy="35" r="12" fill="#0f172a" stroke="#d946ef" stroke-width="2" filter="url(#glow-light)" />
+        <circle cx="160" cy="35" r="5" fill="#f0abfc" />
+
+        <text x="182" y="32" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#f8fafc">10M+</text>
+        <text x="182" y="44" font-family="monospace" font-size="9" fill="#64748b">NODES</text>
+      </g>
+
+      <!-- Bottom Card Metadata -->
+      <path d="M 12 118 L 258 118" stroke="#1e293b" stroke-width="1" />
+      <text x="20" y="134" font-family="monospace" font-size="10" fill="#38bdf8">GLOBAL EDGE CDN: SYNCED</text>
+    </g>
+
+    <!-- Central Interactive Core / Podcast Mic Holographic Symbol -->
+    <g transform="translate(320, 270)">
+      <!-- Glowing Hexagon Outer Shield -->
+      <polygon points="0,-65 56,-32 56,32 0,65 -56,32 -56,-32" fill="#0f172a" fill-opacity="0.8" stroke="url(#cyan-to-fuchsia)" stroke-width="3" filter="url(#glow-intense)" />
+
+      <!-- Concentric Orbit Ring -->
+      <circle r="42" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="6 6" opacity="0.7" />
+
+      <!-- Microphone Stylized Vector Element -->
+      <g transform="translate(0, -5)" filter="url(#glow-light)">
+        <!-- Mic Capsule -->
+        <rect x="-10" y="-18" width="20" height="32" rx="10" fill="url(#primary-cyan)" />
+        <line x1="-8" y1="-8" x2="8" y2="-8" stroke="#090d16" stroke-width="1.5" opacity="0.6" />
+        <line x1="-8" y1="-2" x2="8" y2="-2" stroke="#090d16" stroke-width="1.5" opacity="0.6" />
+        <line x1="-8" y1="4" x2="8" y2="4" stroke="#090d16" stroke-width="1.5" opacity="0.6" />
+
+        <!-- Mic Stand Holder -->
+        <path d="M -16 0 C -16 16, 16 16, 16 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+        <line x1="0" y1="15" x2="0" y2="25" stroke="#ffffff" stroke-width="3" />
+        <line x1="-10" y1="25" x2="10" y2="25" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+      </g>
+
+      <!-- Orbiting Satellite Data Particles -->
+      <circle cx="-42" cy="-24" r="4" fill="#38bdf8" filter="url(#glow-light)" />
+      <circle cx="50" cy="15" r="3" fill="#d946ef" filter="url(#glow-light)" />
+      <circle cx="-15" cy="48" r="3.5" fill="#8b5cf6" filter="url(#glow-light)" />
+    </g>
+
+    <!-- Distribution Beams / Direct Vectors connecting Core to Satellite Hubs -->
+    <g opacity="0.6">
+      <!-- Beam to Top Right HUD -->
+      <line x1="320" y1="270" x2="390" y2="185" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4 4" />
+      <!-- Beam to Bottom Left HUD -->
+      <line x1="320" y1="270" x2="240" y2="340" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="4 4" />
+    </g>
+
+    <!-- Floating Dynamic Metrics & Data Points -->
+    <g transform="translate(480, 240)">
+      <circle cx="0" cy="0" r="3" fill="#06b6d4" />
+      <line x1="0" y1="0" x2="30" y2="-20" stroke="#06b6d4" stroke-width="1" />
+      <rect x="30" y="-34" width="90" height="20" rx="4" fill="#0f172a" stroke="#06b6d4" stroke-width="1" />
+      <text x="36" y="-20" font-family="monospace" font-size="10" fill="#38bdf8">RSS 2.0 CLOUD</text>
+    </g>
+
+    <g transform="translate(130, 180)">
+      <circle cx="0" cy="0" r="3" fill="#d946ef" />
+      <line x1="0" y1="0" x2="-25" y2="-20" stroke="#d946ef" stroke-width="1" />
+      <rect x="-125" y="-34" width="100" height="20" rx="4" fill="#0f172a" stroke="#d946ef" stroke-width="1" />
+      <text x="-118" y="-20" font-family="monospace" font-size="10" fill="#f0abfc">DAI STACK v4</text>
+    </g>
+
+  </g> <!-- End Right Column Graphic Group -->
+
+  <!-- Decorative Corner Brackets (Cyber Dark Luxury Frame Accents) -->
+  <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.6">
+    <!-- Top-Left -->
+    <path d="M 24 40 L 24 24 L 40 24" />
+    <!-- Top-Right -->
+    <path d="M 1160 24 L 1176 24 L 1176 40" />
+    <!-- Bottom-Left -->
+    <path d="M 24 590 L 24 606 L 40 606" />
+    <!-- Bottom-Right -->
+    <path d="M 1176 590 L 1176 606 L 1160 606" />
+  </g>
+
+  <!-- Top Frame Crosshairs -->
+  <g stroke="#64748b" stroke-width="1" opacity="0.4">
+    <line x1="600" y1="15" x2="600" y2="25" />
+    <line x1="595" y1="20" x2="605" y2="20" />
+  </g>
+</svg>
