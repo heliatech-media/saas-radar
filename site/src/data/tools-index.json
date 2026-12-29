@@ -708,7 +708,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring (up to 1 year)"
+    "commission_rate": "30% recurring for up to 1 year"
   },
   {
     "name": "Hypefury",
@@ -893,6 +893,16 @@
     "best_for": "Founders, product managers, and developers looking to prototype and launch full-stack web applications at unprecedented speeds.",
     "affiliate_url": "https://lovable.dev/?via=heliatech",
     "commission_rate": "20% recurring"
+  },
+  {
+    "name": "Lovo.ai",
+    "slug": "lovo-ai",
+    "tagline": "Next-generation AI voice generator and text-to-speech platform for professional content creators.",
+    "category": "AI Audio",
+    "rating": 4.4,
+    "starting_price": "$29/mo",
+    "best_for": "Video editors, marketing teams, e-learning content creators, and indie game developers.",
+    "affiliate_url": "https://lovo.ai"
   },
   {
     "name": "Lusha",
@@ -1388,7 +1398,8 @@
     "rating": 4.7,
     "starting_price": "$0/mo",
     "best_for": "Operations leads, customer success teams, IT managers, and product managers seeking to automate SOP generation.",
-    "affiliate_url": "https://scribehow.com"
+    "affiliate_url": "https://scribehow.com?via=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Semrush",

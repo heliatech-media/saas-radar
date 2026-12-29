@@ -6,7 +6,7 @@ tagline: Automate standard operating procedure creation by capturing browser and
 category: Automation
 rating: 4.7
 website_url: https://scribehow.com
-affiliate_url: https://scribehow.com
+affiliate_url: "https://scribehow.com?via=heliatech"
 summary: Scribe is a process documentation tool that converts manual workflows into
   step-by-step visual guides automatically. By tracking clicks and browser navigation,
   it generates annotated screenshots and text instructions without manual video editing.

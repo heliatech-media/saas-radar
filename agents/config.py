@@ -259,7 +259,8 @@ AFFILIATE_MAP = {
     "activepieces": "https://www.activepieces.com/?via=heliatech",
     "folk": "https://www.folk.app/?via=heliatech",
     "gumroad": "https://gumroad.com/a/heliatech",
-    "flodesk": "https://flodesk.com/c/heliatech"
+    "flodesk": "https://flodesk.com/c/heliatech",
+    "scribe": "https://scribehow.com?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
