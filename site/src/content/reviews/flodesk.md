@@ -6,7 +6,7 @@ tagline: Design-first email marketing platform that prioritizes aesthetics and s
 category: Newsletter & Email Marketing
 rating: 4.2
 website_url: https://flodesk.com
-affiliate_url: https://flodesk.com
+affiliate_url: "https://flodesk.com/c/heliatech"
 summary: Flodesk is an email marketing platform that distinguishes itself through
   high-end, drag-and-drop design templates and a flat-rate pricing model. It is built
   specifically for creators and small businesses who prioritize brand identity and

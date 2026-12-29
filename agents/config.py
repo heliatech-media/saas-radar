@@ -258,7 +258,8 @@ AFFILIATE_MAP = {
     "gohighlevel": "https://www.gohighlevel.com/?fpr=heliatech",
     "activepieces": "https://www.activepieces.com/?via=heliatech",
     "folk": "https://www.folk.app/?via=heliatech",
-    "gumroad": "https://gumroad.com/a/heliatech"
+    "gumroad": "https://gumroad.com/a/heliatech",
+    "flodesk": "https://flodesk.com/c/heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

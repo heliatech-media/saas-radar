@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-28 21:55:44 UTC",
+  "last_updated": "2026-12-29 05:23:25 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 173,
+    "total_monetized_tools": 174,
     "total_published_investigations": 395,
     "reviews_audited": 173,
     "masterclasses_and_duels": 222,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$60,550 USD",
+    "projected_monthly_mrr": "$60,900 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -328,6 +328,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "flodesk",
+      "destination": "https://flodesk.com/c/heliatech",
+      "type": "Catalog Edge Hop"
+    },
+    {
       "slug": "flutterflow",
       "destination": "https://flutterflow.io?fpr=heliatech",
       "type": "Commission Partner"
@@ -394,7 +399,7 @@
     },
     {
       "slug": "hubspot",
-      "destination": "https://hubspot.sjv.io/heliatech",
+      "destination": "https://www.hubspot.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -940,6 +945,20 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-24 18:11:06",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-12-24 18:10:39",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Fillout: The Relational Form Revolution and the Blueprint for No-Code Data Workflows in 2026",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Fillout: The Relational Form Revolution and the Blueprint for No-Code Data Workflows in 2026\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/fillout-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/fillout-evolution-guide-2026/"
+    },
+    {
       "timestamp": "2026-12-24 18:07:18",
       "title": "⭐ NOUVELLE REVUE LOGICIEL : Fillout",
       "category": "REVIEW",
@@ -955,20 +974,6 @@
     },
     {
       "timestamp": "2026-12-24 09:41:56",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-24 01:03:56",
-      "title": "Cycle Autonome #Cloud Growth Refresh",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-24 01:03:16",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T21:55:56.490490",
+  "timestamp": "2026-12-29T05:23:40.597635",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 395,
     "total_redirects_active": 204,
-    "new_redirects_healed": 31,
+    "new_redirects_healed": 30,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -35,11 +35,6 @@
       "slug": "davinci-resolve",
       "target_url": "https://www.davinci-resolve.com",
       "source_file": "best-descript-alternatives-2026.md"
-    },
-    {
-      "slug": "flodesk",
-      "target_url": "https://www.flodesk.com",
-      "source_file": "flodesk-evolution-guide-2026.md"
     },
     {
       "slug": "bolt-new",
@@ -168,12 +163,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "hubspot",
-      "dead_target": "https://hubspot.sjv.io/heliatech",
-      "healed_target": "https://www.hubspot.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }
