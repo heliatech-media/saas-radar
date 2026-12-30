@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30 04:15:56 UTC",
+  "last_updated": "2026-12-30 21:01:36 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
     "total_monetized_tools": 176,
-    "total_published_investigations": 399,
-    "reviews_audited": 175,
-    "masterclasses_and_duels": 224,
+    "total_published_investigations": 401,
+    "reviews_audited": 176,
+    "masterclasses_and_duels": 225,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
     "projected_monthly_mrr": "$61,600 USD",
@@ -739,7 +739,7 @@
     },
     {
       "slug": "semrush",
-      "destination": "https://www.semrush.com",
+      "destination": "https://semrush.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -955,35 +955,35 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-25 18:13:23",
+      "timestamp": "2026-12-26 09:18:57",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : GoHighLevel",
+      "category": "REVIEW",
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** GoHighLevel\n• **Catégorie :** Automation & CRM\n• **Note globale :** 4.4/10\n• **Cible idéale :** Digital marketing agencies, local service businesses, software resellers, and lead generation specialists looking to consolidate tech stacks and monetize software.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/gohighlevel/"
+    },
+    {
+      "timestamp": "2026-12-26 00:52:38",
+      "title": "Cycle Autonome #Cloud Growth Refresh",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-12-26 00:52:29",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-25 18:12:12",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Soundraw: The Death of Stock Music and the Rise of Generative Audio Architecture",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Soundraw: The Death of Stock Music and the Rise of Generative Audio Architecture\n• **Catégorie :** AI Audio & Podcasting\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/soundraw-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/soundraw-evolution-guide-2026/"
-    },
-    {
-      "timestamp": "2026-12-25 18:12:02",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Soundraw",
-      "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Soundraw\n• **Catégorie :** AI Audio & Podcasting\n• **Note globale :** 4.5/10\n• **Cible idéale :** Video producers, podcasters, agency editors, and content creation teams looking for customizable, royalty-free audio without copyright claim risks.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/soundraw/"
-    },
-    {
-      "timestamp": "2026-12-25 09:52:37",
-      "title": "Cycle Autonome #Stack AI",
+      "timestamp": "2026-12-25 18:13:57",
+      "title": "Cycle Autonome #Soundraw",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Stack AI) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Soundraw) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-25 09:50:08",
+      "timestamp": "2026-12-25 18:13:23",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

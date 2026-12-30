@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-30 21:02:30",
+    "title": "Cycle Autonome #Memberful",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Memberful) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-30 21:02:00",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-30 21:01:26",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Memberful: The Architect of Modern Digital Sovereignty and the Blueprint for Subscription Velocity",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Memberful: The Architect of Modern Digital Sovereignty and the Blueprint for Subscription Velocity\n• **Catégorie :** Membership SaaS\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/memberful-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/memberful-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-30 21:01:11",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Memberful",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Memberful\n• **Catégorie :** Membership SaaS\n• **Note globale :** 4.5/10\n• **Cible idéale :** Professional bloggers, independent journalists, and content creators who need a deeply integrated WordPress membership solution.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/memberful/"
+  },
+  {
     "timestamp": "2026-12-30 04:16:26",
     "title": "Cycle Autonome #Cloud Growth Refresh",
     "category": "CYCLE",
@@ -320,33 +348,5 @@
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
     "link": null
-  },
-  {
-    "timestamp": "2026-12-25 18:13:57",
-    "title": "Cycle Autonome #Soundraw",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Soundraw) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-25 18:13:23",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-25 18:12:12",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Soundraw: The Death of Stock Music and the Rise of Generative Audio Architecture",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Soundraw: The Death of Stock Music and the Rise of Generative Audio Architecture\n• **Catégorie :** AI Audio & Podcasting\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/soundraw-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/soundraw-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-25 18:12:02",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Soundraw",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Soundraw\n• **Catégorie :** AI Audio & Podcasting\n• **Note globale :** 4.5/10\n• **Cible idéale :** Video producers, podcasters, agency editors, and content creation teams looking for customizable, royalty-free audio without copyright claim risks.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/soundraw/"
   }
 ]

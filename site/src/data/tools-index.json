@@ -949,6 +949,16 @@
     "affiliate_url": "https://www.make.com/en/register?pc=heliatechmake"
   },
   {
+    "name": "Memberful",
+    "slug": "memberful",
+    "tagline": "A robust, developer-friendly membership platform for creators and publishers.",
+    "category": "Membership SaaS",
+    "rating": 4.5,
+    "starting_price": "$0/mo",
+    "best_for": "Professional bloggers, independent journalists, and content creators who need a deeply integrated WordPress membership solution.",
+    "affiliate_url": "https://memberful.com"
+  },
+  {
     "name": "Memberstack",
     "slug": "memberstack",
     "tagline": "The ultimate user authentication and membership management platform for Webflow, HTML, and custom websites.",
@@ -1422,7 +1432,7 @@
     "starting_price": "$129.95/mo",
     "best_for": "In-house marketing teams, SEO agencies, and enterprise content creators requiring granular keyword data and competitor analysis.",
     "affiliate_url": "https://www.semrush.com",
-    "commission_rate": "$200 per new subscription, $10 per trial, $0.01 per registration"
+    "commission_rate": "$200 per sale, $10 per trial"
   },
   {
     "name": "Smartlead",
