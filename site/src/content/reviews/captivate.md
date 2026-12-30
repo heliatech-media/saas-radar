@@ -6,7 +6,7 @@ tagline: Enterprise-grade podcast hosting, distribution, and attribution platfor
 category: Audio/Podcasting
 rating: 4.7
 website_url: https://www.captivate.fm
-affiliate_url: https://www.captivate.fm
+affiliate_url: "https://www.captivate.fm/?fpr=heliatech"
 summary: Captivate is an independent podcast host built specifically for professional
   creators, media networks, and B2B brands seeking audience monetization and network
   scale. It offers unlimited podcast creation, advanced dynamic ad insertion, built-in

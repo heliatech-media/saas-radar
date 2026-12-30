@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-29T22:01:14.486374",
+  "timestamp": "2026-12-30T04:16:11.684163",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
     "total_content_files_scanned": 399,
     "total_redirects_active": 206,
-    "new_redirects_healed": 31,
+    "new_redirects_healed": 30,
     "internal_links_repaired": 0,
-    "external_targets_repaired": 1,
+    "external_targets_repaired": 0,
     "content_files_modified": 0
   },
   "healed_redirects": [
@@ -137,11 +137,6 @@
       "source_file": "apollo-io-vs-zoominfo.md"
     },
     {
-      "slug": "captivate",
-      "target_url": "https://www.captivate.com",
-      "source_file": "captivate-evolution-guide-2026.md"
-    },
-    {
       "slug": "cognism",
       "target_url": "https://www.cognism.com",
       "source_file": "best-apollo-alternatives-2026.md"
@@ -168,12 +163,5 @@
     }
   ],
   "healed_internal_links": [],
-  "healed_targets": [
-    {
-      "slug": "hubspot",
-      "dead_target": "https://hubspot.sjv.io/heliatech",
-      "healed_target": "https://www.hubspot.com",
-      "status_code": 404
-    }
-  ]
+  "healed_targets": []
 }

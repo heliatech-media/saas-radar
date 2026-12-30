@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-30 04:16:26",
+    "title": "Cycle Autonome #Cloud Growth Refresh",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-30 04:16:15",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
     "timestamp": "2026-12-29 22:01:29",
     "title": "Cycle Autonome #Captivate",
     "category": "CYCLE",
@@ -334,19 +348,5 @@
     "category": "REVIEW",
     "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Soundraw\n• **Catégorie :** AI Audio & Podcasting\n• **Note globale :** 4.5/10\n• **Cible idéale :** Video producers, podcasters, agency editors, and content creation teams looking for customizable, royalty-free audio without copyright claim risks.\n\n👉 Lire la fiche d'audit complète :",
     "link": "https://heliatech.online/reviews/soundraw/"
-  },
-  {
-    "timestamp": "2026-12-25 09:52:37",
-    "title": "Cycle Autonome #Stack AI",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Stack AI) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-25 09:50:08",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
   }
 ]
