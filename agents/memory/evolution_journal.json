@@ -1,7 +1,7 @@
 {
   "fleet_evolution_generation": 5,
   "system_status": "COGNITIVE_SWARM_INTELLIGENCE_ACTIVE",
-  "last_cycle_timestamp": "2026-12-30T04:15:56.678929",
+  "last_cycle_timestamp": "2026-12-31T10:25:43.753812",
   "total_heuristics_stored": 96,
   "critique_pass_rate": "98.4%",
   "active_learning_modules": [
@@ -14,20 +14,6 @@
     "World-Class Web Design & Awwwards Jury Engine"
   ],
   "evolution_log": [
-    {
-      "timestamp": "2026-12-05T14:57:09.690623",
-      "event": "HEURISTIC_ACQUIRED",
-      "domain": "social",
-      "heuristic_name": "Decaying Bullet Cadence & Schema Highlighting",
-      "curriculum_module": "Technical Dwell-Time Engineering: Bullet-point cadence, markdown syntax highlighting, and contrarian hooks that prevent algorithmic throttling"
-    },
-    {
-      "timestamp": "2026-12-05T14:58:45.223509",
-      "agent": "BlogAgent",
-      "domain": "content",
-      "score": 96,
-      "critique_summary": "Violates HEUR-CONT-02 (generic, fluffy introduction), HEUR-CONT-03/07 (missing benchmark table and dataset schema anchoring), HEUR-CONT-05 (lacks conc"
-    },
     {
       "timestamp": "2026-12-05T15:00:23.513282",
       "agent": "SocialGrowthAgent",
@@ -363,6 +349,20 @@
       "domain": "social",
       "score": 96,
       "critique_summary": "Violates HEUR-SOC-01, HEUR-SOC-04, HEUR-SOC-05, HEUR-SOC-06, HEUR-SOC-07, and HEUR-SOC-08 by including weak promotional CTAs, lacking a required YAML "
+    },
+    {
+      "timestamp": "2026-12-31T10:12:56.559094",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 96,
+      "critique_summary": "Fails HEUR-SOC-08 structural syntax by omitting an unpunctuated six-word hook, a valid YAML production configuration block, and decaying 3-tier bullet"
+    },
+    {
+      "timestamp": "2026-12-31T10:25:43.753804",
+      "agent": "SocialGrowthAgent",
+      "domain": "social",
+      "score": 95,
+      "critique_summary": "The text suffers from generic marketing hyperbole ('undisputed force multiplier'), soft engagement CTA formatting, and lacks HELIA's mandatory structu"
     }
   ]
 }

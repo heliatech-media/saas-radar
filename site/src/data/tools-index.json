@@ -667,6 +667,16 @@
     "commission_rate": "20% recurring"
   },
   {
+    "name": "Gumloop",
+    "slug": "gumloop",
+    "tagline": "AI-native visual workflow automation for complex LLM pipelines and enterprise web scraping.",
+    "category": "Automation",
+    "rating": 4.7,
+    "starting_price": "$29/mo",
+    "best_for": "Growth engineers, technical product managers, operations teams, and AI automation agencies looking to construct complex LLM workflows and scraping pipelines without code.",
+    "affiliate_url": "https://www.gumloop.com"
+  },
+  {
     "name": "Gumroad",
     "slug": "gumroad",
     "tagline": "The simplest way to sell digital products, courses, and memberships directly to your audience.",
@@ -719,7 +729,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring"
+    "commission_rate": "30% recurring (up to 1 year)"
   },
   {
     "name": "Hypefury",
@@ -1433,7 +1443,7 @@
     "starting_price": "$129.95/mo",
     "best_for": "In-house marketing teams, SEO agencies, and enterprise content creators requiring granular keyword data and competitor analysis.",
     "affiliate_url": "https://www.semrush.com",
-    "commission_rate": "$200 per sale, $10 per trial"
+    "commission_rate": "$200 per new subscription, $10 per free trial"
   },
   {
     "name": "Smartlead",
