@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-31 10:12:56 UTC",
+  "last_updated": "2026-12-31 19:16:48 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 178,
+    "total_monetized_tools": 179,
     "total_published_investigations": 405,
     "reviews_audited": 178,
     "masterclasses_and_duels": 227,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$62,300 USD",
+    "projected_monthly_mrr": "$62,650 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -383,6 +383,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "gumloop",
+      "destination": "https://www.gumloop.com/?via=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "gumroad",
       "destination": "https://gumroad.com/a/heliatech",
       "type": "Catalog Edge Hop"
@@ -744,7 +749,7 @@
     },
     {
       "slug": "semrush",
-      "destination": "https://semrush.sjv.io/heliatech",
+      "destination": "https://www.semrush.com",
       "type": "Catalog Edge Hop"
     },
     {
@@ -965,6 +970,20 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-27 03:34:09",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
+      "timestamp": "2026-12-27 03:33:01",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Activepieces: Bridging the Automation Divide Between Zapier Simplicity and n8n Complexity",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Activepieces: Bridging the Automation Divide Between Zapier Simplicity and n8n Complexity\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/activepieces-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/activepieces-evolution-guide-2026/"
+    },
+    {
       "timestamp": "2026-12-27 03:31:29",
       "title": "⭐ NOUVELLE REVUE LOGICIEL : Activepieces",
       "category": "REVIEW",
@@ -983,20 +1002,6 @@
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-26 17:13:14",
-      "title": "Cycle Autonome #Cloud Growth Refresh",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-26 17:12:06",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     }
   ]

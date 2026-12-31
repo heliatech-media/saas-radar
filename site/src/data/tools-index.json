@@ -674,7 +674,8 @@
     "rating": 4.7,
     "starting_price": "$29/mo",
     "best_for": "Growth engineers, technical product managers, operations teams, and AI automation agencies looking to construct complex LLM workflows and scraping pipelines without code.",
-    "affiliate_url": "https://www.gumloop.com"
+    "affiliate_url": "https://www.gumloop.com/?via=heliatech",
+    "commission_rate": "20% recurring"
   },
   {
     "name": "Gumroad",

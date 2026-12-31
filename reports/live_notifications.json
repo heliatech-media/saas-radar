@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-31 19:17:34",
+    "title": "Cycle Autonome #Cloud Growth Refresh",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-31 19:17:08",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
     "timestamp": "2026-12-31 10:25:44",
     "title": "Cycle Autonome #Gumloop",
     "category": "CYCLE",
@@ -334,19 +348,5 @@
     "category": "REVIEW",
     "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Activepieces\n• **Catégorie :** Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Developers, agencies, and SMBs who want to own their automation infrastructure without the steep learning curve of complex self-hosted alternatives.\n\n👉 Lire la fiche d'audit complète :",
     "link": "https://heliatech.online/reviews/activepieces/"
-  },
-  {
-    "timestamp": "2026-12-26 21:15:44",
-    "title": "Cycle Autonome #Cloud Growth Refresh",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-26 21:15:07",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
   }
 ]

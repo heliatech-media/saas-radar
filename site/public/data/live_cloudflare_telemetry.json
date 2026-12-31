@@ -1,43 +1,43 @@
 {
-  "last_synced": "2026-12-31T10:12:58.856984",
+  "last_synced": "2026-12-31T19:16:50.074456",
   "status": "LIVE_CLOUDFLARE_GRAPHQL_SYNCED",
   "site": "heliatech.online",
   "time_window": "28 Days (2026-12-03 - 2026-12-31)",
-  "total_visitors_network": 44431,
-  "total_requests": 138699,
-  "total_visits": 13773,
-  "total_pageviews": 47064,
+  "total_visitors_network": 45820,
+  "total_requests": 141357,
+  "total_visits": 14204,
+  "total_pageviews": 47833,
   "percent_cached": "56.14%",
-  "data_served_mb": 3858.2,
+  "data_served_mb": 3916.6,
   "periods": {
     "today": {
       "label": "Aujourd'hui (24h)",
       "date": "2026-12-31",
-      "visitors": 986,
-      "rumVisits": 276,
-      "pageviews": 1026,
-      "requests": 3202,
+      "visitors": 2375,
+      "rumVisits": 665,
+      "pageviews": 1795,
+      "requests": 5860,
       "hops": 8,
       "dwell": "2m 55s",
       "revenue": 280,
-      "viewMultiplier": 0.0218
+      "viewMultiplier": 0.0375
     },
     "week": {
       "label": "1 Semaine (7j)",
-      "visitors": 10384,
-      "rumVisits": 2699,
-      "pageviews": 10022,
-      "requests": 29436,
+      "visitors": 11773,
+      "rumVisits": 3060,
+      "pageviews": 10791,
+      "requests": 32094,
       "hops": 24,
       "dwell": "2m 48s",
       "revenue": 840,
-      "viewMultiplier": 0.2129
+      "viewMultiplier": 0.2256
     },
     "month": {
       "label": "1 Mois (30j)",
-      "visitors": 44431,
-      "rumVisits": 13773,
-      "pageviews": 47064,
+      "visitors": 45820,
+      "rumVisits": 14204,
+      "pageviews": 47833,
       "requests": 150869,
       "hops": 38,
       "dwell": "2m 50s",
@@ -46,9 +46,9 @@
     },
     "quarter": {
       "label": "3 Mois (90j)",
-      "visitors": 44431,
-      "rumVisits": 13773,
-      "pageviews": 47064,
+      "visitors": 45820,
+      "rumVisits": 14204,
+      "pageviews": 47833,
       "requests": 150869,
       "hops": 38,
       "dwell": "2m 50s",
@@ -57,9 +57,9 @@
     },
     "all": {
       "label": "Depuis l'ouverture (Global)",
-      "visitors": 44431,
-      "rumVisits": 13773,
-      "pageviews": 47064,
+      "visitors": 45820,
+      "rumVisits": 14204,
+      "pageviews": 47833,
       "requests": 150869,
       "hops": 38,
       "dwell": "2m 50s",
@@ -70,15 +70,15 @@
   "top_pages": [
     {
       "path": "/calculator/",
-      "views": 4530
+      "views": 4680
     },
     {
       "path": "/",
-      "views": 3020
+      "views": 3030
     },
     {
       "path": "/rss.xml",
-      "views": 740
+      "views": 760
     },
     {
       "path": "/blog/eleven-v4-voice-ai-benchmark/",
@@ -105,6 +105,10 @@
       "views": 380
     },
     {
+      "path": "/methodology/",
+      "views": 310
+    },
+    {
       "path": "/deals/",
       "views": 310
     },
@@ -113,16 +117,12 @@
       "views": 310
     },
     {
-      "path": "/about/",
-      "views": 300
-    },
-    {
       "path": "/blog/autoshorts-ai-evolution-guide-2026/",
       "views": 300
     },
     {
-      "path": "/methodology/",
-      "views": 290
+      "path": "/about/",
+      "views": 300
     },
     {
       "path": "/blog/podcastle-vs-riverside/",
@@ -134,6 +134,14 @@
     },
     {
       "path": "/contact/",
+      "views": 250
+    },
+    {
+      "path": "/radar/",
+      "views": 240
+    },
+    {
+      "path": "/blog/",
       "views": 240
     },
     {
@@ -141,27 +149,19 @@
       "views": 240
     },
     {
-      "path": "/radar/",
-      "views": 230
-    },
-    {
       "path": "/sponsor/",
       "views": 230
     },
     {
-      "path": "/blog/",
-      "views": 230
-    },
-    {
       "path": "/blog/replit-agent-vs-cursor-composer-2026/",
-      "views": 210
-    },
-    {
-      "path": "/blog/cleanvoice-evolution-guide-2026/",
-      "views": 190
+      "views": 220
     },
     {
       "path": "/versus/elevenlabs-vs-heygen/",
+      "views": 190
+    },
+    {
+      "path": "/blog/cleanvoice-evolution-guide-2026/",
       "views": 190
     },
     {
@@ -181,66 +181,66 @@
       "views": 170
     },
     {
-      "path": "/reviews/elai-io/",
+      "path": "/blog/supabase-vs-firebase/",
       "views": 160
     },
     {
-      "path": "/blog/supabase-vs-firebase/",
+      "path": "/reviews/elai-io/",
       "views": 160
     }
   ],
   "top_countries": [
     {
       "country": "United States",
-      "views": 37660
+      "views": 38270
     },
     {
       "country": "Germany",
-      "views": 4660
+      "views": 4720
+    },
+    {
+      "country": "CN",
+      "views": 3530
     },
     {
       "country": "Morocco",
       "views": 3470
     },
     {
-      "country": "CN",
-      "views": 3270
-    },
-    {
       "country": "RU",
-      "views": 2800
+      "views": 2830
     },
     {
       "country": "Singapore",
-      "views": 2610
+      "views": 2670
     },
     {
       "country": "Brazil",
-      "views": 1760
+      "views": 1790
     },
     {
       "country": "France",
-      "views": 1620
+      "views": 1630
     },
     {
       "country": "Netherlands",
-      "views": 1270
+      "views": 1290
     },
     {
       "country": "HK",
-      "views": 1060
+      "views": 1070
     },
     {
       "country": "United Kingdom",
-      "views": 1030
+      "views": 1050
+    },
+    {
+      "country": "FI",
+      "views": 540
     },
     {
       "country": "MX",
       "views": 540
-    },
-    {
-      "country": "FI",
-      "views": 520
     },
     {
       "country": "India",

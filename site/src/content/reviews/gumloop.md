@@ -6,7 +6,7 @@ tagline: AI-native visual workflow automation for complex LLM pipelines and ente
 category: Automation
 rating: 4.7
 website_url: https://www.gumloop.com
-affiliate_url: https://www.gumloop.com
+affiliate_url: "https://www.gumloop.com/?via=heliatech"
 summary: Gumloop is a visual node-based automation platform designed specifically
   for building complex AI workflows, web scrapers, and multi-model LLM pipelines.
   By replacing fragile Python scripts with a drag-and-drop canvas, teams can orchestrate
@@ -164,9 +164,9 @@ Gumloop is a visual node-based automation platform designed specifically for bui
 - Sub-agent orchestration capability allowing conditional logic routing based on intermediate LLM outputs.
 
 ### Cons
-- Higher learning curve than standard Zapier-style linear triggers, requiring structural workflow thinking.
+- Higher learning curve than standard [Zapier](/reviews/zapier)-style linear triggers, requiring structural workflow thinking.
 - Credit consumption can scale unpredictably when running high-frequency web scraping alongside heavy LLM inference.
-- Fewer legacy native SaaS app integrations compared to traditional IPaaS market leaders like Make or Zapier.
+- Fewer legacy native SaaS app integrations compared to traditional IPaaS market leaders like [Make](/reviews/make) or Zapier.
 
 ## Detailed Verdict & Technical Analysis
 
