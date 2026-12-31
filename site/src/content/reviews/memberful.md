@@ -5,7 +5,7 @@ tagline: A robust, developer-friendly membership platform for creators and publi
 category: Membership SaaS
 rating: 4.5
 website_url: https://memberful.com
-affiliate_url: https://memberful.com
+affiliate_url: "https://memberful.com/?via=heliatech"
 summary: Memberful is a specialized membership plugin and platform that integrates
   seamlessly with WordPress and other CMS environments. It focuses on high-performance
   subscription management, gated content, and private community access for professional

@@ -719,7 +719,7 @@
     "starting_price": "$20/mo",
     "best_for": "Mid-market B2B enterprises, fast-growing startups, and inbound-focused marketing teams looking to unify customer data.",
     "affiliate_url": "https://www.hubspot.com",
-    "commission_rate": "30% recurring (up to 1 year)"
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Hypefury",
@@ -956,7 +956,8 @@
     "rating": 4.5,
     "starting_price": "$0/mo",
     "best_for": "Professional bloggers, independent journalists, and content creators who need a deeply integrated WordPress membership solution.",
-    "affiliate_url": "https://memberful.com"
+    "affiliate_url": "https://memberful.com/?via=heliatech",
+    "commission_rate": "10% recurring for 12 months"
   },
   {
     "name": "Memberstack",
@@ -1632,6 +1633,16 @@
     "starting_price": "Free",
     "best_for": "PLG (Product-Led Growth) companies with high user volume and sales teams needing lead prioritization.",
     "affiliate_url": "https://www.toplyne.io/"
+  },
+  {
+    "name": "Topview AI",
+    "slug": "topview-ai",
+    "tagline": "Turn URLs and text into high-converting marketing videos using generative AI.",
+    "category": "AI Video",
+    "rating": 4.2,
+    "starting_price": "$39/mo",
+    "best_for": "Performance marketers, e-commerce store owners, and social media managers running paid ad campaigns.",
+    "affiliate_url": "https://www.topview.ai/"
   },
   {
     "name": "Transistor",

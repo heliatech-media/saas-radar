@@ -1,0 +1,400 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0d111d" />
+    </linearGradient>
+
+    <!-- Glowing Orbs -->
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbFuchsia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Neon & Metallic Brand Gradients -->
+    <linearGradient id="cyanSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="fuchsiaViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="cyanFuchsia" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+    
+    <!-- Glass & Panel Gradients -->
+    <linearGradient id="glassPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="intenseGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16" result="blur1" />
+      <feGaussianBlur stdDeviation="30" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+
+    <!-- Pattern Background Matrix Grid -->
+    <pattern id="cyberGrid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4" />
+      <circle cx="50" cy="0" r="1.5" fill="#06b6d4" fill-opacity="0.3" />
+    </pattern>
+    
+    <pattern id="dotsPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.15" />
+    </pattern>
+  </defs>
+
+  <!-- ================= BACKGROUND ================= -->
+  <rect width="1200" height="630" fill="url(#bgGradient)" />
+  <rect width="1200" height="630" fill="url(#cyberGrid)" />
+  
+  <!-- Perspective Floor Grid (Cyber Canvas) -->
+  <g opacity="0.35" transform="translate(0, 180)">
+    <path d="M -200 650 L 600 150 L 1400 650 Z" fill="none" stroke="url(#cyanSky)" stroke-width="1" stroke-opacity="0.2" />
+    <path d="M 0 650 L 600 150 L 1200 650" fill="none" stroke="url(#fuchsiaViolet)" stroke-width="1" stroke-opacity="0.15" />
+    <line x1="600" y1="150" x2="600" y2="650" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.3" />
+    <!-- Horizontal Perspective Lines -->
+    <line x1="400" y1="250" x2="800" y2="250" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.2" />
+    <line x1="300" y1="330" x2="900" y2="330" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.25" />
+    <line x1="150" y1="440" x2="1050" y2="440" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.3" />
+    <line x1="-50" y1="570" x2="1250" y2="570" stroke="#d946ef" stroke-width="0.8" stroke-opacity="0.35" />
+  </g>
+
+  <!-- Ambient Glowing Backdrops -->
+  <circle cx="950" cy="250" r="350" fill="url(#orbCyan)" filter="blur(40px)" />
+  <circle cx="750" cy="380" r="300" fill="url(#orbFuchsia)" filter="blur(50px)" />
+  <circle cx="200" cy="500" r="250" fill="url(#orbViolet)" filter="blur(40px)" />
+
+  <!-- Dynamic Beam Rays from Left to Center Right -->
+  <g opacity="0.4">
+    <path d="M 0 120 L 700 280 L 0 350 Z" fill="url(#cyanSky)" opacity="0.05" />
+    <path d="M 0 320 L 750 320 L 0 520 Z" fill="url(#fuchsiaViolet)" opacity="0.04" />
+  </g>
+
+  <!-- ================= LEFT COLUMN: HEADER & TYPOGRAPHY ================= -->
+  <g transform="translate(80, 0)">
+    
+    <!-- Top Pill Badge -->
+    <g transform="translate(0, 75)">
+      <rect width="280" height="32" rx="16" fill="#0f172a" stroke="url(#cyanSky)" stroke-width="1.5" />
+      <rect width="280" height="32" rx="16" fill="url(#cyanSky)" opacity="0.1" filter="url(#glow)" />
+      <!-- Pulsing Dot -->
+      <circle cx="18" cy="16" r="4" fill="#06b6d4" filter="url(#glow)" />
+      <circle cx="18" cy="16" r="2" fill="#ffffff" />
+      <text x="32" y="20" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="11" font-weight="800" fill="#38bdf8" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+    </g>
+
+    <!-- Main Title Block -->
+    <g transform="translate(0, 160)">
+      <!-- Subtitle / Category Header -->
+      <text x="0" y="0" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="14" font-weight="700" fill="#d946ef" letter-spacing="3">
+        AI VIDEO <tspan fill="#64748b">•</tspan> PERFORMANCE MARKETING ENGINE
+      </text>
+
+      <!-- Tool Title -->
+      <text x="0" y="55" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="56" font-weight="900" fill="#ffffff" letter-spacing="-1">
+        TOPVIEW AI
+      </text>
+      <!-- Duplicate for Glow -->
+      <text x="0" y="55" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="56" font-weight="900" fill="url(#cyanSky)" opacity="0.3" filter="url(#glow)" letter-spacing="-1">
+        TOPVIEW AI
+      </text>
+
+      <!-- Article Focus Subtext -->
+      <text x="0" y="95" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="18" font-weight="400" fill="#94a3b8" width="460">
+        <tspan x="0" dy="0">Transforming E-Commerce &amp; Web URLs into</tspan>
+        <tspan x="0" dy="26" fill="#e2e8f0" font-weight="600">High-Conversion Viral Video Ads</tspan>
+        <tspan fill="#38bdf8"> Systematically.</tspan>
+      </text>
+    </g>
+
+    <!-- Feature Specs / Metadata Badges -->
+    <g transform="translate(0, 335)">
+      <!-- Badge 1: Input -->
+      <g transform="translate(0, 0)">
+        <rect width="180" height="54" rx="12" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5" />
+        <rect width="180" height="54" rx="12" fill="none" stroke="url(#cyanSky)" stroke-width="1" opacity="0.4" />
+        <text x="16" y="22" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748b" letter-spacing="1">INPUT DOMAIN</text>
+        <text x="16" y="40" font-family="sans-serif" font-size="13" font-weight="700" fill="#38bdf8">Raw Product URL</text>
+        <path d="M 148 27 L 158 27 M 153 22 L 158 27 L 153 32" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+
+      <!-- Badge 2: Neural Render -->
+      <g transform="translate(195, 0)">
+        <rect width="180" height="54" rx="12" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5" />
+        <rect width="180" height="54" rx="12" fill="none" stroke="url(#fuchsiaViolet)" stroke-width="1" opacity="0.4" />
+        <text x="16" y="22" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748b" letter-spacing="1">SYNTHESIS ENGINE</text>
+        <text x="16" y="40" font-family="sans-serif" font-size="13" font-weight="700" fill="#d946ef">GPT-4o + Media AI</text>
+        <circle cx="155" cy="27" r="5" fill="#d946ef" filter="url(#glow)" />
+      </g>
+    </g>
+
+    <!-- Conversion Metric Cards (Bottom Left Visual Anchor) -->
+    <g transform="translate(0, 425)" filter="url(#dropShadow)">
+      <rect width="375" height="110" rx="16" fill="url(#glassPanel)" stroke="url(#glassBorder)" stroke-width="1.5" />
+      
+      <!-- Mini Sparkline Graph -->
+      <g transform="translate(20, 20)">
+        <text x="0" y="15" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="1">PERFORMANCE OUTCOME</text>
+        <text x="0" y="45" font-family="sans-serif" font-size="28" font-weight="900" fill="#ffffff">+480%</text>
+        <text x="105" y="45" font-family="sans-serif" font-size="14" font-weight="700" fill="#06b6d4">ROAS Increase</text>
+
+        <!-- Sparkline Vector -->
+        <path d="M 210 45 Q 230 40 245 25 T 280 20 T 315 -5 T 335 -15" fill="none" stroke="url(#cyanSky)" stroke-width="3" filter="url(#glow)" />
+        <path d="M 210 45 Q 230 40 245 25 T 280 20 T 315 -5 T 335 -15 L 335 55 L 210 55 Z" fill="url(#cyanSky)" opacity="0.1" />
+        <circle cx="335" cy="-15" r="4" fill="#38bdf8" filter="url(#intenseGlow)" />
+      </g>
+      
+      <!-- Subline indicator -->
+      <rect x="0" y="106" width="375" height="4" rx="2" fill="url(#cyanFuchsia)" />
+    </g>
+
+  </g>
+
+  <!-- ================= RIGHT COLUMN: 3D ISOMETRIC AI ENGINE & TIMELINE VISUAL ================= -->
+  <!-- Center anchor for isometric scene: X=780, Y=310 -->
+  <g transform="translate(760, 310)">
+
+    <!-- BACKDROP: Floating Holographic Grid Floor for Graphics -->
+    <g transform="rotate(-15) skewX(25) scale(0.85)" opacity="0.6">
+      <rect x="-300" y="-250" width="600" height="500" rx="24" fill="url(#dotsPattern)" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.3" />
+    </g>
+
+    <!-- LAYER 1: BACK PANEL - Rising Conversion Analytics Canvas (Isometric Tilt) -->
+    <g transform="translate(60, -140) rotate(-10) skewX(15) scale(0.8)" filter="url(#dropShadow)">
+      <!-- Panel Base -->
+      <rect x="0" y="0" width="380" height="240" rx="16" fill="#090d16" stroke="url(#fuchsiaViolet)" stroke-width="1.5" opacity="0.85" />
+      <rect x="1" y="1" width="378" height="238" rx="15" fill="url(#glassPanel)" />
+      
+      <!-- Grid lines inside panel -->
+      <line x1="40" y1="40" x2="340" y2="40" stroke="#1e293b" stroke-width="1" />
+      <line x1="40" y1="90" x2="340" y2="90" stroke="#1e293b" stroke-width="1" />
+      <line x1="40" y1="140" x2="340" y2="140" stroke="#1e293b" stroke-width="1" />
+      <line x1="40" y1="190" x2="340" y2="190" stroke="#1e293b" stroke-width="1" />
+
+      <!-- High-Conversion Analytics Neon Curve -->
+      <path d="M 40 170 Q 100 160 140 120 T 240 80 T 340 30" fill="none" stroke="url(#fuchsiaViolet)" stroke-width="4" filter="url(#glow)" />
+      <!-- Glowing Data Points -->
+      <circle cx="140" cy="120" r="5" fill="#d946ef" filter="url(#glow)" />
+      <circle cx="240" cy="80" r="5" fill="#8b5cf6" filter="url(#glow)" />
+      <circle cx="340" cy="30" r="7" fill="#ffffff" filter="url(#intenseGlow)" />
+
+      <text x="40" y="30" font-family="sans-serif" font-size="11" font-weight="700" fill="#d946ef" letter-spacing="1.5">CTR PERFORMANCE CURVE</text>
+    </g>
+
+    <!-- LAYER 2: MIDDLE MAIN PANEL - 3D Neural Video Render Timeline & Viewport -->
+    <g transform="translate(-140, -110)" filter="url(#dropShadow)">
+      <!-- Main Glass Frame -->
+      <rect x="0" y="0" width="480" height="300" rx="20" fill="#0b0f19" stroke="url(#glassBorder)" stroke-width="2" opacity="0.95" />
+      <rect x="0" y="0" width="480" height="300" rx="20" fill="url(#glassPanel)" />
+
+      <!-- Frame Header Bar -->
+      <path d="M 0 20 opacity(0)" />
+      <rect x="0" y="0" width="480" height="42" rx="20" fill="#111827" opacity="0.8" />
+      <!-- Window Controls -->
+      <circle cx="24" cy="21" r="5" fill="#ef4444" opacity="0.8" />
+      <circle cx="40" cy="21" r="5" fill="#f59e0b" opacity="0.8" />
+      <circle cx="56" cy="21" r="5" fill="#10b981" opacity="0.8" />
+      <!-- Status Badge -->
+      <rect x="330" y="11" width="130" height="20" rx="10" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="1" />
+      <text x="342" y="25" font-family="sans-serif" font-size="9" font-weight="800" fill="#38bdf8" letter-spacing="1">AI RENDER ACTIVE</text>
+
+      <!-- VIEWPORT (Video Display Screen) -->
+      <g transform="translate(24, 58)">
+        <rect width="260" height="146" rx="10" fill="#030712" stroke="#1e293b" stroke-width="1" />
+        
+        <!-- Video Content Visual (Simulated AI Ad Scene) -->
+        <path d="M 0 0 L 260 0 L 260 146 L 0 146 Z" rx="10" fill="url(#fuchsiaViolet)" opacity="0.15" />
+        <!-- Mock Product Silhouette / 3D Hologram in Video -->
+        <g transform="translate(130, 65)">
+          <polygon points="0,-35 30,-15 30,20 0,40 -30,20 -30,-15" fill="none" stroke="url(#cyanSky)" stroke-width="2" filter="url(#glow)" />
+          <line x1="0" y1="-35" x2="0" y2="40" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" />
+          <line x1="-30" y1="-15" x2="30" y2="20" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" />
+          <line x1="30" y1="-15" x2="-30" y2="20" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" />
+          <!-- Floating Play Button -->
+          <circle cx="0" cy="2" r="16" fill="#06b6d4" fill-opacity="0.8" filter="url(#glow)" />
+          <polygon points="-4,-6 8,2 -4,10" fill="#ffffff" />
+        </g>
+
+        <!-- AI Captions Overlay Simulation -->
+        <rect x="30" y="115" width="200" height="18" rx="4" fill="#000000" opacity="0.7" />
+        <text x="130" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">"The Ultimate AI Ad Engine for E-Com"</text>
+      </g>
+
+      <!-- SIDE CONTROL PANEL (AI Settings) -->
+      <g transform="translate(300, 58)">
+        <rect width="156" height="146" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+        
+        <!-- AI Script Feature Node -->
+        <text x="12" y="22" font-family="sans-serif" font-size="10" font-weight="700" fill="#38bdf8">SCRIPT GEN</text>
+        <rect x="12" y="28" width="132" height="6" rx="3" fill="#1e293b" />
+        <rect x="12" y="28" width="100" height="6" rx="3" fill="url(#cyanSky)" />
+
+        <!-- Voiceover Synthesis Node -->
+        <text x="12" y="52" font-family="sans-serif" font-size="10" font-weight="700" fill="#d946ef">VOICEOVER AI</text>
+        <!-- Audio Waveform Visualization -->
+        <g transform="translate(12, 60)">
+          <rect x="0" y="5" width="4" height="12" rx="2" fill="#d946ef" />
+          <rect x="7" y="1" width="4" height="20" rx="2" fill="#8b5cf6" />
+          <rect x="14" y="8" width="4" height="6" rx="2" fill="#d946ef" />
+          <rect x="21" y="0" width="4" height="22" rx="2" fill="#06b6d4" />
+          <rect x="28" y="4" width="4" height="14" rx="2" fill="#38bdf8" />
+          <rect x="35" y="9" width="4" height="4" rx="2" fill="#d946ef" />
+          <rect x="42" y="2" width="4" height="18" rx="2" fill="#8b5cf6" />
+          <rect x="49" y="6" width="4" height="10" rx="2" fill="#06b6d4" />
+        </g>
+
+        <!-- Avatar / Actor Node -->
+        <text x="12" y="102" font-family="sans-serif" font-size="10" font-weight="700" fill="#38bdf8">AI AVATAR</text>
+        <rect x="12" y="110" width="132" height="22" rx="6" fill="#1e293b" />
+        <circle cx="24" cy="121" r="6" fill="#06b6d4" />
+        <text x="36" y="125" font-family="sans-serif" font-size="9" font-weight="600" fill="#e2e8f0">Realistic Human #4</text>
+      </g>
+
+      <!-- TIMELINE TRACK MATRIX (Bottom of Editor Panel) -->
+      <g transform="translate(24, 218)">
+        <rect width="432" height="64" rx="8" fill="#070a12" stroke="#1e293b" stroke-width="1" />
+        
+        <!-- Scrubber Time Head Line -->
+        <line x1="160" y1="0" x2="160" y2="64" stroke="#d946ef" stroke-width="2" filter="url(#glow)" />
+        <polygon points="154,0 166,0 160,8" fill="#d946ef" />
+
+        <!-- Track 1: Video Clips -->
+        <g transform="translate(10, 8)">
+          <rect width="40" height="14" rx="3" fill="#1e293b" />
+          <text x="5" y="11" font-family="sans-serif" font-size="8" font-weight="700" fill="#64748b">VIDEO</text>
+          <rect x="45" y="0" width="90" height="14" rx="3" fill="#06b6d4" fill-opacity="0.6" stroke="#06b6d4" stroke-width="1" />
+          <rect x="140" y="0" width="130" height="14" rx="3" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-width="1" />
+          <rect x="275" y="0" width="135" height="14" rx="3" fill="#06b6d4" fill-opacity="0.6" stroke="#06b6d4" stroke-width="1" />
+        </g>
+
+        <!-- Track 2: Audio / BGM -->
+        <g transform="translate(10, 26)">
+          <rect width="40" height="14" rx="3" fill="#1e293b" />
+          <text x="5" y="11" font-family="sans-serif" font-size="8" font-weight="700" fill="#64748b">AUDIO</text>
+          <rect x="45" y="0" width="220" height="14" rx="3" fill="#8b5cf6" fill-opacity="0.5" stroke="#8b5cf6" stroke-width="1" />
+          <rect x="270" y="0" width="140" height="14" rx="3" fill="#d946ef" fill-opacity="0.4" stroke="#d946ef" stroke-width="1" />
+        </g>
+
+        <!-- Track 3: Dynamic Captions & Call To Action (CTA) -->
+        <g transform="translate(10, 44)">
+          <rect width="40" height="14" rx="3" fill="#1e293b" />
+          <text x="5" y="11" font-family="sans-serif" font-size="8" font-weight="700" fill="#64748b">HOOKS</text>
+          <rect x="45" y="0" width="60" height="14" rx="3" fill="#d946ef" fill-opacity="0.8" />
+          <rect x="110" y="0" width="80" height="14" rx="3" fill="#f43f5e" fill-opacity="0.7" />
+          <rect x="250" y="0" width="100" height="14" rx="3" fill="#10b981" fill-opacity="0.8" />
+          <text x="255" y="11" font-family="sans-serif" font-size="8" font-weight="800" fill="#ffffff">CTA: BUY NOW</text>
+        </g>
+      </g>
+
+    </g> <!-- End Middle Main Panel -->
+
+
+    <!-- LAYER 3: FOREGROUND PANEL - URL Input & Vector Extraction Transformation Pipeline -->
+    <g transform="translate(-200, 90)" filter="url(#dropShadow)">
+      <!-- URL Bar Floating Glass Frame -->
+      <rect x="0" y="0" width="360" height="68" rx="16" fill="#090d16" stroke="url(#cyanSky)" stroke-width="2" />
+      <rect x="1" y="1" width="358" height="66" rx="15" fill="url(#cyanSky)" opacity="0.08" />
+
+      <!-- Web Link Icon -->
+      <g transform="translate(18, 22)">
+        <rect width="24" height="24" rx="6" fill="#06b6d4" fill-opacity="0.2" />
+        <path d="M 8 12 C 8 9.5, 9.5 8, 12 8 L 14 8 M 16 12 C 16 14.5, 14.5 16, 12 16 L 10 16" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+      </g>
+
+      <!-- URL Input Text Box -->
+      <text x="54" y="32" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748b" letter-spacing="0.5">SOURCE URL INPUT</text>
+      <text x="54" y="49" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#ffffff">https://store.com/product</text>
+
+      <!-- Transform Action Button (Convert Pulse) -->
+      <g transform="translate(268, 14)">
+        <rect width="78" height="40" rx="10" fill="url(#cyanFuchsia)" filter="url(#glow)" />
+        <text x="39" y="24" font-family="sans-serif" font-size="11" font-weight="900" fill="#ffffff" text-anchor="middle">GENERATE</text>
+      </g>
+
+      <!-- Emitters / Laser Beams connecting URL to Main Video Engine -->
+      <path d="M 360 34 C 420 34, 400 -80, 470 -50" fill="none" stroke="url(#cyanSky)" stroke-width="3" stroke-dasharray="6 4" filter="url(#glow)" />
+      <circle cx="415" cy="-10" r="4" fill="#38bdf8" filter="url(#intenseGlow)" />
+    </g>
+
+    <!-- LAYER 4: FLOATING ISOMETRIC ACCENT ELEMENTS (3D Cyber Gems & Data Spheres) -->
+
+    <!-- Floating AI Code Node Cubes -->
+    <g transform="translate(320, 150) rotate(45)" filter="url(#dropShadow)">
+      <rect width="40" height="40" rx="8" fill="url(#fuchsiaViolet)" opacity="0.8" />
+      <rect x="5" y="5" width="30" height="30" rx="5" fill="none" stroke="#ffffff" stroke-width="1.5" />
+    </g>
+    
+    <g transform="translate(-180, -160) rotate(15)" filter="url(#glow)">
+      <polygon points="20,0 40,15 40,35 20,50 0,35 0,15" fill="url(#cyanSky)" opacity="0.7" />
+    </g>
+
+    <!-- Orbiting Energy Ring around Engine -->
+    <g transform="translate(100, 40) rotate(-20)">
+      <ellipse cx="0" cy="0" rx="320" ry="120" fill="none" stroke="url(#cyanFuchsia)" stroke-width="1.5" stroke-dasharray="12 20 4 20" opacity="0.6" filter="url(#glow)" />
+      <circle cx="280" cy="-55" r="6" fill="#d946ef" filter="url(#intenseGlow)" />
+      <circle cx="-300" cy="40" r="5" fill="#06b6d4" filter="url(#intenseGlow)" />
+    </g>
+
+    <!-- Floating Audio/Media Sound Wave Particle Envelope -->
+    <g transform="translate(280, -40)" filter="url(#glow)">
+      <circle cx="0" cy="0" r="3" fill="#38bdf8" />
+      <circle cx="15" cy="-20" r="4" fill="#d946ef" />
+      <circle cx="35" cy="-10" r="2" fill="#06b6d4" />
+      <circle cx="-20" cy="-35" r="5" fill="#8b5cf6" />
+      <line x1="0" y1="0" x2="15" y2="-20" stroke="#d946ef" stroke-width="0.8" opacity="0.5" />
+      <line x1="15" y1="-20" x2="35" y2="-10" stroke="#06b6d4" stroke-width="0.8" opacity="0.5" />
+    </g>
+
+  </g> <!-- End Isometric Group -->
+
+  <!-- ================= VIGNETTE & FRAME BORDER ================= -->
+  <!-- Outer Modern High-Tech Border Frame -->
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#1e293b" stroke-width="2" />
+  
+  <!-- Corner Tech Elements -->
+  <path d="M 0 40 L 0 0 L 40 0" fill="none" stroke="#06b6d4" stroke-width="4" />
+  <path d="M 1160 0 L 1200 0 L 1200 40" fill="none" stroke="#06b6d4" stroke-width="4" />
+  <path d="M 0 590 L 0 630 L 40 630" fill="none" stroke="#06b6d4" stroke-width="4" />
+  <path d="M 1160 630 L 1200 630 L 1200 590" fill="none" stroke="#06b6d4" stroke-width="4" />
+
+  <!-- Bottom Technical Grid Coordinates -->
+  <text x="1160" y="605" font-family="'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="end" letter-spacing="1">SYSTEM: READY • NODE_ID // 8094-TOPVIEW</text>
+  <text x="40" y="605" font-family="'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" letter-spacing="1">HELIA TECH ARCHITECTURE ENGINE v4.2</text>
+</svg>

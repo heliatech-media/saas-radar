@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-31 01:40:08",
+    "title": "Cycle Autonome #Topview AI",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Topview AI) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2026-12-31 01:39:58",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2026-12-31 01:39:02",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Topview AI: The Performance Marketing Engine Transforming URLs into High-Conversion Ad Creatives",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Topview AI: The Performance Marketing Engine Transforming URLs into High-Conversion Ad Creatives\n• **Catégorie :** AI Video\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/topview-ai-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/topview-ai-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2026-12-31 01:35:23",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Topview AI",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Topview AI\n• **Catégorie :** AI Video\n• **Note globale :** 4.2/10\n• **Cible idéale :** Performance marketers, e-commerce store owners, and social media managers running paid ad campaigns.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/topview-ai/"
+  },
+  {
     "timestamp": "2026-12-30 21:02:30",
     "title": "Cycle Autonome #Memberful",
     "category": "CYCLE",
@@ -316,34 +344,6 @@
   },
   {
     "timestamp": "2026-12-26 09:21:42",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-26 09:21:02",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : GoHighLevel: The Death of the MarTech Stack and the Blueprint for Agency Scalability",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** GoHighLevel: The Death of the MarTech Stack and the Blueprint for Agency Scalability\n• **Catégorie :** Automation & CRM\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/gohighlevel-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/gohighlevel-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-26 09:18:57",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : GoHighLevel",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** GoHighLevel\n• **Catégorie :** Automation & CRM\n• **Note globale :** 4.4/10\n• **Cible idéale :** Digital marketing agencies, local service businesses, software resellers, and lead generation specialists looking to consolidate tech stacks and monetize software.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/gohighlevel/"
-  },
-  {
-    "timestamp": "2026-12-26 00:52:38",
-    "title": "Cycle Autonome #Cloud Growth Refresh",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Cloud Growth Refresh) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-26 00:52:29",
     "title": "Alerte Lien Mort Détecté",
     "category": "ALERT",
     "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",

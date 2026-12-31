@@ -262,7 +262,8 @@ AFFILIATE_MAP = {
     "flodesk": "https://flodesk.com/c/heliatech",
     "scribe": "https://scribehow.com?via=heliatech",
     "lovo-ai": "https://lovo.ai?fpr=heliatech",
-    "captivate": "https://www.captivate.fm/?fpr=heliatech"
+    "captivate": "https://www.captivate.fm/?fpr=heliatech",
+    "memberful": "https://memberful.com/?via=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:
