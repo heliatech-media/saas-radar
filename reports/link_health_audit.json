@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31 19:17:08",
+  "timestamp": "2027-01-01 02:00:50",
   "total_links_audited": 209,
   "healthy_links": 206,
   "broken_links_count": 3,
@@ -13,11 +13,12 @@
       "healthy": false
     },
     {
-      "slug": "papaya-global",
-      "target_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 404,
-      "healthy": false
+      "slug": "klaviyo",
+      "target_url": "https://www.klaviyo.com/?via=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.klaviyo.com', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "toplyne",
@@ -388,7 +389,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=Q6JFQQ3NhDOXWj&gsxid=Q6JFQQ3NhDOXWj&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=I6zZ4JMHOJ7aXG&gsxid=I6zZ4JMHOJ7aXG&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -627,7 +628,7 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 403,
+      "status_code": 200,
       "healthy": true
     },
     {
@@ -647,9 +648,10 @@
     {
       "slug": "klaviyo",
       "target_url": "https://www.klaviyo.com/?via=heliatech",
-      "final_url": "https://www.klaviyo.com/?via=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='www.klaviyo.com', port=443): Read timed out. (read timeout=5)"
     },
     {
       "slug": "koalawriter",
@@ -851,8 +853,8 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 404,
-      "healthy": false
+      "status_code": 200,
+      "healthy": true
     },
     {
       "slug": "partnerstack",
@@ -864,7 +866,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=bSoENjW5apk7RD&gsxid=bSoENjW5apk7RD&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=nfYMtmnpgvtwAa&gsxid=nfYMtmnpgvtwAa&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -913,7 +915,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=9A9cA90m6RF3pl&gsxid=9A9cA90m6RF3pl&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=AAV77CgbiarxgR&gsxid=AAV77CgbiarxgR&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1193,8 +1195,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://www.substack.com/",
-      "status_code": 403,
+      "final_url": "https://substack.com/",
+      "status_code": 200,
       "healthy": true
     },
     {

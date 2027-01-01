@@ -136,7 +136,7 @@ In under 15 minutes, you have replaced a 400-line Python script and a dedicated 
 
 No enterprise tool is without compromises. Here is how Gumloop balances high-powered flexibility against real-world operational friction:
 
-| Capability / Feature | Gumloop Canvas | Legacy IPaaS (Zapier/Make) | Custom Python Scripting |
+| Capability / Feature | Gumloop Canvas | Legacy IPaaS ([Zapier](/reviews/zapier)/[Make](/reviews/make)) | Custom Python Scripting |
 | :--- | :--- | :--- | :--- |
 | **AI Native Multi-Model DAG** | **Native** (Seamless multi-LLM chaining) | Basic / [Linear](/reviews/linear) (Single prompt wrappers) | High (Manual API integration required) |
 | **Dynamic Web Scraping** | **Native** (Headless JS + CAPTCHA handling) | Extremely Limited (Static HTML only) | High (Requires Playwright/Puppeteer maintenance) |

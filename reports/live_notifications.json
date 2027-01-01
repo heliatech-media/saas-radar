@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2027-01-01 02:01:02",
+    "title": "Cycle Autonome #Play.ht",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Play.ht) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2027-01-01 02:00:50",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 3 lien(s) d'affiliation en anomalie :\n• `gumroad, klaviyo, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2027-01-01 01:56:18",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Play.ht",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Play.ht\n• **Catégorie :** AI Audio & Voice Synthesis\n• **Note globale :** 4.5/10\n• **Cible idéale :** Content creators, e-learning developers, and media companies needing scalable, high-quality narration.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/play-ht/"
+  },
+  {
     "timestamp": "2026-12-31 19:17:34",
     "title": "Cycle Autonome #Cloud Growth Refresh",
     "category": "CYCLE",
@@ -327,26 +348,5 @@
     "category": "CYCLE",
     "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Activepieces) et mis à jour le calendrier social.",
     "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-27 03:34:09",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-27 03:33:01",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Activepieces: Bridging the Automation Divide Between Zapier Simplicity and n8n Complexity",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Activepieces: Bridging the Automation Divide Between Zapier Simplicity and n8n Complexity\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/activepieces-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/activepieces-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-27 03:31:29",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Activepieces",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Activepieces\n• **Catégorie :** Automation\n• **Note globale :** 4.6/10\n• **Cible idéale :** Developers, agencies, and SMBs who want to own their automation infrastructure without the steep learning curve of complex self-hosted alternatives.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/activepieces/"
   }
 ]
