@@ -264,7 +264,8 @@ AFFILIATE_MAP = {
     "lovo-ai": "https://lovo.ai?fpr=heliatech",
     "captivate": "https://www.captivate.fm/?fpr=heliatech",
     "memberful": "https://memberful.com/?via=heliatech",
-    "gumloop": "https://www.gumloop.com/?via=heliatech"
+    "gumloop": "https://www.gumloop.com/?via=heliatech",
+    "play-ht": "https://play.ht/?fpr=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

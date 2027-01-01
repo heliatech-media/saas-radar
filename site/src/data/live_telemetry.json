@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-01 02:00:26 UTC",
+  "last_updated": "2027-01-01 19:21:58 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 179,
-    "total_published_investigations": 406,
-    "reviews_audited": 179,
-    "masterclasses_and_duels": 227,
+    "total_monetized_tools": 180,
+    "total_published_investigations": 408,
+    "reviews_audited": 180,
+    "masterclasses_and_duels": 228,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$62,650 USD",
+    "projected_monthly_mrr": "$63,000 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -618,6 +618,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "play-ht",
+      "destination": "https://play.ht/?fpr=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "podcastle",
       "destination": "https://podcastle.ai/?via=heliatech",
       "type": "Commission Partner"
@@ -970,39 +975,39 @@
   ],
   "recent_events": [
     {
+      "timestamp": "2026-12-27 19:23:17",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue",
+      "category": "CONTENT",
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue\n• **Catégorie :** AI Chat Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typingmind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/typingmind-evolution-guide-2026/"
+    },
+    {
+      "timestamp": "2026-12-27 19:21:06",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
+      "category": "REVIEW",
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Chat Interface\n• **Note globale :** 4.7/10\n• **Cible idéale :** Developers, power users, content teams, and privacy-conscious professionals looking to consolidate access to multiple LLMs while drastically reducing monthly AI software overhead.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/typingmind/"
+    },
+    {
+      "timestamp": "2026-12-27 12:35:43",
+      "title": "Cycle Autonome #Folk",
+      "category": "CYCLE",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Folk) et mis à jour le calendrier social.",
+      "link": "https://heliatech.online/sentinel/suivicontrol"
+    },
+    {
+      "timestamp": "2026-12-27 12:32:05",
+      "title": "Alerte Lien Mort Détecté",
+      "category": "ALERT",
+      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+      "link": null
+    },
+    {
       "timestamp": "2026-12-27 12:31:21",
       "title": "📰 NOUVEL ARTICLE PUBLIÉ : Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture",
       "category": "CONTENT",
       "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture\n• **Catégorie :** CRM & Sales Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/folk-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
       "link": "https://heliatech.online/blog/folk-evolution-guide-2026/"
-    },
-    {
-      "timestamp": "2026-12-27 12:24:20",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Folk",
-      "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Folk\n• **Catégorie :** CRM & Sales Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** Founders, agency owners, venture capital teams, and lean sales teams operating across G Suite and LinkedIn.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/folk/"
-    },
-    {
-      "timestamp": "2026-12-27 03:34:41",
-      "title": "Cycle Autonome #Activepieces",
-      "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Activepieces) et mis à jour le calendrier social.",
-      "link": "https://heliatech.online/sentinel/suivicontrol"
-    },
-    {
-      "timestamp": "2026-12-27 03:34:09",
-      "title": "Alerte Lien Mort Détecté",
-      "category": "ALERT",
-      "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 1 lien(s) d'affiliation en anomalie :\n• `toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-      "link": null
-    },
-    {
-      "timestamp": "2026-12-27 03:33:01",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Activepieces: Bridging the Automation Divide Between Zapier Simplicity and n8n Complexity",
-      "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Activepieces: Bridging the Automation Divide Between Zapier Simplicity and n8n Complexity\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/activepieces-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/activepieces-evolution-guide-2026/"
     }
   ]
 }

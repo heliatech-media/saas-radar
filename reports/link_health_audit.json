@@ -1,9 +1,9 @@
 {
-  "timestamp": "2027-01-01 02:00:50",
-  "total_links_audited": 209,
+  "timestamp": "2027-01-01 19:22:18",
+  "total_links_audited": 210,
   "healthy_links": 206,
-  "broken_links_count": 3,
-  "health_rate": "98.6%",
+  "broken_links_count": 4,
+  "health_rate": "98.1%",
   "broken_links": [
     {
       "slug": "gumroad",
@@ -13,12 +13,19 @@
       "healthy": false
     },
     {
-      "slug": "klaviyo",
-      "target_url": "https://www.klaviyo.com/?via=heliatech",
+      "slug": "papaya-global",
+      "target_url": "https://www.papayaglobal.com/?ref=heliatech",
+      "final_url": "https://www.papayaglobal.com/?ref=heliatech",
+      "status_code": 404,
+      "healthy": false
+    },
+    {
+      "slug": "play-ht",
+      "target_url": "https://play.ht/?fpr=heliatech",
       "final_url": "FAILED",
       "status_code": 0,
       "healthy": false,
-      "error": "HTTPSConnectionPool(host='www.klaviyo.com', port=443): Read timed out. (read timeout=5)"
+      "error": "HTTPSConnectionPool(host='play.ht', port=443): Max retries exceeded with url: /?fpr=heliatech (Caused by NameResolutionError(\"HTTPSConnection(host='play.ht', port=443): Failed to resolve 'play.ht' ([Errno -5] No address associated with hostname)\"))"
     },
     {
       "slug": "toplyne",
@@ -389,7 +396,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=I6zZ4JMHOJ7aXG&gsxid=I6zZ4JMHOJ7aXG&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=016tS3MlKP9ONL&gsxid=016tS3MlKP9ONL&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -628,7 +635,7 @@
       "slug": "kit",
       "target_url": "https://kit.com/?via=heliatech",
       "final_url": "https://kit.com/?via=heliatech",
-      "status_code": 200,
+      "status_code": 403,
       "healthy": true
     },
     {
@@ -648,10 +655,9 @@
     {
       "slug": "klaviyo",
       "target_url": "https://www.klaviyo.com/?via=heliatech",
-      "final_url": "FAILED",
-      "status_code": 0,
-      "healthy": false,
-      "error": "HTTPSConnectionPool(host='www.klaviyo.com', port=443): Read timed out. (read timeout=5)"
+      "final_url": "https://www.klaviyo.com/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
     },
     {
       "slug": "koalawriter",
@@ -853,8 +859,8 @@
       "slug": "papaya-global",
       "target_url": "https://www.papayaglobal.com/?ref=heliatech",
       "final_url": "https://www.papayaglobal.com/?ref=heliatech",
-      "status_code": 200,
-      "healthy": true
+      "status_code": 404,
+      "healthy": false
     },
     {
       "slug": "partnerstack",
@@ -866,7 +872,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=nfYMtmnpgvtwAa&gsxid=nfYMtmnpgvtwAa&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=fJtSFlrKDL1Eyz&gsxid=fJtSFlrKDL1Eyz&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -913,9 +919,17 @@
       "healthy": true
     },
     {
+      "slug": "play-ht",
+      "target_url": "https://play.ht/?fpr=heliatech",
+      "final_url": "FAILED",
+      "status_code": 0,
+      "healthy": false,
+      "error": "HTTPSConnectionPool(host='play.ht', port=443): Max retries exceeded with url: /?fpr=heliatech (Caused by NameResolutionError(\"HTTPSConnection(host='play.ht', port=443): Failed to resolve 'play.ht' ([Errno -5] No address associated with hostname)\"))"
+    },
+    {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=AAV77CgbiarxgR&gsxid=AAV77CgbiarxgR&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=FizyYGY3X8fTGQ&gsxid=FizyYGY3X8fTGQ&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1195,8 +1209,8 @@
     {
       "slug": "substack",
       "target_url": "https://www.substack.com",
-      "final_url": "https://substack.com/",
-      "status_code": 200,
+      "final_url": "https://www.substack.com/",
+      "status_code": 403,
       "healthy": true
     },
     {

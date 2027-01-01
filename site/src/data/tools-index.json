@@ -1058,6 +1058,16 @@
     "commission_rate": "20% recurring"
   },
   {
+    "name": "Neon",
+    "slug": "neon-postgres",
+    "tagline": "Serverless Postgres built for the modern developer workflow.",
+    "category": "DevTools",
+    "rating": 4.6,
+    "starting_price": "$19/mo",
+    "best_for": "Full-stack developers, DevOps engineers, and teams building modern web applications on Vercel, Next.js, or similar stacks.",
+    "affiliate_url": "https://neon.tech"
+  },
+  {
     "name": "Notion AI",
     "slug": "notion-ai",
     "tagline": "Embed generative intelligence directly into your workspace notes, databases, and documents.",
@@ -1174,7 +1184,8 @@
     "rating": 4.5,
     "starting_price": "$31/mo",
     "best_for": "Content creators, e-learning developers, and media companies needing scalable, high-quality narration.",
-    "affiliate_url": "https://play.ht"
+    "affiliate_url": "https://play.ht/?fpr=heliatech",
+    "commission_rate": "30% recurring"
   },
   {
     "name": "Podcastle",

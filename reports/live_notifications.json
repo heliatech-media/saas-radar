@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2027-01-01 19:25:57",
+    "title": "Cycle Autonome #Neon",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Neon) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2027-01-01 19:22:18",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 4 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, play-ht, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2027-01-01 19:21:42",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Neon: The Genesis of Serverless Postgres and the Executive Guide to Database Branching in 2026",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Neon: The Genesis of Serverless Postgres and the Executive Guide to Database Branching in 2026\n• **Catégorie :** DevTools\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/neon-postgres-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/neon-postgres-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2027-01-01 19:19:53",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : Neon",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Neon\n• **Catégorie :** DevTools\n• **Note globale :** 4.6/10\n• **Cible idéale :** Full-stack developers, DevOps engineers, and teams building modern web applications on Vercel, Next.js, or similar stacks.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/neon-postgres/"
+  },
+  {
     "timestamp": "2027-01-01 02:01:02",
     "title": "Cycle Autonome #Play.ht",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Cycle Autonome #Folk",
     "category": "CYCLE",
     "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Folk) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-27 12:32:05",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-27 12:31:21",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture\n• **Catégorie :** CRM & Sales Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/folk-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/folk-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-27 12:24:20",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : Folk",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Folk\n• **Catégorie :** CRM & Sales Automation\n• **Note globale :** 4.5/10\n• **Cible idéale :** Founders, agency owners, venture capital teams, and lean sales teams operating across G Suite and LinkedIn.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/folk/"
-  },
-  {
-    "timestamp": "2026-12-27 03:34:41",
-    "title": "Cycle Autonome #Activepieces",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Activepieces) et mis à jour le calendrier social.",
     "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

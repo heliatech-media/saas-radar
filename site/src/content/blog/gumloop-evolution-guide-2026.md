@@ -150,7 +150,7 @@ No enterprise tool is without compromises. Here is how Gumloop balances high-pow
 * **Code Injection Escape Hatches:** Python and JavaScript nodes guarantee your workflow never gets blocked by pre-built node limits.
 
 ### Limitations
-* **Architectural Learning Curve:** Operations managers accustomed to simple Zapier triggers will need to adjust to structural DAG node thinking.
+* **Architectural Learning Curve:** Operations managers accustomed to simple [Zapier](/reviews/zapier) triggers will need to adjust to structural DAG node thinking.
 * **Credit Consumption Management:** Unchecked high-frequency visual scrapers combined with heavy reasoning models can deplete operational credits rapidly if loops are misconfigured.
 
 ---
