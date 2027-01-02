@@ -1,7 +1,7 @@
 {
-  "timestamp": "2027-01-01 19:22:18",
-  "total_links_audited": 210,
-  "healthy_links": 206,
+  "timestamp": "2027-01-02 01:56:32",
+  "total_links_audited": 212,
+  "healthy_links": 208,
   "broken_links_count": 4,
   "health_rate": "98.1%",
   "broken_links": [
@@ -396,7 +396,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=016tS3MlKP9ONL&gsxid=016tS3MlKP9ONL&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=0nvySl1nv5tnew&gsxid=0nvySl1nv5tnew&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -814,6 +814,13 @@
       "healthy": true
     },
     {
+      "slug": "neon-postgres",
+      "target_url": "https://neon.tech/?ref=heliatech",
+      "final_url": "https://neon.com/?ref=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
       "slug": "notion",
       "target_url": "https://www.notion.com",
       "final_url": "https://www.notion.com/",
@@ -872,7 +879,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=fJtSFlrKDL1Eyz&gsxid=fJtSFlrKDL1Eyz&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=KEDIY0dc2ZYHg5&gsxid=KEDIY0dc2ZYHg5&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -929,7 +936,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=FizyYGY3X8fTGQ&gsxid=FizyYGY3X8fTGQ&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=xYqmFXiFSkZomA&gsxid=xYqmFXiFSkZomA&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1182,6 +1189,13 @@
       "slug": "soundraw",
       "target_url": "https://soundraw.io",
       "final_url": "https://soundraw.io/",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "sparkloop",
+      "target_url": "https://www.sparkloop.com",
+      "final_url": "https://www.sparkloop.com/",
       "status_code": 200,
       "healthy": true
     },

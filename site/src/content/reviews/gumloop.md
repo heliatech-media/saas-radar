@@ -180,7 +180,7 @@ Gumloop is used for building advanced AI-driven visual automations, multi-step L
 
 ### How does Gumloop compare to Zapier or Make?
 
-While Zapier and [Make](/reviews/make) excel at simple API connections between SaaS tools, Gumloop is purpose-built for non-deterministic AI tasks, headless browser automation, custom Python execution, and multi-model LLM chaining that traditional IPaaS software cannot easily handle.
+While [Zapier](/reviews/zapier) and [Make](/reviews/make) excel at simple API connections between SaaS tools, Gumloop is purpose-built for non-deterministic AI tasks, headless browser automation, custom Python execution, and multi-model LLM chaining that traditional IPaaS software cannot easily handle.
 
 ### Can I run custom code inside Gumloop workflows?
 

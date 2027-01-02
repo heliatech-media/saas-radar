@@ -265,7 +265,8 @@ AFFILIATE_MAP = {
     "captivate": "https://www.captivate.fm/?fpr=heliatech",
     "memberful": "https://memberful.com/?via=heliatech",
     "gumloop": "https://www.gumloop.com/?via=heliatech",
-    "play-ht": "https://play.ht/?fpr=heliatech"
+    "play-ht": "https://play.ht/?fpr=heliatech",
+    "neon-postgres": "https://neon.tech/?ref=heliatech"
 }
 
 # Strict Anonymity & Institutional Branding Policy:

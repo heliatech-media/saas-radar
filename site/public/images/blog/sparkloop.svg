@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="70%" cy="45%" r="75%" fx="65%" fy="40%">
+      <stop offset="0%" stop-color="#1e0b36" />
+      <stop offset="40%" stop-color="#0b1021" />
+      <stop offset="100%" stop-color="#030712" />
+    </radialGradient>
+    <radialGradient id="cyan-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="fuchsia-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="violet-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Linear Gradients for Shapes & Text -->
+    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="40%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#080d1a" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.4" />
+    </linearGradient>
+    <linearGradient id="loop-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="loop-grad-2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="50%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="chart-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="pill-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.15" />
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-heavy" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+
+    <!-- Pattern -->
+    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.6" />
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.3" />
+    </pattern>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.3" />
+    </pattern>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="630" fill="url(#bg-radial)" />
+
+  <!-- Cyber Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#cyber-grid)" opacity="0.8" />
+  <rect width="1200" height="630" fill="url(#dots)" opacity="0.5" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="880" cy="280" r="280" fill="url(#cyan-glow)" filter="blur(30px)" />
+  <circle cx="750" cy="380" r="240" fill="url(#fuchsia-glow)" filter="blur(40px)" />
+  <circle cx="1000" cy="180" r="200" fill="url(#violet-glow)" filter="blur(30px)" />
+  <circle cx="250" cy="450" r="220" fill="url(#cyan-glow)" opacity="0.5" filter="blur(40px)" />
+
+  <!-- Decorative Background Vector Grid Lines & Tech Accents -->
+  <g stroke="#334155" stroke-width="1" opacity="0.4">
+    <line x1="80" y1="0" x2="80" y2="630" stroke-dasharray="4 4" />
+    <line x1="560" y1="0" x2="560" y2="630" stroke-dasharray="4 4" />
+    <line x1="0" y1="560" x2="1200" y2="560" stroke-dasharray="4 4" />
+    <line x1="0" y1="70" x2="1200" y2="70" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Technical Crosshairs & Coordinates -->
+  <g fill="#475569" font-family="system-ui, -apple-system, monospace" font-size="9" letter-spacing="1">
+    <text x="90" y="85">SYS.REF // 099.4A</text>
+    <text x="490" y="85">LOC: 45.109 // -12.094</text>
+    <text x="90" y="550">STATUS: ENGINE_ACTIVE</text>
+    <text x="440" y="550">FRAMEWORK: K-FACTOR v4.2</text>
+    <circle cx="80" cy="70" r="3" fill="#06b6d4" />
+    <circle cx="560" cy="70" r="3" fill="#8b5cf6" />
+    <circle cx="80" cy="560" r="3" fill="#38bdf8" />
+    <circle cx="560" cy="560" r="3" fill="#d946ef" />
+  </g>
+
+  <!-- ==================== RIGHT SIDE: 3D VIRAL ENGINE ACCELERATOR METAPHOR ==================== -->
+
+  <!-- Engine Perspective Grid Base (Isometric Floor) -->
+  <g transform="translate(850, 340) skewX(-48) scale(1, 0.5)" opacity="0.3">
+    <circle cx="0" cy="0" r="260" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="8 6" />
+    <circle cx="0" cy="0" r="200" fill="none" stroke="#8b5cf6" stroke-width="2" />
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#d946ef" stroke-width="1.5" stroke-dasharray="4 4" />
+    <line x1="-280" y1="0" x2="280" y2="0" stroke="#06b6d4" stroke-width="1.5" />
+    <line x1="0" y1="-280" x2="0" y2="280" stroke="#06b6d4" stroke-width="1.5" />
+  </g>
+
+  <!-- Central 3D Infinity Viral Loop (The SparkLoop Core) -->
+  <g filter="url(#shadow)">
+    <!-- Back Loop Segment -->
+    <path d="M 720 310 C 650 210, 700 130, 800 150 C 890 170, 940 270, 990 320 C 1050 380, 1120 370, 1110 270 C 1100 180, 980 170, 900 250" 
+          fill="none" stroke="url(#loop-grad-1)" stroke-width="16" stroke-linecap="round" opacity="0.5" filter="url(#glow-soft)" />
+
+    <!-- Outer Glow Outer Loop -->
+    <path d="M 690 280 C 620 380, 720 450, 810 420 C 910 390, 950 280, 1010 230 C 1070 180, 1140 220, 1120 320 C 1090 440, 950 440, 850 340 L 690 280 Z" 
+          fill="none" stroke="url(#loop-grad-2)" stroke-width="6" opacity="0.4" filter="url(#glow-heavy)" />
+
+    <!-- Main Dynamic Infinity Loop Structure -->
+    <!-- Left Loop (Input/Subscriber Acquisition) -->
+    <path d="M 850 310 C 760 180, 630 200, 640 310 C 650 420, 780 430, 850 310 Z" 
+          fill="none" stroke="url(#loop-grad-1)" stroke-width="12" stroke-linecap="round" filter="url(#glow-soft)" />
+    
+    <!-- Right Loop (Viral Expansion & Monetization) -->
+    <path d="M 850 310 C 920 190, 1070 190, 1070 300 C 1070 410, 930 430, 850 310 Z" 
+          fill="none" stroke="url(#loop-grad-2)" stroke-width="12" stroke-linecap="round" filter="url(#glow-soft)" />
+
+    <!-- Core Energy Flow Lines (Animated style dashes) -->
+    <path d="M 850 310 C 760 180, 630 200, 640 310 C 650 420, 780 430, 850 310 C 920 190, 1070 190, 1070 300 C 1070 410, 930 430, 850 310 Z" 
+          fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="12 20 4 15 30 10" stroke-linecap="round" opacity="0.9" filter="url(#glow-soft)" />
+  </g>
+
+  <!-- Central Reactor Node (Core Spark Engine) -->
+  <g transform="translate(850, 310)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="45" fill="#080e1a" stroke="url(#brand-grad)" stroke-width="3" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4" />
+    <circle cx="0" cy="0" r="25" fill="url(#brand-grad)" opacity="0.8" filter="url(#glow-heavy)" />
+    <!-- Glowing Spark Icon Motif -->
+    <path d="M -8 -2 L 2 -14 L 0 -3 L 10 -3 L -2 12 L 0 3 Z" fill="#ffffff" filter="url(#glow-soft)" />
+  </g>
+
+  <!-- Orbiting Subscriber & Referral Nodes -->
+  <!-- Node 1: Subscriber Source (Left Top) -->
+  <g transform="translate(670, 210)" filter="url(#shadow)">
+    <line x1="0" y1="0" x2="-30" y2="-30" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="2 2" />
+    <circle cx="0" cy="0" r="18" fill="#0f172a" stroke="#06b6d4" stroke-width="2" />
+    <circle cx="0" cy="0" r="6" fill="#06b6d4" filter="url(#glow-soft)" />
+    <!-- User Icon -->
+    <path d="M -5 6 C -5 2, -2 0, 0 0 C 2 0, 5 2, 5 6 Z M 0 -2 A 3 3 0 1 0 0 -8 A 3 3 0 1 0 0 -2 Z" fill="#e0f2fe" opacity="0.8" />
+  </g>
+
+  <!-- Node 2: Viral Trigger Point (Right Top) -->
+  <g transform="translate(1010, 210)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="22" fill="#0f172a" stroke="#d946ef" stroke-width="2" />
+    <circle cx="0" cy="0" r="8" fill="#d946ef" filter="url(#glow-soft)" />
+    <!-- Pulse Ring -->
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#d946ef" stroke-width="1.5" opacity="0.5" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Node 3: Reward Unlocked Node (Bottom Right) -->
+  <g transform="translate(970, 410)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="16" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+    <path d="M -4 1 L -1 4 L 5 -3" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Node 4: Milestone Reached (Bottom Left) -->
+  <g transform="translate(710, 390)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="14" fill="#0f172a" stroke="#8b5cf6" stroke-width="2" />
+    <circle cx="0" cy="0" r="5" fill="#8b5cf6" filter="url(#glow-soft)" />
+  </g>
+
+  <!-- Floating UI Data Cards around the Engine -->
+
+  <!-- UI Card 1: Live Growth Vector Curve (Top Right Floating) -->
+  <g transform="translate(930, 90)" filter="url(#shadow)">
+    <rect width="210" height="100" rx="12" fill="url(#card-bg)" stroke="url(#card-border)" stroke-width="1.5" />
+    <rect width="210" height="100" rx="12" fill="#06b6d4" opacity="0.03" />
+    
+    <!-- Card Header -->
+    <text x="16" y="28" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1">VIRAL INJECTION RATE</text>
+    <text x="16" y="52" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="800">+342.8%</text>
+    <rect x="135" y="38" width="60" height="20" rx="10" fill="#059669" fill-opacity="0.2" stroke="#10b981" stroke-width="1" />
+    <text x="165" y="52" fill="#34d399" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">K = 2.84</text>
+    
+    <!-- Mini Sparkline Graph -->
+    <path d="M 16 82 L 50 78 L 85 81 L 115 68 L 145 72 L 175 58 L 194 54" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 16 82 L 50 78 L 85 81 L 115 68 L 145 72 L 175 58 L 194 54 L 194 90 L 16 90 Z" fill="url(#chart-fill)" />
+    <circle cx="194" cy="54" r="3.5" fill="#38bdf8" filter="url(#glow-soft)" />
+  </g>
+
+  <!-- UI Card 2: Automated Webhook Trigger (Bottom Right Floating) -->
+  <g transform="translate(680, 440)" filter="url(#shadow)">
+    <rect width="240" height="110" rx="12" fill="url(#card-bg)" stroke="url(#card-border)" stroke-width="1.5" />
+    
+    <!-- Header -->
+    <circle cx="24" cy="24" r="5" fill="#10b981" filter="url(#glow-soft)" />
+    <text x="38" y="28" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="700">ESP_SYNC :: WEBHOOK_OK</text>
+    <line x1="16" y1="42" x2="224" y2="42" stroke="#334155" stroke-width="1" />
+    
+    <!-- Code Lines -->
+    <text x="16" y="62" fill="#38bdf8" font-family="monospace" font-size="10">event <tspan fill="#94a3b8">:</tspan> <tspan fill="#f472b6">"referral.reward_unlocked"</tspan></text>
+    <text x="16" y="78" fill="#38bdf8" font-family="monospace" font-size="10">subscriber <tspan fill="#94a3b8">:</tspan> <tspan fill="#a78bfa">"usr_88f92a10"</tspan></text>
+    <text x="16" y="94" fill="#38bdf8" font-family="monospace" font-size="10">payout_status <tspan fill="#94a3b8">:</tspan> <tspan fill="#34d399">"AUTOMATED_INSTANT"</tspan></text>
+  </g>
+
+  <!-- Floating Network Particle Streams -->
+  <g fill="#38bdf8" filter="url(#glow-soft)">
+    <circle cx="680" cy="180" r="3" opacity="0.8" />
+    <circle cx="750" cy="140" r="2" opacity="0.6" />
+    <circle cx="920" cy="200" r="3.5" opacity="0.9" />
+    <circle cx="1060" cy="240" r="2.5" opacity="0.7" />
+    <circle cx="1120" cy="380" r="3" opacity="0.8" />
+    <circle cx="800" cy="480" r="2" opacity="0.5" />
+    <circle cx="620" cy="360" r="3.5" opacity="0.9" />
+  </g>
+
+  <!-- Visual Connecting Rays -->
+  <path d="M 850 310 L 930 140" stroke="#06b6d4" stroke-width="1" stroke-dasharray="3 3" opacity="0.6" />
+  <path d="M 850 310 L 780 440" stroke="#d946ef" stroke-width="1" stroke-dasharray="3 3" opacity="0.6" />
+
+  <!-- ==================== LEFT SIDE: BRANDING, HEADLINE & METRICS ==================== -->
+
+  <!-- Top Pill Badge -->
+  <g transform="translate(80, 75)" filter="url(#shadow)">
+    <rect width="320" height="32" rx="16" fill="url(#pill-bg)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
+    <circle cx="18" cy="16" r="5" fill="#06b6d4" filter="url(#glow-soft)">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="20" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+  </g>
+
+  <!-- Main Investigation Title -->
+  <g transform="translate(80, 145)">
+    <!-- Main Tool Name -->
+    <text x="0" y="45" fill="url(#text-grad)" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="900" letter-spacing="-1" filter="url(#shadow)">
+      SPARKLOOP
+    </text>
+    
+    <!-- Subtitle Category Badge -->
+    <g transform="translate(375, 12)">
+      <rect width="135" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="1" />
+      <text x="67" y="17" fill="#c084fc" font-family="system-ui, sans-serif" font-size="10" font-weight="800" letter-spacing="1" text-anchor="middle">ENTERPRISE SCALE</text>
+    </g>
+
+    <!-- Investigation Headline Text -->
+    <text x="0" y="85" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.2">
+      The Architecture of Viral Newsletter Growth
+    </text>
+    <text x="0" y="112" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="0">
+      &amp; The 2026 Operator Playbook
+    </text>
+
+    <!-- Description Paragraph -->
+    <text x="0" y="150" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" width="460" opacity="0.9">
+      <tspan x="0" dy="0">An in-depth technical analysis of SparkLoop's referral mechanics,</tspan>
+      <tspan x="0" dy="20">custom API webhook infrastructure, co-registration partner networks,</tspan>
+      <tspan x="0" dy="20">and automated subscriber LTV acceleration loops.</tspan>
+    </text>
+  </g>
+
+  <!-- Horizontal Tech Divider -->
+  <g transform="translate(80, 360)">
+    <line x1="0" y1="0" x2="450" y2="0" stroke="url(#brand-grad)" stroke-width="1.5" opacity="0.6" />
+    <rect x="0" y="-2" width="20" height="4" fill="#06b6d4" />
+    <rect x="430" y="-2" width="20" height="4" fill="#d946ef" />
+  </g>
+
+  <!-- Key Metrics Grid (3 Stat Boxes) -->
+  <g transform="translate(80, 385)">
+    <!-- Stat Box 1: Referral Growth -->
+    <g transform="translate(0, 0)" filter="url(#shadow)">
+      <rect width="138" height="85" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1" />
+      <rect width="138" height="85" rx="10" fill="#06b6d4" opacity="0.02" />
+      <text x="14" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">AVG VIRAL K-FACTOR</text>
+      <text x="14" y="54" fill="#06b6d4" font-family="system-ui, sans-serif" font-size="26" font-weight="900">1.85x</text>
+      <text x="14" y="72" fill="#34d399" font-family="system-ui, sans-serif" font-size="9" font-weight="700">↑ Top 5% Operators</text>
+    </g>
+
+    <!-- Stat Box 2: LTV Lift -->
+    <g transform="translate(154, 0)" filter="url(#shadow)">
+      <rect width="138" height="85" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1" />
+      <rect width="138" height="85" rx="10" fill="#8b5cf6" opacity="0.02" />
+      <text x="14" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">CPA REDUCTION</text>
+      <text x="14" y="54" fill="#a78bfa" font-family="system-ui, sans-serif" font-size="26" font-weight="900">-64%</text>
+      <text x="14" y="72" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="9" font-weight="700">via Partner Loops</text>
+    </g>
+
+    <!-- Stat Box 3: Automated Payouts -->
+    <g transform="translate(308, 0)" filter="url(#shadow)">
+      <rect width="142" height="85" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1" />
+      <rect width="142" height="85" rx="10" fill="#d946ef" opacity="0.02" />
+      <text x="14" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">ESP INTEGRATION</text>
+      <text x="14" y="54" fill="#f472b6" font-family="system-ui, sans-serif" font-size="24" font-weight="900">NATIVE</text>
+      <text x="14" y="72" fill="#f472b6" font-family="system-ui, sans-serif" font-size="9" font-weight="700">2-Way Sync Engine</text>
+    </g>
+  </g>
+
+  <!-- Article Metadata & Author Tag -->
+  <g transform="translate(80, 500)">
+    <!-- Author / Platform Pill -->
+    <g>
+      <circle cx="16" cy="16" r="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <path d="M 10 20 C 10 16, 13 14, 16 14 C 19 14, 22 16, 22 20 Z M 16 12 A 3 3 0 1 0 16 6 A 3 3 0 1 0 16 12 Z" fill="#38bdf8" />
+      <text x="38" y="14" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Helia Tech Systems Research</text>
+      <text x="38" y="28" fill="#64748b" font-family="system-ui, sans-serif" font-size="10" font-weight="500">Published Q1 2026 • 18 Min Read • Architectural Series</text>
+    </g>
+
+    <!-- Tech Specs Pills Right Below -->
+    <g transform="translate(310, 5)">
+      <rect width="70" height="20" rx="4" fill="#1e293b" />
+      <text x="35" y="14" fill="#94a3b8" font-family="monospace" font-size="9" text-anchor="middle">v4.8.0</text>
+      <rect x="76" y="0" width="65" height="20" rx="4" fill="#1e293b" />
+      <text x="108" y="14" fill="#06b6d4" font-family="monospace" font-size="9" text-anchor="middle">VERIFIED</text>
+    </g>
+  </g>
+
+  <!-- Frame/Border Framing Accents -->
+  <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.6">
+    <!-- Top-Left Corner -->
+    <path d="M 20 50 L 20 20 L 50 20" />
+    <!-- Top-Right Corner -->
+    <path d="M 1150 20 L 1180 20 L 1180 50" />
+    <!-- Bottom-Left Corner -->
+    <path d="M 20 580 L 20 610 L 50 610" />
+    <!-- Bottom-Right Corner -->
+    <path d="M 1180 580 L 1180 610 L 1150 610" />
+  </g>
+
+</svg>

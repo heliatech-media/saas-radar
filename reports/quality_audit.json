@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01 19:22:20",
-  "total_articles_scanned": 408,
+  "timestamp": "2027-01-02 01:56:33",
+  "total_articles_scanned": 410,
   "average_authenticity_score": "92.3/100",
   "honest_tradeoffs_coverage": "99.8%",
   "total_cliches_detected": 27,
@@ -11,18 +11,5 @@
     "Empirical data tables & pricing calculations per article",
     "Technical architecture & forensic engineer persona"
   ],
-  "flagged_files": [
-    {
-      "slug": "neon-postgres-evolution-guide-2026",
-      "file": "neon-postgres-evolution-guide-2026.md",
-      "authenticity_score": 75,
-      "has_honest_tradeoffs": true,
-      "has_empirical_table": false,
-      "cliche_matches_count": 0,
-      "cliches_found": [],
-      "invalid_go_links": [
-        "neon-postgres"
-      ]
-    }
-  ]
+  "flagged_files": []
 }

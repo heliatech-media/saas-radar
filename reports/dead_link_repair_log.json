@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-01T19:22:13.841206",
+  "timestamp": "2027-01-02T01:56:27.302073",
   "agent": "Helia-LinkDoctor",
   "status": "PLATFORM_HEALTHY_100",
   "stats": {
-    "total_content_files_scanned": 408,
-    "total_redirects_active": 210,
-    "new_redirects_healed": 30,
+    "total_content_files_scanned": 410,
+    "total_redirects_active": 212,
+    "new_redirects_healed": 31,
     "internal_links_repaired": 0,
     "external_targets_repaired": 1,
     "content_files_modified": 0
@@ -100,6 +100,11 @@
       "slug": "velocity-global",
       "target_url": "https://hellopebl.com/",
       "source_file": "best-deel-alternatives-2026.md"
+    },
+    {
+      "slug": "sparkloop",
+      "target_url": "https://www.sparkloop.com",
+      "source_file": "sparkloop-evolution-guide-2026.md"
     },
     {
       "slug": "relay",

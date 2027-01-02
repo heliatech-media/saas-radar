@@ -5,7 +5,7 @@ tagline: Serverless Postgres built for the modern developer workflow.
 category: DevTools
 rating: 4.6
 website_url: https://neon.tech
-affiliate_url: https://neon.tech
+affiliate_url: "https://neon.tech/?ref=heliatech"
 summary: Neon is a serverless PostgreSQL platform that separates storage from compute,
   enabling instant branching, scaling to zero, and rapid development cycles. It effectively
   turns your database into a Git-like workflow, allowing developers to spin up ephemeral

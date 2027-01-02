@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2027-01-02 01:57:02",
+    "title": "Cycle Autonome #SparkLoop",
+    "category": "CYCLE",
+    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (SparkLoop) et mis à jour le calendrier social.",
+    "link": "https://heliatech.online/sentinel/suivicontrol"
+  },
+  {
+    "timestamp": "2027-01-02 01:56:32",
+    "title": "Alerte Lien Mort Détecté",
+    "category": "ALERT",
+    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 4 lien(s) d'affiliation en anomalie :\n• `gumroad, papaya-global, play-ht, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
+    "link": null
+  },
+  {
+    "timestamp": "2027-01-02 01:55:09",
+    "title": "📰 NOUVEL ARTICLE PUBLIÉ : SparkLoop: The Architecture of Viral Newsletter Growth and the 2026 Operator Playbook",
+    "category": "CONTENT",
+    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** SparkLoop: The Architecture of Viral Newsletter Growth and the 2026 Operator Playbook\n• **Catégorie :** Newsletter Growth\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/sparkloop-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+    "link": "https://heliatech.online/blog/sparkloop-evolution-guide-2026/"
+  },
+  {
+    "timestamp": "2027-01-02 01:51:25",
+    "title": "⭐ NOUVELLE REVUE LOGICIEL : SparkLoop",
+    "category": "REVIEW",
+    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** SparkLoop\n• **Catégorie :** Newsletter Growth\n• **Note globale :** 4.8/10\n• **Cible idéale :** Newsletter operators, media companies, and creators scaling audiences via referral marketing.\n\n👉 Lire la fiche d'audit complète :",
+    "link": "https://heliatech.online/reviews/sparkloop/"
+  },
+  {
     "timestamp": "2027-01-01 19:25:57",
     "title": "Cycle Autonome #Neon",
     "category": "CYCLE",
@@ -319,34 +347,6 @@
     "title": "Cycle Autonome #TypingMind",
     "category": "CYCLE",
     "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
-    "link": "https://heliatech.online/sentinel/suivicontrol"
-  },
-  {
-    "timestamp": "2026-12-27 19:25:04",
-    "title": "Alerte Lien Mort Détecté",
-    "category": "ALERT",
-    "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
-    "link": null
-  },
-  {
-    "timestamp": "2026-12-27 19:23:17",
-    "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue",
-    "category": "CONTENT",
-    "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue\n• **Catégorie :** AI Chat Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typingmind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-    "link": "https://heliatech.online/blog/typingmind-evolution-guide-2026/"
-  },
-  {
-    "timestamp": "2026-12-27 19:21:06",
-    "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
-    "category": "REVIEW",
-    "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Chat Interface\n• **Note globale :** 4.7/10\n• **Cible idéale :** Developers, power users, content teams, and privacy-conscious professionals looking to consolidate access to multiple LLMs while drastically reducing monthly AI software overhead.\n\n👉 Lire la fiche d'audit complète :",
-    "link": "https://heliatech.online/reviews/typingmind/"
-  },
-  {
-    "timestamp": "2026-12-27 12:35:43",
-    "title": "Cycle Autonome #Folk",
-    "category": "CYCLE",
-    "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Folk) et mis à jour le calendrier social.",
     "link": "https://heliatech.online/sentinel/suivicontrol"
   }
 ]

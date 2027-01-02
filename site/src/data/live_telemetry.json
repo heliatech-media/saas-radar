@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-01 19:21:58 UTC",
+  "last_updated": "2027-01-02 01:56:14 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 180,
-    "total_published_investigations": 408,
-    "reviews_audited": 180,
-    "masterclasses_and_duels": 228,
+    "total_monetized_tools": 181,
+    "total_published_investigations": 410,
+    "reviews_audited": 181,
+    "masterclasses_and_duels": 229,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$63,000 USD",
+    "projected_monthly_mrr": "$63,350 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -568,6 +568,11 @@
       "type": "Commission Partner"
     },
     {
+      "slug": "neon-postgres",
+      "destination": "https://neon.tech/?ref=heliatech",
+      "type": "Commission Partner"
+    },
+    {
       "slug": "notion-ai",
       "destination": "https://www.notion.so/?via=heliatech",
       "type": "Commission Partner"
@@ -975,39 +980,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-27 19:23:17",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue",
+      "timestamp": "2026-12-28 00:34:28",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Gumroad: The Genesis of Frictionless Monetization and the Hands-on Guide to Creator E-Commerce in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue\n• **Catégorie :** AI Chat Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typingmind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/typingmind-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Gumroad: The Genesis of Frictionless Monetization and the Hands-on Guide to Creator E-Commerce in 2026\n• **Catégorie :** Creator Economy & Payments\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/gumroad-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/gumroad-evolution-guide-2026/"
     },
     {
-      "timestamp": "2026-12-27 19:21:06",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : TypingMind",
+      "timestamp": "2026-12-28 00:33:55",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Gumroad",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** TypingMind\n• **Catégorie :** AI Chat Interface\n• **Note globale :** 4.7/10\n• **Cible idéale :** Developers, power users, content teams, and privacy-conscious professionals looking to consolidate access to multiple LLMs while drastically reducing monthly AI software overhead.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/typingmind/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Gumroad\n• **Catégorie :** Creator Economy & Payments\n• **Note globale :** 4.5/10\n• **Cible idéale :** Solopreneurs, digital artists, writers, and educators who want to monetize content without managing a full website stack.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/gumroad/"
     },
     {
-      "timestamp": "2026-12-27 12:35:43",
-      "title": "Cycle Autonome #Folk",
+      "timestamp": "2026-12-27 19:25:13",
+      "title": "Cycle Autonome #TypingMind",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Folk) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-27 12:32:05",
+      "timestamp": "2026-12-27 19:25:04",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-27 12:31:21",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture",
+      "timestamp": "2026-12-27 19:23:17",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Folk: The Death of Data Silos and the Rise of Fluid CRM Architecture\n• **Catégorie :** CRM & Sales Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/folk-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/folk-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue\n• **Catégorie :** AI Chat Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typingmind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/typingmind-evolution-guide-2026/"
     }
   ]
 }

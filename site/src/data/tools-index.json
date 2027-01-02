@@ -1065,7 +1065,8 @@
     "rating": 4.6,
     "starting_price": "$19/mo",
     "best_for": "Full-stack developers, DevOps engineers, and teams building modern web applications on Vercel, Next.js, or similar stacks.",
-    "affiliate_url": "https://neon.tech"
+    "affiliate_url": "https://neon.tech/?ref=heliatech",
+    "commission_rate": "Custom / Partner Benefits"
   },
   {
     "name": "Notion AI",
@@ -1498,6 +1499,16 @@
     "starting_price": "$16.99/mo",
     "best_for": "Video producers, podcasters, agency editors, and content creation teams looking for customizable, royalty-free audio without copyright claim risks.",
     "affiliate_url": "https://soundraw.io"
+  },
+  {
+    "name": "SparkLoop",
+    "slug": "sparkloop",
+    "tagline": "The gold standard for newsletter referral programs and audience growth.",
+    "category": "Newsletter Growth",
+    "rating": 4.8,
+    "starting_price": "$99/mo",
+    "best_for": "Newsletter operators, media companies, and creators scaling audiences via referral marketing.",
+    "affiliate_url": "https://sparkloop.app"
   },
   {
     "name": "Stack AI",
