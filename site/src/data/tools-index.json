@@ -1466,7 +1466,7 @@
     "starting_price": "$129.95/mo",
     "best_for": "In-house marketing teams, SEO agencies, and enterprise content creators requiring granular keyword data and competitor analysis.",
     "affiliate_url": "https://www.semrush.com",
-    "commission_rate": "$200 per new subscription, $10 per free trial"
+    "commission_rate": "$200 per new sale, $10 per trial signup"
   },
   {
     "name": "Smartlead",
@@ -1802,6 +1802,16 @@
     "best_for": "Podcasters, content marketing teams, agency video editors, and media production lead scaling short-form distribution without expanding video editing headcount.",
     "affiliate_url": "https://vidyo.ai/?via=heliatech",
     "commission_rate": "30% recurring"
+  },
+  {
+    "name": "Visla",
+    "slug": "visla",
+    "tagline": "An all-in-one AI video creation platform for professional storytelling and business communication.",
+    "category": "AI Video",
+    "rating": 4.4,
+    "starting_price": "$19/mo",
+    "best_for": "Marketing teams, HR departments, and content creators needing rapid, high-quality video production without professional editing skills.",
+    "affiliate_url": "https://www.visla.us"
   },
   {
     "name": "Vizard.ai",

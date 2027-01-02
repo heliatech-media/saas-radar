@@ -9,9 +9,9 @@
 | Metric | Current Status | Milestone 1 Target | Milestone 2 Target |
 | :--- | :--- | :--- | :--- |
 | **Monthly Organic Traffic** | Launch Phase | **100,000 / mo** | **1,000,000 / mo** |
-| **Audited B2B Software** | **181 Platforms** | 50 Platforms | 250 Platforms |
-| **In-Depth Masterclasses** | **229 Articles** | 30 Articles | 150 Articles |
-| **Total Search-Indexed URLs** | **412 Pages** | 100 Pages | 500+ Pages |
+| **Audited B2B Software** | **182 Platforms** | 50 Platforms | 250 Platforms |
+| **In-Depth Masterclasses** | **230 Articles** | 30 Articles | 150 Articles |
+| **Total Search-Indexed URLs** | **414 Pages** | 100 Pages | 500+ Pages |
 
 ---
 

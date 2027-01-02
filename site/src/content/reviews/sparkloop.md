@@ -111,7 +111,7 @@ SparkLoop is a specialized growth platform that enables newsletter creators to b
 ## Pros & Cons
 
 ### Pros
-- Industry-leading integration depth with platforms like Beehiiv, Substack, and ConvertKit.
+- Industry-leading integration depth with platforms like [Beehiiv](/reviews/beehiiv), Substack, and ConvertKit.
 - Advanced fraud detection algorithms to prevent fake referral signups.
 - Highly customizable reward fulfillment workflows.
 - Robust analytics dashboard tracking subscriber LTV and referral attribution.

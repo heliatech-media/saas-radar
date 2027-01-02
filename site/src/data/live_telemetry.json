@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-02 01:56:14 UTC",
+  "last_updated": "2027-01-02 09:53:33 UTC",
   "director": "Helia (Autonomous Executive Director v4.0)",
   "mission_status": "OPERATIONAL_OPTIMAL",
   "kpis": {
-    "total_monetized_tools": 181,
-    "total_published_investigations": 410,
-    "reviews_audited": 181,
-    "masterclasses_and_duels": 229,
+    "total_monetized_tools": 182,
+    "total_published_investigations": 412,
+    "reviews_audited": 182,
+    "masterclasses_and_duels": 230,
     "target_monthly_visitors": "100,000",
     "estimated_conversion_rate": "2.8%",
-    "projected_monthly_mrr": "$63,350 USD",
+    "projected_monthly_mrr": "$63,700 USD",
     "fleet_agents_count": 22
   },
   "category_distribution": [
@@ -759,7 +759,7 @@
     },
     {
       "slug": "semrush",
-      "destination": "https://www.semrush.com",
+      "destination": "https://semrush.sjv.io/heliatech",
       "type": "Catalog Edge Hop"
     },
     {
@@ -780,6 +780,11 @@
     {
       "slug": "soundraw",
       "destination": "https://soundraw.io",
+      "type": "Catalog Edge Hop"
+    },
+    {
+      "slug": "sparkloop",
+      "destination": "https://sparkloop.app",
       "type": "Catalog Edge Hop"
     },
     {
@@ -980,39 +985,39 @@
   ],
   "recent_events": [
     {
-      "timestamp": "2026-12-28 00:34:28",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Gumroad: The Genesis of Frictionless Monetization and the Hands-on Guide to Creator E-Commerce in 2026",
+      "timestamp": "2026-12-28 10:45:29",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Scribe Masterclass: Automate SOP Creation and Scale Operational Velocity in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Gumroad: The Genesis of Frictionless Monetization and the Hands-on Guide to Creator E-Commerce in 2026\n• **Catégorie :** Creator Economy & Payments\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/gumroad-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/gumroad-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Scribe Masterclass: Automate SOP Creation and Scale Operational Velocity in 2026\n• **Catégorie :** Automation\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/scribe-sop-automation-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/scribe-sop-automation-guide-2026/"
     },
     {
-      "timestamp": "2026-12-28 00:33:55",
-      "title": "⭐ NOUVELLE REVUE LOGICIEL : Gumroad",
+      "timestamp": "2026-12-28 10:42:42",
+      "title": "⭐ NOUVELLE REVUE LOGICIEL : Scribe",
       "category": "REVIEW",
-      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Gumroad\n• **Catégorie :** Creator Economy & Payments\n• **Note globale :** 4.5/10\n• **Cible idéale :** Solopreneurs, digital artists, writers, and educators who want to monetize content without managing a full website stack.\n\n👉 Lire la fiche d'audit complète :",
-      "link": "https://heliatech.online/reviews/gumroad/"
+      "message": "Une nouvelle analyse technique vient d'être compilée et publiée sur HeliaTech !\n\n• **Outil :** Scribe\n• **Catégorie :** Automation\n• **Note globale :** 4.7/10\n• **Cible idéale :** Operations leads, customer success teams, IT managers, and product managers seeking to automate SOP generation.\n\n👉 Lire la fiche d'audit complète :",
+      "link": "https://heliatech.online/reviews/scribe/"
     },
     {
-      "timestamp": "2026-12-27 19:25:13",
-      "title": "Cycle Autonome #TypingMind",
+      "timestamp": "2026-12-28 00:36:11",
+      "title": "Cycle Autonome #Gumroad",
       "category": "CYCLE",
-      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (TypingMind) et mis à jour le calendrier social.",
+      "message": "Helia a audité le site, renforcé le maillage interne, publié l'analyse (Gumroad) et mis à jour le calendrier social.",
       "link": "https://heliatech.online/sentinel/suivicontrol"
     },
     {
-      "timestamp": "2026-12-27 19:25:04",
+      "timestamp": "2026-12-28 00:35:30",
       "title": "Alerte Lien Mort Détecté",
       "category": "ALERT",
       "message": "🚨 *ALERTE LIENS MORTS DÉTECTÉS !*\n\nHelia-LinkSentinel a identifié 2 lien(s) d'affiliation en anomalie :\n• `papaya-global, toplyne`\n\nVérifiez le rapport : `reports/link_health_audit.json`",
       "link": null
     },
     {
-      "timestamp": "2026-12-27 19:23:17",
-      "title": "📰 NOUVEL ARTICLE PUBLIÉ : TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue",
+      "timestamp": "2026-12-28 00:34:28",
+      "title": "📰 NOUVEL ARTICLE PUBLIÉ : Gumroad: The Genesis of Frictionless Monetization and the Hands-on Guide to Creator E-Commerce in 2026",
       "category": "CONTENT",
-      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** TypingMind: The Architect of AI Orchestration and the End of Subscription Fatigue\n• **Catégorie :** AI Chat Interface\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/typingmind-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
-      "link": "https://heliatech.online/blog/typingmind-evolution-guide-2026/"
+      "message": "Une nouvelle masterclass d'autorité vient d'être rédigée et déployée sur HeliaTech !\n\n• **Titre :** Gumroad: The Genesis of Frictionless Monetization and the Hands-on Guide to Creator E-Commerce in 2026\n• **Catégorie :** Creator Economy & Payments\n• **Temps de lecture :** 11 MIN\n• **Slug :** `/blog/gumroad-evolution-guide-2026/`\n\n👉 Découvrir la masterclass en direct :",
+      "link": "https://heliatech.online/blog/gumroad-evolution-guide-2026/"
     }
   ]
 }

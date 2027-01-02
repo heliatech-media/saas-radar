@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg-radial" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="60%" stop-color="#070a14" />
+      <stop offset="100%" stop-color="#030712" />
+    </radialGradient>
+    
+    <radialGradient id="glow-cyan" cx="30%" cy="40%" r="40%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-fuchsia" cx="80%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="65%" cy="75%" r="40%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Linear Gradients for UI & Vectors -->
+    <linearGradient id="grad-cyan-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="grad-violet-fuchsia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <linearGradient id="grad-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#e0f2fe" />
+      <stop offset="70%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.85" />
+    </linearGradient>
+
+    <linearGradient id="glass-card-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6" />
+    </linearGradient>
+
+    <linearGradient id="border-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0.8" />
+    </linearGradient>
+
+    <linearGradient id="timeline-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+
+    <!-- Filters for Glow & Shadows -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-intense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur1" />
+      <feGaussianBlur stdDeviation="30" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="drop-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+
+    <!-- Pattern Grid -->
+    <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none" />
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.6" />
+      <circle cx="40" cy="0" r="1" fill="#38bdf8" fill-opacity="0.3" />
+    </pattern>
+
+    <pattern id="dot-matrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- ================= LAYER 1: BACKGROUND & ATMOSPHERE ================= -->
+  <rect width="1200" height="630" fill="url(#bg-radial)" />
+  
+  <!-- Glowing Ambient Light Orbs -->
+  <rect width="1200" height="630" fill="url(#glow-cyan)" />
+  <rect width="1200" height="630" fill="url(#glow-fuchsia)" />
+  <rect width="1200" height="630" fill="url(#glow-violet)" />
+
+  <!-- Geometric Grid Overlay -->
+  <rect width="1200" height="630" fill="url(#tech-grid)" opacity="0.8" />
+  
+  <!-- Perspective Floor Grid (Right Side Perspective Base) -->
+  <g transform="translate(750, 420) scale(1, 0.35) rotate(45)" opacity="0.3">
+    <rect x="-400" y="-400" width="800" height="800" fill="url(#tech-grid)" />
+  </g>
+
+  <!-- Dynamic Abstract Light Rays / Laser Lines -->
+  <g opacity="0.35">
+    <line x1="450" y1="-50" x2="850" y2="680" stroke="url(#grad-cyan-sky)" stroke-width="1.5" stroke-dasharray="8 12" />
+    <line x1="550" y1="-50" x2="950" y2="680" stroke="url(#grad-violet-fuchsia)" stroke-width="1" />
+    <line x1="350" y1="-50" x2="750" y2="680" stroke="#06b6d4" stroke-width="0.5" stroke-dasharray="4 8" />
+  </g>
+
+  <!-- ================= LAYER 2: 3D ISOMETRIC VISLA RENDER ENGINE (RIGHT SIDE) ================= -->
+  <g transform="translate(730, 290)">
+    
+    <!-- Outer Hologram Ring Platform Base -->
+    <ellipse cx="0" cy="120" rx="340" ry="90" fill="none" stroke="url(#grad-cyan-sky)" stroke-width="1.5" stroke-opacity="0.4" stroke-dasharray="6 6" />
+    <ellipse cx="0" cy="120" rx="360" ry="95" fill="none" stroke="url(#grad-violet-fuchsia)" stroke-width="1" stroke-opacity="0.2" />
+    <ellipse cx="0" cy="120" rx="220" ry="58" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.6" filter="url(#glow)" />
+
+    <!-- Radiant Render Energy Waves -->
+    <path d="M -220 120 C -150 40, 150 40, 220 120" fill="none" stroke="url(#grad-cyan-sky)" stroke-width="2" opacity="0.5" filter="url(#glow)" />
+    <path d="M -280 120 C -180 10, 180 10, 280 120" fill="none" stroke="url(#grad-violet-fuchsia)" stroke-width="1.5" opacity="0.3" />
+
+    <!-- 15-MINUTE BLUEPRINT PRODUCTION TIMER RING (HUD Element) -->
+    <g transform="translate(-180, 80) rotate(-15) scale(0.85)">
+      <circle cx="0" cy="0" r="65" fill="rgba(15, 23, 42, 0.7)" stroke="#06b6d4" stroke-width="2" filter="url(#drop-shadow)" />
+      <circle cx="0" cy="0" r="55" fill="none" stroke="#1e293b" stroke-width="6" />
+      <!-- 75% Circle Segment representing fast 15-min render speed -->
+      <circle cx="0" cy="0" r="55" fill="none" stroke="url(#grad-cyan-sky)" stroke-width="6" stroke-dasharray="260 90" stroke-dashoffset="40" stroke-linecap="round" filter="url(#glow)" />
+      <!-- Timer Ticks -->
+      <line x1="0" y1="-50" x2="0" y2="-42" stroke="#ffffff" stroke-width="2" />
+      <line x1="50" y1="0" x2="42" y2="0" stroke="#ffffff" stroke-width="2" />
+      <line x1="0" y1="50" x2="0" y2="42" stroke="#ffffff" stroke-width="2" />
+      <line x1="-50" y1="0" x2="-42" y2="0" stroke="#ffffff" stroke-width="2" />
+      <!-- Text inside gauge -->
+      <text x="0" y="-4" text-anchor="middle" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="16">15</text>
+      <text x="0" y="14" text-anchor="middle" fill="#38bdf8" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="600" font-size="10" letter-spacing="1">MIN BP</text>
+    </g>
+
+    <!-- ISOMETRIC FLOATING GLASS TIMELINE STACK (Main Visual Hero) -->
+
+    <!-- PANEL 1: BACK LAYER - Script & Scene Neural Decomposition -->
+    <g transform="translate(20, -110) rotate(-12) skewX(18) scale(0.85)" opacity="0.75">
+      <rect x="-180" y="-110" width="360" height="220" rx="16" fill="url(#glass-card-2)" stroke="url(#border-glow)" stroke-width="1.5" filter="url(#drop-shadow)" />
+      <!-- Script Lines Representation -->
+      <rect x="-150" y="-80" width="140" height="8" rx="4" fill="#38bdf8" opacity="0.7" />
+      <rect x="-150" y="-60" width="220" height="6" rx="3" fill="#64748b" opacity="0.5" />
+      <rect x="-150" y="-45" width="180" height="6" rx="3" fill="#64748b" opacity="0.5" />
+      <rect x="-150" y="-30" width="240" height="6" rx="3" fill="#64748b" opacity="0.5" />
+      <!-- AI Scene Breakdown Chips -->
+      <rect x="-150" y="0" width="70" height="24" rx="6" fill="#8b5cf6" opacity="0.4" stroke="#8b5cf6" stroke-width="1" />
+      <rect x="-70" y="0" width="85" height="24" rx="6" fill="#06b6d4" opacity="0.4" stroke="#06b6d4" stroke-width="1" />
+      <rect x="25" y="0" width="65" height="24" rx="6" fill="#d946ef" opacity="0.4" stroke="#d946ef" stroke-width="1" />
+      <!-- Prompt Badge -->
+      <rect x="-150" y="45" width="260" height="35" rx="8" fill="rgba(15, 23, 42, 0.9)" stroke="#38bdf8" stroke-width="1" />
+      <text x="-135" y="67" fill="#38bdf8" font-family="monospace" font-size="11">AI Storyboard: Enterprise Vision ></text>
+    </g>
+
+    <!-- CONNECTING LASER BEAMS (From Script to Timeline) -->
+    <path d="M -40 -30 L -10 30" stroke="#06b6d4" stroke-width="2" stroke-dasharray="4 4" filter="url(#glow)" />
+    <path d="M 80 -20 L 110 40" stroke="#d946ef" stroke-width="2" stroke-dasharray="4 4" filter="url(#glow)" />
+
+    <!-- PANEL 2: MIDDLE LAYER - Multi-Track AI Video & Audio Timeline Engine -->
+    <g transform="translate(-10, -20) rotate(-12) skewX(18) scale(0.95)">
+      <rect x="-210" y="-120" width="420" height="240" rx="16" fill="url(#glass-card-1)" stroke="url(#grad-cyan-sky)" stroke-width="2" filter="url(#drop-shadow)" />
+      
+      <!-- Video Frame Header Bar -->
+      <rect x="-210" y="-120" width="420" height="36" rx="16" fill="rgba(30, 41, 59, 0.8)" />
+      <circle cx="-190" cy="-102" r="5" fill="#ef4444" />
+      <circle cx="-175" cy="-102" r="5" fill="#eab308" />
+      <circle cx="-160" cy="-102" r="5" fill="#22c55e" />
+      <text x="-130" y="-98" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600">VISLA AI ENGINE — MULTI-TRACK TIMELINE</text>
+      
+      <!-- Timecode display -->
+      <rect x="110" y="-112" width="85" height="20" rx="4" fill="#090d16" />
+      <text x="152" y="-98" text-anchor="middle" fill="#06b6d4" font-family="monospace" font-size="10" font-weight="bold">00:14:59:22</text>
+
+      <!-- Video Tracks (Track 1: Video B-Roll) -->
+      <rect x="-190" y="-70" width="50" height="28" rx="4" fill="#334155" />
+      <text x="-165" y="-52" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9" font-weight="bold">VIDEO 1</text>
+      <rect x="-135" y="-70" width="120" height="28" rx="6" fill="url(#grad-cyan-sky)" opacity="0.8" />
+      <rect x="-10" y="-70" width="90" height="28" rx="6" fill="url(#grad-violet-fuchsia)" opacity="0.8" />
+      <rect x="85" y="-70" width="100" height="28" rx="6" fill="url(#grad-cyan-sky)" opacity="0.6" />
+
+      <!-- Track 2: AI Voice & Audio Waveform Envelope -->
+      <rect x="-190" y="-35" width="50" height="28" rx="4" fill="#334155" />
+      <text x="-165" y="-17" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9" font-weight="bold">AUDIO</text>
+      <g transform="translate(-135, -35)">
+        <rect x="0" y="0" width="320" height="28" rx="6" fill="rgba(15, 23, 42, 0.8)" stroke="#8b5cf6" stroke-width="1" />
+        <!-- Audio Waves SVG Path -->
+        <path d="M 10 14 Q 20 0, 30 14 T 50 14 T 70 2 90 26 T 110 14 T 130 6 T 150 22 T 170 14 T 190 2 T 210 26 T 230 14 T 250 8 T 270 20 T 290 14" fill="none" stroke="#d946ef" stroke-width="2" stroke-linecap="round" />
+      </g>
+
+      <!-- Track 3: Dynamic Overlay / Subtitles & B-Roll Context -->
+      <rect x="-190" y="0" width="50" height="28" rx="4" fill="#334155" />
+      <text x="-165" y="18" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9" font-weight="bold">TEXT/AI</text>
+      <rect x="-135" y="0" width="80" height="28" rx="6" fill="#38bdf8" opacity="0.4" stroke="#38bdf8" stroke-dasharray="2 2" />
+      <rect x="-50" y="0" width="140" height="28" rx="6" fill="#8b5cf6" opacity="0.4" stroke="#8b5cf6" stroke-dasharray="2 2" />
+      <rect x="95" y="0" width="90" height="28" rx="6" fill="#06b6d4" opacity="0.4" stroke="#06b6d4" stroke-dasharray="2 2" />
+
+      <!-- Glowing Playhead Line -->
+      <line x1="-10" y1="-78" x2="-10" y2="80" stroke="#ffffff" stroke-width="2" filter="url(#glow)" />
+      <polygon points="-16,-78 -4,-78 -10,-68" fill="#ffffff" />
+      <circle cx="-10" cy="80" r="4" fill="#06b6d4" filter="url(#glow)" />
+
+      <!-- Timeline Bottom Control Bar -->
+      <rect x="-190" y="40" width="375" height="60" rx="8" fill="rgba(15, 23, 42, 0.7)" stroke="#334155" stroke-width="1" />
+      <!-- Mini Spectral Visualizer Bars -->
+      <g transform="translate(-170, 75)">
+        <rect x="0" y="-20" width="4" height="20" fill="#06b6d4" rx="2" />
+        <rect x="7" y="-30" width="4" height="30" fill="#38bdf8" rx="2" />
+        <rect x="14" y="-15" width="4" height="15" fill="#06b6d4" rx="2" />
+        <rect x="21" y="-35" width="4" height="35" fill="#8b5cf6" rx="2" />
+        <rect x="28" y="-25" width="4" height="25" fill="#d946ef" rx="2" />
+        <rect x="35" y="-10" width="4" height="10" fill="#06b6d4" rx="2" />
+        <rect x="42" y="-40" width="4" height="40" fill="#38bdf8" rx="2" filter="url(#glow)" />
+        <rect x="49" y="-18" width="4" height="18" fill="#8b5cf6" rx="2" />
+        <rect x="56" y="-28" width="4" height="28" fill="#d946ef" rx="2" />
+      </g>
+      <!-- Keyframe Indicators -->
+      <circle cx="20" cy="70" r="5" fill="#d946ef" filter="url(#glow)" />
+      <circle cx="80" cy="70" r="5" fill="#06b6d4" filter="url(#glow)" />
+      <circle cx="140" cy="70" r="5" fill="#38bdf8" filter="url(#glow)" />
+    </g>
+
+    <!-- PANEL 3: FRONT LAYER - 4K Render Output Viewport Hologram -->
+    <g transform="translate(-40, 70) rotate(-12) skewX(18) scale(0.85)">
+      <rect x="-160" y="-100" width="320" height="180" rx="14" fill="rgba(7, 10, 20, 0.9)" stroke="url(#border-glow)" stroke-width="2.5" filter="url(#glow-intense)" />
+      
+      <!-- Video Screen Content Graphic (Abstract Corporate Visual) -->
+      <rect x="-150" y="-90" width="300" height="160" rx="10" fill="#090d16" />
+      <!-- Holographic Network Wave on Screen -->
+      <path d="M -150 -10 Q -80 -70, 0 -20 T 150 -40 L 150 70 L -150 70 Z" fill="url(#grad-violet-fuchsia)" opacity="0.3" />
+      <path d="M -150 20 Q -70 -30, 20 10 T 150 0 L 150 70 L -150 70 Z" fill="url(#grad-cyan-sky)" opacity="0.4" />
+      
+      <!-- Center Holographic Play Button / Visla Core Node -->
+      <circle cx="0" cy="-10" r="28" fill="rgba(15, 23, 42, 0.8)" stroke="url(#grad-cyan-sky)" stroke-width="2" filter="url(#glow)" />
+      <polygon points="-8,-24 16,-10 -8,4" fill="#ffffff" filter="url(#glow)" />
+
+      <!-- Resolution Tag Badge -->
+      <rect x="80" y="-80" width="60" height="20" rx="4" fill="rgba(6, 182, 212, 0.3)" stroke="#06b6d4" stroke-width="1" />
+      <text x="110" y="-66" text-anchor="middle" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold">4K AI</text>
+    </g>
+
+    <!-- FLOATING ISOMETRIC HUD CARDS & NODES (Surrounding Detail) -->
+    
+    <!-- Floating Node 1: Voice Synthesis -->
+    <g transform="translate(220, -60) rotate(-5)">
+      <rect x="0" y="0" width="130" height="42" rx="10" fill="rgba(15, 23, 42, 0.85)" stroke="#38bdf8" stroke-width="1.5" filter="url(#drop-shadow)" />
+      <circle cx="20" cy="21" r="10" fill="#06b6d4" opacity="0.2" />
+      <path d="M 16 21 L 24 21 M 20 17 L 20 25" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+      <text x="38" y="18" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700">Voice Auto-Sync</text>
+      <text x="38" y="30" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="8">50+ Languages</text>
+    </g>
+
+    <!-- Floating Node 2: Auto B-Roll Matching -->
+    <g transform="translate(-260, -30) rotate(8)">
+      <rect x="0" y="0" width="140" height="42" rx="10" fill="rgba(15, 23, 42, 0.85)" stroke="#d946ef" stroke-width="1.5" filter="url(#drop-shadow)" />
+      <circle cx="20" cy="21" r="10" fill="#d946ef" opacity="0.2" />
+      <circle cx="20" cy="21" r="4" fill="#d946ef" />
+      <text x="38" y="18" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700">Smart B-Roll Match</text>
+      <text x="38" y="30" fill="#d946ef" font-family="'Plus Jakarta Sans', sans-serif" font-size="8">Contextual Vector AI</text>
+    </g>
+
+    <!-- Connecting Dynamic Flow Lines (Particles) -->
+    <circle cx="210" cy="-30" r="3" fill="#38bdf8" filter="url(#glow)" />
+    <circle cx="240" cy="40" r="2" fill="#d946ef" filter="url(#glow)" />
+    <circle cx="-160" cy="-80" r="3" fill="#06b6d4" filter="url(#glow)" />
+    <circle cx="-200" cy="120" r="4" fill="#8b5cf6" filter="url(#glow)" />
+
+  </g>
+
+  <!-- ================= LAYER 3: TYPOGRAPHY & BRANDING (LEFT SIDE) ================= -->
+  
+  <g transform="translate(80, 0)">
+    
+    <!-- Top Pill Badge: HELIATECH ARCHITECTURAL DOSSIER -->
+    <g transform="translate(0, 75)">
+      <rect x="0" y="0" width="315" height="32" rx="16" fill="rgba(15, 23, 42, 0.8)" stroke="url(#grad-cyan-sky)" stroke-width="1.5" filter="url(#drop-shadow)" />
+      <!-- Pulsing Live Dot -->
+      <circle cx="18" cy="16" r="5" fill="#06b6d4" filter="url(#glow)" />
+      <circle cx="18" cy="16" r="2" fill="#ffffff" />
+      <!-- Badge Text -->
+      <text x="34" y="20" fill="#e0f2fe" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5">HELIATECH ARCHITECTURAL DOSSIER</text>
+    </g>
+
+    <!-- Sub-category / Domain Tag -->
+    <g transform="translate(0, 140)">
+      <text x="0" y="0" fill="#38bdf8" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="3">AI VIDEO &amp; ENTERPRISE STORYTELLING</text>
+    </g>
+
+    <!-- Main Tool Title: VISLA -->
+    <g transform="translate(0, 235)">
+      <!-- Backdrop Title Glow -->
+      <text x="0" y="0" fill="url(#grad-title)" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="100" font-weight="900" letter-spacing="-1" filter="url(#glow-intense)" opacity="0.4">VISLA</text>
+      <!-- Foreground Title -->
+      <text x="0" y="0" fill="url(#grad-title)" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="100" font-weight="900" letter-spacing="-1">VISLA</text>
+    </g>
+
+    <!-- Title Divider Bar -->
+    <g transform="translate(0, 265)">
+      <rect x="0" y="0" width="460" height="3" rx="1.5" fill="url(#timeline-bar)" filter="url(#glow)" />
+      <rect x="0" y="0" width="80" height="3" rx="1.5" fill="#ffffff" filter="url(#glow)" />
+    </g>
+
+    <!-- Article Title / Headline -->
+    <g transform="translate(0, 315)">
+      <text x="0" y="0" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" line-height="1.2">
+        <tspan x="0" dy="0">The AI Revolution in Corporate</tspan>
+        <tspan x="0" dy="38" fill="#e2e8f0">Storytelling &amp; Video Production</tspan>
+      </text>
+    </g>
+
+    <!-- Blueprint Feature Callout Pill -->
+    <g transform="translate(0, 410)">
+      <rect x="0" y="0" width="370" height="44" rx="12" fill="rgba(15, 23, 42, 0.75)" stroke="url(#grad-violet-fuchsia)" stroke-width="1.5" filter="url(#drop-shadow)" />
+      <!-- Icon Inside Pill -->
+      <g transform="translate(16, 12)">
+        <rect x="0" y="0" width="20" height="20" rx="4" fill="url(#grad-violet-fuchsia)" />
+        <path d="M 6 10 L 9 13 L 14 7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="48" y="27" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="800" letter-spacing="0.5">15-MINUTE PRODUCTION BLUEPRINT</text>
+    </g>
+
+    <!-- Enterprise Spec Metrics Grid (Footer Info of Hero) -->
+    <g transform="translate(0, 495)">
+      <!-- Line 1: Separator -->
+      <line x1="0" y1="0" x2="480" y2="0" stroke="#1e293b" stroke-width="1" />
+      
+      <!-- Metric 1 -->
+      <g transform="translate(0, 20)">
+        <text x="0" y="0" fill="#64748b" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="1">WORKFLOW</text>
+        <text x="0" y="20" fill="#38bdf8" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Script-to-Video</text>
+      </g>
+
+      <!-- Metric 2 -->
+      <g transform="translate(160, 20)">
+        <text x="0" y="0" fill="#64748b" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="1">RENDER EFFICIENCY</text>
+        <text x="0" y="20" fill="#d946ef" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">10x Speedup</text>
+      </g>
+
+      <!-- Metric 3 -->
+      <g transform="translate(320, 20)">
+        <text x="0" y="0" fill="#64748b" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="1">TARGET SUITE</text>
+        <text x="0" y="20" fill="#06b6d4" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Enterprise AI</text>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- ================= LAYER 4: ACCENT LIGHTS & VECTOR PARTICLES ================= -->
+  <g opacity="0.6">
+    <circle cx="1100" cy="100" r="3" fill="#38bdf8" filter="url(#glow)" />
+    <circle cx="1150" cy="180" r="2" fill="#d946ef" filter="url(#glow)" />
+    <circle cx="620" cy="80" r="2.5" fill="#06b6d4" filter="url(#glow)" />
+    <circle cx="680" cy="550" r="3.5" fill="#8b5cf6" filter="url(#glow)" />
+    <circle cx="80" cy="590" r="2" fill="#38bdf8" filter="url(#glow)" />
+  </g>
+
+  <!-- Decorative Corner Crosshairs -->
+  <g stroke="#334155" stroke-width="1.5" opacity="0.5">
+    <!-- Top Left -->
+    <path d="M 30 40 L 30 30 L 40 30" fill="none" />
+    <!-- Top Right -->
+    <path d="M 1160 30 L 1170 30 L 1170 40" fill="none" />
+    <!-- Bottom Left -->
+    <path d="M 30 590 L 30 600 L 40 600" fill="none" />
+    <!-- Bottom Right -->
+    <path d="M 1160 600 L 1170 600 L 1170 590" fill="none" />
+  </g>
+
+</svg>

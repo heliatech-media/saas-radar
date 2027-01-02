@@ -1,7 +1,7 @@
 {
-  "timestamp": "2027-01-02 01:56:32",
-  "total_links_audited": 212,
-  "healthy_links": 208,
+  "timestamp": "2027-01-02 09:53:52",
+  "total_links_audited": 213,
+  "healthy_links": 209,
   "broken_links_count": 4,
   "health_rate": "98.1%",
   "broken_links": [
@@ -396,7 +396,7 @@
     {
       "slug": "elevenlabs",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=0nvySl1nv5tnew&gsxid=0nvySl1nv5tnew&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=tr2V2FZQ6vaxuQ&gsxid=tr2V2FZQ6vaxuQ&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -879,7 +879,7 @@
     {
       "slug": "peripety",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=KEDIY0dc2ZYHg5&gsxid=KEDIY0dc2ZYHg5&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=VpVfcNGtU4MXZK&gsxid=VpVfcNGtU4MXZK&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -936,7 +936,7 @@
     {
       "slug": "playht",
       "target_url": "https://try.elevenlabs.io/ajhd6t7k04dh",
-      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=xYqmFXiFSkZomA&gsxid=xYqmFXiFSkZomA&gspk=OTFiYjM2Mzg5MDIy",
+      "final_url": "https://elevenlabs.io/?utm_campaign=affiliates-_91bb36389022&utm_medium=affiliates&utm_source=affiliates&pscd=try.elevenlabs.io&ps_partner_key=OTFiYjM2Mzg5MDIy&ps_xid=jsiVeXnijfhdf2&gsxid=jsiVeXnijfhdf2&gspk=OTFiYjM2Mzg5MDIy",
       "status_code": 200,
       "healthy": true
     },
@@ -1194,8 +1194,8 @@
     },
     {
       "slug": "sparkloop",
-      "target_url": "https://www.sparkloop.com",
-      "final_url": "https://www.sparkloop.com/",
+      "target_url": "https://sparkloop.app",
+      "final_url": "https://sparkloop.app/",
       "status_code": 200,
       "healthy": true
     },
@@ -1441,6 +1441,13 @@
       "slug": "vidyo-ai",
       "target_url": "https://vidyo.ai/?via=heliatech",
       "final_url": "https://quso.ai/?via=heliatech",
+      "status_code": 200,
+      "healthy": true
+    },
+    {
+      "slug": "visla",
+      "target_url": "https://www.visla.com",
+      "final_url": "https://www.visla.com/",
       "status_code": 200,
       "healthy": true
     },
